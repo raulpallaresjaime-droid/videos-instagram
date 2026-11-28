@@ -49,7 +49,8 @@
      "cap": "Republicanos heridos cruzan los Pirineos, febrero de 1939"
     },
     {
-     "img": "img/retirada3.jpg"
+     "img": "img/retirada3.jpg",
+     "cap": "Febrero de 1939: soldados republicanos y su material de guerra llegan a Francia"
     }
    ]
   },
@@ -64,7 +65,8 @@
      "cap": "Columna de refugiados españoles llega a Francia, 1939"
     },
     {
-     "img": "img/retirada.jpg"
+     "img": "img/retirada.jpg",
+     "cap": "Soldados republicanos llegan al campo de Le Barcarès, 1939"
     }
    ]
   },
@@ -104,7 +106,8 @@
    "html": "<div class=\"ov center\"><div class=\"h1 in\" data-cue=\"antonio machado\">Antonio Machado</div><div class=\"date in\" data-cue=\"22 de febrero\" style=\"margin-top:30px\">Collioure · 22 de febrero de 1939</div></div>",
    "imgs": [
     {
-     "img": "img/retirada2.jpg"
+     "img": "img/retirada2.jpg",
+     "cap": "Refugiados españoles vigilados por spahis en un campo francés, 1939"
     }
    ]
   },
@@ -147,7 +150,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/prisioneros_fr2.jpg"
+     "img": "img/prisioneros_fr2.jpg",
+     "cap": "Francia, 1940: soldados franceses prisioneros"
     }
    ]
   },
@@ -234,7 +238,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/hendaya.jpg"
+     "img": "img/hendaya.jpg",
+     "cap": "Madrid, octubre de 1940: Franco recibe a Himmler"
     }
    ]
   },
@@ -446,7 +451,7 @@
     },
     {
      "img": "img/m_himmler_ziereis.jpg",
-     "cap": "Ziereis recibe a Himmler en Mauthausen"
+     "cap": "Himmler y el comandante Ziereis en Mauthausen"
     }
    ]
   },

@@ -40,10 +40,10 @@ sc("Esta es la historia de los españoles de Mauthausen. Los hombres a los que s
 
 # ======================= LA RETIRADA =======================
 sc("Para entender cómo llegaron allí, hay que volver a enero de 1939. La Guerra Civil española está a punto de terminar. Las tropas de Franco avanzan sobre Cataluña y Barcelona cae el 26 de enero.", I,
-   img='retirada3', kb='right', cap='Guerra Civil española: tropas a caballo entran en una ciudad',
+   img='retirada3', kb='right', cap='Febrero de 1939: soldados republicanos y su material de guerra llegan a Francia',
    html='<div class="ov left"><div class="date in" data-t="0.2">Enero de 1939</div><div class="h2 in tw" data-cue="barcelona cae">Cae<br>Barcelona</div></div>', shade=True)
 sc("Lo que viene después es una de las mayores huidas de la historia de Europa. En pocas semanas, cerca de medio millón de personas cruzan los Pirineos hacia Francia. Soldados, mujeres, niños, ancianos. A pie, en pleno invierno.", T,
-   img='retirada', kb='in', cap='1939: refugiados españoles en la frontera con Francia',
+   img='retirada', kb='in', cap='Soldados republicanos llegan al campo de Le Barcarès, 1939',
    html='<div class="ov right"><div class="h1 in tw" data-cue="mayores huidas">La Retirada</div>'
         '<div class="big in" data-cue="medio millon" style="font-size:120px;margin-top:20px">≈ 500.000</div><div class="h3 in" data-cue="medio millon" data-d="0.3">personas cruzan a Francia</div></div>', shade=True)
 sc("Francia no estaba preparada, o no quiso estarlo. A muchos de los que llegan los encierran en campos improvisados en la playa, como el de Argelès-sur-Mer: arena, alambradas y el viento del mar. Sin barracones, sin agua potable, casi sin comida.", T,
@@ -73,14 +73,14 @@ sc("Otros se alistan en la Legión Extranjera o en los regimientos de voluntario
 
 # ======================= 1940: FRANCIA CAE =======================
 sc("Y la guerra llega. En mayo de 1940, Alemania ataca Francia. En apenas seis semanas, el ejército francés se derrumba. El 22 de junio, Francia firma el armisticio.", T,
-   img='prisioneros_fr2', kb='in', cap='Francia, 1940: un gendarme alemán controla a soldados prisioneros',
+   img='prisioneros_fr2', kb='in', cap='Francia, 1940: soldados franceses prisioneros',
    html='<div class="ov left"><div class="date in" data-t="0.2">Mayo-junio de 1940</div><div class="h2 in tw" data-cue="se derrumba">Francia<br>se derrumba</div>'
         '<div class="h3 dim in" data-cue="22 de junio" style="margin-top:30px">22 de junio: armisticio</div></div>', shade=True)
 sc("Miles de españoles de las compañías de trabajadores caen prisioneros junto a los soldados franceses. Los alemanes los meten en columnas interminables y los llevan a campos de prisioneros de guerra, los Stalag.", T,
    img='prisioneros_fr', kb='right', cap='Norte de Francia, 1940: columna de prisioneros',
    html='<div class="ov right"><div class="h2 in tw" data-cue="caen prisioneros">Prisioneros<br>de guerra</div><div class="h3 dim in" data-cue="los stalag" style="margin-top:30px">Destino: los Stalag</div></div>', shade=True)
 sc("Un prisionero de guerra tiene derechos. La Convención de Ginebra lo protege. Pero estos prisioneros eran distintos. No eran franceses. Y el país del que venían no los quería.", I,
-   img='junio1940', kb='in', cap='Junio de 1940: soldados prisioneros descansan',
+   img='junio1940', kb='in', cap='Junio de 1940: prisioneros franceses en marcha',
    html='<div class="ov left low"><div class="h2 in tw" data-cue="no los queria">Nadie<br>los quería</div></div>', shade=True)
 sc("En el verano de 1940, la Gestapo empieza a buscar a los españoles en los Stalag. Los separan del resto. Los franceses se quedan en el campo de prisioneros. Los españoles suben a los trenes.", T,
    bg='prisioneros_fr',

@@ -17,15 +17,9 @@ llegada.jpg	Bundesarchiv, Bild 192-082 (\u00d6sterreich, Konzentrationslager Mau
 desinfeccion.jpg	Bundesarchiv, Bild 192-207 (\u00d6sterreich.- Konzentrationslager Mauthausen, H\u00e4ftlinge im Garagenhof d)	CC BY-SA 3.0 DE	
 cantera_v.jpg	Bundesarchiv, Bild 192-276 (\u00d6sterreich.- Konzentrationslager Mauthausen, Steinbruch in Gusen oder Mauth)	CC BY-SA 3.0 DE	
 tuneles.jpg	Bundesarchiv, Bild 192-275 (\u00d6sterreich.- Konzentrationslager Mauthausen, Stolleneing\u00e4nge im Steinb)	CC BY-SA 3.0 DE	
-retirada.jpg	Bundesarchiv, Bild 183-2008-1215-505 (Spanischer B\u00fcrgerkrieg.- Spanische Fl\u00fcchtlinge \u00fcberschreiten der )	CC BY-SA 3.0 DE	
-retirada2.jpg	Bundesarchiv, Bild 183-2008-1215-506 ()	CC BY-SA 3.0 DE	
-retirada3.jpg	Bundesarchiv, Bild 183-2008-1215-516 ()	CC BY-SA 3.0 DE	
 franco_himmler.jpg	Bundesarchiv, Bild 183-L15327 (Spanien.- Karl Wolff, Heinrich Himmler, Francisco Franco, Ramon Serrano Suner)	CC BY-SA 3.0 DE	
-hendaya.jpg	Bundesarchiv, Bild 183-R98690 (Frankreich, Hendaye.- Vorne vlnr: Adolf Hitler und Francisco Franco beim Abschre)	CC BY-SA 3.0 DE	
 himmler_frontera.jpg	Bundesarchiv, Bild 101III-Wisniewski-040-28 (Frankreich.- Heinrich Himmler mit spanischen Offizieren an der spanischen Grenze)	CC BY-SA 3.0 DE	
 prisioneros_fr.jpg	Bundesarchiv, Bild 121-0404 (Nordfrankreich (ohne Ortsangaben)\nFranz\u00f6sische Kriegsgefangene)	CC BY-SA 3.0 DE	
-prisioneros_fr2.jpg	Bundesarchiv, Bild 101I-126-0338-07A (Frankreich.- Westfeldzug. Feldgendarm franz\u00f6sische Gefangene kontrollierend)	CC BY-SA 3.0 DE	
-junio1940.jpg	Bundesarchiv, Bild 183-L21161 ()	CC BY-SA 3.0 DE	
 serrano1.jpg	Bundesarchiv, Bild 121-1010 ()	CC BY-SA 3.0 DE	
 lavanderia.jpg	Bundesarchiv, Bild 192-008 (\u00d6sterreich.- Konzentrationslager Mauthausen, Sowjetische H\u00e4ftlinge vor)	CC BY-SA 3.0 DE	
 patatas.jpg	Bundesarchiv, Bild 192-126 (\u00d6sterreich, Konzentrationslager Mauthausen, Kartoffelanbau durch H\u00e4ftl)	CC BY-SA 3.0 DE	
@@ -38,7 +32,6 @@ ziereis_ss.jpg	Bundesarchiv, Bild 192-093 (\u00d6sterreich, Konzentrationslager 
 ziereis.jpg	Bundesarchiv, Bild 192-094 (\u00d6sterreich, Konzentrationslager Mauthausen.- SS-Obersturmbannf\u00fchrer Fr)	CC BY-SA 3.0 DE	
 ziereis_grupo.jpg	Bundesarchiv, Bild 192-095 (\u00d6sterreich, Konzentrationslager Mauthausen, Franz Ziereis mit SS-M\u00e4nne)	CC BY-SA 3.0 DE	
 m_himmler_visita.jpg	Bundesarchiv, Bild 192-037 (\u00d6sterreich, Konzentrationslager Mauthausen.- Besuch Heinrich Himmler.- Himm)	CC BY-SA 3.0 DE	
-m_himmler_ziereis.jpg	Bundesarchiv, Bild 192-198 (\u00d6sterreich.- Konzentrationslager Mauthausen, Begr\u00fc\u00dfung Himmlers d)	CC BY-SA 3.0 DE	
 m_gusen_barracones.jpg	Bundesarchiv, Bild 192-285 (\u00d6sterreich.- Konzentrationslager Mauthausen, SS-Baracken im Lager Gusen\n\n)	CC BY-SA 3.0 DE	
 m_gusen_letrinas.jpg	Bundesarchiv, Bild 192-248 (\u00d6sterreich.- Konzentrationslager Mauthausen, Latrinen in einer Baracke des )	CC BY-SA 3.0 DE	
 m_cantera_g2.jpg	Bundesarchiv, Bild 192-279 (\u00d6sterreich.- Konzentrationslager Mauthausen, Steinbruch in Gusen oder Mauth)	CC BY-SA 3.0 DE	
@@ -60,3 +53,10 @@ lib_gusen.jpg	Wikimedia Commons, File:View_of_Gusen_concentration_camp_after_lib
 lib_gusen2.jpg	Wikimedia Commons, File:Gusen_I_after_liberation.jpg	(ver licencia en Commons)	
 gusen_aereo.jpg	Wikimedia Commons, File:Aerial_photograph_of_Gusen_I_and_II.jpg	(ver licencia en Commons)	
 lib_mujeres.jpg	Wikimedia Commons, File:Women's_camp_at_Mauthausen_after_liberation.jpg	(ver licencia en Commons)	
+retirada.jpg	Wikimedia Commons, File:22NUM1PH2-24 Correspond à la photographie 27 Fi 124 du fonds Chauvin, Arrivée des soldats réfugiés au camp du Barcarès.jpg	CC BY-SA 4.0	Archives départementales des Pyrénées-Orientales
+retirada2.jpg	Wikimedia Commons, File:22NUM27FI73 (Les spahis surveillent la file des réfugiés.).jpg	CC BY-SA 4.0	Archives départementales des Pyrénées-Orientales
+retirada3.jpg	Wikimedia Commons, File:22NUM1PH2-30 Réfugiés et matériel militaire.jpg	CC BY-SA 4.0	Archives départementales des Pyrénées-Orientales
+junio1940.jpg	Bundesarchiv, Bild 121-0413 (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
+prisioneros_fr2.jpg	Bundesarchiv, Bild 101I-055-1592-05A (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
+hendaya.jpg	Bundesarchiv, Bild 183-L15327 (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
+m_himmler_ziereis.jpg	Bundesarchiv, Bild 192-030 (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
