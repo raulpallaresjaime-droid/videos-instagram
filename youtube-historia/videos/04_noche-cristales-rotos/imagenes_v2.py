@@ -57,7 +57,7 @@ M = {
  37: ([L(I+'sinagoga_danada.jpg', dark=True)], {}),
  38: ([L(I+'badenbaden.jpg', cap='Baden-Baden, 10 de noviembre de 1938'), L(I+'k_stadthagen_detenidos.jpg')], {}),
  39: ([L(I+'badenbaden.jpg'), L(I+'k_stadthagen2.jpg', cap='Detenidos en Stadthagen, noviembre de 1938')], {}),
- 40: ([L(I+'aviso_dachau.jpg', cap='Baden-Baden, 10 de noviembre de 1938: hombres judíos detenidos'), L(I+'dachau1.jpg')], {}),
+ 40: ([L(I+'aviso_dachau.jpg', cap='La entrada del campo de Buchenwald (hoy memorial)'), L(I+'dachau1.jpg')], {}),
  41: ([L(I+'sachsenhausen.jpg')], {}),
  42: ([L(I+'eicke.jpg'), L(I+'dachau2.jpg')], {}),
  43: ([L(P+'goring.jpg', fy=0.3, who=who('Hermann Göring', 'Encargado del Plan Cuatrienal'))], {'side': 'right'}),
