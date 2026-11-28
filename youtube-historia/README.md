@@ -76,6 +76,11 @@ Para todo capítulo nuevo (y al rehacer las imágenes de los capítulos 3-8, reu
 - Solo material con licencia clara también en EE. UU.: dominio público estadounidense (NARA, Signal Corps, USHMM cuando lo
   cede), Polonia + URAA, CC BY-SA/CC0 con autor identificable, Bundesarchiv (CC BY-SA 3.0 DE). Revisar la ficha de Commons
   («Licensing») antes de usar una foto.
+- **Bundesarchiv: solo fotos que estén en Wikimedia Commons** (la donación de 2008, CC BY-SA 3.0 DE). El portal del archivo
+  (bild.bundesarchiv.de) no indica la licencia de cada foto: que una signatura sea de una serie «buena» (Bild 102, 146, 183…)
+  no basta, muchas no se liberaron. `engine/bundesarchiv.py get` lo comprueba solo: si la foto no está en Commons, la apunta en
+  `creditos.txt` como «SIN LICENCIA VERIFICADA … NO USAR» y avisa; `bundesarchiv.py check "Bild …"` lo comprueba sin descargar.
+  `build_desc.py` (vía `engine/creditos.py`) avisa si el vídeo usa alguna de esas fotos. Revisión de nov. 2026: caps. 1-8.
 - **Fuera**: lo que solo es dominio público en la UE o en su país sin etiqueta de EE. UU. (fotos de Ana Frank, Westerbork,
   fotos soviéticas/rusas sueltas), y cualquier cosa con derechos discutidos.
 - **Excepción aprobada por Raúl**: el **Álbum de Auschwitz** (Yad Vashem) y las **filmaciones soviéticas de la liberación

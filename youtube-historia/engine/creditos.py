@@ -15,6 +15,7 @@ def bloque(here, spec):
             n, t, lic, art = (l.rstrip('\n').split('\t') + ['', '', '', ''])[:4]
             if os.path.normpath(os.path.join(rel, n)) not in usadas: continue
             t = t.replace('File:', '').replace('Wikimedia Commons, ', '')
+            if 'NO USAR' in lic: print(f'  ¡AVISO DE LICENCIA! {rel}/{n} no tiene licencia verificable (no está en Commons): sustitúyela')
             if t.startswith('Bundesarchiv'): ba.append(t.split(' (')[0].replace('Bundesarchiv, ', '')); continue
             if '\\u' in t:
                 try: t = t.encode('latin-1', 'backslashreplace').decode('unicode_escape')
