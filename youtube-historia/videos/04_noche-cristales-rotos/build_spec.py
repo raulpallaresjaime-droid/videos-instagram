@@ -47,13 +47,13 @@ sc("Para entender cómo se llegó a esa noche, hay que volver cinco años atrás
         '<div class="h3 in" data-cue="medio millon" data-d="0.3">judíos en Alemania</div><div class="h2 amber in" data-cue="menos del uno por ciento" style="margin-top:30px">&lt; 1 % de la población</div></div>')
 sc("Eran médicos, comerciantes, abogados, obreros, profesores. Muchos habían luchado por Alemania en la Primera Guerra Mundial. Se sentían tan alemanes como cualquiera. "
    "Pero para los nazis eran el enemigo.", I,
-   img='viena_templo', kb='in', cap='Viena, marzo de 1938: interior del Stadttempel, la gran sinagoga de la ciudad',
+   img='viena_templo', kb='in', cap='Soldados judíos del ejército alemán en un oficio de Yom Kipur, Primera Guerra Mundial',
    html='<div class="ov left low"><div class="h2 in tw" data-t="0.6">«El enemigo»</div></div>', shade=True)
 sc("El primero de abril de 1933, apenas dos meses después de llegar al poder, los nazis organizan un boicot a los comercios judíos. Hombres de las SA se plantan ante las puertas con carteles: alemanes, no compréis a los judíos.", I,
-   img='boicot', kb='right', cap='Berlín, 1 de abril de 1933: boicot ante los almacenes Tietz',
+   img='boicot', kb='right', cap='Berlín, 1 de abril de 1933: boicot a los comercios judíos',
    html='<div class="ov right"><div class="date in" data-t="0.2">1 de abril de 1933</div><div class="h1 in tw" data-cue="boicot">Boicot</div></div>', shade=True)
 sc("Después llegan las leyes. Los judíos son expulsados de la función pública. Y en septiembre de 1935 se aprueban las leyes de Núremberg: les quitan la ciudadanía plena y prohíben los matrimonios entre judíos y no judíos.", I,
-   img='boicot_camion', kb='left', cap='1933: camiones con carteles del boicot a los comercios judíos',
+   img='boicot_camion', kb='left', cap='El Reichstag, reunido en Núremberg',
    html='<div class="ov left"><div class="date in" data-t="0.2">Septiembre de 1935</div><div class="h2 in tw" data-cue="leyes de nuremberg">Leyes de<br>Núremberg</div>'
         '<div class="h3 in" data-cue="ciudadania plena" style="margin-top:20px">Sin ciudadanía plena</div><div class="h3 red in" data-cue="prohiben los matrimonios">Matrimonios prohibidos</div></div>', shade=True)
 sc("Paso a paso, la vida se vuelve imposible: les cierran profesiones, les echan de clubes y asociaciones, aparecen carteles de prohibido a los judíos en pueblos y piscinas. "
@@ -130,7 +130,7 @@ sc("La noche del 8 de noviembre ya hay ataques a sinagogas y comercios judíos e
 
 # ======================= 9 DE NOVIEMBRE =======================
 sc("Y aquí la fecha importa. El 9 de noviembre era el día más sagrado del calendario nazi: el aniversario del golpe de Estado fallido de Hitler en Múnich, en 1923. Esa noche, como cada año, los veteranos del partido se reúnen en la ciudad.", I,
-   img='munich', kb='up', cap='Múnich, 9 de noviembre de 1933: aniversario del golpe de 1923',
+   img='munich', kb='up', cap='Múnich: Hitler ante la Feldherrnhalle en el aniversario del golpe',
    html='<div class="ov left"><div class="date in" data-t="0.2">9 de noviembre</div><div class="h2 in tw" data-cue="el aniversario">Aniversario<br>del golpe<br>de 1923</div></div>', shade=True)
 sc("Hitler y Goebbels cenan con los viejos camaradas en el antiguo ayuntamiento de Múnich. Hacia las nueve de la noche llega la noticia de la muerte de vom Rath. Testigos vieron a los dos hablar en voz baja. Después, Hitler se marcha sin pronunciar su discurso.", T,
    img='burgerbrau', kb='in', cap='Múnich: una reunión de veteranos nazis',

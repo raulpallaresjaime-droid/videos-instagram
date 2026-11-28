@@ -65,7 +65,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/viena_templo.jpg"
+     "img": "img/k_soldados.jpg",
+     "cap": "Soldados judíos del ejército alemán en un oficio de Yom Kipur, Primera Guerra Mundial"
     },
     {
      "img": "img/k_tora.jpg",
@@ -85,9 +86,6 @@
     },
     {
      "img": "img/boicot_cartel.jpg"
-    },
-    {
-     "img": "img/boicot.jpg"
     }
    ]
   },
@@ -98,12 +96,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/boicot_camion.jpg"
-    },
-    {
      "clip": "clips/reichstag.mp4",
-     "cap": "El Reichstag, reunido en Núremberg",
-     "cue": "leyes de nuremberg"
+     "cap": "El Reichstag, reunido en Núremberg"
     }
    ]
   },
@@ -118,8 +112,8 @@
      "cap": "Hitler en un discurso, años treinta"
     },
     {
-     "img": "img/aviso_dachau.jpg",
-     "dark": true
+     "img": "img/boicot_camion.jpg",
+     "cap": "Pancarta antisemita en una calle alemana"
     }
    ]
   },
@@ -134,6 +128,7 @@
     },
     {
      "img": "img/viena_templo2.jpg",
+     "cap": "Viena, marzo de 1938: las SS en la sede de la comunidad judía",
      "cue": "en viena"
     }
    ]
@@ -150,6 +145,7 @@
     },
     {
      "img": "img/viena_templo.jpg",
+     "cap": "Viena, marzo de 1938: registro de las SS en la comunidad judía",
      "cue": "las ss registran"
     }
    ]
@@ -160,7 +156,7 @@
    "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0.2\">Abril de 1938</div><div class=\"h2 in tw\" data-cue=\"declarar todo su patrimonio\">Declarar todo<br>el patrimonio</div><div class=\"h3 amber in\" data-cue=\"para que\" style=\"margin-top:40px\">¿Para qué?</div></div>",
    "imgs": [
     {
-     "img": "img/kennkarte_j.jpg",
+     "img": "img/pasaporte_foto.jpg",
      "dark": true
     }
    ]
@@ -205,7 +201,7 @@
    "imgs": [
     {
      "img": "img/kennkarte_j.jpg",
-     "cap": "Documento de una judía alemana marcado con la J, 1939"
+     "cap": "Pasaporte de Leo Ermann, judío alemán, marcado con la J roja (1939)"
     }
    ]
   },
@@ -281,12 +277,7 @@
    "imgs": [
     {
      "img": "img/vomrath.jpg",
-     "fy": 0.3,
-     "who": {
-      "name": "Ernst vom Rath",
-      "role": "Diplomático de la embajada alemana en París"
-     },
-     "cue": "ernst vom rath"
+     "cap": "París, rue de Lille: la embajada alemana (foto de 1918)"
     }
    ]
   },
@@ -331,7 +322,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/munich.jpg"
+     "img": "img/munich.jpg",
+     "cap": "Múnich: Hitler ante la Feldherrnhalle en el aniversario del golpe"
     },
     {
      "img": "img/putsch.jpg",
@@ -579,7 +571,7 @@
    "imgs": [
     {
      "img": "img/aviso_dachau.jpg",
-     "cap": "Aviso en un comercio cerrado: su dueño, «en custodia» en Dachau"
+     "cap": "Baden-Baden, 10 de noviembre de 1938: hombres judíos detenidos"
     },
     {
      "img": "img/dachau1.jpg"
