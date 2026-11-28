@@ -60,7 +60,7 @@
    "say": "Dos días después llegan los primeros presos. Al principio los vigila la policía bávara, pero en abril el control pasa a las SS. Y en junio de 1933 llega un nuevo comandante: Theodor Eicke.",
    "img": "img/dachau1.jpg",
    "kb": "in",
-   "cap": "Dachau, 1933: presos de camino al rancho",
+   "cap": "Dachau: presos en el reparto de comida",
    "html": "<div class=\"ov right\"><div class=\"date in\" data-t=\"0.2\">22 de marzo de 1933</div><div class=\"h1 in tw\" data-t=\"0.4\">Dachau</div></div>",
    "mood": "tension"
   },
@@ -77,7 +77,7 @@
    "say": "En esos primeros años, muchos presos salían en libertad tras unas semanas o unos meses. El objetivo era aterrorizar a la oposición: quien salía de Dachau, no volvía a abrir la boca.",
    "img": "img/dachau2.jpg",
    "kb": "right",
-   "cap": "Dachau, 1933: presos pelando patatas",
+   "cap": "Dachau: presos en trabajos forzados",
    "mood": "inquietud"
   },
   {
@@ -174,7 +174,7 @@
    "say": "Un mes después empiezan a construir un segundo campo, a unos tres kilómetros: Auschwitz-Birkenau. Será mucho más grande que el primero.",
    "img": "img/birkenau48.jpg",
    "kb": "left",
-   "cap": "Auschwitz-Birkenau, 1948: los barracones después de la guerra",
+   "cap": "Auschwitz-Birkenau hoy: la vía del tren dentro del campo",
    "html": "<div class=\"ov right\"><div class=\"date in\" data-t=\"0.2\">Octubre de 1941</div><div class=\"h2 in\" data-cue=\"auschwitz-birkenau\">Birkenau</div></div>",
    "shade": true,
    "mood": "tension"

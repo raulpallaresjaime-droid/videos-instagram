@@ -154,7 +154,7 @@
     },
     {
      "img": "img/arbeit_1955.jpg",
-     "cap": "La puerta de Auschwitz I, 1955",
+     "cap": "La puerta de Auschwitz I, vista desde dentro (hoy)",
      "cue": "una de las mentiras"
     }
    ]
@@ -255,7 +255,7 @@
    "imgs": [
     {
      "img": "img/pow_sovieticos4.jpg",
-     "cap": "Prisioneros de guerra soviéticos, 1941"
+     "cap": "Prisioneros de guerra soviéticos cerca de Balta (Ucrania), 1941"
     },
     {
      "img": "img/pow_sovietico.jpg",
@@ -722,7 +722,8 @@
    "mood": "tension",
    "imgs": [
     {
-     "img": "img/sinti_mujer.jpg"
+     "img": "img/sinti_mujer.jpg",
+     "cap": "Mujeres y niños sinti y romaníes cerca de Zagreb (Croacia)"
     }
    ]
   },
@@ -732,6 +733,7 @@
    "side": "right",
    "kb": "in",
    "fy": 0.4,
+   "cap": "Asperg (sur de Alemania), 1940: familias sinti detenidas para su deportación",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-t=\"0.2\">Mulfingen · Alemania</div><div class=\"h2 in\" data-cue=\"deportados a auschwitz\">Deportados<br>en 1944</div><div class=\"h3 red in\" data-cue=\"casi ninguno\" style=\"margin-top:30px\">Casi ninguno sobrevivió</div></div>",
    "mood": "tension"
   },

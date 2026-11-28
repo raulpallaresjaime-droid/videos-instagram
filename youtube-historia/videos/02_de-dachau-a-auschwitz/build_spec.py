@@ -68,7 +68,7 @@ sc("Pero en Baviera, un hombre tenía otro plan. Heinrich Himmler, jefe de las S
    html='<div class="ov left"><div class="date in" data-t="0.2">20 de marzo de 1933</div><div class="h2 in" data-cue="heinrich himmler">Heinrich<br>Himmler</div>'
         '<div class="h3 dim in" data-cue="jefe de las ss">Jefe de las SS</div></div>')
 sc("Dos días después llegan los primeros presos. Al principio los vigila la policía bávara, pero en abril el control pasa a las SS. Y en junio de 1933 llega un nuevo comandante: Theodor Eicke.",
-   img='dachau1', kb='in', cap='Dachau, 1933: presos de camino al rancho',
+   img='dachau1', kb='in', cap='Dachau: presos en el reparto de comida',
    html='<div class="ov right"><div class="date in" data-t="0.2">22 de marzo de 1933</div><div class="h1 in tw" data-t="0.4">Dachau</div></div>')
 sc("Eicke escribe un reglamento que lo cambia todo: palizas con bastones, celdas de aislamiento, y la pena de muerte para quien intente rebelarse o agitar a otros presos. "
    "Y entrena a sus guardias con una idea: el preso es un enemigo, y la compasión, una debilidad.",
@@ -76,7 +76,7 @@ sc("Eicke escribe un reglamento que lo cambia todo: palizas con bastones, celdas
    html='<div class="ov center"><div class="date in" data-t="0.2">Theodor Eicke · comandante de Dachau</div>'
         '<div class="q in" data-cue="el preso es un enemigo" style="margin-top:30px">«El preso es un enemigo.<br>La compasión, una debilidad.»</div></div>')
 sc("En esos primeros años, muchos presos salían en libertad tras unas semanas o unos meses. El objetivo era aterrorizar a la oposición: quien salía de Dachau, no volvía a abrir la boca.",
-   img='dachau2', kb='right', cap='Dachau, 1933: presos pelando patatas')
+   img='dachau2', kb='right', cap='Dachau: presos en trabajos forzados')
 sc("El modelo de Dachau funciona. En 1934, Himmler nombra a Eicke inspector de todos los campos de concentración, y las SS toman el control del sistema entero. "
    "Muchos futuros comandantes se formaron allí. Entre ellos, el hombre que años después dirigiría Auschwitz: Rudolf Höss.",
    bg='eicke',
@@ -137,7 +137,7 @@ sc("En septiembre de 1941, en el sótano del bloque 11, las SS prueban por prime
    html='<div class="ov center"><div class="date in" data-t="0.2">Septiembre de 1941 · Bloque 11</div><div class="h1 in tw" data-t="0.6">Zyklon B</div>'
         '<div class="h3 dim in" data-cue="las victimas" style="margin-top:30px">Primeras víctimas: prisioneros soviéticos y presos enfermos</div></div>')
 sc("Un mes después empiezan a construir un segundo campo, a unos tres kilómetros: Auschwitz-Birkenau. Será mucho más grande que el primero.",
-   img='birkenau48', kb='left', cap='Auschwitz-Birkenau, 1948: los barracones después de la guerra',
+   img='birkenau48', kb='left', cap='Auschwitz-Birkenau hoy: la vía del tren dentro del campo',
    html='<div class="ov right"><div class="date in" data-t="0.2">Octubre de 1941</div><div class="h2 in" data-cue="auschwitz-birkenau">Birkenau</div></div>', shade=True)
 
 # ---------- EXTERMINIO ----------

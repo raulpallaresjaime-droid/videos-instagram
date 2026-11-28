@@ -287,10 +287,10 @@ sc("Tras la guerra, Mengele huyó a Sudamérica. Nunca fue juzgado. Murió en Br
 # ======================= GITANOS =======================
 sc("Hay víctimas de Auschwitz que muchas veces se olvidan. En febrero de 1943 llegan a Birkenau los primeros transportes de gitanos, sinti y roma, desde Alemania y otros países. "
    "Los encierran en una sección propia, el llamado campo de familias gitano.",
-   img='sinti_mujer', kb='in', cap='Colonia, 1937: campo forzoso para sinti y roma',
+   img='sinti_mujer', kb='in', cap='Mujeres y niños sinti y romaníes cerca de Zagreb (Croacia)',
    html='<div class="ov right"><div class="date in" data-t="0.2">Febrero de 1943</div><div class="h2 in" data-cue="campo de familias gitano">El campo<br>de familias<br>gitano</div></div>', shade=True)
 sc("Estos niños sinti vivían en un orfanato del sur de Alemania. Un equipo de supuestos científicos raciales los fotografió y los estudió. En 1944 fueron deportados a Auschwitz. Casi ninguno sobrevivió.",
-   img='sinti_ninos', side='right', kb='in', fy=0.4,
+   img='sinti_ninos', side='right', kb='in', fy=0.4, cap='Asperg (sur de Alemania), 1940: familias sinti detenidas para su deportación',
    html='<div class="ov left"><div class="date in" data-t="0.2">Mulfingen · Alemania</div><div class="h2 in" data-cue="deportados a auschwitz">Deportados<br>en 1944</div>'
         '<div class="h3 red in" data-cue="casi ninguno" style="margin-top:30px">Casi ninguno sobrevivió</div></div>')
 sc("De unos 23.000 gitanos deportados a Auschwitz, unos 21.000 murieron allí. En la noche del 2 al 3 de agosto de 1944, las SS liquidaron el campo gitano y asesinaron en las cámaras de gas a los miles que todavía quedaban vivos.",

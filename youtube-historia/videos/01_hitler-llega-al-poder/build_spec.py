@@ -43,7 +43,7 @@ sc("Muchos alemanes no lo aceptan. Al acabar la guerra, ningún soldado enemigo 
         '<div class="who in" data-cue="traicionada">El mito que culpaba a políticos, socialistas y judíos de la derrota</div>'
         '<div class="stamp in" data-cue="era mentira" style="margin-top:60px">Falso</div></div>')
 sc("Mientras tanto nace la República de Weimar, la primera democracia de la historia de Alemania. Nace débil, en plena crisis, y odiada tanto por la extrema derecha como por la extrema izquierda.",
-   img='img/weimar.jpg', kb='in', cap='Weimar, 1919: diputados de la Asamblea Nacional')
+   img='img/weimar.jpg', kb='in', cap='Weimar, 1919: la presidencia de la Asamblea Nacional')
 sc("En Múnich, un antiguo cabo del ejército, nacido en Austria, entra en 1919 en un pequeño partido de extrema derecha. Se llama Adolf Hitler. Descubre que tiene un talento especial: "
    "sabe hablar a las masas. En 1921 ya es el jefe de ese partido, que ahora se llama Partido Nacionalsocialista Obrero Alemán. El partido nazi.",
    img='img/burgerbrau.jpg', kb='right', cap='Mitin del partido nazi en Múnich, 1923',
@@ -65,7 +65,7 @@ sc("Hitler cree que ha llegado su momento. La noche del 8 de noviembre de 1923 i
         '<div class="stamp in" data-cue="el golpe fracasa" style="margin-top:40px">Fracasa</div></div>')
 sc("Hitler es detenido y juzgado por alta traición. Pero el juicio se convierte en su escaparate: durante semanas, los periódicos de toda Alemania publican sus discursos. "
    "El tribunal le condena a 5 años de cárcel, la pena mínima. Y en diciembre de 1924 ya está en la calle, tras menos de un año entre rejas.",
-   img='img/juicio.jpg', kb='in', cap='Múnich, 1924: el juicio a Hitler y Ludendorff',
+   img='img/juicio.jpg', kb='in', cap='Múnich, 1924: Hitler, Ludendorff y los demás acusados',
    html='<div class="ov right low"><div class="row"><div class="box in" data-cue="5 anos"><div class="lab">Condena</div><div class="val">5 años</div></div>'
         '<div class="box in" data-cue="menos de un ano"><div class="lab">Cumple</div><div class="val red">&lt; 1 año</div></div></div></div>')
 sc("Su celda en la prisión de Landsberg es casi una habitación de hotel. Recibe visitas, regalos y periódicos. Allí dicta Mi lucha, el libro en el que deja por escrito su odio a los judíos "
@@ -88,7 +88,7 @@ sc("El paro pasa de menos de 1,3 millones de personas en 1929 a más de 6 millon
         '<div class="h3 red in" data-cue="uno de cada cuatro">1 de cada 4 trabajadores</div></div>')
 sc("Y aquí Hitler encuentra su oportunidad. Promete trabajo, orden y orgullo. Culpa de todo a los judíos, a los comunistas y a los políticos de Weimar. "
    "Su jefe de propaganda, Joseph Goebbels, inunda el país de carteles, mítines y desfiles. Hitler llega a recorrer Alemania en avión para dar varios discursos en un mismo día, algo nunca visto.",
-   img='img/mitin.jpg', kb='right', cap='Berlín, abril de 1932: mitin nazi en el Lustgarten')
+   img='img/mitin.jpg', kb='right', cap='Berlín: campaña electoral del partido nazi')
 sc("En septiembre de 1930, el resultado es un terremoto: los nazis pasan del 2,6 al 18,3 %, y de 12 a 107 diputados. Ya son la segunda fuerza del Parlamento.",
    html=chart(1, 'septiembre de 1930'))
 sc("El Parlamento queda bloqueado. Ningún gobierno consigue una mayoría estable, y el país se gobierna a golpe de decretos firmados por el presidente: "
@@ -139,7 +139,7 @@ sc("Con la oposición perseguida y las calles llenas de matones de las SA, se ce
    html=chart(4, '5 de marzo', majority=True))
 sc("Ese mismo mes, el 22 de marzo de 1933, abre sus puertas Dachau, cerca de Múnich. Es uno de los primeros campos de concentración. Sus primeros presos son opositores políticos. "
    "Solo es el principio de lo que vendrá.",
-   img='img/dachau.jpg', kb='in', shade=True, cap='Dachau, 1933: presos de camino al rancho',
+   img='img/dachau.jpg', kb='in', shade=True, cap='Dachau: presos en el reparto de comida',
    html='<div class="ov left"><div class="date in" data-t="0.2">22 de marzo de 1933</div><div class="h2 in" data-cue="dachau">Dachau</div></div>')
 sc("Y el 23 de marzo llega el golpe definitivo: la Ley Habilitante. Permite al gobierno de Hitler aprobar leyes sin pasar por el Parlamento, incluso leyes que van contra la Constitución. "
    "Para aprobarla, hacen falta dos tercios de los votos.",

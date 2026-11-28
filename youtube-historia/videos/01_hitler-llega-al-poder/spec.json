@@ -44,7 +44,7 @@
    "say": "Mientras tanto nace la República de Weimar, la primera democracia de la historia de Alemania. Nace débil, en plena crisis, y odiada tanto por la extrema derecha como por la extrema izquierda.",
    "img": "img/weimar.jpg",
    "kb": "in",
-   "cap": "Weimar, 1919: diputados de la Asamblea Nacional",
+   "cap": "Weimar, 1919: la presidencia de la Asamblea Nacional",
    "mood": "inquietud"
   },
   {
@@ -85,7 +85,7 @@
    "say": "Hitler es detenido y juzgado por alta traición. Pero el juicio se convierte en su escaparate: durante semanas, los periódicos de toda Alemania publican sus discursos. El tribunal le condena a 5 años de cárcel, la pena mínima. Y en diciembre de 1924 ya está en la calle, tras menos de un año entre rejas.",
    "img": "img/juicio.jpg",
    "kb": "in",
-   "cap": "Múnich, 1924: el juicio a Hitler y Ludendorff",
+   "cap": "Múnich, 1924: Hitler, Ludendorff y los demás acusados",
    "html": "<div class=\"ov right low\"><div class=\"row\"><div class=\"box in\" data-cue=\"5 anos\"><div class=\"lab\">Condena</div><div class=\"val\">5 años</div></div><div class=\"box in\" data-cue=\"menos de un ano\"><div class=\"lab\">Cumple</div><div class=\"val red\">&lt; 1 año</div></div></div></div>",
    "mood": "inquietud"
   },
@@ -128,7 +128,7 @@
    "say": "Y aquí Hitler encuentra su oportunidad. Promete trabajo, orden y orgullo. Culpa de todo a los judíos, a los comunistas y a los políticos de Weimar. Su jefe de propaganda, Joseph Goebbels, inunda el país de carteles, mítines y desfiles. Hitler llega a recorrer Alemania en avión para dar varios discursos en un mismo día, algo nunca visto.",
    "img": "img/mitin.jpg",
    "kb": "right",
-   "cap": "Berlín, abril de 1932: mitin nazi en el Lustgarten",
+   "cap": "Berlín: campaña electoral del partido nazi",
    "mood": "inquietud"
   },
   {
@@ -221,7 +221,7 @@
    "img": "img/dachau.jpg",
    "kb": "in",
    "shade": true,
-   "cap": "Dachau, 1933: presos de camino al rancho",
+   "cap": "Dachau: presos en el reparto de comida",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-t=\"0.2\">22 de marzo de 1933</div><div class=\"h2 in tw\" data-cue=\"dachau\">Dachau</div></div>",
    "mood": "tension"
   },
