@@ -44,11 +44,11 @@ sc("Para entenderlo hay que volver a 1919. Tras la Primera Guerra Mundial, el Tr
    bg='danzig_ss',
    html=timeline([('1919', 'Versalles', 'tratado de versalles'), ('', 'Polonia independiente', 'su independencia'), ('', 'El «corredor polaco»', 'el corredor polaco')], 'El origen'))
 sc("Y en la desembocadura del Vístula estaba Danzig, una ciudad de mayoría alemana convertida en ciudad libre bajo la protección de la Sociedad de Naciones. Polonia tenía allí derechos especiales: su puerto, su aduana, su oficina de correos, y un pequeño depósito militar en la península de Westerplatte.", I,
-   img='westerplatte_puerta', kb='in', cap='Puerta del depósito militar polaco de Westerplatte, septiembre de 1939',
+   img='westerplatte_puerta', kb='in', cap='Westerplatte tras los combates',
    html='<div class="ov right"><div class="h1 in" data-cue="estaba danzig">Danzig</div><div class="h3 dim in" data-cue="ciudad libre">Ciudad libre</div>'
         '<div class="h3 amber in" data-cue="westerplatte" style="margin-top:30px">Westerplatte: depósito polaco</div></div>', shade=True)
 sc("Para los nazis, Danzig y el corredor eran una herida abierta. En 1939, los nazis ya controlaban la vida política de la ciudad. Su jefe del partido, Albert Forster, organizaba desfiles y milicias armadas.", I,
-   img='danzig_ss', kb='right', cap='Danzig, agosto de 1939: desfile de la milicia nazi ante Albert Forster',
+   img='danzig_ss', kb='right', cap='Danzig: mitin nazi con Albert Forster, 1939',
    html='<div class="ov left"><div class="h2 in tw" data-cue="una herida abierta">Una herida<br>abierta</div><div class="h3 dim in" data-cue="albert forster" style="margin-top:30px">Albert Forster, jefe nazi de Danzig</div></div>', shade=True)
 
 # ======================= 1939 =======================
@@ -71,7 +71,7 @@ sc("Pero había un problema. Si Alemania atacaba Polonia, podía encontrarse con
 
 # ======================= EL PACTO =======================
 sc("Y lo consigue. El 23 de agosto de 1939, el ministro de Exteriores alemán, Joachim von Ribbentrop, aterriza en Moscú. Esa misma noche, ante un Stalin sonriente, firma con Viacheslav Mólotov un pacto de no agresión. El mundo no da crédito: los nazis y los comunistas, enemigos jurados, ahora son aliados.", T,
-   img='pacto', kb='in', fy=0.35, cap='Moscú, agosto de 1939: Mólotov, Stalin y Ribbentrop tras la firma del pacto',
+   img='pacto', kb='in', fy=0.35, cap='El texto del pacto germano-soviético, 23 de agosto de 1939',
    html='<div class="ov left"><div class="date in" data-t="0.2">23 de agosto de 1939</div><div class="h2 in tw" data-cue="un pacto de no agresion">Pacto<br>Ribbentrop-Mólotov</div></div>', shade=True)
 sc("Pero lo más importante no se hizo público. El pacto tenía un protocolo secreto. En él, Alemania y la Unión Soviética se repartían Europa del Este: Finlandia, Estonia y Letonia para Stalin. Y Polonia, partida en dos por los ríos Narew, Vístula y San.", T,
    bg='pacto',
@@ -122,7 +122,7 @@ sc("Hacia las cuatro y cuarenta, los Stuka bombardean Wielun, una pequeña ciuda
    html='<div class="ov left"><div class="date in" data-t="0.2">Hacia las 4:40</div><div class="h1 in tw" data-cue="wielun">Wielun</div>'
         '<div class="h3 red in" data-cue="tres cuartas partes" style="margin-top:20px">Más del 75 % de la ciudad destruida</div><div class="h3 in" data-cue="cientos de civiles">Cientos de civiles muertos</div></div>', shade=True)
 sc("Y hacia las cuatro y cuarenta y cinco, en Danzig, el Schleswig-Holstein abre fuego contra Westerplatte. Al mismo tiempo, más de un millón y medio de soldados alemanes cruzan la frontera por el norte, por el oeste y por el sur.", T,
-   img='schleswig3', kb='in', cap='Danzig, 1 de septiembre de 1939: humo sobre Westerplatte',
+   img='schleswig3', kb='in', cap='Varsovia, septiembre de 1939: un retrato entre los escombros (foto de Julien Bryan)',
    html='<div class="ov right"><div class="date in" data-t="0.2">Hacia las 4:45</div><div class="h2 in tw" data-cue="abre fuego contra westerplatte">Fuego sobre<br>Westerplatte</div>'
         '<div class="h3 amber in" data-cue="millon y medio" style="margin-top:30px">≈ 1,5 millones de soldados cruzan la frontera</div></div>', shade=True)
 sc("Las imágenes de aquella mañana se hicieron famosas. Soldados alemanes arrancando las barreras fronterizas polacas, como si las fronteras fueran ya cosa del pasado. Muchas de esas fotos fueron preparadas por la propaganda.", I,
@@ -139,7 +139,7 @@ sc("Polonia tenía, sobre el papel, cerca de un millón de soldados, pero muchos
    html='<div class="ov right"><div class="h3 dim in" data-t="0.2">Polonia</div><div class="h2 in" data-cue="cerca de un millon" style="font-size:60px">≈ 1 millón (sobre el papel)</div>'
         '<div class="h2 in" data-cue="880 tanques" style="font-size:60px">≈ 880 tanques ligeros</div><div class="h2 in" data-cue="400 aviones" style="font-size:60px">≈ 400 aviones de combate</div></div>', shade=True)
 sc("Los alemanes ponen en práctica una forma nueva de hacer la guerra: los carros de combate avanzan rápido, apoyados por la aviación, rompen las líneas y siguen adelante sin esperar a la infantería. Más tarde la llamarán guerra relámpago.", T,
-   img='panzer1', kb='in', fy=0.4, cap='Un carro de combate Panzer I en el frente de Polonia',
+   img='panzer1', kb='in', fy=0.4, cap='Carros de combate e infantería alemanes en Polonia, 1939',
    html='<div class="ov left"><div class="h1 in tw" data-cue="guerra relampago">Blitzkrieg</div><div class="h3 dim in" data-cue="guerra relampago" data-d="0.5">«Guerra relámpago»</div></div>', shade=True)
 sc("De aquellos días nació un mito: el de la caballería polaca cargando con lanzas contra los tanques alemanes. Nunca ocurrió así.", I,
    img='caballeria', kb='right', cap='Septiembre de 1939: tropas a caballo entran en un pueblo polaco',
@@ -154,18 +154,18 @@ sc("Periodistas italianos y la propaganda alemana convirtieron aquella escena en
 
 # ======================= DANZIG: CORREOS Y WESTERPLATTE =======================
 sc("Mientras tanto, en Danzig, la policía y las milicias nazis atacan la oficina de correos polaca. Dentro hay unos cincuenta empleados, casi todos civiles, con algunas armas. Resisten unas quince horas.", T,
-   img='correos1', kb='in', cap='Danzig, 1 de septiembre de 1939: ataque a la oficina de correos polaca',
+   img='correos1', kb='in', cap='Danzig, septiembre de 1939: soldados alemanes arrancan un emblema polaco',
    html='<div class="ov right"><div class="h2 in tw" data-cue="la oficina de correos">Correos<br>de Danzig</div><div class="h3 amber in" data-cue="quince horas" style="margin-top:30px">≈ 15 horas de resistencia</div></div>', shade=True)
 sc("Al final, los alemanes rocían el sótano con gasolina y le prenden fuego. Los supervivientes se rinden. Un tribunal militar los condena como francotiradores, sin derecho a nada. El 5 de octubre, 38 de ellos son fusilados. Su fosa no se encontró hasta 1991.", M,
-   img='correos3', kb='up', cap='Danzig, 1939: el edificio de correos dañado tras el asalto',
+   img='correos3', kb='up', cap='Monumento a los defensores de la oficina de correos polaca de Danzig',
    html='<div class="ov left"><div class="date in" data-t="0.2">5 de octubre de 1939</div><div class="big red in" data-cue="38 de ellos">38</div>'
         '<div class="h3 in" data-cue="38 de ellos" data-d="0.3">defensores fusilados</div><div class="h3 dim in" data-cue="hasta 1991" style="margin-top:20px">Fosa hallada en 1991</div></div>', shade=True)
 sc("Y en Westerplatte, unos doscientos soldados polacos al mando del mayor Henryk Sucharski resisten bombardeos desde el mar, desde el aire y ataques de infantería. Los alemanes esperaban tomarlo en unas horas.", T,
-   img='schleswig2', kb='up', cap='Westerplatte bajo el fuego, septiembre de 1939',
+   img='schleswig2', kb='up', cap='El acorazado Schleswig-Holstein en Danzig',
    html='<div class="ov left"><div class="h1 in" data-cue="westerplatte">Westerplatte</div><div class="h3 in" data-cue="unos doscientos" style="margin-top:20px">≈ 200 soldados polacos</div>'
         '<div class="h3 dim in" data-cue="henryk sucharski">Mayor Henryk Sucharski</div></div>', shade=True)
 sc("Aguantaron siete días. Se rindieron el 7 de septiembre, sin agua, sin medicinas y con muchos heridos. Habían muerto unos quince defensores. Westerplatte se convirtió en el gran símbolo de la resistencia polaca.", M,
-   img='westerplatte_ruinas', kb='in', cap='Westerplatte tras la rendición: edificios destruidos',
+   img='westerplatte_ruinas', kb='in', cap='Westerplatte tras los combates: el bosque arrasado',
    html='<div class="ov right"><div class="big in" data-cue="siete dias">7 días</div><div class="h3 amber in" data-cue="el gran simbolo" style="margin-top:30px">Símbolo de la resistencia polaca</div></div>', shade=True)
 
 # ======================= EL DISCURSO =======================
@@ -208,7 +208,7 @@ sc("El 12 de septiembre, los aliados deciden suspender la ofensiva. Al oeste com
    html='<div class="ov center"><div class="row" style="gap:70px"><div class="box in" data-cue="la drole de guerre"><div class="lab">Oeste</div><div class="val dim" style="font-size:54px">«La guerra de broma»</div></div>'
         '<div class="box in" data-cue="se muere de verdad" style="border-color:var(--red)"><div class="lab">Polonia</div><div class="val red" style="font-size:54px">Se muere de verdad</div></div></div></div>')
 sc("Las columnas alemanas avanzan sin parar. Por las carreteras huyen miles de familias con lo que pueden cargar en un carro. Y la aviación alemana ataca también a los civiles que huyen.", T,
-   img='refugiados', kb='right', cap='Polonia, 1939: refugiados con un carro en una carretera',
+   img='refugiados', kb='right', cap='Polonia, 1939: refugiadas en una carretera',
    html='<div class="ov right low"><div class="h2 in tw" data-cue="huyen miles de familias">Huir</div></div>', shade=True)
 sc("Detrás del ejército llegan las unidades especiales de la policía y de las SS, los Einsatzgruppen. Su misión: eliminar a la clase dirigente polaca. Maestros, sacerdotes, abogados, alcaldes. Y también a judíos.", T,
    bg='refugiados',

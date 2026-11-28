@@ -20,7 +20,7 @@
     },
     {
      "img": "img/schleswig2.jpg",
-     "cap": "El Schleswig-Holstein dispara contra Westerplatte",
+     "cap": "El acorazado Schleswig-Holstein en Danzig",
      "cue": "apunta sus canones"
     },
     {
@@ -37,7 +37,8 @@
    "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 6</div><div class=\"h1 in\" data-t=\"0.6\">1 de septiembre<br>de 1939</div><div class=\"date in\" data-cue=\"quedo sola\" style=\"margin-top:30px\">El día que empezó la guerra</div></div>",
    "imgs": [
     {
-     "img": "img/schleswig3.jpg"
+     "img": "img/schleswig3.jpg",
+     "cap": "Varsovia, septiembre de 1939: un retrato entre los escombros (foto de Julien Bryan)"
     }
    ]
   },
@@ -60,10 +61,11 @@
    "imgs": [
     {
      "img": "img/westerplatte_puerta.jpg",
-     "cap": "Entrada del depósito polaco de Westerplatte"
+     "cap": "Westerplatte tras los combates"
     },
     {
      "img": "img/correos2.jpg",
+     "cap": "La oficina de correos polaca de Danzig (hoy)",
      "cue": "su oficina de correos"
     }
    ]
@@ -76,16 +78,8 @@
    "side": "right",
    "imgs": [
     {
-     "img": "img/danzig_ss.jpg"
-    },
-    {
-     "img": "img/forster.jpg",
-     "fy": 0.3,
-     "who": {
-      "name": "Albert Forster",
-      "role": "Jefe del partido nazi en Danzig"
-     },
-     "cue": "albert forster"
+     "img": "img/danzig_ss.jpg",
+     "cap": "Danzig: mitin nazi con Albert Forster, 1939"
     }
    ]
   },
@@ -171,12 +165,8 @@
      }
     },
     {
-     "img": "img/pacto_firma.jpg",
-     "cap": "Mólotov firma el pacto; detrás, Ribbentrop y Stalin",
-     "cue": "viacheslav molotov"
-    },
-    {
      "img": "img/pacto.jpg",
+     "cap": "El texto del pacto germano-soviético, 23 de agosto de 1939",
      "cue": "el mundo no da credito"
     }
    ]
@@ -211,7 +201,7 @@
    "imgs": [
     {
      "img": "img/mussolini.jpg",
-     "fy": 0.3,
+     "fy": 0.15,
      "who": {
       "name": "Benito Mussolini",
       "role": "Dictador de Italia"
@@ -248,7 +238,7 @@
    "imgs": [
     {
      "img": "img/henderson.jpg",
-     "cap": "Diplomáticos en Berlín: el embajador británico Nevile Henderson (centro)"
+     "cap": "Nevile Henderson, embajador británico en Berlín"
     },
     {
      "img": "personas/hitler.jpg",
@@ -320,6 +310,7 @@
     },
     {
      "img": "img/stuka.jpg",
+     "cap": "Bombarderos en picado Ju 87 «Stuka» despegan hacia Polonia",
      "cue": "puentes sobre el vistula"
     }
    ]
@@ -461,10 +452,12 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/correos1.jpg"
+     "img": "img/correos1.jpg",
+     "cap": "Danzig, septiembre de 1939: soldados alemanes arrancan un emblema polaco"
     },
     {
      "img": "img/correos2.jpg",
+     "cap": "La oficina de correos polaca de Danzig (hoy)",
      "cue": "resisten"
     }
    ]
@@ -476,7 +469,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/correos3.jpg"
+     "img": "img/correos3.jpg",
+     "cap": "Monumento a los defensores de la oficina de correos polaca"
     }
    ]
   },
@@ -492,7 +486,7 @@
     },
     {
      "img": "img/westerplatte_sold.jpg",
-     "cap": "Soldados alemanes en las ruinas de Westerplatte",
+     "cap": "Westerplatte, septiembre de 1939: los alemanes izan su bandera de guerra",
      "cue": "infanteria"
     }
    ]
@@ -504,7 +498,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/westerplatte_ruinas.jpg"
+     "img": "img/westerplatte_ruinas.jpg",
+     "cap": "Westerplatte tras los combates: el bosque arrasado"
     },
     {
      "clip": "clips/bandera_blanca.mp4",
@@ -760,7 +755,7 @@
     },
     {
      "img": "img/vars_ochota.jpg",
-     "cap": "Varsovia: la población abandona los barrios destruidos",
+     "cap": "Varsovia, septiembre de 1939: una casa destruida (foto de Julien Bryan)",
      "cue": "barrios enteros"
     }
    ]
@@ -815,7 +810,7 @@
    "imgs": [
     {
      "img": "img/mujeres_pan.jpg",
-     "cap": "Mujeres y niños polacos, 1939"
+     "cap": "Una vecina de Varsovia, septiembre de 1939 (foto de Julien Bryan)"
     }
    ]
   },
