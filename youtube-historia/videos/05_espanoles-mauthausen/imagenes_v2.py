@@ -32,7 +32,7 @@ M = {
  14: ([L(I+'llegada.jpg'), L(I+'m_llegada_yugo2.jpg', 'son los')], {}),
  15: ([L(I+'retirada.jpg', dark=True)], {}),
  16: ([L(I+'llegada_gusen.jpg')], {}),
- 19: ([L(I+'hendaya.jpg', cap='Madrid, octubre de 1940: Franco recibe a Himmler')], {}),
+ 19: ([L(I+'hendaya.jpg', cap='Argelès, abril de 1939: refugiados españoles tras las alambradas')], {}),
  20: ([L(I+'serrano1.jpg', 'serrano suner', who=who('Ramón Serrano Suñer', 'Ministro y cuñado de Franco'))], {}),
  22: ([L(I+'franco_himmler.jpg', cap='Himmler en Madrid con Franco, octubre de 1940'), L(I+'himmler_frontera.jpg', cap='Himmler llega a España, octubre de 1940')], {}),
  23: ([L(I+'himmler_mauth.jpg'), L(I+'m_himmler_visita.jpg', cap='Himmler visita Mauthausen, abril de 1941')], {}),
