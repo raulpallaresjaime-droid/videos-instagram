@@ -48,7 +48,7 @@ sc("Empecemos por el principio. En 1939, Adolf Hitler llevaba seis años en el p
         '<div class="h3 in" data-cue="austria">Austria, 1938</div><div class="h3 in" data-cue="checoslovaquia">Checoslovaquia, 1939</div>'
         '<div class="h3 red in" data-cue="una y otra vez" style="margin-top:20px">Nadie le frena</div></div>')
 sc("En agosto de 1939 firmó con Stalin un pacto de no agresión. Y en secreto, los dos dictadores se repartieron Europa del Este. Con las espaldas cubiertas, Hitler ya podía atacar.", T,
-   img='pacto', kb='in', fy=0.35, cap='Moscú, agosto de 1939: la firma del pacto germano-soviético',
+   img='pacto', kb='in', fy=0.35, cap='El pacto germano-soviético, 23 de agosto de 1939',
    html='<div class="ov left"><div class="date in" data-t="0.2">23 de agosto de 1939</div><div class="h2 in tw" data-cue="pacto de no agresion">Hitler y Stalin</div>'
         '<div class="stamp in" data-cue="en secreto" style="margin-top:30px">Protocolo secreto</div></div>', shade=True)
 sc("El 1 de septiembre de 1939, Alemania invade Polonia. Dos días después, el Reino Unido y Francia le declaran la guerra. Y el 17 de septiembre, la Unión Soviética entra en Polonia por el este. En poco más de un mes, Polonia desaparece del mapa.", T,
@@ -64,11 +64,11 @@ sc("En la primavera de 1940, la broma se acaba. En abril, Alemania ocupa Dinamar
    bg='stuka',
    html=anio('1940', 'Mayo: el ataque al oeste', 'su gran ataque'))
 sc("El ejército francés era uno de los más grandes del mundo. Pero los generales alemanes hicieron algo que nadie esperaba: lanzaron sus tanques a través de los bosques de las Ardenas, que se consideraban casi impracticables. Rompieron el frente y llegaron al mar en unos diez días.", T,
-   img='panzer1', kb='right', cap='Tanquista alemán, 1939',
+   img='panzer1', kb='right', cap='Carros de combate e infantería alemanes en Polonia, 1939',
    html='<div class="ov left"><div class="h2 in tw" data-cue="las ardenas">Las Ardenas</div><div class="h3 dim in" data-cue="casi impracticables">«Casi impracticables»</div>'
         '<div class="h3 red in" data-cue="llegaron al mar" style="margin-top:30px">Frente roto. Hasta el mar.</div></div>', shade=True)
 sc("Cientos de miles de soldados británicos y franceses quedan atrapados en la playa de Dunkerque. Y entonces ocurre lo que los británicos llamarían un milagro: con buques de guerra, pesqueros y barcos de recreo, en nueve días rescatan a más de 338.000 hombres.", I,
-   img='dunkerque', kb='in', cap='Dunkerque, 1940: vehículos y barcos abandonados en la playa',
+   img='dunkerque', kb='in', cap='Soldados evacuados de Dunkerque llegan a Dover, 31 de mayo de 1940',
    html='<div class="ov right"><div class="h1 in" data-cue="dunkerque">Dunkerque</div><div class="big amber in" data-cue="mas de 338.000" style="font-size:130px">338.000</div>'
         '<div class="h3 in" data-cue="mas de 338.000" data-d="0.4">soldados rescatados en 9 días</div></div>', shade=True)
 sc("El 14 de junio, los alemanes entran en París. Ocho días después, Francia firma el armisticio en Compiègne, en el mismo vagón de tren donde Alemania se había rendido en 1918. Hitler quiso que la humillación fuera completa.", T,
@@ -90,7 +90,7 @@ sc("Entonces, Alemania cambió de táctica y bombardeó las ciudades británicas
    html='<div class="ov center"><div class="h1 in tw" data-cue="fue el blitz">El Blitz</div><div class="big red in" data-cue="mas de 40.000" style="font-size:140px">+40.000</div>'
         '<div class="h3 in" data-cue="mas de 40.000" data-d="0.4">civiles muertos en Reino Unido</div></div>')
 sc("¿Y España? El 23 de octubre de 1940, Hitler y Franco se reunieron en la estación de Hendaya. Franco pidió a cambio de entrar en la guerra Gibraltar, buena parte del norte de África y armas que Alemania no podía darle. No hubo acuerdo. España, arruinada por su propia guerra civil, se quedó fuera.", I,
-   img='hendaya', kb='in', cap='Hendaya, 23 de octubre de 1940: Hitler y Franco',
+   img='hendaya', kb='in', cap='Madrid, octubre de 1940: Franco recibe a Himmler, días antes de Hendaya',
    html='<div class="ov left"><div class="date in" data-t="0.2">23 de octubre de 1940</div><div class="h2 in tw" data-cue="hendaya">Hendaya</div>'
         '<div class="h3 in" data-cue="no hubo acuerdo" style="margin-top:30px">No hubo acuerdo</div></div>', shade=True)
 sc("Mientras tanto, la guerra se extendía. En junio de 1940, la Italia de Mussolini había entrado en la guerra junto a Hitler. Pero sus ataques en Grecia y en el norte de África salieron mal, y Alemania tuvo que acudir en su ayuda.", I,
@@ -107,7 +107,7 @@ sc("Y llegamos a 1941, el año en que la guerra se hizo de verdad mundial. Hitle
    bg='vormarsch_panzer',
    html=anio('1941', 'El objetivo: el este', 'espacio vital en el este'))
 sc("El 22 de junio de 1941, más de 3 millones de soldados alemanes, junto con sus aliados, invaden la Unión Soviética. Es la Operación Barbarroja, la mayor invasión terrestre de la historia. Stalin, que no había querido creer los avisos, queda desconcertado.", T,
-   img='vormarsch_panzer', kb='right', cap='Unión Soviética, junio de 1941: tanques alemanes en el avance',
+   img='vormarsch_panzer', kb='right', cap='Unión Soviética, 1941: tanques alemanes en el avance',
    html='<div class="ov left"><div class="date in" data-t="0.2">22 de junio de 1941</div><div class="h1 in tw" data-cue="operacion barbarroja">Barbarroja</div>'
         '<div class="big red in" data-cue="mas de 3 millones" style="font-size:120px">+3 millones</div><div class="h3 in" data-cue="mas de 3 millones" data-d="0.4">de soldados alemanes</div></div>', shade=True)
 sc("Al principio, el avance es arrollador. Ejércitos soviéticos enteros quedan rodeados y millones de soldados caen prisioneros. La mayoría morirían de hambre, frío y enfermedades en los campos alemanes.", M,
@@ -115,7 +115,7 @@ sc("Al principio, el avance es arrollador. Ejércitos soviéticos enteros quedan
    html='<div class="ov right"><div class="h2 in tw" data-cue="millones de soldados caen prisioneros">Millones de<br>prisioneros</div>'
         '<div class="h3 red in" data-cue="la mayoria moririan" style="margin-top:30px">La mayoría morirían</div></div>', shade=True)
 sc("Entre los invasores había también españoles. Franco no entró en la guerra, pero envió a la División Azul, decenas de miles de voluntarios que combatieron en el frente ruso, junto a Leningrado. Muchos no volvieron.", M,
-   img='division_azul', kb='in', cap='Voluntarios españoles de la División Azul en el frente del este',
+   img='division_azul', kb='in', cap='Voluntarios de la División Azul junto a un cañón antiaéreo',
    html='<div class="ov right"><div class="h1 in tw" data-cue="la division azul">División Azul</div><div class="h3 dim in" data-cue="junto a leningrado">Frente de Leningrado</div></div>', shade=True)
 sc("Leningrado quedó cercada. El asedio duró 872 días. Sin comida ni calefacción, cientos de miles de civiles murieron de hambre y de frío. Muchas estimaciones hablan de unos 800.000 muertos, solo en esa ciudad.", M,
    img='leningrad_winter', kb='in', shade=True, cap='Frente de Leningrado, invierno',
@@ -197,7 +197,7 @@ sc("El 6 de junio de 1944 llega el día más esperado: el Día D. Más de 150.00
    html='<div class="ov left"><div class="date in" data-t="0.2">6 de junio de 1944</div><div class="h1 in tw" data-cue="el dia d">El Día D</div>'
         '<div class="big amber in" data-cue="mas de 150.000" style="font-size:120px">+150.000</div><div class="h3 in" data-cue="mas de 150.000" data-d="0.4">soldados en un día</div></div>', shade=True)
 sc("En la playa de Omaha, los estadounidenses sufrieron muchísimas bajas bajo el fuego de las ametralladoras alemanas. Pero al caer la noche, los aliados habían abierto un frente en Francia. Hitler tenía ahora lo que siempre había temido: una guerra en dos frentes.", T,
-   img='normandia_lancha', kb='in', cap='Lancha de desembarco británica abandonada en una playa de Normandía, 1944',
+   img='normandia_lancha', kb='in', cap='Omaha Beach, 6 de junio de 1944',
    html='<div class="ov right"><div class="h2 in tw" data-cue="omaha">Omaha</div><div class="h3 red in" data-cue="una guerra en dos frentes" style="margin-top:30px">Guerra en dos frentes</div></div>', shade=True)
 sc("Dos semanas después, el Ejército Rojo lanzó la Operación Bagration. En pocas semanas destrozó al Grupo de Ejércitos Centro alemán. Fue una de las peores derrotas de la historia militar alemana, y en España casi nadie la conoce.", T,
    bg='schnee_marsch',

@@ -1,5 +1,4 @@
 hitler_paris.jpg	Bundesarchiv, Bild 183-H28708 (Frankreich, Paris, Eiffelturm.- Besuch Adolf Hitler. Vlnr: Karl Wolff, Hermann G)	CC BY-SA 3.0 DE	
-dunkerque.jpg	Bundesarchiv, Bild 101II-MW-1160-38 (Frankreich, D\u00fcnkirchen.- Zur\u00fcckgelassene und zerst\u00f6rte Fahrzeuge )	CC BY-SA 3.0 DE	
 paris_desfile.jpg	Bundesarchiv, Bild 101I-126-0347-09A (Frankreich, Paris.- Parade deutscher Truppen, Infanterie am Triumphbogen \/ Arc )	CC BY-SA 3.0 DE	
 stalingrado_fabrica.jpg	Bundesarchiv, Bild 116-168-618 ()	CC BY-SA 3.0 DE	
 stalingrado_ruinas.jpg	Bundesarchiv, Bild 183-B22176 (Sowjetunion.- Schlacht um Stalingrad)	CC BY-SA 3.0 DE	
@@ -9,24 +8,10 @@ kursk.jpg	Bundesarchiv, Bild 101III-Zschaeckel-207-12 ()	CC BY-SA 3.0 DE
 africa.jpg	Bundesarchiv, Bild 101I-785-0286-31 ()	CC BY-SA 3.0 DE	
 heinkel_londres.jpg	Bundesarchiv, Bild 141-0678 (Formation von tieffliegenden Bombern Heinkel He 111 \u00fcber dem \u00c4rmelkana)	CC BY-SA 3.0 DE	
 stalingrado_lanzallamas.jpg	Bundesarchiv, Bild 101I-083-3371-11 (Sowjetunion.- Schlacht um Stalingrad.- Infanteristen \/ Soldaten mit Flammenwerf)	CC BY-SA 3.0 DE	
-stalingrado_vista.jpg	Bundesarchiv, Bild 183-B22416 (Russland, Stalingrad.- Soldaten vor dem Talkessel der Zariza stehend, Blick auf )	CC BY-SA 3.0 DE	
 reichstag_ruina.jpg	Bundesarchiv, Bild 204-008 (Berlin.- Henryk Gorovits vor Ruine des Reichstages, davor ein Pferdefuhrwerk)	CC BY-SA 3.0 DE	
 normandia_playa.jpg	Bundesarchiv, Bild 101I-674-7773-07 (Frankreich, Normandie.- Atlantikwall.- Blick auf einen Strandabschnitt mit zahlr)	CC BY-SA 3.0 DE	
-normandia_lancha.jpg	Bundesarchiv, Bild 101I-674-7773-20 (Frankreich, Normandie.- Atlantikwall. Gestandetes, zur\u00fcckgelassenes britisc)	CC BY-SA 3.0 DE	
-vormarsch_panzer.jpg	Bundesarchiv, Bild 101I-185-0135-38 (Jugoslawien, Polen, Sowjetunion (Beginn des Ostfeldzuges).- Vormarsch, Panzer \u)	CC BY-SA 3.0 DE	
-prisioneros_col.jpg	Bundesarchiv, Bild 101I-011-1709-33A (Sowjetunion-Nord.- Kolonnen kriegsgefangener sowjetischer Soldaten (Rotarmisten))	CC BY-SA 3.0 DE	
-schnee_marsch.jpg	Bundesarchiv, Bild 183-B13985 (Sowjetunion, bei Targowi Sawod.- Bespannte Einheit beim Marsch auf verschneiter )	CC BY-SA 3.0 DE	
 schnee_moskau.jpg	Bundesarchiv, Bild 101I-049-0305-07A (Sowjetunion.- Vor Moskau, leichter Sch\u00fctzenpanzer (Sd.Kfz. 250) vor brennen)	CC BY-SA 3.0 DE	
-division_azul.jpg	Bundesarchiv, Bild 183-B20074 (Ostfront.- Spanische Freiwillige der Blauen Division mit Maschinengewehren im Sc)	CC BY-SA 3.0 DE	
 leningrad_winter.jpg	Bundesarchiv, Bild 121-1264 (Sowjetunion.- Russischer Winter vor Leningrad; Artilleriestellung)	CC BY-SA 3.0 DE	
-dorf_brennt.jpg	Bundesarchiv, Bild 183-B08167 (Sowjetunion, Ukraine, bei Luck.- Brennendes Dorf, Rauchwolken)	CC BY-SA 3.0 DE	
-schleswig1.jpg	Bundesarchiv, Bild 134-C2594 ()	CC BY-SA 3.0 DE	
-varsovia_ruinas.jpg	Bundesarchiv, Bild 101I-001-0257-11 (Polen, Warschau.- Zerst\u00f6rter Stra\u00dfenzug, Tr\u00fcmmer, Ruinen. Mensche)	CC BY-SA 3.0 DE	
-stuka.jpg	Bundesarchiv, Bild 101I-318-0069-04 ()	CC BY-SA 3.0 DE	
-panzer1.jpg	Bundesarchiv, Bild 101I-380-0075-18 (Polen.- Soldat der Panzertruppe im Turm eines Panzer I im Kampfgebiet vor Rauchw)	CC BY-SA 3.0 DE	
-refugiados.jpg	Bundesarchiv, Bild 146-1979-050-25A (Polen.- Fl\u00fcchtlinge mit beladenem Leiterwagen auf Landstra\u00dfe)	CC BY-SA 3.0 DE	
-pacto.jpg	Bundesarchiv, Bild 183-H27339 (Sowjetunion, Moskau.- Abschluss des Hitler-Stalin-Pakts (Deutsch-sowjetischer Ni)	CC BY-SA 3.0 DE	
-hendaya.jpg	Bundesarchiv, Bild 183-R98690 (Frankreich, Hendaye.- Vorne vlnr: Adolf Hitler und Francisco Franco beim Abschre)	CC BY-SA 3.0 DE	
 puerta_birkenau.jpg	Bundesarchiv, B 285 Bild-04413 (Polen, Konzentrationslager Auschwitz.- Lagertor (innen) Torhaus Auschwitz-Birken)	CC BY-SA 3.0 DE	
 rampa_ninos.jpg	Bundesarchiv, Bild 183-74237-004 ()	CC BY-SA 3.0 DE	
 hitler.jpg	File:Adolf Hitler cropped restored 3x4.jpg	CC BY-SA 3.0 de	Unknown authorUnknown author
@@ -40,7 +25,6 @@ hiroshima_ruinas.jpg	File:AtomicEffects-Hiroshima.jpg	Public domain	US Navy
 rendicion.jpg	File:Surrender of Japan - USS Missouri.jpg	Public domain	US Army Signal Corps
 iwojima.jpg	File:Raising the Flag on Iwo Jima, larger - edit1.jpg	Public domain	Joe Rosenthal (Associated Press)
 roosevelt.jpg	Wikimedia Commons, File:Franklin_D._Roosevelt_portrait_-_NARA_-_196689.jpg	(ver licencia en Commons)	
-mussolini.jpg	Bundesarchiv, Bild 102-07323 (Portr\u00e4t Benito Mussolini)	CC BY-SA 3.0 DE	
 stauffenberg.jpg	Bundesarchiv, Bild 146-1984-079-02 ()	CC BY-SA 3.0 DE	
 paulus.jpg	Bundesarchiv, Bild 183-B24575 (Portr\u00e4t General Friedrich Paulus, sitzend)	CC BY-SA 3.0 DE	
 compiegne.jpg	Bundesarchiv, Bild 146-1982-089-18 (Frankreich, Compi\u00e8gne.- Deutsch-franz\u00f6sische Waffenstillstandsverhandl)	CC BY-SA 3.0 DE	
@@ -53,3 +37,19 @@ wannsee.jpg	Wikimedia Commons, File:Wannsee_Conference_-_Letter_from_Reinhard_He
 wannsee_protocolo.jpg	Wikimedia Commons, File:Heydrich-Endlosung.jpg	(ver licencia en Commons)	
 alb_madres_camino.jpg	Wikimedia Commons, File:Birkenau_Jewish_mothers_and_their_children_walking_to_the_gas_chambers.jpg	(ver licencia en Commons)	
 lib_ninos.jpg	Wikimedia Commons, File:Child_survivors_of_Auschwitz.jpeg	(ver licencia en Commons)	
+schleswig1.jpg	Bundesarchiv, Bild 101II-MN-1585-09A (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
+stalingrado_vista.jpg	Bundesarchiv, Bild 183-B22800 (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
+pacto.jpg	Wikimedia Commons, File:Molotov–Ribbentrop Pact Page 1.jpg	Dominio público (documento oficial)	
+panzer1.jpg	Bundesarchiv, Bild 101I-012-0035-11A (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
+refugiados.jpg	Bundesarchiv, Bild 101I-317-0015-34A (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
+varsovia_ruinas.jpg	Bundesarchiv, Bild 101I-001-0256-25 (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
+stuka.jpg	Bundesarchiv, Bild 101I-318-0053-35 (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
+dunkerque.jpg	Wikimedia Commons, File:Troops evacuated from Dunkirk on a destroyer about to berth at Dover, 31 May 1940. H1637.jpg	Dominio público (Crown copyright caducado, IWM H 1637)	Fotógrafo oficial del Ejército británico
+hendaya.jpg	Bundesarchiv, Bild 183-L15327 (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
+mussolini.jpg	Wikimedia Commons, File:Mussolini LCCN2014717666 (cropped2).jpg	Dominio público (Bain News Service, Library of Congress)	Bain News Service, 1923
+vormarsch_panzer.jpg	Bundesarchiv, Bild 101III-Cantzler-077-24 (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
+prisioneros_col.jpg	Bundesarchiv, Bild 183-L24469 (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
+division_azul.jpg	Wikimedia Commons, File:Spanish Blue Division soldiers resting next to an antiaircraft gun.jpg	CC0 (Biblioteca Virtual de Defensa, España)	
+schnee_marsch.jpg	Bundesarchiv, Bild 183-B15084 (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
+dorf_brennt.jpg	Bundesarchiv, Bild 101I-137-1032-14A (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
+normandia_lancha.jpg	Wikimedia Commons, File:Landings on Omaha beach.jpg	Dominio público (Ejército de EE. UU.)	US Army

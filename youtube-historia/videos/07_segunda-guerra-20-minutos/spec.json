@@ -17,7 +17,7 @@
    "imgs": [
     {
      "img": "img/schleswig1.jpg",
-     "cap": "1 de septiembre de 1939: el Schleswig-Holstein abre fuego en Danzig"
+     "cap": "El acorazado Schleswig-Holstein en Danzig, 1939"
     },
     {
      "clip": "clips/missouri.mp4",
@@ -38,7 +38,8 @@
    "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 7</div><div class=\"h1 in\" data-t=\"0.6\">Toda la Segunda<br>Guerra Mundial</div><div class=\"date in\" data-cue=\"en unos veinte minutos\" style=\"margin-top:30px\">En 20 minutos</div></div>",
    "imgs": [
     {
-     "img": "img/stalingrado_vista.jpg"
+     "img": "img/stalingrado_vista.jpg",
+     "cap": "Stalingrado, 1942"
     },
     {
      "clip": "clips/pearl_humo.mp4",
@@ -71,7 +72,7 @@
    "imgs": [
     {
      "img": "img/pacto.jpg",
-     "cap": "Moscú, agosto de 1939: Mólotov, Stalin y Ribbentrop"
+     "cap": "El pacto germano-soviético, 23 de agosto de 1939"
     }
    ]
   },
@@ -86,7 +87,7 @@
     },
     {
      "img": "img/refugiados.jpg",
-     "cap": "Refugiados polacos, 1939",
+     "cap": "Refugiadas polacas, 1939",
      "cue": "la union sovietica entra"
     }
    ]
@@ -164,7 +165,7 @@
     },
     {
      "img": "img/dunkerque.jpg",
-     "cap": "Material abandonado en Dunkerque",
+     "cap": "Soldados evacuados de Dunkerque llegan a Dover, 31 de mayo de 1940",
      "cue": "un milagro"
     },
     {
@@ -284,10 +285,7 @@
    "imgs": [
     {
      "img": "img/hendaya.jpg",
-     "who": {
-      "name": "Francisco Franco y Adolf Hitler",
-      "role": "Hendaya, 23 de octubre de 1940"
-     }
+     "cap": "Madrid, octubre de 1940: Franco recibe a Himmler, días antes de Hendaya"
     }
    ]
   },
@@ -299,7 +297,7 @@
    "imgs": [
     {
      "img": "img/mussolini.jpg",
-     "fy": 0.3,
+     "fy": 0.15,
      "who": {
       "name": "Benito Mussolini",
       "role": "Dictador de Italia"
@@ -392,7 +390,7 @@
    "imgs": [
     {
      "img": "img/division_azul.jpg",
-     "cap": "Voluntarios de la División Azul en el frente ruso"
+     "cap": "Voluntarios de la División Azul junto a un cañón antiaéreo"
     }
    ]
   },
@@ -430,6 +428,7 @@
     },
     {
      "img": "img/schnee_marsch.jpg",
+     "cap": "Rusia, invierno: un trineo en plena ventisca",
      "cue": "un invierno terrible"
     },
     {
@@ -447,7 +446,7 @@
    "imgs": [
     {
      "img": "img/dorf_brennt.jpg",
-     "cap": "Un pueblo arde en Ucrania, 1941"
+     "cap": "Un pueblo arde en Rusia, 1941"
     },
     {
      "img": "personas/himmler.jpg",
@@ -753,6 +752,7 @@
     },
     {
      "img": "img/normandia_lancha.jpg",
+     "cap": "Omaha Beach, 6 de junio de 1944",
      "cue": "al caer la noche"
     },
     {
