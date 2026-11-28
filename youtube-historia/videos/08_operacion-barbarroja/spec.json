@@ -89,7 +89,7 @@
    "imgs": [
     {
      "img": "img/pacto.jpg",
-     "cap": "Moscú, agosto de 1939: Mólotov, Stalin y Ribbentrop"
+     "cap": "El pacto germano-soviético, 23 de agosto de 1939"
     },
     {
      "clip": "clips/campesinos.mp4",
@@ -167,7 +167,7 @@
    "imgs": [
     {
      "img": "img/dorf_brennt.jpg",
-     "cap": "Un pueblo arde en Ucrania, 1941"
+     "cap": "Rusia, 1941: soldados alemanes ante un pueblo en llamas"
     },
     {
      "clip": "clips/campesinos.mp4",
@@ -204,7 +204,7 @@
     },
     {
      "img": "img/bug_stug.jpg",
-     "cap": "Cañones de asalto alemanes junto al río Bug, frontera soviética",
+     "cap": "Tropas alemanas en el este, 1941",
      "cue": "se acumulaban tropas"
     }
    ]
@@ -337,12 +337,7 @@
    "imgs": [
     {
      "img": "img/smolensk_tross.jpg",
-     "cap": "Carros tirados por caballos cerca de Smolensk, julio de 1941"
-    },
-    {
-     "img": "img/nowgorod_rio.jpg",
-     "cap": "Soldados alemanes cruzan un río con sus caballos, 1941",
-     "cue": "caballos"
+     "cap": "Rusia, 1941: un carro de caballos"
     }
    ]
   },
@@ -365,10 +360,12 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/prisioneros_col.jpg"
+     "img": "img/prisioneros_col.jpg",
+     "cap": "Columna de prisioneros soviéticos, 1941"
     },
     {
      "img": "img/prisioneros_marcha.jpg",
+     "cap": "Prisioneros soviéticos, 1941",
      "cue": "columnas interminables"
     }
    ]
@@ -380,11 +377,12 @@
    "side": "right",
    "imgs": [
     {
-     "img": "img/prisioneros_dnjepr.jpg"
+     "img": "img/prisioneros_dnjepr.jpg",
+     "cap": "Soviéticos prisioneros cerca de Smolensk, 1941"
     },
     {
      "img": "img/prisioneros_lager.jpg",
-     "cap": "Prisioneros soviéticos en un campo alemán, Porjov",
+     "cap": "Prisioneros soviéticos en un campo alemán, Vítebsk",
      "cue": "5,7 millones"
     }
    ]
@@ -481,7 +479,7 @@
    "imgs": [
     {
      "img": "img/kiew.jpg",
-     "cap": "Kiev, septiembre de 1941"
+     "cap": "Kiev, septiembre de 1941: incendio en la calle principal"
     },
     {
      "img": "img/prisioneros_dnjepr.jpg",
@@ -529,7 +527,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/leningrad_winter.jpg"
+     "img": "img/leningrad_winter.jpg",
+     "cap": "Leningrado, 10 de diciembre de 1942: vecinas tras un bombardeo"
     },
     {
      "clip": "clips/leningrado_calle.mp4",
@@ -568,7 +567,7 @@
    "imgs": [
     {
      "img": "img/division_azul.jpg",
-     "cap": "Voluntarios de la División Azul en el frente ruso"
+     "cap": "Voluntarios de la División Azul junto a un cañón antiaéreo"
     }
    ]
   },
@@ -580,11 +579,11 @@
    "imgs": [
     {
      "img": "img/wjasma_fuego.jpg",
-     "cap": "Viazma en llamas, octubre de 1941"
+     "cap": "Un pueblo ruso en llamas, otoño de 1941"
     },
     {
      "img": "img/wjasma_gefang.jpg",
-     "cap": "Soldados soviéticos capturados cerca de Viazma",
+     "cap": "Soldados soviéticos prisioneros, 1941",
      "cue": "briansk"
     }
    ]
@@ -670,7 +669,7 @@
    "imgs": [
     {
      "img": "img/schnee_schlitten.jpg",
-     "cap": "Soldados alemanes con un coche averiado en la nieve"
+     "cap": "Rusia, invierno: un carro de combate alemán en la nieve"
     },
     {
      "img": "img/schnee_marsch.jpg",

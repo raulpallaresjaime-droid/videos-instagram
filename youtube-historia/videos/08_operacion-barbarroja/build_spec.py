@@ -47,7 +47,7 @@ sc("En su ideología, los pueblos eslavos eran inferiores y el comunismo soviét
    html='<div class="ov center"><div class="h3 in" data-cue="eran inferiores">Racismo</div><div class="h3 in" data-cue="conspiracion judia">Antisemitismo</div>'
         '<div class="h1 red in tw" data-cue="una guerra de exterminio" style="margin-top:30px">Guerra de<br>exterminio</div></div>')
 sc("Por eso sorprendió tanto lo de agosto de 1939. Hitler y Stalin, enemigos a muerte, firmaron un pacto de no agresión y se repartieron Polonia. Durante casi dos años, la Unión Soviética envió a Alemania petróleo, cereales y materias primas.", I,
-   img='pacto', kb='in', fy=0.35, cap='Moscú, agosto de 1939: Mólotov, Stalin y Ribbentrop',
+   img='pacto', kb='in', fy=0.35, cap='El pacto germano-soviético, 23 de agosto de 1939',
    html='<div class="ov left"><div class="date in" data-t="0.2">Agosto de 1939</div><div class="h2 in tw" data-cue="pacto de no agresion">El pacto</div>'
         '<div class="h3 in" data-cue="petroleo" style="margin-top:30px">Petróleo · cereales · materias primas</div></div>', shade=True)
 sc("Pero para Hitler aquel pacto siempre fue temporal. En el verano de 1940, con Francia derrotada, ordenó a sus generales preparar el ataque. Y el 18 de diciembre firmó la directiva número 21. Su nombre en clave: Barbarroja.", T,
@@ -85,7 +85,7 @@ sc("Pero Stalin no quiso creerlo. Pensaba que eran provocaciones británicas par
    html='<div class="ov center"><div class="h2 in tw" data-cue="no quiso creerlo">No quiso creerlo</div>'
         '<div class="h3 in" data-cue="provocaciones britanicas" style="margin-top:30px">«Provocaciones británicas»</div><div class="h3 red in" data-cue="un soldado aleman deserto">21 de junio: un desertor avisa</div></div>')
 sc("Mientras tanto, al otro lado, se preparaba el mayor ejército de la historia. Junto con sus aliados, Finlandia, Rumanía, Hungría, Italia y Eslovaquia, el Eje reunió cerca de 3,7 millones de soldados, más de 3.000 tanques y unos 2.500 aviones.", T,
-   img='bug_stug', kb='up', cap='Junto al río Bug, junio de 1941: cañón de asalto alemán',
+   img='bug_stug', kb='up', cap='Tropas alemanas en el este, 1941',
    html='<div class="ov right"><div class="row" style="gap:30px;flex-direction:column;align-items:flex-end">'
         '<div class="box in" data-cue="3,7 millones"><div class="lab">Soldados</div><div class="val">≈ 3,7 M</div></div>'
         '<div class="box in" data-cue="mas de 3.000 tanques"><div class="lab">Tanques</div><div class="val">+3.000</div></div>'
@@ -110,7 +110,7 @@ sc("Stalin no se dirigió a los soviéticos hasta el 3 de julio, once días desp
 
 # ======================= LA GRAN OLA =======================
 sc("Los primeros días fueron un desastre total para el Ejército Rojo. Las divisiones blindadas alemanas avanzaban a toda velocidad, se metían por detrás de las líneas soviéticas y cerraban enormes cercos, mientras la infantería, a pie y con carros de caballos, los seguía como podía.", T,
-   img='tross', kb='left', cap='Lituania, junio de 1941: infantería alemana con carros de caballos',
+   img='tross', kb='left', cap='Columna de vehículos alemanes en el barro, Rusia, 1941',
    html='<div class="ov right"><div class="h2 in tw" data-cue="un desastre total">Un desastre total</div>'
         '<div class="h3 in" data-cue="enormes cercos" style="margin-top:30px">Cercos gigantes</div><div class="h3 dim in" data-cue="carros de caballos">La mayoría, a pie y a caballo</div></div>', shade=True)
 sc("Muchos olvidan ese detalle. La Wehrmacht no era un ejército totalmente motorizado. Invadió la Unión Soviética con cientos de miles de caballos. Los tanques iban delante, pero la mayor parte del ejército avanzaba al mismo ritmo que el de Napoleón.", I,
@@ -125,7 +125,7 @@ sc("En el cerco de Bialystok y Minsk, los alemanes capturaron a cientos de miles
    html='<div class="ov right"><div class="h2 in tw" data-cue="cientos de miles de soldados">Cientos de miles<br>de prisioneros</div>'
         '<div class="h3 red in" data-cue="intencion de hacerlo" style="margin-top:30px">Sin comida. A propósito.</div></div>', shade=True)
 sc("Su destino fue uno de los grandes crímenes de la guerra. A lo largo del conflicto, unos 5,7 millones de soldados soviéticos cayeron prisioneros de los alemanes. Según el Museo del Holocausto de Estados Unidos, unos 3,3 millones murieron. La mayoría, de hambre, de frío y de enfermedades, en campos al aire libre.", M,
-   img='prisioneros_dnjepr', kb='up', side='right', cap='Prisioneros soviéticos en un campo de Ucrania, 1941',
+   img='prisioneros_dnjepr', kb='up', side='right', cap='Soviéticos prisioneros cerca de Smolensk, 1941',
    html='<div class="ov left"><div class="big in" data-cue="5,7 millones" style="font-size:130px">5,7 M</div><div class="h3 in" data-cue="5,7 millones" data-d="0.4">prisioneros soviéticos</div>'
         '<div class="big red in" data-cue="3,3 millones" style="font-size:130px;margin-top:20px">3,3 M</div><div class="h3 in" data-cue="3,3 millones" data-d="0.4">murieron</div></div>')
 sc("En julio, la ofensiva llegó a Smolensk, a unos 400 kilómetros de Moscú. El camino parecía abierto. Pero allí, por primera vez, el Ejército Rojo contraatacó con fuerza. Los combates duraron semanas y frenaron el avance alemán.", T,
@@ -151,7 +151,7 @@ sc("Entonces, Hitler tomó una decisión que todavía se discute. En lugar de la
    html='<div class="ov left"><div class="h2 in tw" data-cue="todavia se discute">Una decisión<br>polémica</div>'
         '<div class="h3 in" data-cue="hacia kiev" style="margin-top:30px">Moscú puede esperar: primero, Kiev</div></div>', shade=True)
 sc("En septiembre de 1941, las tenazas alemanas se cerraron detrás de Kiev. Stalin había prohibido retirarse. Fue uno de los mayores cercos de la historia militar. Según las cifras alemanas, unos 665.000 soldados soviéticos cayeron prisioneros.", T,
-   img='kiew', kb='in', cap='Kiev, 1941',
+   img='kiew', kb='in', cap='Kiev, septiembre de 1941: incendio en la calle principal',
    html='<div class="ov right"><div class="date in" data-t="0.2">Septiembre de 1941</div><div class="h1 in tw" data-cue="detras de kiev">Kiev</div>'
         '<div class="big red in" data-cue="unos 665.000" style="font-size:130px">665.000</div><div class="h3 in" data-cue="unos 665.000" data-d="0.4">prisioneros (cifras alemanas)</div></div>', shade=True)
 sc("Pocos días después, en un barranco a las afueras de Kiev llamado Babi Yar, unidades alemanas asesinaron a tiros a 33.771 judíos en solo dos días, el 29 y el 30 de septiembre. Lo sabemos por los informes que ellos mismos enviaron a Berlín.", M,
@@ -165,7 +165,7 @@ sc("Porque detrás del frente avanzaban los Einsatzgruppen, los escuadrones de l
 
 # ======================= LENINGRADO =======================
 sc("En el norte, el 8 de septiembre, los alemanes y sus aliados finlandeses cerraron el cerco de Leningrado. Hitler no quería tomar la ciudad. Quería algo peor: rendirla por hambre y borrarla del mapa.", T,
-   img='leningrad_winter', kb='in', cap='Frente de Leningrado, invierno',
+   img='leningrad_winter', kb='in', cap='Leningrado, 10 de diciembre de 1942: vecinas tras un bombardeo',
    html='<div class="ov left"><div class="date in" data-t="0.2">8 de septiembre de 1941</div><div class="h1 in tw" data-cue="el cerco de leningrado">Leningrado</div>'
         '<div class="h3 red in" data-cue="rendirla por hambre" style="margin-top:30px">Rendirla por hambre</div></div>', shade=True)
 sc("El asedio duró 872 días. Durante el primer invierno, para muchos la ración de pan llegó a ser de 125 gramos al día. Muchas estimaciones hablan de unos 800.000 civiles muertos, la mayoría de hambre. Solo por el lago Ladoga helado, el llamado camino de la vida, llegaban algunos suministros.", M,
@@ -178,7 +178,7 @@ sc("Y frente a Leningrado combatían también españoles. La División Azul, for
 
 # ======================= TIFÓN =======================
 sc("A finales de septiembre, Hitler volvió a mirar hacia Moscú. El 2 de octubre lanzó la Operación Tifón. Y otra vez, al principio, todo pareció salirle bien. En los cercos de Viazma y Briansk cayeron prisioneros cientos de miles de soldados soviéticos más.", T,
-   img='wjasma_fuego', kb='in', cap='Viazma, octubre de 1941',
+   img='wjasma_fuego', kb='in', cap='Un pueblo ruso en llamas, otoño de 1941',
    html='<div class="ov left"><div class="date in" data-t="0.2">2 de octubre de 1941</div><div class="h1 in tw" data-cue="la operacion tifon">Operación Tifón</div>'
         '<div class="h3 red in" data-cue="viazma y briansk" style="margin-top:30px">Viazma y Briansk</div></div>', shade=True)
 sc("En Moscú cundió el pánico. A mediados de octubre, el gobierno empezó a evacuar ministerios hacia el este, y miles de moscovitas intentaron huir. Pero Stalin decidió quedarse. Y llamó a un general duro y eficaz para defender la capital: Gueorgui Zhúkov.", T,
@@ -186,7 +186,7 @@ sc("En Moscú cundió el pánico. A mediados de octubre, el gobierno empezó a e
    html='<div class="ov left"><div class="h2 in tw" data-cue="cundio el panico">Pánico<br>en Moscú</div><div class="h3 in" data-cue="decidio quedarse" style="margin-top:30px">Stalin se queda</div>'
         '<div class="h2 amber in" data-cue="zhukov">Zhúkov</div></div>')
 sc("Y entonces llegó la lluvia. Los rusos la llaman rasputitsa: la época del barro. Los caminos de tierra se convirtieron en lodazales donde se hundían camiones, cañones y caballos. El avance alemán se arrastraba a pocos kilómetros al día.", I,
-   img='schlamm2', kb='in', cap='Unión Soviética, otoño de 1941: soldados empujando un carro en el barro',
+   img='schlamm2', kb='in', cap='El barro de la «rasputitsa», otoño de 1941',
    html='<div class="ov right"><div class="h1 in tw" data-cue="rasputitsa">Rasputitsa</div><div class="h3 dim in" data-cue="la epoca del barro">La época del barro</div></div>', shade=True)
 sc("Hitler y sus generales culparon después al barro y al frío de su derrota. Pero el barro afectaba a los dos bandos, y el invierno ruso llegaba todos los años. El verdadero problema era que la campaña rápida que habían planeado ya no existía.", I,
    img='schlamm1', kb='up', side='right', cap='Soldados alemanes sacando un coche del barro, octubre de 1941',
@@ -203,7 +203,7 @@ sc("Cuando el suelo se heló, los alemanes volvieron a avanzar. A finales de nov
 
 # ======================= EL INVIERNO =======================
 sc("Y entonces llegó el frío de verdad. En diciembre, los termómetros bajaron de los 30 grados bajo cero. Los motores no arrancaban, el aceite se congelaba y las armas se encasquillaban. Los soldados alemanes seguían con sus uniformes de verano.", M,
-   img='schnee_schlitten', kb='in', cap='Unión Soviética, invierno: soldados alemanes con un coche sobre un trineo',
+   img='schnee_schlitten', kb='in', cap='Rusia, invierno: un carro de combate alemán en la nieve',
    html='<div class="ov left"><div class="big in" data-cue="30 grados bajo cero" style="font-size:180px">-30 °C</div>'
         '<div class="h3 in" data-cue="los motores no arrancaban">Motores congelados</div><div class="h3 red in" data-cue="uniformes de verano">Uniformes de verano</div></div>', shade=True)
 sc("Decenas de miles sufrieron congelaciones. En Alemania, Goebbels tuvo que organizar una colecta de ropa de abrigo entre la población: abrigos de piel, guantes, esquís. Llegó tarde. La propaganda que había prometido una victoria rápida ya no podía esconder la verdad.", M,
@@ -215,7 +215,7 @@ sc("Mientras tanto, Stalin guardaba un as en la manga. Su espía Sorge le había
    html='<div class="ov left"><div class="h2 in tw" data-cue="un as en la manga">Un as<br>en la manga</div><div class="h3 in" data-cue="japon no pensaba atacar" style="margin-top:30px">Japón no atacará</div>'
         '<div class="h3 amber in" data-cue="tropas de siberia">Tropas de Siberia, hacia Moscú</div></div>')
 sc("El 5 de diciembre de 1941, con temperaturas de hasta 40 grados bajo cero en algunas zonas, el Ejército Rojo lanzó su contraofensiva ante Moscú. Por primera vez en toda la guerra, la Wehrmacht tuvo que retroceder de verdad. Y en algunos sectores, a la desbandada.", T,
-   img='wjasma_gefang', kb='in', side='right', cap='Combates en la región de Viazma',
+   img='wjasma_gefang', kb='in', side='right', cap='Soldados soviéticos prisioneros, 1941',
    html='<div class="ov left"><div class="date in" data-t="0.2">5 de diciembre de 1941</div><div class="h1 in tw" data-cue="su contraofensiva">La contra-<br>ofensiva</div>'
         '<div class="h3 red in" data-cue="tuvo que retroceder" style="margin-top:30px">La Wehrmacht retrocede</div></div>')
 sc("Dos días después, Japón atacó Pearl Harbor. Y el 11 de diciembre, Hitler cometió otro error colosal: declaró la guerra a Estados Unidos. En menos de una semana, Alemania había perdido la ocasión de ganar la guerra rápida en el este y se había enfrentado a la mayor potencia industrial del planeta.", T,
