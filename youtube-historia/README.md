@@ -82,6 +82,12 @@ Para todo capítulo nuevo (y al rehacer las imágenes de los capítulos 3-8, reu
   no basta, muchas no se liberaron. `engine/bundesarchiv.py get` lo comprueba solo: si la foto no está en Commons, la apunta en
   `creditos.txt` como «SIN LICENCIA VERIFICADA … NO USAR» y avisa; `bundesarchiv.py check "Bild …"` lo comprueba sin descargar.
   `build_desc.py` (vía `engine/creditos.py`) avisa si el vídeo usa alguna de esas fotos. Revisión de nov. 2026: caps. 1-8.
+- **Regla de la URAA (1 de enero de 1996)**: una foto extranjera que ya era de dominio público en su país el 1-1-1996 no
+  recuperó los derechos en EE. UU., así que también es libre allí. Valen, por ejemplo: PD-Poland (fotos publicadas en
+  Polonia antes de 1994 sin aviso de copyright) y PD-PRL; fotos simples italianas (PD-Italia: libres a los 20 años, una de
+  1942-43 desde 1963); Crown copyright británico caducado antes de 1996 (fotos oficiales de la guerra, IWM serie H, etc.).
+  No valen las que se liberaron después de 1996: por ejemplo PD-anon-70-EU de una foto de 1938 (libre en la UE desde 2009),
+  como el retrato de Ernst vom Rath. Mirar la plantilla de la ficha y la fecha en que caducó en su país.
 - **Fuera**: lo que solo es dominio público en la UE o en su país sin etiqueta de EE. UU. (fotos de Ana Frank, Westerbork,
   fotos soviéticas/rusas sueltas), y cualquier cosa con derechos discutidos.
 - **Excepción aprobada por Raúl**: el **Álbum de Auschwitz** (Yad Vashem) y las **filmaciones soviéticas de la liberación
