@@ -194,7 +194,7 @@ solo martes 16:00) como **borradores en Metricool** para que Raúl los revise. N
      familias en los andenes, zapatos, maletas, barracones, liberación, Núremberg, documentos), las banales en minoría;
      revisar con hoja de contactos y sustituir las flojas; (4) lo más explícito solo si es imprescindible, con `blur` (12 px por defecto: que se intuya sin llegar a verse), breve,
      nunca en el primer minuto ni en la miniatura y con contexto; nada de sangre ni ejecuciones.
-   - **Clips de vídeo (desde el episodio 9): 1 escena de cada 3-4 con `clip`** en vez de foto, priorizando los que muestran a los personajes (noticiarios con Hitler o Göring, juicios de Núremberg…). Solo dominio público:
+   - **Clips de vídeo (norma de Raúl tras revisar los caps. 3-8: «cuantos más vídeos mejor, hacen que sea más cercano y que la gente lo sienta»): desde el episodio 9, al menos 1 escena de cada 2 con `clip`** (o un clip dentro de `imgs`), y más si hay material. Objetivo: que enganche, que el espectador sienta empatía y quiera ver más capítulos. Priorizar clips con personas (presos, familias, soldados, civiles, supervivientes) y los que muestran a los personajes (noticiarios con Hitler o Göring, juicios de Núremberg…). Solo dominio público:
      películas del Gobierno de EE. UU. (NARA, US Army Signal Corps, «Why We Fight», Universal Newsreels) copiadas en
      Wikimedia Commons. Nada de British Pathé, Getty, Bundesarchiv-Filmothek ni Riefenstahl; nada explícito (cadáveres,
      ejecuciones) ni propaganda nazi sin contexto. Flujo: `commons.py vsearch "texto"` → `commons.py vurl "File:…"` →
