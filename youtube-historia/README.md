@@ -43,7 +43,8 @@ Para todo capítulo nuevo (y al rehacer las imágenes de los capítulos 3-8, reu
 4. **Lo duro, con cuidado.** Imágenes duras (supervivientes muy delgados) si aportan. Lo más explícito (cadáveres) solo
    si es imprescindible, con `blur`, breve, nunca en el primer minuto ni en la miniatura, y con contexto
    (pie de foto). Nada de sangre ni ejecuciones.
-5. **Clips** de dominio público, 1 de cada 3-4 escenas, priorizando los que muestran a los personajes (ver abajo).
+5. **Clips** de dominio público: desde el episodio 9, **al menos 1 escena de cada 2** (y más si hay material), priorizando
+   los que muestran personas (presos, familias, soldados, civiles, supervivientes) y a los personajes (ver abajo).
 
 ### Escenas con varias imágenes, rótulos y desenfoque
 
@@ -98,7 +99,11 @@ Para todo capítulo nuevo (y al rehacer las imágenes de los capítulos 3-8, reu
 
 ## Clips de vídeo de archivo (desde el episodio 9)
 
-**Regla: 1 escena de cada 3-4 lleva un clip** (imágenes en movimiento) en vez de una foto. Los episodios 1-8 no se tocan.
+**Regla (norma de Raúl tras revisar los caps. 3-8: «cuantos más vídeos mejor, hacen que sea más cercano y que la gente
+lo sienta»): desde el episodio 9, al menos 1 escena de cada 2 lleva un clip** (en `clip` o dentro de `imgs`), y más si hay
+material. Objetivo: que enganche, que el espectador sienta empatía y quiera ver más capítulos. Primero los clips con
+personas (presos, familias, soldados, civiles, supervivientes) y los que muestran a los personajes. Los episodios 1-8
+no se vuelven a montar por esto.
 
 Fuentes (solo dominio público):
 - **Wikimedia Commons** (la que funciona desde aquí): muchas copias de material del Gobierno de EE. UU. —NARA,
