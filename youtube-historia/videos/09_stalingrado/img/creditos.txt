@@ -18,3 +18,6 @@ civiles2.jpg	Bundesarchiv, Bild 169-0350 ()	CC BY-SA 3.0 DE
 ju52.jpg	Bundesarchiv, Bild 101I-003-3445-33 (Sowjetunion, Kesselschlacht von Demjansk.- 16. Armee \/ Armeeoberkommando 16 (AO)	CC BY-SA 3.0 DE	
 paulus.jpg	Bundesarchiv, Bild 183-B24575 (Portr\u00e4t General Friedrich Paulus, sitzend)	CC BY-SA 3.0 DE	
 paulus_oficiales.jpg	Bundesarchiv, Bild 169-0946 ()	CC BY-SA 3.0 DE	
+manstein.jpg	Bundesarchiv, Bild 183-H01757 (Portr\u00e4t Erich von Manstein)	CC BY-SA 3.0 DE	
+prisionero.jpg	Bundesarchiv, Bild 183-E0406-0022-011 (Sowjetunion.- Sowjetischer Soldat mit Maschinenpistole PPSch-41 bei Bewachung ei)	CC BY-SA 3.0 DE	
+sportpalast.jpg	Bundesarchiv, Bild 183-J05235 ()	CC BY-SA 3.0 DE	
