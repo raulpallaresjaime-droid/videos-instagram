@@ -16,3 +16,8 @@ hoss_2.jpg	Wikimedia Commons, File:Rudolf_Hoess,_Auschwitz._Album_Höcker_(cropp
 hoss_1947.jpg	Wikimedia Commons, File:Rudolf_Höß_crop.jpg	Dominio público (Commons; ver ficha)	
 hoss_juicio.jpg	Wikimedia Commons, File:Rudolf_Hoess_Trial_Sentence.jpg	Dominio público (Commons; ver ficha)	
 primo_levi.jpg	Wikimedia Commons, File:Primo_Levi,_1942-1943.jpg	(ver licencia en Commons)	
+paulus.jpg	Bundesarchiv, Bild 183-B24575 (Portr\u00e4t General Friedrich Paulus, sitzend)	CC BY-SA 3.0 DE	
+manstein.jpg	Bundesarchiv, Bild 183-H01757 (Portr\u00e4t Erich von Manstein)	CC BY-SA 3.0 DE	
+chuikov.jpg	Wikimedia Commons, File:Vasily Ivanovich Chuikov.jpg	CC BY 4.0	Ministerio de Defensa de Rusia (mil.ru)
+zhukov.jpg	Wikimedia Commons, File:Georgy Zhukov 4.jpg	CC BY 4.0	Ministerio de Defensa de Rusia (mil.ru)
+vasilevsky.jpg	Wikimedia Commons, File:Aleksandr Vasilevsky 1.jpg	CC BY 4.0	Ministerio de Defensa de Rusia (mil.ru)

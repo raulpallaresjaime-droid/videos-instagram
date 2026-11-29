@@ -30,3 +30,8 @@ c_mapa_41_43.mp4	File:Why_We_Fight_The_Battle_of_Russia.webm	desde 4898 s, 14 s	
 c_volga_barco.mp4	File:Why_We_Fight_The_Battle_of_Russia.webm	desde 3858 s, 10 s	Public domain (comprobar en Commons)
 c_fabrica.mp4	File:Why_We_Fight_The_Battle_of_Russia.webm	desde 3438 s, 14 s	Public domain (comprobar en Commons)
 c_aviones.mp4	File:Why_We_Fight_The_Battle_of_Russia.webm	desde 4598 s, 10 s	Public domain (comprobar en Commons)
+c_volga2.mp4	File:Why_We_Fight_The_Battle_of_Russia.webm	desde 3862 s, 14 s	Public domain (comprobar en Commons)
+c_nieve2.mp4	File:Why_We_Fight_The_Battle_of_Russia.webm	desde 4330 s, 16 s	Public domain (comprobar en Commons)
+c_avance2.mp4	File:Why_We_Fight_The_Battle_of_Russia.webm	desde 4486 s, 14 s	Public domain (comprobar en Commons)
+c_prisioneros3.mp4	File:Why_We_Fight_The_Battle_of_Russia.webm	desde 4800 s, 16 s	Public domain (comprobar en Commons)
+c_estepa.mp4	File:Why_We_Fight_The_Battle_of_Russia.webm	desde 4836 s, 16 s	Public domain (comprobar en Commons)

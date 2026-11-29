@@ -106,5 +106,35 @@
   "role": "Químico y escritor, superviviente de Auschwitz",
   "fx": 0.5,
   "fy": 0.3
+ },
+ "paulus": {
+  "name": "Friedrich Paulus",
+  "role": "Comandante del 6.º Ejército alemán",
+  "fx": 0.5,
+  "fy": 0.2
+ },
+ "manstein": {
+  "name": "Erich von Manstein",
+  "role": "Mariscal de campo alemán",
+  "fx": 0.5,
+  "fy": 0.2
+ },
+ "chuikov": {
+  "name": "Vasili Chuikov",
+  "role": "Comandante del 62.º Ejército soviético",
+  "fx": 0.5,
+  "fy": 0.2
+ },
+ "vasilevsky": {
+  "name": "Aleksandr Vasilevski",
+  "role": "Jefe del Estado Mayor soviético",
+  "fx": 0.5,
+  "fy": 0.2
+ },
+ "zhukov": {
+  "name": "Gueorgui Zhúkov",
+  "role": "Mariscal soviético",
+  "fx": 0.5,
+  "fy": 0.2
  }
 }

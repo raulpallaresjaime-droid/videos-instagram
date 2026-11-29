@@ -98,7 +98,7 @@ sc("A mediados de septiembre los alemanes entraron en la ciudad. Para defenderla
    "Su promesa fue tajante: defenderemos la ciudad o moriremos en ella.", T,
    side='right',
    html='<div class="ov left"><div class="date in" data-t="0.2">Septiembre de 1942</div><div class="h1 in" data-cue="vasili chuikov">Vasili<br>Chuikov</div>'
-        '<div class="h3 in" data-cue="62.o ejercito">62.º Ejército</div><div class="h3 red in" data-cue="o moriremos en ella" style="margin-top:30px">«La defenderemos o moriremos en ella»</div></div>')
+        '<div class="h3 in" data-cue="al frente del">62.º Ejército</div><div class="h3 red in" data-cue="o moriremos en ella" style="margin-top:30px">«La defenderemos o moriremos en ella»</div></div>')
 sc("Chuikov se dio cuenta de algo. La gran ventaja alemana era la aviación y la artillería. Así que ordenó a sus hombres pegarse al enemigo, combatir tan cerca de los alemanes, a veces a unos pocos metros, "
    "que sus aviones no pudieran bombardear sin matar a sus propios soldados.", I,
    bg='combate_calle',
@@ -155,7 +155,7 @@ sc("A comienzos de noviembre, los alemanes controlaban casi toda la ciudad. El 8
 sc("Mientras el Sexto Ejército se desangraba dentro de la ciudad, dos generales soviéticos, Gueorgui Zhúkov y Aleksandr Vasilevski, preparaban en secreto una trampa gigantesca. "
    "Se llamaba Operación Urano.", T,
    side='right',
-   html='<div class="ov left"><div class="h3 in" data-cue="georgui zhukov">Gueorgui Zhúkov</div><div class="h3 in" data-cue="aleksandr vasilevski">Aleksandr Vasilevski</div>'
+   html='<div class="ov left"><div class="h3 in" data-cue="gueorgui zhukov">Gueorgui Zhúkov</div><div class="h3 in" data-cue="aleksandr vasilevski">Aleksandr Vasilevski</div>'
         '<div class="h1 red in tw" data-cue="operacion urano" style="margin-top:30px">Operación<br>Urano</div></div>')
 sc("La idea era no atacar donde estaban los alemanes, sino a los lados. Los flancos del Sexto Ejército los cubrían tropas rumanas, peor armadas y extendidas a lo largo de cientos de kilómetros. "
    "Durante semanas, el Ejército Rojo reunió en silencio cientos de miles de soldados y miles de carros.", I,
@@ -183,11 +183,11 @@ sc("¿Y cómo se alimenta a un ejército encerrado? Por el aire. Hermann Göring
    "Para sobrevivir, el ejército necesitaba como mínimo unas 300 toneladas de suministros al día.", I,
    side='right',
    html='<div class="ov left"><div class="h1 in" data-cue="hermann goring">Göring</div><div class="h3 in" data-cue="podia abastecerlo">«La Luftwaffe puede hacerlo»</div>'
-        '<div class="big amber in" data-cue="unas 300 toneladas" style="margin-top:30px">300 t / día</div><div class="h3 in" data-cue="unas 300 toneladas">mínimo necesario</div></div>')
+        '<div class="big amber in" data-cue="unas 300 toneladas" style="margin-top:30px">300 t</div><div class="h3 in" data-cue="unas 300 toneladas">al día, como mínimo</div></div>')
 sc("No llegó ni de lejos. Con la nieve, la niebla y los cazas soviéticos, el puente aéreo entregó de media poco más de 100 toneladas diarias. "
    "Cientos de aviones de transporte fueron derribados o destruidos. Y cada día que pasaba, el cerco se hacía más pequeño.", T,
    bg='ju52',
-   html='<div class="ov center"><div class="row" style="gap:120px"><div><div class="big in" data-cue="como minimo" style="opacity:.6">300 t</div><div class="h3">necesarias</div></div>'
+   html='<div class="ov center"><div class="row" style="gap:120px"><div><div class="big in" data-t="0.2" style="opacity:.6">300 t</div><div class="h3">necesarias</div></div>'
         '<div><div class="big red in" data-cue="poco mas de 100">≈ 117 t</div><div class="h3 in" data-cue="poco mas de 100">entregadas de media</div></div></div>'
         '<div class="h3 in" data-cue="cientos de aviones" style="margin-top:50px">Cientos de aviones perdidos</div></div>')
 sc("Dentro empezó el hambre. Se comieron los caballos. Luego se redujeron las raciones a un trozo de pan al día. "
@@ -322,7 +322,7 @@ sc("En el próximo capítulo viajamos al otro lado del mundo, a un domingo por l
 
 spec = dict(title='Stalingrado', brand='Sombras del 39', voice='hyKxCTlAqtnW188CgltM', model='eleven_v4',
             voice_settings=dict(stability=0.5, similarity_boost=0.75), tail=4, scenes=S,
-            thumb={'img': 'img/stalingrado_ruinas.jpg', 'fy': 0.5, 'l1': 'Casa<br>por casa', 'l2': '1942'})
+            thumb={'img': 'img/granada.jpg', 'fx': 0.35, 'fy': 0.4, 'l1': 'Ni un paso<br>atrás', 'l2': '1942'})
 json.dump(spec, open(os.path.join(here, 'spec.json'), 'w'), ensure_ascii=False, indent=1)
 txt = ' '.join(s['say'] for s in S)
 print(len(S), 'escenas ·', len(txt), 'caracteres · ~%.1f min' % (len(txt) / 13.8 / 60))
