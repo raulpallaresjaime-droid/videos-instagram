@@ -296,10 +296,10 @@ sc("Pearl Harbor no fue un ataque que nadie pudiera prever. Hubo mensajes descif
 sc("Porque el peligro casi nunca es que falte información. Es que nadie se crea lo que tiene delante hasta que ya es demasiado tarde.", M,
    bg='memorial',
    html='<div class="ov center"><div class="q in" data-cue="el peligro">El peligro no es que falte información.<br>Es que nadie se crea lo que tiene delante<br>hasta que ya es demasiado tarde.</div></div>')
-sc("En el próximo capítulo seguimos recorriendo la Segunda Guerra Mundial, capítulo a capítulo. Si no quieres perdértelo, suscríbete. "
+sc("En el próximo capítulo volvemos a Europa, a una villa junto a un lago de Berlín: la conferencia de Wannsee, la reunión de 90 minutos que organizó el Holocausto. Si no quieres perdértelo, suscríbete. "
    "Y cuéntame en los comentarios: ¿crees que Estados Unidos podría haber evitado Pearl Harbor?", M,
    bg='arizona',
-   html='<div class="ov center"><div class="tag in" data-t="0.2">Próximo capítulo</div><div class="h2 in tw" data-t="0.4">Capítulo 11</div>'
+   html='<div class="ov center"><div class="tag in" data-t="0.2">Próximo capítulo</div><div class="h2 in tw" data-t="0.4">Wannsee</div>'
         '<div class="rule in" data-t="0.6"></div><div class="h3 dim in" data-cue="suscribete">Suscríbete para no perdértelo</div>'
         '<div class="who in" data-cue="suscribete" data-d="1.5" style="font-size:24px;margin-top:80px">Fuentes: National Park Service, Naval History and Heritage Command, Britannica, National WWII Museum, National Archives (NARA). '
         'Imágenes: US Navy, NARA, Library of Congress y Wikimedia Commons (créditos en la descripción).</div></div>')
