@@ -1,6 +1,6 @@
 stalingrado_ruinas.jpg	Bundesarchiv, Bild 183-B22414 (Sowjetunion.- Schlacht um Stalingrad)	CC BY-SA 3.0 DE	
 stalin.jpg	Bundesarchiv, Bild 183-H27337 (Sowjetunion, Moskau.- Abschluss des Hitler-Stalin-Pakts (Deutsch-sowjetischer Ni)	CC BY-SA 3.0 DE	
-stalingrado_vista.jpg	Bundesarchiv, Bild 183-B22631 (Sowjetunion.- Schlacht um Stalingrad)	CC BY-SA 3.0 DE	
+stalingrado_vista.jpg	Bundesarchiv, Bild 183-B22800 (vía Wikimedia Commons, donación de 2008)	CC BY-SA 3.0 DE	
 don_vormarsch.jpg	Bundesarchiv, Bild 101I-218-0525-05 (Sowjetunion-S\u00fcd (Don,Stalingrad).- Panzer III auf unbefestigter Stra\u00dfe)	CC BY-SA 3.0 DE	
 infanteria1.jpg	Bundesarchiv, Bild 183-B22222 (Sowjetunion.- Schlacht um Stalingrad.- Soldaten mit leichtem Gesch\u00fctz neben)	CC BY-SA 3.0 DE	
 infanteria2.jpg	Bundesarchiv, Bild 146-1971-107-24 (Sowjetunion, Schlacht um Stalingrad.- Deutsche Infanterie im Sch\u00fctzenloch, )	CC BY-SA 3.0 DE	
@@ -14,7 +14,6 @@ almacenes.jpg	Bundesarchiv, Bild 183-B22531 (Stalingrad.- Ruine des Warenhauses,
 bombardeo.jpg	Bundesarchiv, Bild 183-1992-0903-503 (Sowjetunion.- Schlacht um Stalingrad)	CC BY-SA 3.0 DE	
 luftangriff.jpg	Bundesarchiv, Bild 183-J20509 ()	CC BY-SA 3.0 DE	
 civiles.jpg	Bundesarchiv, Bild 169-0351 ()	CC BY-SA 3.0 DE	
-civiles2.jpg	Bundesarchiv, Bild 169-0350 ()	CC BY-SA 3.0 DE	
 ju52.jpg	Bundesarchiv, Bild 101I-003-3445-33 (Sowjetunion, Kesselschlacht von Demjansk.- 16. Armee \/ Armeeoberkommando 16 (AO)	CC BY-SA 3.0 DE	
 paulus.jpg	Bundesarchiv, Bild 183-B24575 (Portr\u00e4t General Friedrich Paulus, sitzend)	CC BY-SA 3.0 DE	
 paulus_oficiales.jpg	Bundesarchiv, Bild 169-0946 ()	CC BY-SA 3.0 DE	
@@ -23,3 +22,6 @@ prisionero.jpg	Bundesarchiv, Bild 183-E0406-0022-011 (Sowjetunion.- Sowjetischer
 sportpalast.jpg	Bundesarchiv, Bild 183-J05235 ()	CC BY-SA 3.0 DE	
 zerstoerung.jpg	Bundesarchiv, Bild 183-B22703 (Sowjetunion.- Schlacht um Stalingrad)	CC BY-SA 3.0 DE	
 ataque_casa.jpg	Wikimedia Commons, File:RIAN archive 44732 Soviet soldiers attack house.jpg	(ver licencia en Commons)	
+centro_liberado.jpg	Wikimedia Commons, File:RIAN archive 602161 Center of Stalingrad after liberation.jpg	(ver licencia en Commons)	
+soldados_pausa.jpg	Wikimedia Commons, File:RIAN archive 137429 Stalingrad soldiers during short lull.jpg	(ver licencia en Commons)	
+granada.jpg	Wikimedia Commons, File:RIAN archive 844 A soldier going to throw a grenade.jpg	(ver licencia en Commons)	
