@@ -136,5 +136,59 @@
   "role": "Mariscal soviético",
   "fx": 0.5,
   "fy": 0.2
+ },
+ "yamamoto": {
+  "name": "Isoroku Yamamoto",
+  "role": "Almirante, jefe de la Flota Combinada japonesa",
+  "fx": 0.5,
+  "fy": 0.2
+ },
+ "nagumo": {
+  "name": "Chuichi Nagumo",
+  "role": "Vicealmirante japonés",
+  "fx": 0.5,
+  "fy": 0.2
+ },
+ "kimmel": {
+  "name": "Husband E. Kimmel",
+  "role": "Almirante, jefe de la Flota del Pacífico",
+  "fx": 0.5,
+  "fy": 0.2
+ },
+ "short": {
+  "name": "Walter C. Short",
+  "role": "General, jefe del Ejército en Hawái",
+  "fx": 0.5,
+  "fy": 0.2
+ },
+ "fuchida": {
+  "name": "Mitsuo Fuchida",
+  "role": "Aviador naval japonés",
+  "fx": 0.5,
+  "fy": 0.2
+ },
+ "miller": {
+  "name": "Doris Miller",
+  "role": "Marinero del USS West Virginia",
+  "fx": 0.5,
+  "fy": 0.2
+ },
+ "roosevelt": {
+  "name": "Franklin D. Roosevelt",
+  "role": "Presidente de Estados Unidos",
+  "fx": 0.5,
+  "fy": 0.2
+ },
+ "rankin": {
+  "name": "Jeannette Rankin",
+  "role": "Congresista de Estados Unidos",
+  "fx": 0.5,
+  "fy": 0.2
+ },
+ "churchill": {
+  "name": "Winston Churchill",
+  "role": "Primer ministro británico",
+  "fx": 0.5,
+  "fy": 0.2
  }
 }
