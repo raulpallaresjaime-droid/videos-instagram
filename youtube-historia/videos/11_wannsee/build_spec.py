@@ -88,7 +88,7 @@ sc("Heydrich tenía 37 años. Era el jefe de la Oficina Central de Seguridad del
    "Además gobernaba la Bohemia y Moravia ocupadas. Inteligente, frío y ambicioso, era uno de los hombres más temidos de Alemania.", T,
    side='right',
    html='<div class="ov left"><div class="h1 in" data-t="0.2">Reinhard<br>Heydrich</div><div class="h3 in" data-cue="tenia 37 anos">37 años</div>'
-        '<div class="h3 in" data-cue="gestapo">Gestapo · SD · policía</div><div class="h3 red in" data-cue="los mas temidos" style="margin-top:30px">Uno de los más temidos</div></div>')
+        '<div class="h3 in" data-cue="gestapo">Gestapo · SD · policía</div><div class="h3 red in" data-cue="mas temidos" style="margin-top:30px">Uno de los más temidos</div></div>')
 sc("A finales de noviembre de 1941 envió las invitaciones. La reunión estaba prevista para el 9 de diciembre. Pero se aplazó en el último momento. "
    "Dos días antes, Japón había atacado Pearl Harbor, y Alemania estaba a punto de declarar la guerra a Estados Unidos.", I,
    bg='invitacion',
@@ -201,7 +201,7 @@ sc("Pero Theresienstadt no fue un refugio. Unas 35.000 personas murieron allí d
 sc("Lo que más tiempo ocupó no fue el asesinato en sí, sino un detalle burocrático: qué hacer con los «mestizos», los hijos de matrimonios entre judíos y no judíos, "
    "y con los judíos casados con alemanes. Se discutió cuántos abuelos judíos hacían falta para ser deportado.", I,
    bg='mesa',
-   html='<div class="ov center"><div class="h2 in tw" data-cue="los mestizos">Los «mestizos»</div>'
+   html='<div class="ov center"><div class="h2 in tw" data-cue="mestizos">Los «mestizos»</div>'
         '<div class="h3 in" data-cue="matrimonios" style="margin-top:20px">Matrimonios mixtos</div><div class="h3 red in" data-cue="cuantos abuelos judios">¿Cuántos abuelos judíos?</div></div>')
 sc("El secretario de Estado de Interior, Wilhelm Stuckart, uno de los autores de las leyes de Núremberg, propuso una alternativa: esterilizarlos a la fuerza. "
    "La cuestión quedó sin cerrar. Hubo más reuniones sobre ella en los meses siguientes.", T,
@@ -308,6 +308,13 @@ sc("En el próximo capítulo volvemos al Pacífico, seis meses después de Pearl
         '<div class="rule in" data-t="0.6"></div><div class="h3 dim in" data-cue="suscribete">Suscríbete para no perdértelo</div>'
         '<div class="who in" data-cue="suscribete" data-d="1.5" style="font-size:24px;margin-top:80px">Fuentes: Haus der Wannsee-Konferenz, USHMM, Yad Vashem, German History in Documents (GHI), Deutsches Historisches Museum. '
         'Imágenes: Bundesarchiv y Wikimedia Commons (créditos en la descripción).</div></div>')
+
+def mv(what, after):
+    a = next(x for x in S if x['say'].startswith(what)); S.remove(a)
+    j = next(i for i, x in enumerate(S) if x['say'].startswith(after)); S.insert(j + 1, a)
+mv('El caso más conocido', 'Desde el verano de 1941')
+mv('Su carrera había empezado', 'Heydrich tenía 37 años')
+mv('Y los ferrocarriles cobraban', 'Al mismo tiempo, Auschwitz')
 
 spec = dict(title='Wannsee', brand='Sombras del 39', voice='hyKxCTlAqtnW188CgltM', model='eleven_v4',
             voice_settings=dict(stability=0.5, similarity_boost=0.75), tail=4, scenes=S,

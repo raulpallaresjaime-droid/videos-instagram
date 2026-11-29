@@ -30,3 +30,7 @@ miller.jpg	Wikimedia Commons, File:Dorie Miller.jpg	Dominio público (Gobierno d
 roosevelt.jpg	Wikimedia Commons, File:President Franklin D. Roosevelt-1941.jpg	Dominio público (Gobierno de EE. UU.)	
 rankin.jpg	Wikimedia Commons, File:Jeannette Rankin, Bain News Service, facing front - crop.jpg	Dominio público (Library of Congress)	
 churchill.jpg	Wikimedia Commons, File:Winston Churchill LCCN2006687122 (cropped).jpg	Dominio público (Library of Congress)	
+stuckart.jpg	Wikimedia Commons, File:Wilhelm Stuckart.jpg	Dominio público (Gobierno de EE. UU., NARA)	
+buhler.jpg	Wikimedia Commons, File:Bühler Josef.jpg	Dominio público (PD-Polonia)	
+buhler_grupo.jpg	Wikimedia Commons, File:Krüger, Himmler, Frank, Bühler.jpg	Dominio público (PD-Polonia, Narodowe Archiwum Cyfrowe)	
+freisler.jpg	Bundesarchiv, Bild 183-J03238 (Portr\u00e4t Roland Freisler)	CC BY-SA 3.0 DE	

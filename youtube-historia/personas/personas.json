@@ -190,5 +190,29 @@
   "role": "Primer ministro británico",
   "fx": 0.5,
   "fy": 0.2
+ },
+ "stuckart": {
+  "name": "Wilhelm Stuckart",
+  "role": "Secretario de Estado de Interior",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "buhler": {
+  "name": "Josef Bühler",
+  "role": "Secretario de Estado del Gobierno General",
+  "fx": 0.5,
+  "fy": 0.3
+ },
+ "buhler_grupo": {
+  "name": "Josef Bühler",
+  "role": "con Himmler y Hans Frank, Cracovia",
+  "fx": 0.5,
+  "fy": 0.3
+ },
+ "freisler": {
+  "name": "Roland Freisler",
+  "role": "Secretario de Estado de Justicia",
+  "fx": 0.5,
+  "fy": 0.25
  }
 }
