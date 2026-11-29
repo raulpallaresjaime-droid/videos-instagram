@@ -155,7 +155,7 @@ pequeños si hace falta (portadas, guiones).
 
 # Canal de YouTube «Sombras del 39» (@Sombras.del.39)
 
-Documentales sin cara (diciembre 2026: ~10 min; **desde enero 2027: mini documentales de 15-20 min**, 1 por semana), sobre la Segunda Guerra Mundial y el nazismo (campos, Holocausto, batallas).
+Documentales sin cara (diciembre 2026: ~10 min; **desde enero 2027: mini documentales de 15-20 min**, 2 por semana: martes y jueves 16:00, decisión de Raúl del 29-11-2026), sobre la Segunda Guerra Mundial y el nazismo (campos, Holocausto, batallas).
 Todo vive en `youtube-historia/` (motor, música, efectos, logos) y `youtube-historia/calendario.json` es la fuente
 de verdad (`pendiente` → `hecho` → `programado`). Detalle técnico en `youtube-historia/README.md`.
 
@@ -170,8 +170,7 @@ de verdad (`pendiente` → `hecho` → `programado`). Detalle técnico en `youtu
   fondo de un mitin). **Nunca** en la miniatura, ni en los primeros segundos, ni en primer plano sin motivo.
 
 ## Tarea semanal (domingo)
-Dejar **los episodios de la semana siguiente** (martes y jueves 16:00 Europe/Madrid en diciembre 2026; desde enero
-solo martes 16:00) como **borradores en Metricool** para que Raúl los revise. Nunca publicar sin su revisión.
+Dejar **los episodios de la semana siguiente** (martes y jueves 16:00 Europe/Madrid, también desde enero 2027) como **borradores en Metricool** para que Raúl los revise. Nunca publicar sin su revisión.
 1. `npm ci` si no hay `node_modules/`.
 2. Para cada episodio `pendiente` de la semana siguiente (tema en `calendario.json`; si falta, elegir uno coherente
    con la serie y decirlo en el informe): carpeta `youtube-historia/videos/NN_slug/` copiando la estructura del
