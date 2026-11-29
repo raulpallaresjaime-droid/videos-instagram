@@ -107,7 +107,163 @@
       "tema": "Pearl Harbor: el día que Estados Unidos entró en la guerra",
       "estado": "pendiente",
       "titulo": "Pearl Harbor: el ataque que Estados Unidos no vio venir"
+    },
+    {
+      "fecha": "2027-01-05",
+      "hora": "16:00",
+      "episodio": 11,
+      "carpeta": "11_wannsee",
+      "tema": "Conferencia de Wannsee",
+      "titulo": "Wannsee: la reunión de 90 minutos que organizó el Holocausto",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
+    },
+    {
+      "fecha": "2027-01-07",
+      "hora": "16:00",
+      "episodio": 12,
+      "carpeta": "12_midway",
+      "tema": "Batalla de Midway",
+      "titulo": "Midway: los 5 minutos que cambiaron la guerra del Pacífico",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
+    },
+    {
+      "fecha": "2027-01-12",
+      "hora": "16:00",
+      "episodio": 13,
+      "carpeta": "13_las-ss-por-dentro",
+      "tema": "Las SS: cómo se entrenaba y adoctrinaba (enfoque crítico, sin glorificar)",
+      "titulo": "Las SS por dentro: así convertían a jóvenes normales en verdugos",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
+    },
+    {
+      "fecha": "2027-01-14",
+      "hora": "16:00",
+      "episodio": 14,
+      "carpeta": "14_gueto-de-varsovia",
+      "tema": "Gueto de Varsovia y el levantamiento de 1943",
+      "titulo": "Gueto de Varsovia: el levantamiento de los que no tenían nada que perder",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
+    },
+    {
+      "fecha": "2027-01-19",
+      "hora": "16:00",
+      "episodio": 15,
+      "carpeta": "15_kursk",
+      "tema": "Batalla de Kursk",
+      "titulo": "Kursk: la mayor batalla de carros de la historia",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
+    },
+    {
+      "fecha": "2027-01-21",
+      "hora": "16:00",
+      "episodio": 16,
+      "carpeta": "16_mengele",
+      "tema": "Josef Mengele",
+      "titulo": "Mengele: el «ángel de la muerte» de Auschwitz que nunca fue juzgado",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
+    },
+    {
+      "fecha": "2027-01-26",
+      "hora": "16:00",
+      "episodio": 17,
+      "carpeta": "17_liberacion-auschwitz",
+      "tema": "Liberación de Auschwitz (víspera del 27 de enero)",
+      "titulo": "Liberación de Auschwitz: lo que encontraron los soldados el 27 de enero de 1945",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
+    },
+    {
+      "fecha": "2027-01-28",
+      "hora": "16:00",
+      "episodio": 18,
+      "carpeta": "18_dia-d",
+      "tema": "Día D: desembarco de Normandía",
+      "titulo": "Día D: las 24 horas que decidieron el destino de Europa",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
+    },
+    {
+      "fecha": "2027-02-02",
+      "hora": "16:00",
+      "episodio": 19,
+      "carpeta": "19_armas-nazis",
+      "tema": "Qué fue de las armas nazis tras la derrota (V-2, Paperclip, España)",
+      "titulo": "Armas nazis: qué fue de ellas tras la derrota (de la V-2 a la NASA)",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
+    },
+    {
+      "fecha": "2027-02-04",
+      "hora": "16:00",
+      "episodio": 20,
+      "carpeta": "20_si-alemania-hubiera-ganado",
+      "tema": "Planes reales nazis si ganaban (Generalplan Ost, Germania), sin inventar",
+      "titulo": "¿Y si Alemania hubiera ganado? Los planes reales de los nazis para Europa",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
+    },
+    {
+      "fecha": "2027-02-09",
+      "hora": "16:00",
+      "episodio": 21,
+      "carpeta": "21_batalla-de-berlin",
+      "tema": "Batalla de Berlín y el búnker",
+      "titulo": "Batalla de Berlín: los últimos días del Tercer Reich",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
+    },
+    {
+      "fecha": "2027-02-11",
+      "hora": "16:00",
+      "episodio": 22,
+      "carpeta": "22_dresde",
+      "tema": "Bombardeo de Dresde (aniversario 13-2)",
+      "titulo": "Dresde: el bombardeo que todavía divide a los historiadores",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
+    },
+    {
+      "fecha": "2027-02-16",
+      "hora": "16:00",
+      "episodio": 23,
+      "carpeta": "23_nuremberg",
+      "tema": "Juicios de Núremberg y qué pasó con los cuerpos de los ejecutados (sin fotos de cadáveres)",
+      "titulo": "Juicios de Núremberg: qué pasó con los cuerpos de los nazis ejecutados",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
+    },
+    {
+      "fecha": "2027-02-18",
+      "hora": "16:00",
+      "episodio": 24,
+      "carpeta": "24_iwo-jima",
+      "tema": "Iwo Jima (aniversario 19-2)",
+      "titulo": "Iwo Jima: la foto que se convirtió en símbolo",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
+    },
+    {
+      "fecha": "2027-02-23",
+      "hora": "16:00",
+      "episodio": 25,
+      "carpeta": "25_rosa-blanca",
+      "tema": "La Rosa Blanca (aniversario 22-2; si no hay fotos con licencia, cambiar)",
+      "titulo": "La Rosa Blanca: los estudiantes que desafiaron a Hitler",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-11-29"
     }
   ],
-  "nota_presupuesto": "Episodios 3-8 de diciembre producidos antes del 3/12 con el saldo sobrante de noviembre de ElevenLabs."
+  "nota_presupuesto": "Episodios 3-8 de diciembre producidos antes del 3/12 con el saldo sobrante de noviembre de ElevenLabs.",
+  "reservas": [
+    {
+      "fecha_libre": "2027-02-25",
+      "tema": "Hitler y Stalin: de aliados a enemigos (cuidado: no repetir cap. 8)"
+    }
+  ]
 }
