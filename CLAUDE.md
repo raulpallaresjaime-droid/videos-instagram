@@ -155,7 +155,7 @@ pequeños si hace falta (portadas, guiones).
 
 # Canal de YouTube «Sombras del 39» (@Sombras.del.39)
 
-Documentales sin cara (diciembre 2026: ~10 min; **desde enero 2027: mini documentales de 15-20 min**, 2 por semana: martes y jueves 16:00, decisión de Raúl del 29-11-2026), sobre la Segunda Guerra Mundial y el nazismo (campos, Holocausto, batallas).
+Documentales sin cara (diciembre 2026: ~10 min; **desde enero 2027: mini documentales de 15-20 min**, 2 por semana: martes y jueves 16:00 hasta nuevo aviso, decisión de Raúl del 29-11-2026; **los temas se le enseñan a Raúl antes de producir y se espera su visto bueno**), sobre la Segunda Guerra Mundial y el nazismo (campos, Holocausto, batallas).
 Todo vive en `youtube-historia/` (motor, música, efectos, logos) y `youtube-historia/calendario.json` es la fuente
 de verdad (`pendiente` → `hecho` → `programado`). Detalle técnico en `youtube-historia/README.md`.
 
