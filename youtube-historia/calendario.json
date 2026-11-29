@@ -252,11 +252,11 @@
       "fecha": "2027-02-23",
       "hora": "16:00",
       "episodio": 25,
-      "carpeta": "25_rosa-blanca",
-      "tema": "La Rosa Blanca (aniversario 22-2; si no hay fotos con licencia, cambiar)",
-      "titulo": "La Rosa Blanca: los estudiantes que desafiaron a Hitler",
+      "carpeta": "25_operacion-valquiria",
+      "tema": "Operación Valquiria: atentado de Stauffenberg, 20-7-1944 (sustituye a la Rosa Blanca: sin fotos con licencia válida)",
+      "titulo": "Operación Valquiria: el día que casi matan a Hitler",
       "estado": "pendiente",
-      "aprobado_por_raul": "2026-11-29"
+      "aprobado_por_raul": "2026-11-30"
     }
   ],
   "nota_presupuesto": "Episodios 3-8 de diciembre producidos antes del 3/12 con el saldo sobrante de noviembre de ElevenLabs.",
