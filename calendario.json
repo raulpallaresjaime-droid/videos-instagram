@@ -56,685 +56,731 @@
   },
   {
    "fecha": "2026-12-06",
+   "serie": "bolsa",
+   "slug": "bolsa-23-horas",
+   "tema": "La bolsa de EE. UU., abierta casi 24 horas (Nasdaq y NYSE Arca, desde el 7-12-2026)",
+   "estado": "pendiente",
+   "carpeta": "videos/2026-12-06_bolsa_bolsa-23-horas",
+   "aviso": "Reel urgente añadido el 30-11 por decisión de Raúl: todos los reels desde el 6-12 se retrasan un hueco. Voz el 3-12."
+  },
+  {
+   "fecha": "2026-12-08",
    "serie": "nadie",
    "slug": "10-mejores-dias",
    "tema": "Perderte los 10 mejores días de la bolsa",
    "estado": "programado",
    "carpeta": "videos/2026-12-06_nadie_10-mejores-dias",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=7743459546119553549"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=7743459546119553549",
+   "fecha_original": "2026-12-06"
   },
   {
-   "fecha": "2026-12-08",
+   "fecha": "2026-12-10",
    "serie": "bolsa",
    "slug": "tipos-ordenes",
    "tema": "Bolsa desde cero II: tipos de órdenes",
    "estado": "programado",
    "carpeta": "videos/2026-12-08_bolsa_tipos-ordenes",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=6952832235233430179"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=6952832235233430179",
+   "fecha_original": "2026-12-08"
   },
   {
-   "fecha": "2026-12-10",
+   "fecha": "2026-12-13",
    "serie": "fondo",
    "slug": "sharpe-treynor-jensen",
    "tema": "Sharpe, Treynor y Jensen",
    "estado": "programado",
    "carpeta": "videos/2026-12-10_fondo_sharpe-treynor-jensen",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4245456721015161275"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4245456721015161275",
+   "fecha_original": "2026-12-10"
   },
   {
-   "fecha": "2026-12-13",
+   "fecha": "2026-12-15",
    "serie": "nadie",
    "slug": "inversor-peor-suerte",
    "tema": "El inversor con peor suerte del mundo: solo invertía justo antes de cada gran crisis y aun así ganó, porque nunca vendió",
    "estado": "programado",
    "carpeta": "videos/2026-12-13_nadie_inversor-peor-suerte",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5776439210885727196"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5776439210885727196",
+   "fecha_original": "2026-12-13"
   },
   {
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-17",
    "serie": "bolsa",
    "slug": "dividendos-recompras",
    "tema": "Dividendos y recompras",
    "estado": "programado",
    "carpeta": "videos/2026-12-15_bolsa_dividendos-recompras",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7423899367899312176"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7423899367899312176",
+   "fecha_original": "2026-12-15"
   },
   {
-   "fecha": "2026-12-17",
+   "fecha": "2026-12-20",
    "serie": "fondo",
    "slug": "tracking-error",
    "tema": "Tracking error y ratio de información",
    "estado": "programado",
    "carpeta": "videos/2026-12-17_fondo_tracking-error",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5962698001443342303"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5962698001443342303",
+   "fecha_original": "2026-12-17"
   },
   {
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-22",
    "serie": "nadie",
    "slug": "traders-pierden",
    "tema": "Por qué la mayoría de traders pierde dinero (los brókers europeos publican el % de clientes que pierde con CFDs)",
    "estado": "programado",
    "carpeta": "videos/2026-12-20_nadie_traders-pierden",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=6287049805465012378"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=6287049805465012378",
+   "fecha_original": "2026-12-20"
   },
   {
-   "fecha": "2026-12-22",
+   "fecha": "2026-12-24",
    "serie": "bolsa",
    "slug": "estados-financieros",
    "tema": "Analizar empresas: los tres estados financieros",
    "estado": "programado",
    "carpeta": "videos/2026-12-22_bolsa_estados-financieros",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=7929505294926432937"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=7929505294926432937",
+   "fecha_original": "2026-12-22"
   },
   {
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-27",
    "serie": "fondo",
    "slug": "var-expected-shortfall",
    "tema": "VaR y Expected Shortfall",
    "estado": "programado",
    "carpeta": "videos/2026-12-24_fondo_var-expected-shortfall",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5905947259820262954"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5905947259820262954",
+   "fecha_original": "2026-12-24"
   },
   {
-   "fecha": "2026-12-27",
+   "fecha": "2026-12-29",
    "serie": "nadie",
    "slug": "sesgo-supervivencia",
    "tema": "El sesgo de supervivencia: solo ves los fondos y empresas que triunfaron",
    "estado": "programado",
    "carpeta": "videos/2026-12-27_nadie_sesgo-supervivencia",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=7216921718633219544"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=7216921718633219544",
+   "fecha_original": "2026-12-27"
   },
   {
-   "fecha": "2026-12-29",
+   "fecha": "2026-12-31",
    "serie": "bolsa",
    "slug": "cuenta-resultados",
    "tema": "La cuenta de resultados",
    "estado": "programado",
    "carpeta": "videos/2026-12-29_bolsa_cuenta-resultados",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=1244831194034751133"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=1244831194034751133",
+   "fecha_original": "2026-12-29"
   },
   {
-   "fecha": "2026-12-31",
+   "fecha": "2027-01-03",
    "serie": "fondo",
    "slug": "como-funciona-bono",
    "tema": "Cómo funciona un bono: precio, YTM, riesgo de crédito y curva de tipos",
    "estado": "programado",
    "carpeta": "videos/2026-12-31_fondo_como-funciona-bono",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6606513823317143964"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6606513823317143964",
+   "fecha_original": "2026-12-31"
   },
   {
-   "fecha": "2027-01-03",
+   "fecha": "2027-01-05",
    "serie": "nadie",
    "slug": "coste-oportunidad",
    "tema": "Lo que de verdad te cuesta tu coche (o el tabaco, o las suscripciones) si lo hubieras invertido: coste de oportunidad",
    "estado": "programado",
    "carpeta": "videos/2027-01-03_nadie_coste-oportunidad",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-2958328932511299373"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-2958328932511299373",
+   "fecha_original": "2027-01-03"
   },
   {
-   "fecha": "2027-01-05",
+   "fecha": "2027-01-07",
    "serie": "bolsa",
    "slug": "balance-1",
    "tema": "El balance I: activos, pasivos y patrimonio neto (con Café Lumen)",
    "estado": "programado",
    "carpeta": "videos/2027-01-05_bolsa_balance-1",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=721339233516474219"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=721339233516474219",
+   "fecha_original": "2027-01-05"
   },
   {
-   "fecha": "2027-01-07",
+   "fecha": "2027-01-10",
    "serie": "fondo",
    "slug": "duration-convexity",
    "tema": "Duration y convexity",
    "estado": "programado",
    "carpeta": "videos/2027-01-07_fondo_duration-convexity",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3702235937638035975"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3702235937638035975",
+   "fecha_original": "2027-01-07"
   },
   {
-   "fecha": "2027-01-10",
+   "fecha": "2027-01-12",
    "serie": "nadie",
    "slug": "revolving",
    "tema": "La trampa del pago mínimo en las tarjetas revolving",
    "estado": "programado",
    "carpeta": "videos/2027-01-10_nadie_revolving",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3372721723555034843"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3372721723555034843",
+   "fecha_original": "2027-01-10"
   },
   {
-   "fecha": "2027-01-12",
+   "fecha": "2027-01-14",
    "serie": "bolsa",
    "slug": "balance-2",
    "tema": "El balance II",
    "estado": "programado",
    "carpeta": "videos/2027-01-12_bolsa_balance-2",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=6225868399034974593"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=6225868399034974593",
+   "fecha_original": "2027-01-12"
   },
   {
-   "fecha": "2027-01-14",
+   "fecha": "2027-01-17",
    "serie": "fondo",
    "slug": "dcf-1",
    "tema": "DCF I: proyectar el flujo de caja libre",
    "estado": "programado",
    "carpeta": "videos/2027-01-14_fondo_dcf-1",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-8582979624755573388"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-8582979624755573388",
+   "fecha_original": "2027-01-14"
   },
   {
-   "fecha": "2027-01-17",
+   "fecha": "2027-01-19",
    "serie": "nadie",
    "slug": "tin-tae",
    "tema": "TIN o TAE: por qué dos préstamos «al mismo interés» no cuestan lo mismo",
    "estado": "programado",
    "carpeta": "videos/2027-01-17_nadie_tin-tae",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3240696245343664751"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3240696245343664751",
+   "fecha_original": "2027-01-17"
   },
   {
-   "fecha": "2027-01-19",
+   "fecha": "2027-01-21",
    "serie": "bolsa",
    "slug": "flujo-caja",
    "tema": "El flujo de caja",
    "estado": "programado",
    "carpeta": "videos/2027-01-19_bolsa_flujo-caja",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7475063949242513448"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7475063949242513448",
+   "fecha_original": "2027-01-19"
   },
   {
-   "fecha": "2027-01-21",
+   "fecha": "2027-01-24",
    "serie": "fondo",
    "slug": "dcf-2",
    "tema": "DCF II: valor terminal, Equity Value y sensibilidad",
    "estado": "programado",
    "carpeta": "videos/2027-01-21_fondo_dcf-2",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5895411359145807542"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5895411359145807542",
+   "fecha_original": "2027-01-21"
   },
   {
-   "fecha": "2027-01-24",
+   "fecha": "2027-01-26",
    "serie": "nadie",
    "slug": "loteria",
    "tema": "Lotería o invertir: lo que gastas cada semana en Euromillones, invertido 30 años",
    "estado": "programado",
    "carpeta": "videos/2027-01-24_nadie_loteria",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-4495472161215461704"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-4495472161215461704",
+   "fecha_original": "2027-01-24"
   },
   {
-   "fecha": "2027-01-26",
+   "fecha": "2027-01-28",
    "serie": "bolsa",
    "slug": "resultados-trimestrales",
    "tema": "Cómo leer los resultados trimestrales",
    "estado": "programado",
    "carpeta": "videos/2027-01-26_bolsa_resultados-trimestrales",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=1175936509339979241"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=1175936509339979241",
+   "fecha_original": "2027-01-26"
   },
   {
-   "fecha": "2027-01-28",
+   "fecha": "2027-01-31",
    "serie": "fondo",
    "slug": "ev-vs-equity",
    "tema": "Enterprise Value vs Equity Value",
    "estado": "programado",
    "carpeta": "videos/2027-01-28_fondo_ev-vs-equity",
    "aviso": "La idea nueva «Del Enterprise Value al Equity Value» de la lista de Raúl es esta misma; no se ha duplicado. Avisar a Raúl.",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6086776977363941321"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6086776977363941321",
+   "fecha_original": "2027-01-28"
   },
   {
-   "fecha": "2027-01-31",
+   "fecha": "2027-02-02",
    "serie": "nadie",
    "slug": "dividendos-reinvertidos",
    "tema": "Dividendos reinvertidos: el S&P 500 con y sin reinvertir",
    "estado": "programado",
    "carpeta": "videos/2027-01-31_nadie_dividendos-reinvertidos",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3631428857444809335"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3631428857444809335",
+   "fecha_original": "2027-01-31"
   },
   {
-   "fecha": "2027-02-02",
+   "fecha": "2027-02-04",
    "serie": "bolsa",
    "slug": "moats",
    "tema": "Moats: ventajas competitivas",
    "estado": "programado",
    "carpeta": "videos/2027-02-02_bolsa_moats",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-1492362767582934033"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-1492362767582934033",
+   "fecha_original": "2027-02-02"
   },
   {
-   "fecha": "2027-02-04",
+   "fecha": "2027-02-07",
    "serie": "fondo",
    "slug": "wacc",
    "tema": "El WACC",
    "estado": "programado",
    "carpeta": "videos/2027-02-04_fondo_wacc",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3328117652288550710"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3328117652288550710",
+   "fecha_original": "2027-02-04"
   },
   {
-   "fecha": "2027-02-07",
+   "fecha": "2027-02-09",
    "serie": "nadie",
    "slug": "regla-4",
    "tema": "¿Cuánto necesitas para vivir de rentas? La regla del 4 %",
    "estado": "programado",
    "carpeta": "videos/2027-02-07_nadie_regla-4",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3305275855388327471"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3305275855388327471",
+   "fecha_original": "2027-02-07"
   },
   {
-   "fecha": "2027-02-09",
+   "fecha": "2027-02-11",
    "serie": "bolsa",
    "slug": "calidad-beneficio",
    "tema": "Calidad del beneficio",
    "estado": "programado",
    "carpeta": "videos/2027-02-09_bolsa_calidad-beneficio",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-1401747909058804581"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-1401747909058804581",
+   "fecha_original": "2027-02-09"
   },
   {
-   "fecha": "2027-02-11",
+   "fecha": "2027-02-14",
    "serie": "fondo",
    "slug": "multiplos",
    "tema": "Valoración por múltiplos",
    "estado": "programado",
    "carpeta": "videos/2027-02-11_fondo_multiplos",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-8359315337466658332"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-8359315337466658332",
+   "fecha_original": "2027-02-11"
   },
   {
-   "fecha": "2027-02-14",
+   "fecha": "2027-02-16",
    "serie": "nadie",
    "slug": "hipoteca-o-invertir",
    "tema": "¿Amortizar la hipoteca o invertir?",
    "estado": "programado",
    "carpeta": "videos/2027-02-14_nadie_hipoteca-o-invertir",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4119270315393304358"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4119270315393304358",
+   "fecha_original": "2027-02-14"
   },
   {
-   "fecha": "2027-02-16",
+   "fecha": "2027-02-18",
    "serie": "bolsa",
    "slug": "value-vs-growth",
    "tema": "Value vs growth",
    "estado": "programado",
    "carpeta": "videos/2027-02-16_bolsa_value-vs-growth",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6972806557594466289"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6972806557594466289",
+   "fecha_original": "2027-02-16"
   },
   {
-   "fecha": "2027-02-18",
+   "fecha": "2027-02-21",
    "serie": "fondo",
    "slug": "roe-roa-roce-roic",
    "tema": "ROE, ROA, ROCE y ROIC",
    "estado": "programado",
    "carpeta": "videos/2027-02-18_fondo_roe-roa-roce-roic",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4070652202488515652"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4070652202488515652",
+   "fecha_original": "2027-02-18"
   },
   {
-   "fecha": "2027-02-21",
+   "fecha": "2027-02-23",
    "serie": "nadie",
    "slug": "no-solo-tu-pais",
    "tema": "No invertir solo en tu país: el IBEX y Japón tras sus máximos",
    "estado": "programado",
    "carpeta": "videos/2027-02-21_nadie_no-solo-tu-pais",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=609866122555838156"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=609866122555838156",
+   "fecha_original": "2027-02-21"
   },
   {
-   "fecha": "2027-02-23",
+   "fecha": "2027-02-25",
    "serie": "bolsa",
    "slug": "ciclicos-defensivos",
    "tema": "Cíclicos vs defensivos",
    "estado": "programado",
    "carpeta": "videos/2027-02-23_bolsa_ciclicos-defensivos",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=2915566592534398436"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=2915566592534398436",
+   "fecha_original": "2027-02-23"
   },
   {
-   "fecha": "2027-02-25",
+   "fecha": "2027-02-28",
    "serie": "fondo",
    "slug": "ratios-deuda",
    "tema": "Ratios de deuda: ¿puede una empresa pagar lo que debe?",
    "estado": "programado",
    "carpeta": "videos/2027-02-25_fondo_ratios-deuda",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=1786181776771010496"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=1786181776771010496",
+   "fecha_original": "2027-02-25"
   },
   {
-   "fecha": "2027-02-28",
+   "fecha": "2027-03-02",
    "serie": "nadie",
    "slug": "buffett-despues-50",
    "tema": "Buffett hizo casi toda su fortuna después de los 50: el interés compuesto con una historia real ⭐",
    "estado": "programado",
    "carpeta": "videos/2027-02-28_nadie_buffett-despues-50",
-   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=3335655358256203031"
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=3335655358256203031",
+   "fecha_original": "2027-02-28"
   },
   {
-   "fecha": "2027-03-02",
+   "fecha": "2027-03-04",
    "serie": "bolsa",
    "slug": "riesgo-renta-variable",
    "tema": "Riesgo en renta variable",
    "estado": "pendiente",
-   "carpeta": "videos/2027-03-02_bolsa_riesgo-renta-variable"
+   "carpeta": "videos/2027-03-04_bolsa_riesgo-renta-variable"
   },
   {
-   "fecha": "2027-03-04",
+   "fecha": "2027-03-07",
    "serie": "fondo",
    "slug": "ebitda-ebit-fcf",
    "tema": "EBITDA, EBIT o FCF",
    "estado": "pendiente",
-   "carpeta": "videos/2027-03-04_fondo_ebitda-ebit-fcf"
+   "carpeta": "videos/2027-03-07_fondo_ebitda-ebit-fcf"
   },
   {
-   "fecha": "2027-03-07",
+   "fecha": "2027-03-09",
    "serie": "nadie",
    "slug": "intereses-hipoteca",
    "tema": "Lo que pagas de intereses en tu hipoteca los primeros años ⭐",
    "estado": "pendiente",
-   "carpeta": "videos/2027-03-07_nadie_intereses-hipoteca"
+   "carpeta": "videos/2027-03-09_nadie_intereses-hipoteca"
   },
   {
-   "fecha": "2027-03-09",
+   "fecha": "2027-03-11",
    "serie": "bolsa",
    "slug": "per-multiplos",
    "tema": "El PER y los múltiplos básicos: ¿cómo sabes si una acción está cara o barata? Con una sola división",
    "estado": "pendiente",
-   "carpeta": "videos/2027-03-09_bolsa_per-multiplos"
+   "carpeta": "videos/2027-03-11_bolsa_per-multiplos"
   },
   {
-   "fecha": "2027-03-11",
+   "fecha": "2027-03-14",
    "serie": "fondo",
    "slug": "lbo",
    "tema": "Un LBO paso a paso: compra con deuda, amortización y salida, con IRR y MOIC ⭐",
    "estado": "pendiente",
-   "carpeta": "videos/2027-03-11_fondo_lbo"
+   "carpeta": "videos/2027-03-14_fondo_lbo"
   },
   {
-   "fecha": "2027-03-14",
+   "fecha": "2027-03-16",
    "serie": "nadie",
    "slug": "sueldo-vs-ipc",
    "tema": "Si tu sueldo sube menos que el IPC, te lo están bajando",
    "estado": "pendiente",
-   "carpeta": "videos/2027-03-14_nadie_sueldo-vs-ipc"
+   "carpeta": "videos/2027-03-16_nadie_sueldo-vs-ipc"
   },
   {
-   "fecha": "2027-03-16",
+   "fecha": "2027-03-18",
    "serie": "bolsa",
    "slug": "ampliaciones-dilucion",
    "tema": "Ampliaciones de capital y dilución: tus acciones siguen siendo las mismas… pero valen menos",
    "estado": "pendiente",
-   "carpeta": "videos/2027-03-16_bolsa_ampliaciones-dilucion"
+   "carpeta": "videos/2027-03-18_bolsa_ampliaciones-dilucion"
   },
   {
-   "fecha": "2027-03-18",
+   "fecha": "2027-03-21",
    "serie": "fondo",
    "slug": "irr-moic-dpi-tvpi",
    "tema": "IRR, MOIC, DPI y TVPI: cómo se mide la rentabilidad de un fondo de private equity",
    "estado": "pendiente",
-   "carpeta": "videos/2027-03-18_fondo_irr-moic-dpi-tvpi"
+   "carpeta": "videos/2027-03-21_fondo_irr-moic-dpi-tvpi"
   },
   {
-   "fecha": "2027-03-21",
+   "fecha": "2027-03-23",
    "serie": "nadie",
    "slug": "efecto-disposicion",
    "tema": "El efecto disposición: vendemos las que suben y nos quedamos con las que caen",
    "estado": "pendiente",
-   "carpeta": "videos/2027-03-21_nadie_efecto-disposicion"
+   "carpeta": "videos/2027-03-23_nadie_efecto-disposicion"
   },
   {
-   "fecha": "2027-03-23",
+   "fecha": "2027-03-25",
    "serie": "bolsa",
    "slug": "opa",
    "tema": "OPA: qué pasa con tus acciones (casos españoles como BBVA y Sabadell) ⭐",
    "estado": "pendiente",
-   "carpeta": "videos/2027-03-23_bolsa_opa"
+   "carpeta": "videos/2027-03-25_bolsa_opa"
   },
   {
-   "fecha": "2027-03-25",
+   "fecha": "2027-03-28",
    "serie": "fondo",
    "slug": "carry",
    "tema": "El reparto del carry: hurdle rate, catch-up y carried interest",
    "estado": "pendiente",
-   "carpeta": "videos/2027-03-25_fondo_carry"
+   "carpeta": "videos/2027-03-28_fondo_carry"
   },
   {
-   "fecha": "2027-03-28",
+   "fecha": "2027-03-30",
    "serie": "nadie",
    "slug": "anclaje",
    "tema": "«Ya volverá a mi precio»: el anclaje, el sesgo que más dinero hace perder",
    "estado": "pendiente",
-   "carpeta": "videos/2027-03-28_nadie_anclaje"
+   "carpeta": "videos/2027-03-30_nadie_anclaje"
   },
   {
-   "fecha": "2027-03-30",
+   "fecha": "2027-04-01",
    "serie": "bolsa",
    "slug": "opv-salir-bolsa",
    "tema": "Salir a bolsa (OPV): por qué una empresa decide cotizar y por qué muchas caen después",
    "estado": "pendiente",
-   "carpeta": "videos/2027-03-30_bolsa_opv-salir-bolsa"
+   "carpeta": "videos/2027-04-01_bolsa_opv-salir-bolsa"
   },
   {
-   "fecha": "2027-04-01",
+   "fecha": "2027-04-04",
    "serie": "fondo",
    "slug": "accretion-dilution",
    "tema": "Accretion / dilution en una fusión: ¿sube o baja el BPA del comprador?",
    "estado": "pendiente",
-   "carpeta": "videos/2027-04-01_fondo_accretion-dilution"
+   "carpeta": "videos/2027-04-04_fondo_accretion-dilution"
   },
   {
-   "fecha": "2027-04-04",
+   "fecha": "2027-04-06",
    "serie": "nadie",
    "slug": "comisiones-fondo-banco",
    "tema": "Las comisiones ocultas del fondo de tu banco: cuánto te cuestan en 30 años",
    "estado": "pendiente",
-   "carpeta": "videos/2027-04-04_nadie_comisiones-fondo-banco"
+   "carpeta": "videos/2027-04-06_nadie_comisiones-fondo-banco"
   },
   {
-   "fecha": "2027-04-06",
+   "fecha": "2027-04-08",
    "serie": "bolsa",
    "slug": "trampa-dividendo-alto",
    "tema": "La trampa del dividendo alto: un 12 % de dividendo no es una ganga, es una señal de alarma ⭐",
    "estado": "pendiente",
-   "carpeta": "videos/2027-04-06_bolsa_trampa-dividendo-alto"
+   "carpeta": "videos/2027-04-08_bolsa_trampa-dividendo-alto"
   },
   {
-   "fecha": "2027-04-08",
+   "fecha": "2027-04-11",
    "serie": "fondo",
    "slug": "fusiones-destruyen-valor",
    "tema": "Por qué la mayoría de fusiones destruyen valor: sinergias prometidas frente a reales",
    "estado": "pendiente",
-   "carpeta": "videos/2027-04-08_fondo_fusiones-destruyen-valor"
+   "carpeta": "videos/2027-04-11_fondo_fusiones-destruyen-valor"
   },
   {
-   "fecha": "2027-04-11",
+   "fecha": "2027-04-13",
    "serie": "nadie",
    "slug": "como-ganan-bancos",
    "tema": "Por qué tu banco te paga un 0 % y te presta al 8 %: cómo ganan dinero los bancos",
    "estado": "pendiente",
-   "carpeta": "videos/2027-04-11_nadie_como-ganan-bancos"
+   "carpeta": "videos/2027-04-13_nadie_como-ganan-bancos"
   },
   {
-   "fecha": "2027-04-13",
+   "fecha": "2027-04-15",
    "serie": "bolsa",
    "slug": "splits",
    "tema": "Splits y contrasplits: Nvidia multiplicó sus acciones por 10… y nadie se hizo más rico",
    "estado": "pendiente",
-   "carpeta": "videos/2027-04-13_bolsa_splits"
+   "carpeta": "videos/2027-04-15_bolsa_splits"
   },
   {
-   "fecha": "2027-04-15",
+   "fecha": "2027-04-18",
    "serie": "fondo",
    "slug": "fases-ma",
    "tema": "Las fases de una operación de M&A: NDA, CIM, LOI, due diligence, SPA y cierre",
    "estado": "pendiente",
-   "carpeta": "videos/2027-04-15_fondo_fases-ma"
+   "carpeta": "videos/2027-04-18_fondo_fases-ma"
   },
   {
-   "fecha": "2027-04-18",
+   "fecha": "2027-04-20",
    "serie": "nadie",
    "slug": "tarjetas-sin-comisiones",
    "tema": "Las tarjetas «sin comisiones»: quién paga de verdad",
    "estado": "pendiente",
-   "carpeta": "videos/2027-04-18_nadie_tarjetas-sin-comisiones"
+   "carpeta": "videos/2027-04-20_nadie_tarjetas-sin-comisiones"
   },
   {
-   "fecha": "2027-04-20",
+   "fecha": "2027-04-22",
    "serie": "bolsa",
    "slug": "alcista-bajista-crash",
    "tema": "Mercado alcista, bajista, corrección y crash: qué significa cada uno y cuánto suelen durar",
    "estado": "pendiente",
-   "carpeta": "videos/2027-04-20_bolsa_alcista-bajista-crash"
+   "carpeta": "videos/2027-04-22_bolsa_alcista-bajista-crash"
   },
   {
-   "fecha": "2027-04-22",
+   "fecha": "2027-04-25",
    "serie": "fondo",
    "slug": "trading-vs-transaction-comps",
    "tema": "Trading comps vs transaction comps: por qué dan resultados distintos",
    "estado": "pendiente",
-   "carpeta": "videos/2027-04-22_fondo_trading-vs-transaction-comps"
+   "carpeta": "videos/2027-04-25_fondo_trading-vs-transaction-comps"
   },
   {
-   "fecha": "2027-04-25",
+   "fecha": "2027-04-27",
    "serie": "nadie",
    "slug": "inflacion-estilo-vida",
    "tema": "Inflación del estilo de vida: ganas más y sigues sin ahorrar",
    "estado": "pendiente",
-   "carpeta": "videos/2027-04-25_nadie_inflacion-estilo-vida"
+   "carpeta": "videos/2027-04-27_nadie_inflacion-estilo-vida"
   },
   {
-   "fecha": "2027-04-27",
+   "fecha": "2027-04-29",
    "serie": "bolsa",
    "slug": "poco-a-poco-o-de-golpe",
    "tema": "Aportar poco a poco o todo de golpe: el dilema de quien tiene un dinero ahorrado",
    "estado": "pendiente",
-   "carpeta": "videos/2027-04-27_bolsa_poco-a-poco-o-de-golpe"
+   "carpeta": "videos/2027-04-29_bolsa_poco-a-poco-o-de-golpe"
   },
   {
-   "fecha": "2027-04-29",
+   "fecha": "2027-05-02",
    "serie": "fondo",
    "slug": "capital-circulante",
    "tema": "Capital circulante y ciclo de caja: por qué una empresa que crece puede quedarse sin dinero",
    "estado": "pendiente",
-   "carpeta": "videos/2027-04-29_fondo_capital-circulante"
+   "carpeta": "videos/2027-05-02_fondo_capital-circulante"
   },
   {
-   "fecha": "2027-05-02",
+   "fecha": "2027-05-04",
    "serie": "nadie",
    "slug": "historias-gamestop",
    "tema": "Historias épicas de la bolsa I: GameStop ⭐",
    "estado": "pendiente",
-   "carpeta": "videos/2027-05-02_nadie_historias-gamestop",
+   "carpeta": "videos/2027-05-04_nadie_historias-gamestop",
    "aviso": "Cambio respecto a la lista de Raúl: «Historias épicas de la bolsa» se ha dividido en 3 episodios (GameStop, tulipanes, FTX). Avisar a Raúl para que lo ordene en Drive."
   },
   {
-   "fecha": "2027-05-04",
+   "fecha": "2027-05-06",
    "serie": "bolsa",
    "slug": "riesgo-divisa",
    "tema": "Invertir en dólares, el riesgo divisa: tu acción sube un 10 % y tú ganas un 2 %",
    "estado": "pendiente",
-   "carpeta": "videos/2027-05-04_bolsa_riesgo-divisa"
+   "carpeta": "videos/2027-05-06_bolsa_riesgo-divisa"
   },
   {
-   "fecha": "2027-05-06",
+   "fecha": "2027-05-09",
    "serie": "fondo",
    "slug": "tipos-deuda-adquisicion",
    "tema": "Tipos de deuda en una adquisición: senior, mezzanine y unitranche, con sus covenants",
    "estado": "pendiente",
-   "carpeta": "videos/2027-05-06_fondo_tipos-deuda-adquisicion"
+   "carpeta": "videos/2027-05-09_fondo_tipos-deuda-adquisicion"
   },
   {
-   "fecha": "2027-05-09",
+   "fecha": "2027-05-11",
    "serie": "nadie",
    "slug": "oro",
    "tema": "Por qué el oro no genera dinero (y aun así todo el mundo lo compra)",
    "estado": "pendiente",
-   "carpeta": "videos/2027-05-09_nadie_oro"
+   "carpeta": "videos/2027-05-11_nadie_oro"
   },
   {
-   "fecha": "2027-05-11",
+   "fecha": "2027-05-13",
    "serie": "bolsa",
    "slug": "elegir-broker",
    "tema": "Cómo elegir un bróker: comisiones, custodia, regulación y fondo de garantía",
    "estado": "pendiente",
-   "carpeta": "videos/2027-05-11_bolsa_elegir-broker"
+   "carpeta": "videos/2027-05-13_bolsa_elegir-broker"
   },
   {
-   "fecha": "2027-05-13",
+   "fecha": "2027-05-16",
    "serie": "fondo",
    "slug": "earn-outs",
    "tema": "Earn-outs: cómo se paga una empresa cuando comprador y vendedor no se ponen de acuerdo",
    "estado": "pendiente",
-   "carpeta": "videos/2027-05-13_fondo_earn-outs"
+   "carpeta": "videos/2027-05-16_fondo_earn-outs"
   },
   {
-   "fecha": "2027-05-16",
+   "fecha": "2027-05-18",
    "serie": "nadie",
    "slug": "comprar-o-alquilar",
    "tema": "Comprar o alquilar vivienda: los números que casi nadie hace",
    "estado": "pendiente",
-   "carpeta": "videos/2027-05-16_nadie_comprar-o-alquilar"
+   "carpeta": "videos/2027-05-18_nadie_comprar-o-alquilar"
   },
   {
-   "fecha": "2027-05-18",
+   "fecha": "2027-05-20",
    "serie": "bolsa",
    "slug": "fiscalidad-espana",
    "tema": "Cómo tributa invertir en España: plusvalías, dividendos, regla de los dos meses y traspasos ⭐",
    "estado": "pendiente",
-   "carpeta": "videos/2027-05-18_bolsa_fiscalidad-espana"
+   "carpeta": "videos/2027-05-20_bolsa_fiscalidad-espana"
   },
   {
-   "fecha": "2027-05-20",
+   "fecha": "2027-05-23",
    "serie": "fondo",
    "slug": "varianza-volatilidad",
    "tema": "Varianza, covarianza y volatilidad",
    "estado": "pendiente",
-   "carpeta": "videos/2027-05-20_fondo_varianza-volatilidad",
+   "carpeta": "videos/2027-05-23_fondo_varianza-volatilidad",
    "aviso": "Orden cambiado respecto a la lista de Raúl: varianza → correlación → Markowitz → CAPM (en su lista CAPM iba antes). Avisar a Raúl."
   },
   {
-   "fecha": "2027-05-23",
+   "fecha": "2027-05-25",
    "serie": "nadie",
    "slug": "sesgo-retrospectivo",
    "tema": "El sesgo retrospectivo: «si hubiera comprado Bitcoin en 2015…»",
    "estado": "pendiente",
-   "carpeta": "videos/2027-05-23_nadie_sesgo-retrospectivo"
+   "carpeta": "videos/2027-05-25_nadie_sesgo-retrospectivo"
   },
   {
-   "fecha": "2027-05-25",
+   "fecha": "2027-05-27",
    "serie": "bolsa",
    "slug": "primera-cartera",
    "tema": "Construir tu primera cartera: acciones, bonos y liquidez según edad y objetivos (no es recomendación)",
    "estado": "pendiente",
-   "carpeta": "videos/2027-05-25_bolsa_primera-cartera"
+   "carpeta": "videos/2027-05-27_bolsa_primera-cartera"
   },
   {
-   "fecha": "2027-05-27",
+   "fecha": "2027-05-30",
    "serie": "fondo",
    "slug": "correlacion-r2",
    "tema": "Correlación y R²",
    "estado": "pendiente",
-   "carpeta": "videos/2027-05-27_fondo_correlacion-r2"
+   "carpeta": "videos/2027-05-30_fondo_correlacion-r2"
   },
   {
-   "fecha": "2027-05-30",
+   "fecha": "2027-06-01",
    "serie": "nadie",
    "slug": "negociar-sueldo",
    "tema": "Negociar tu sueldo: 2.000 € más al año al empezar, multiplicados por toda tu carrera ⭐",
    "estado": "pendiente",
-   "carpeta": "videos/2027-05-30_nadie_negociar-sueldo"
+   "carpeta": "videos/2027-06-01_nadie_negociar-sueldo"
   },
   {
-   "fecha": "2027-06-03",
+   "fecha": "2027-06-06",
    "serie": "fondo",
    "slug": "markowitz",
    "tema": "La frontera eficiente de Markowitz",
    "estado": "pendiente",
-   "carpeta": "videos/2027-06-03_fondo_markowitz"
+   "carpeta": "videos/2027-06-06_fondo_markowitz"
   },
   {
-   "fecha": "2027-06-06",
+   "fecha": "2027-06-08",
    "serie": "nadie",
    "slug": "historias-tulipanes",
    "tema": "Historias épicas de la bolsa II: la burbuja de los tulipanes ⭐",
    "estado": "pendiente",
-   "carpeta": "videos/2027-06-06_nadie_historias-tulipanes",
+   "carpeta": "videos/2027-06-08_nadie_historias-tulipanes",
    "aviso": "Episodio II de «Historias épicas» (idea dividida en 3). Avisar a Raúl."
   },
   {
-   "fecha": "2027-06-10",
+   "fecha": "2027-06-13",
    "serie": "fondo",
    "slug": "capm-beta",
    "tema": "CAPM y beta: de dónde sale el coste del equity del WACC",
    "estado": "pendiente",
-   "carpeta": "videos/2027-06-10_fondo_capm-beta",
+   "carpeta": "videos/2027-06-13_fondo_capm-beta",
    "aviso": "Va después de Markowitz por orden lógico (en la lista de Raúl iba antes). Avisar a Raúl."
   },
   {
-   "fecha": "2027-06-13",
+   "fecha": "2027-06-15",
    "serie": "nadie",
    "slug": "historias-ftx",
    "tema": "Historias épicas de la bolsa III: la caída de FTX ⭐",
    "estado": "pendiente",
-   "carpeta": "videos/2027-06-13_nadie_historias-ftx",
+   "carpeta": "videos/2027-06-15_nadie_historias-ftx",
    "aviso": "Episodio III de «Historias épicas» (idea dividida en 3). Avisar a Raúl."
   }
  ]
