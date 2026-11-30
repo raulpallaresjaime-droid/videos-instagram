@@ -636,8 +636,12 @@
    "shade": true,
    "imgs": [
     {
+     "img": "img/himmler_franco.jpg",
+     "cap": "Himmler con Franco en Madrid, octubre de 1940"
+    },
+    {
      "clip": "clips/w_mapa3.mp4",
-     "cap": "Mapa animado de la expansión nazi · «Why We Fight» (1942-1945)"
+     "cue": "un pais satelite"
     }
    ]
   },
@@ -734,13 +738,32 @@
    "say": "En Berlín todavía queda un resto de aquel sueño: un enorme cilindro de hormigón de 12.650 toneladas. Lo construyeron en 1941 para comprobar si el suelo aguantaría el peso del arco de triunfo. Se hundió 18 centímetros. El suelo de Berlín no habría soportado Germania.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"12.650 toneladas\">Cilindro de 12.650 toneladas</div><div class=\"h2 tw in\" data-cue=\"se hundio 18 centimetros\">Se hundió 18 cm</div><div class=\"h3 amber in\" data-cue=\"no habria soportado\" style=\"margin-top:30px\">El suelo no aguantaba</div></div>",
-   "bg": "img/germania.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/cilindro.jpg",
+     "cap": "El «cuerpo de carga pesada» de Berlín, hoy"
+    }
+   ]
   },
   {
    "say": "Hitler también quería convertir Linz, la ciudad austriaca de su juventud, en la capital cultural del Reich, con un gran museo lleno de obras de arte. Muchas de ellas, robadas por los nazis a familias judías y a museos de toda Europa. Al final de la guerra, los aliados encontraron miles escondidas en una mina de sal de Austria, en Altaussee.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"linz\">Linz</div><div class=\"h3 in\" data-cue=\"un gran museo\">El Museo del Führer</div><div class=\"h3 red in\" data-cue=\"robadas\" style=\"margin-top:30px\">Arte robado</div></div>",
-   "bg": "img/germania.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_papeles.mp4",
+     "clipStart": 2
+    },
+    {
+     "clip": "clips/n_maletas.mp4",
+     "clipStart": 2,
+     "cue": "altaussee"
+    }
+   ]
   },
   {
    "say": "¿Y cómo habrían vivido los propios alemanes? En un Estado policial sin elecciones, sin prensa libre, con las SS cada vez más poderosas. Los enfermos y discapacitados seguirían en peligro: el programa de «eutanasia» ya había asesinado a unas 70.000 personas en 1941.",
