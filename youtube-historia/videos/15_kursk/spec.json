@@ -74,7 +74,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"erich von manstein\">Erich von Manstein</div><div class=\"h3 in\" data-cue=\"jarkov\">Recupera Járkov</div><div class=\"h3 red in\" data-cue=\"un enorme saliente\" style=\"margin-top:30px\">El saliente de Kursk</div></div>",
    "bg": "img/tanques.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/manstein.jpg",
@@ -90,7 +89,8 @@
      "cap": "Kursk en el mapa del frente · «Why We Fight: The Battle of Russia» (1943)",
      "cue": "un enorme saliente"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Aquel saliente medía unos 250 kilómetros de norte a sur y se adentraba unos 150 hacia el oeste. Para los generales alemanes era una tentación: si lo atacaban a la vez por el norte y por el sur, podían cortarlo y rodear a cientos de miles de soldados soviéticos.",
@@ -137,7 +137,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"atacar enseguida\">Manstein: atacar ya</div><div class=\"h2 in tw\" data-cue=\"en mayo\">En mayo</div><div class=\"h3 red in\" data-cue=\"antes de que\" style=\"margin-top:30px\">Antes de que se fortificaran</div></div>",
    "bg": "img/tanques.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/manstein.jpg",
@@ -152,14 +151,14 @@
      "cap": "Columna alemana en el este · «Why We Fight: The Battle of Russia» (1943)",
      "cue": "en mayo"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "La operación recibió un nombre: Ciudadela. El 15 de abril, Hitler firmó la orden. Decía que la victoria de Kursk debía ser «un faro para el mundo».",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h1 in\" data-cue=\"ciudadela\">Operación<br>Ciudadela</div><div class=\"date in\" data-cue=\"el 15 de abril\">15 de abril de 1943</div><div class=\"q in\" data-cue=\"un faro para el mundo\" style=\"margin-top:30px\">«Un faro para el mundo»</div></div>",
    "bg": "img/tanques.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/hitler.jpg",
@@ -175,7 +174,8 @@
      "cap": "Mandos alemanes · «Why We Fight: The Battle of Russia» (1943)",
      "cue": "un faro para el mundo"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Pero Hitler dudó. Quería esperar a sus nuevas armas: el carro Panther, recién salido de fábrica, y más carros Tiger. La ofensiva se retrasó una y otra vez: mayo, junio… Al final, se fijó para el 5 de julio.",
@@ -200,7 +200,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"heinz guderian\">Heinz Guderian</div><div class=\"h3 in\" data-cue=\"que no atacara\">«No ataque»</div><div class=\"q in\" data-cue=\"se me revuelve el estomago\" style=\"margin-top:30px\">«Se me revuelve el estómago»</div></div>",
    "bg": "img/tanques.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/guderian.jpg",
@@ -217,7 +216,8 @@
      "fy": 0.25,
      "cue": "se me revuelve el estomago"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Cada semana de retraso fue un regalo para el enemigo. Porque al otro lado, los soviéticos sabían lo que se preparaba. Lo sabían por sus espías, por los informes británicos que descifraban las comunicaciones alemanas y por sus propios exploradores.",
@@ -260,7 +260,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"stalin quería atacar\">Stalin quería atacar</div><div class=\"h2 in tw\" data-cue=\"zhukov\">Zhúkov · Vasilevski</div><div class=\"h3 red in\" data-cue=\"desgastarlos\" style=\"margin-top:30px\">Esperar, desgastar, contraatacar</div></div>",
    "bg": "img/tanques.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/zhukov.jpg",
@@ -280,7 +279,8 @@
      },
      "cue": "vasilevski"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Y construyeron las defensas más profundas de la historia. Varias líneas de trincheras, campos de minas, búnkeres y cañones antitanque, una detrás de otra, hasta unos 300 kilómetros de profundidad.",
@@ -453,7 +453,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"walter model\">Norte: Walter Model</div><div class=\"h3 in\" data-cue=\"rokossovski\">Frente a Rokossovski</div><div class=\"h2 red in tw\" data-cue=\"poco mas de diez kilometros\" style=\"margin-top:30px\">≈ 10 km en una semana</div></div>",
    "bg": "img/tanques.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/model.jpg",
@@ -478,7 +477,8 @@
      "clip": "clips/k_explosion.mp4",
      "cue": "poco mas de diez kilometros"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Los campos de minas destrozaban las cadenas de los carros. Los cañones antitanque soviéticos, escondidos y agrupados, disparaban a la vez contra el mismo carro. Y desde el aire, los aviones de los dos bandos se disputaban el cielo.",
@@ -547,7 +547,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"lo dirigia manstein\">Sur: Manstein</div><div class=\"h3 in\" data-cue=\"tres divisiones de las ss\">Divisiones blindadas · SS</div><div class=\"h2 in tw\" data-cue=\"unos 30 o 35 kilometros\" style=\"margin-top:20px\">≈ 30-35 km</div><div class=\"h3 in\" data-cue=\"nikolai vatutin\">Frente a Vatutin</div></div>",
    "bg": "img/tanques.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/manstein.jpg",
@@ -567,7 +566,8 @@
      },
      "cue": "nikolai vatutin"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "El objetivo era llegar a una pequeña estación de tren llamada Prójorovka, y desde allí romper hacia Kursk. Los soviéticos lanzaron contra ellos su reserva: el 5.º Ejército de Carros de la Guardia, con unos 800 blindados.",
@@ -699,7 +699,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 10 de julio\">10 de julio · Sicilia</div><div class=\"h3 in\" data-cue=\"italia\">Italia se tambalea</div><div class=\"date in\" data-cue=\"el 13 de julio\" style=\"margin-top:20px\">13 de julio</div><div class=\"h2 red in tw\" data-cue=\"suspendia la operacion\">Ciudadela, suspendida</div></div>",
    "bg": "img/tanques.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/hitler.jpg",
@@ -708,15 +707,20 @@
       "name": "Adolf Hitler",
       "role": "Führer de Alemania"
      }
+    },
+    {
+     "img": "img/sicilia.jpg",
+     "cap": "Desembarco aliado en Sicilia, julio de 1943",
+     "cue": "sicilia"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Manstein protestó. Creía que en el sur estaba a punto de lograrlo. Pero ya no había tiempo. Necesitaban tropas para Italia. Y, además, en el norte había empezado algo mucho más peligroso para Alemania.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"manstein protesto\">Manstein protesta</div><div class=\"h2 red in tw\" data-cue=\"mucho mas peligroso\" style=\"margin-top:30px\">Algo más peligroso</div></div>",
    "bg": "img/tanques.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/manstein.jpg",
@@ -731,7 +735,8 @@
      "cap": "Infantería alemana durante Ciudadela",
      "cue": "ya no habia tiempo"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "El mismo 12 de julio, los soviéticos lanzaron su primera contraofensiva, la operación Kutúzov, contra la ciudad de Oriol, al norte del saliente. Y en agosto llegó la segunda, la operación Rumiántsev, en el sur.",
@@ -846,7 +851,6 @@
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"guderian\">Guderian</div><div class=\"q red in\" data-cue=\"una derrota decisiva\" style=\"margin-top:30px\">«Una derrota decisiva»</div></div>",
    "bg": "img/tanques.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/guderian.jpg",
@@ -861,7 +865,8 @@
      "img": "img/despues.jpg",
      "cue": "fuera de combate"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Después de Kursk, Alemania ya nunca volvió a lanzar una gran ofensiva en el frente del este. Desde entonces, solo se retiró. La iniciativa había pasado para siempre al Ejército Rojo.",
@@ -904,6 +909,10 @@
     {
      "clip": "clips/k_mapa_kursk.mp4",
      "clipStart": 5
+    },
+    {
+     "img": "img/sicilia.jpg",
+     "cue": "en italia"
     }
    ]
   },
@@ -984,7 +993,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"destituido\">Destituido en 1944</div><div class=\"h3 in\" data-cue=\"condenado\">Condenado por crímenes de guerra</div><div class=\"h3 red in\" data-cue=\"ajeno a los crimenes\" style=\"margin-top:30px\">El mito del militar «limpio»</div></div>",
    "bg": "img/tanques.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/manstein.jpg",
@@ -999,7 +1007,8 @@
      "clipStart": 3,
      "cue": "escribio unas memorias"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Model se suicidó en abril de 1945, cercado en el Ruhr. Vatutin murió en 1944, herido en una emboscada de nacionalistas ucranianos. Y Zhúkov y Rokossovski llegaron a Berlín: los dos participaron en el desfile de la victoria en Moscú en junio de 1945.",
