@@ -14,56 +14,170 @@
    "mood": "tension",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">16 de octubre de 1946 · 1:00</div><div class=\"big in\" data-t=\"0.3\">Núremberg</div><div class=\"h2 red tw in\" data-cue=\"desapareceran para siempre\" style=\"margin-top:20px\">Sus cuerpos desaparecerán</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/palacio.jpg",
+   "imgs": [
+    {
+     "clip": "clips/g_palacio.mp4",
+     "cap": "Núremberg, octubre de 1946 · noticiario «21 Nazi Chiefs Guilty» (Universal, 1946)"
+    },
+    {
+     "img": "img/palacio.jpg",
+     "cap": "El Palacio de Justicia de Núremberg, noviembre de 1945 (Ejército de EE. UU.)",
+     "cue": "uno a uno"
+    },
+    {
+     "clip": "clips/g_acusados.mp4",
+     "cap": "Los acusados en el banquillo · noticiario «21 Nazi Chiefs Guilty» (Universal, 1946)",
+     "cue": "sus cuerpos"
+    }
+   ]
   },
   {
    "say": "Esta es la historia de los juicios de Núremberg: cómo se juzgó por primera vez a los dirigentes de un Estado por sus crímenes, qué se dijo en aquella sala, y qué se hizo con los cuerpos de los condenados para que nadie pudiera venerarlos.",
    "mood": "melancolia",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 23</div><div class=\"h1 in\" data-cue=\"los juicios de nuremberg\">Núremberg</div><div class=\"date in\" data-cue=\"nadie pudiera venerarlos\" style=\"margin-top:30px\">Juicio, sentencia… y los cuerpos</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "imgs": [
+    {
+     "clip": "clips/f_sala.mp4",
+     "cap": "La sala 600 del Palacio de Justicia · últimas palabras de los acusados, agosto de 1946 (Ejército de EE. UU.)"
+    },
+    {
+     "img": "img/acusados.jpg",
+     "cap": "Göring, Hess, Ribbentrop y Keitel en el banquillo (Bundesarchiv)",
+     "cue": "que se dijo"
+    }
+   ]
   },
   {
    "say": "En 1945, con la guerra terminada, los aliados tenían que decidir qué hacer con los jefes nazis capturados. Churchill, al principio, era partidario de fusilarlos sin juicio en cuanto se identificaran. Stalin llegó a bromear con ejecutar a 50.000 oficiales alemanes.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"que hacer con los jefes nazis\">¿Qué hacer con ellos?</div><div class=\"h3 in\" data-cue=\"fusilarlos sin juicio\">Churchill: fusilarlos sin juicio</div><div class=\"h2 red tw in\" data-cue=\"50.000 oficiales\" style=\"margin-top:30px\">Stalin: «50.000 oficiales»</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/potsdam.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/potsdam.jpg",
+     "cap": "Churchill, Truman y Stalin en Potsdam, julio de 1945 (NARA)"
+    },
+    {
+     "img": "personas/churchill.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Winston Churchill",
+      "role": "Primer ministro británico"
+     },
+     "cue": "churchill"
+    }
+   ]
   },
   {
    "say": "Fueron sobre todo los estadounidenses quienes defendieron otra idea: un juicio de verdad, con pruebas, abogados defensores y derecho a hablar. Querían demostrar al mundo, y a los propios alemanes, lo que había hecho el nazismo, con sus propios documentos.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"un juicio de verdad\">Un juicio de verdad</div><div class=\"h3 in\" data-cue=\"pruebas, abogados\">Pruebas · abogados · defensa</div><div class=\"h3 amber in\" data-cue=\"sus propios documentos\" style=\"margin-top:30px\">Con sus propios documentos</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/k_fiscal.mp4",
+     "cap": "La fiscalía presenta pruebas · juicio de Núremberg, diciembre de 1945 (Ejército de EE. UU.)"
+    },
+    {
+     "clip": "clips/g_abogados.mp4",
+     "cap": "Abogados defensores · noticiario «21 Nazi Chiefs Guilty» (Universal, 1946)",
+     "cue": "abogados defensores"
+    }
+   ]
   },
   {
    "say": "En agosto de 1945, Estados Unidos, Gran Bretaña, Francia y la Unión Soviética firmaron en Londres el estatuto del Tribunal Militar Internacional. Por primera vez se definían como delitos los crímenes contra la paz, los crímenes de guerra y los crímenes contra la humanidad.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en agosto de 1945\">Londres, agosto de 1945</div><div class=\"h3 in\" data-cue=\"crimenes contra la paz\">Crímenes contra la paz</div><div class=\"h3 in\" data-cue=\"crimenes de guerra\">Crímenes de guerra</div><div class=\"h2 red tw in\" data-cue=\"crimenes contra la humanidad\" style=\"margin-top:30px\">Crímenes contra la humanidad</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/sala.jpg",
+     "cap": "La sala del Tribunal Militar Internacional (NARA)"
+    },
+    {
+     "clip": "clips/g_jueces.mp4",
+     "cap": "Los jueces del tribunal · noticiario «21 Nazi Chiefs Guilty» (Universal, 1946)",
+     "cue": "crimenes de guerra"
+    }
+   ]
   },
   {
    "say": "Eligieron Núremberg por dos razones. Su Palacio de Justicia había sobrevivido a los bombardeos y tenía una cárcel al lado. Y era la ciudad de los grandes congresos del partido nazi, donde se habían aprobado en 1935 las leyes raciales contra los judíos.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"palacio de justicia\">Un Palacio de Justicia intacto</div><div class=\"h3 in\" data-cue=\"una carcel al lado\">Con cárcel al lado</div><div class=\"h2 tw in\" data-cue=\"los grandes congresos\" style=\"margin-top:30px\">La ciudad de los congresos nazis</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/palacio.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/palacio.jpg"
+    },
+    {
+     "clip": "clips/g_palacio.mp4",
+     "clipStart": 3,
+     "cue": "la ciudad de los grandes congresos"
+    }
+   ]
   },
   {
    "say": "Se acusó a 24 dirigentes. Hitler, Himmler y Goebbels ya estaban muertos. El jefe del Frente del Trabajo, Robert Ley, se ahorcó en su celda antes del juicio. El industrial Gustav Krupp estaba demasiado enfermo. Martin Bormann, desaparecido, fue juzgado en ausencia.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"big in\" data-cue=\"a 24 dirigentes\">24</div><div class=\"h3 dim in\" data-cue=\"hitler, himmler y goebbels\">Hitler, Himmler, Goebbels: muertos</div><div class=\"h3 in\" data-cue=\"juzgado en ausencia\" style=\"margin-top:30px\">Bormann, juzgado en ausencia</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/acusados.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/acusados3.jpg",
+     "cap": "Los acusados en el banquillo (Ejército de EE. UU.)"
+    }
+   ]
   },
   {
    "say": "En el banquillo se sentaron 21 hombres. Entre ellos, Hermann Göring, el número dos del régimen; Rudolf Hess, que había volado a Escocia en 1941; el ministro de Exteriores, Joachim von Ribbentrop; los jefes militares Keitel y Jodl, y el arquitecto Albert Speer.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"hermann goring\">Hermann Göring</div><div class=\"h3 in\" data-cue=\"rudolf hess\">Rudolf Hess · Ribbentrop</div><div class=\"h3 dim in\" data-cue=\"keitel y jodl\" style=\"margin-top:30px\">Keitel · Jodl · Speer…</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/acusados.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_goring.mp4",
+     "cap": "Hermann Göring y Rudolf Hess en el banquillo · noticiario «21 Nazi Chiefs Guilty» (Universal, 1946)"
+    },
+    {
+     "img": "personas/goring.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Hermann Göring",
+      "role": "Número dos del régimen nazi"
+     },
+     "cue": "hermann goring"
+    },
+    {
+     "clip": "clips/g_acusados3.mp4",
+     "cap": "Los acusados · noticiario «21 Nazi Chiefs Guilty» (Universal, 1946)",
+     "cue": "keitel y jodl"
+    }
+   ]
   },
   {
    "say": "Antes del juicio, un psicólogo estadounidense, Gustave Gilbert, les hizo test de inteligencia. Casi todos dieron resultados por encima de la media. Göring sacó uno de los más altos. No eran monstruos ignorantes: eran hombres preparados que habían elegido el crimen.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"gustave gilbert\">El psicólogo Gustave Gilbert</div><div class=\"h3 in\" data-cue=\"por encima de la media\">Inteligencia por encima de la media</div><div class=\"h2 red tw in\" data-cue=\"habian elegido el crimen\" style=\"margin-top:30px\">Eligieron el crimen</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "clip": "clips/k_goring.mp4",
+     "cap": "Göring en la sala · juicio de Núremberg, diciembre de 1945 (Ejército de EE. UU.)",
+     "cue": "goring saco"
+    }
+   ]
   },
   {
    "say": "Tras el suicidio de Ley, los estadounidenses vigilaron a los presos día y noche. Un guardia miraba cada celda por una ventanilla, sin descanso. Las luces no se apagaban del todo, y los presos tenían que dormir con las manos fuera de la manta.",
@@ -75,248 +189,712 @@
    "say": "Rudolf Hess dijo que había perdido la memoria. No reconocía a sus antiguos compañeros. Pero el 30 de noviembre de 1945, cuando el tribunal estudiaba si podía ser juzgado, se levantó y confesó que la amnesia había sido una táctica. El tribunal lo declaró apto para el juicio.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"rudolf hess\">Rudolf Hess</div><div class=\"h3 in\" data-cue=\"perdido la memoria\">«He perdido la memoria»</div><div class=\"h3 amber in\" data-cue=\"una tactica\" style=\"margin-top:30px\">Era una táctica</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/acusados.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "clip": "clips/g_goring2.mp4",
+     "cap": "Göring y Hess en el banquillo · noticiario «21 Nazi Chiefs Guilty» (Universal, 1946)",
+     "cue": "el 30 de noviembre"
+    }
+   ]
   },
   {
    "say": "El juicio empezó el 20 de noviembre de 1945, en la sala 600 del Palacio de Justicia. Cuatro jueces principales, uno por cada potencia vencedora. Todo se traducía simultáneamente a cuatro idiomas con auriculares: fue la primera vez que se usó la traducción simultánea en un gran juicio.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 20 de noviembre de 1945\">20 de noviembre de 1945</div><div class=\"h2 tw in\" data-cue=\"la sala 600\">Sala 600</div><div class=\"h3 amber in\" data-cue=\"traduccion simultanea\" style=\"margin-top:30px\">Primera traducción simultánea</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/f_sala2.mp4",
+     "cap": "La sala 600 · últimas palabras de los acusados, agosto de 1946 (Ejército de EE. UU.)"
+    },
+    {
+     "clip": "clips/t_traductora.mp4",
+     "cap": "Una intérprete · traductores en Núremberg, 1946 (Ejército de EE. UU.)",
+     "cue": "se traducia"
+    },
+    {
+     "clip": "clips/t_cabina.mp4",
+     "cap": "Las cabinas de traducción · traductores en Núremberg, 1946 (Ejército de EE. UU.)",
+     "cue": "la primera vez"
+    }
+   ]
   },
   {
    "say": "El fiscal jefe estadounidense, Robert Jackson, abrió la acusación con un discurso histórico. Dijo que las cuatro potencias, vencedoras y heridas, renunciaban a la venganza y entregaban voluntariamente a sus enemigos al juicio de la ley.",
    "mood": "inquietud",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"robert jackson\">Robert Jackson</div><div class=\"q in\" data-cue=\"renunciaban a la venganza\" style=\"margin-top:30px\">«Renunciamos a la venganza…»</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/jackson.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Robert H. Jackson",
+      "role": "Fiscal jefe de Estados Unidos"
+     }
+    }
+   ]
   },
   {
    "say": "Todos los acusados se declararon no culpables. La mayoría se defendió igual: no sabían nada, o solo cumplían órdenes. Pero los fiscales tenían algo que los acusados no esperaban: toneladas de documentos firmados por ellos mismos.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no culpables\">Todos: «no culpable»</div><div class=\"h3 dim in\" data-cue=\"solo cumplian ordenes\">«Solo cumplía órdenes»</div><div class=\"h2 red tw in\" data-cue=\"toneladas de documentos\" style=\"margin-top:30px\">Toneladas de documentos suyos</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_banquillo.mp4",
+     "cap": "El banquillo de los acusados · noticiario «21 Nazi Chiefs Guilty» (Universal, 1946)"
+    },
+    {
+     "clip": "clips/k_acusados.mp4",
+     "cap": "Los acusados · juicio de Núremberg, diciembre de 1945 (Ejército de EE. UU.)",
+     "cue": "toneladas de documentos"
+    }
+   ]
   },
   {
    "say": "El 29 de noviembre, el tribunal proyectó una película filmada por los aliados en los campos de concentración liberados. Las luces se apagaron. Algunos acusados miraron la pantalla; otros apartaron la vista. Hans Frank, el gobernador de Polonia, lloró.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 29 de noviembre\">29 de noviembre de 1945</div><div class=\"h2 tw in\" data-cue=\"proyecto una pelicula\">La película de los campos</div><div class=\"h3 red in\" data-cue=\"apartaron la vista\" style=\"margin-top:30px\">Algunos apartaron la vista</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/k_sala.mp4",
+     "cap": "La sala del tribunal · juicio de Núremberg, diciembre de 1945 (Ejército de EE. UU.)"
+    },
+    {
+     "clip": "clips/g_acusados3.mp4",
+     "clipStart": 2,
+     "cue": "apartaron la vista"
+    }
+   ]
   },
   {
    "say": "Pasaron por la sala decenas de testigos. Uno de ellos era español: Francisco Boix, un fotógrafo catalán deportado a Mauthausen, que había escondido negativos de las SS con ayuda de otros presos. Sus fotos sirvieron como prueba contra los acusados.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"francisco boix\">Francisco Boix</div><div class=\"h3 in\" data-cue=\"mauthausen\">Fotógrafo, preso en Mauthausen</div><div class=\"h3 amber in\" data-cue=\"sirvieron como prueba\" style=\"margin-top:30px\">Sus fotos, prueba en Núremberg</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/m_tribunal.mp4",
+     "cap": "La sala durante el testimonio de Boix · declaración de Francisco Boix, enero de 1946 (Ejército de EE. UU.)"
+    },
+    {
+     "clip": "clips/boix_estrado.mp4",
+     "who": {
+      "name": "Francisco Boix",
+      "role": "Fotógrafo español, preso en Mauthausen"
+     },
+     "cue": "francisco boix"
+    },
+    {
+     "clip": "clips/boix_estrado2.mp4",
+     "cap": "Francisco Boix declara · declaración de Francisco Boix, enero de 1946 (Ejército de EE. UU.)",
+     "cue": "sirvieron como prueba"
+    }
+   ]
   },
   {
    "say": "En enero de 1946 declaró una superviviente francesa de Auschwitz, Marie-Claude Vaillant-Couturier, miembro de la Resistencia. Contó las selecciones, el hambre y cómo llegaban los trenes. Al terminar, pasó por delante del banquillo y miró a los acusados a la cara.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"marie-claude vaillant-couturier\">Marie-Claude Vaillant-Couturier</div><div class=\"h3 in\" data-cue=\"superviviente francesa\">Superviviente de Auschwitz</div><div class=\"h3 amber in\" data-cue=\"a la cara\" style=\"margin-top:30px\">Los miró a la cara</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/vaillant.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Marie-Claude Vaillant-Couturier",
+      "role": "Superviviente de Auschwitz"
+     }
+    },
+    {
+     "clip": "clips/m_tribunal2.mp4",
+     "cap": "La sala del tribunal · declaración de Francisco Boix, enero de 1946 (Ejército de EE. UU.)",
+     "cue": "al terminar"
+    }
+   ]
   },
   {
    "say": "También declaró Otto Ohlendorf, jefe de uno de los Einsatzgruppen, las unidades que mataban detrás del frente. Cuando le preguntaron cuántas personas había asesinado su grupo en un año, respondió con calma: unas 90.000.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"otto ohlendorf\">Otto Ohlendorf</div><div class=\"h3 in\" data-cue=\"einsatzgruppen\">Jefe de un Einsatzgruppe</div><div class=\"h2 red tw in\" data-cue=\"unas 90.000\" style=\"margin-top:30px\">«Unas 90.000»</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/ohlendorf.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Otto Ohlendorf",
+      "role": "Jefe del Einsatzgruppe D"
+     }
+    }
+   ]
   },
   {
    "say": "Otro testimonio estremeció a la sala: el del excomandante de Auschwitz, Rudolf Höss, llamado como testigo de la defensa. Describió con frialdad, casi como un trámite administrativo, cómo se organizaba el asesinato en masa en el campo.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"rudolf hoss\">Rudolf Höss</div><div class=\"h3 in\" data-cue=\"testigo de la defensa\">Testigo de la defensa</div><div class=\"h3 red in\" data-cue=\"con frialdad\" style=\"margin-top:30px\">Con frialdad administrativa</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/hoss_juicio.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Rudolf Höss",
+      "role": "Excomandante de Auschwitz"
+     }
+    }
+   ]
   },
   {
    "say": "Hans Frank, el gobernador de la Polonia ocupada, fue el único que pareció arrepentirse en la sala. En abril de 1946 dijo una frase que se haría famosa: «Pasarán mil años y esta culpa de Alemania no se habrá borrado». Más tarde, al final del juicio, matizó sus palabras.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"hans frank\">Hans Frank</div><div class=\"q in\" data-cue=\"pasaran mil años\" style=\"margin-top:30px\">«Pasarán mil años y esta culpa<br>no se habrá borrado»</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/acusados.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/f_habla.mp4",
+     "cap": "Un acusado toma la palabra · últimas palabras de los acusados, agosto de 1946 (Ejército de EE. UU.)"
+    },
+    {
+     "clip": "clips/g_publico.mp4",
+     "cap": "Público y prensa en la sala · noticiario «21 Nazi Chiefs Guilty» (Universal, 1946)",
+     "cue": "mas tarde"
+    }
+   ]
   },
   {
    "say": "El almirante Karl Dönitz, sucesor de Hitler durante unos días, fue acusado de ordenar una guerra submarina sin límites. Su abogado presentó una declaración del almirante estadounidense Chester Nimitz: Estados Unidos había hecho lo mismo en el Pacífico. Ese cargo no se tuvo en cuenta en su condena.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"karl donitz\">Karl Dönitz</div><div class=\"h3 in\" data-cue=\"chester nimitz\">La declaración de Nimitz</div><div class=\"h3 amber in\" data-cue=\"estados unidos habia hecho lo mismo\" style=\"margin-top:30px\">«EE. UU. hizo lo mismo»</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/acusados.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/donitz.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Karl Dönitz",
+      "role": "Almirante · sucesor de Hitler"
+     }
+    },
+    {
+     "img": "personas/nimitz.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Chester Nimitz",
+      "role": "Almirante de EE. UU."
+     },
+     "cue": "chester nimitz"
+    }
+   ]
   },
   {
    "say": "Göring fue el acusado más combativo. Discutía con los fiscales, se burlaba de los testigos y durante días pareció dominar la sala. Pero el fiscal británico, David Maxwell Fyfe, lo arrinconó con documentos que demostraban que conocía los asesinatos.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el acusado mas combativo\">Göring, el más combativo</div><div class=\"h3 in\" data-cue=\"david maxwell fyfe\">El fiscal Maxwell Fyfe</div><div class=\"h2 red tw in\" data-cue=\"lo arrincono\" style=\"margin-top:30px\">Acorralado por sus documentos</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/acusados.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "clip": "clips/k_goring.mp4",
+     "clipStart": 4
+    },
+    {
+     "img": "img/maxwell.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "David Maxwell Fyfe",
+      "role": "Fiscal británico"
+     },
+     "cue": "david maxwell fyfe"
+    }
+   ]
   },
   {
    "say": "Albert Speer eligió otra estrategia: reconoció una responsabilidad general por haber formado parte del régimen, pero negó conocer el Holocausto. Esa actitud le salvó la vida. Décadas después, los historiadores demostrarían que sabía mucho más de lo que admitió.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"albert speer\">Albert Speer</div><div class=\"h3 in\" data-cue=\"una responsabilidad general\">«Responsabilidad general»</div><div class=\"h3 red in\" data-cue=\"sabia mucho mas\" style=\"margin-top:30px\">Sabía mucho más</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/acusados.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/speer.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Albert Speer",
+      "role": "Ministro de Armamento"
+     }
+    },
+    {
+     "clip": "clips/f_habla2.mp4",
+     "cap": "Últimas palabras de los acusados · últimas palabras de los acusados, agosto de 1946 (Ejército de EE. UU.)",
+     "cue": "decadas despues"
+    }
+   ]
   },
   {
    "say": "Después de casi once meses, el 30 de septiembre y el 1 de octubre de 1946, el tribunal leyó la sentencia. Doce acusados fueron condenados a muerte, incluido Bormann en ausencia. Siete recibieron penas de cárcel. Y tres fueron absueltos.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"casi once meses\">Casi once meses de juicio</div><div class=\"h2 red in\" data-cue=\"doce acusados\">12 condenas a muerte</div><div class=\"h3 in\" data-cue=\"siete recibieron penas\" style=\"margin-top:30px\">7 cárcel · 3 absueltos</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_jueces.mp4",
+     "cap": "El tribunal lee la sentencia · noticiario «21 Nazi Chiefs Guilty» (Universal, 1946)"
+    },
+    {
+     "clip": "clips/g_acusados.mp4",
+     "clipStart": 3,
+     "cue": "doce acusados"
+    },
+    {
+     "clip": "clips/g_sovieticos.mp4",
+     "cap": "Los jueces soviéticos · noticiario «21 Nazi Chiefs Guilty» (Universal, 1946)",
+     "cue": "tres fueron absueltos"
+    }
+   ]
   },
   {
    "say": "Fueron condenados a la horca: Göring, Ribbentrop, Keitel, Kaltenbrunner, Rosenberg, Frank, Frick, Streicher, Sauckel, Jodl y Seyss-Inquart. Hess, Funk y Raeder, a cadena perpetua. Speer y Schirach, a veinte años. Neurath, a quince. Dönitz, a diez.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 red in\" data-cue=\"condenados a la horca\">Horca: 11 presentes + Bormann</div><div class=\"h3 in\" data-cue=\"cadena perpetua\">Perpetua: Hess · Funk · Raeder</div><div class=\"h3 dim in\" data-cue=\"speer y schirach\" style=\"margin-top:30px\">Speer · Schirach 20 · Neurath 15 · Dönitz 10</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/acusados.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/acusados2.jpg",
+     "cap": "Los acusados en el banquillo (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/g_goring2.mp4",
+     "clipStart": 4,
+     "cue": "cadena perpetua"
+    }
+   ]
   },
   {
    "say": "Los absueltos fueron el banquero Hjalmar Schacht, el político Franz von Papen y el locutor de radio Hans Fritzsche. Muchos alemanes y soviéticos no entendieron esas absoluciones. El juez soviético firmó un voto en contra.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"hjalmar schacht\">Absueltos: Schacht · Papen · Fritzsche</div><div class=\"h2 tw in\" data-cue=\"voto en contra\" style=\"margin-top:30px\">El juez soviético, en contra</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "clip": "clips/g_sovieticos.mp4",
+     "clipStart": 4,
+     "cue": "el juez sovietico"
+    }
+   ]
   },
   {
    "say": "Keitel y Jodl pidieron que los fusilaran, como a soldados, en lugar de ahorcarlos. Göring pidió lo mismo. El tribunal se negó: la horca era la pena para los criminales comunes.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"que los fusilaran\">Pidieron ser fusilados</div><div class=\"h2 red tw in\" data-cue=\"el tribunal se nego\" style=\"margin-top:30px\">Denegado: la horca</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/f_habla3.mp4",
+     "cap": "Últimas palabras de los acusados · últimas palabras de los acusados, agosto de 1946 (Ejército de EE. UU.)"
+    },
+    {
+     "img": "img/acusados.jpg",
+     "zoom": 1.2,
+     "fy": 0.4,
+     "cue": "el tribunal se nego"
+    }
+   ]
   },
   {
    "say": "La ejecución se fijó para la madrugada del 16 de octubre. Pero la noche anterior, dos horas antes, un guardia oyó ruidos en la celda de Göring. Cuando entraron, se estaba muriendo: había mordido una cápsula de cianuro.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"la noche anterior\">15 de octubre, noche</div><div class=\"h3 in\" data-cue=\"la celda de goring\">La celda de Göring</div><div class=\"h2 red tw in\" data-cue=\"una capsula de cianuro\" style=\"margin-top:30px\">Una cápsula de cianuro</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/palacio.jpg",
+     "zoom": 1.15
+    },
+    {
+     "img": "personas/goring.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Hermann Göring",
+      "role": "Número dos del régimen nazi"
+     },
+     "cue": "la celda de goring"
+    }
+   ]
   },
   {
    "say": "Nunca se ha sabido con certeza cómo consiguió el veneno. Pudo tenerlo escondido desde su captura. En 2005, un antiguo guardia estadounidense, Herbert Lee Stivers, contó que él le había pasado sin saberlo una pluma con algo dentro, a petición de una joven alemana.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"nunca se ha sabido\">¿Cómo lo consiguió?</div><div class=\"h3 in\" data-cue=\"herbert lee stivers\">Herbert Lee Stivers (2005)</div><div class=\"h2 amber tw in\" data-cue=\"una pluma con algo dentro\" style=\"margin-top:30px\">«Una pluma con algo dentro»</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_goring.mp4",
+     "clipStart": 5,
+     "cue": "en 2005"
+    }
+   ]
   },
   {
    "say": "A la una y once minutos de la madrugada del 16 de octubre, el primero en subir fue Ribbentrop. Después Keitel, Kaltenbrunner, Rosenberg, Frank, Frick, Streicher, Sauckel, Jodl y Seyss-Inquart. El verdugo era un sargento estadounidense, John C. Woods.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"a la una y once minutos\">16 de octubre · 1:11</div><div class=\"h3 in\" data-cue=\"ribbentrop\">El primero: Ribbentrop</div><div class=\"h2 tw in\" data-cue=\"john c. woods\" style=\"margin-top:30px\">El verdugo: John C. Woods</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/palacio.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/palacio.jpg",
+     "fy": 0.3
+    }
+   ]
   },
   {
    "say": "Las ejecuciones no fueron limpias. Por cómo se prepararon las cuerdas y las trampillas, algunos condenados tardaron varios minutos en morir. Julius Streicher, el editor del periódico antisemita «Der Stürmer», subió gritando «Heil Hitler».",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no fueron limpias\">No fueron limpias</div><div class=\"h3 red in\" data-cue=\"varios minutos\">Varios minutos de agonía</div><div class=\"h2 tw in\" data-cue=\"julius streicher\" style=\"margin-top:30px\">Streicher: «Heil Hitler»</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/palacio.jpg"
   },
   {
    "say": "Hacia las tres menos cuarto todo había terminado. Los militares fotografiaron los cuerpos para que quedara constancia de las muertes, y también el de Göring. Esas fotos se publicaron. Aquí no las vamos a mostrar.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"fotografiaron los cuerpos\">Fotografiados para dar constancia</div><div class=\"h2 tw in\" data-cue=\"no las vamos a mostrar\" style=\"margin-top:30px\">Aquí no las mostraremos</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/palacio.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/palacio.jpg",
+     "zoom": 1.3,
+     "fy": 0.4
+    }
+   ]
   },
   {
    "say": "Al ahorcamiento asistieron unas pocas personas: oficiales de las cuatro potencias, un médico, dos capellanes y ocho periodistas, dos por cada país vencedor. Nadie más. Fuera, la ciudad dormía entre ruinas.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"las cuatro potencias\">Oficiales de las cuatro potencias</div><div class=\"h3 in\" data-cue=\"ocho periodistas\">Ocho periodistas</div><div class=\"h3 dim in\" data-cue=\"la ciudad dormia\" style=\"margin-top:30px\">La ciudad dormía</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/palacio.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_publico.mp4",
+     "clipStart": 4
+    },
+    {
+     "clip": "clips/s_vuelo.mp4",
+     "cap": "Una ciudad alemana en ruinas, 1945 (Ejército de EE. UU.)",
+     "cue": "la ciudad dormia"
+    }
+   ]
   },
   {
    "say": "Y ahora, la pregunta que pocos conocen: ¿qué se hizo con aquellos once cuerpos? Los aliados tenían un miedo muy concreto: que sus tumbas se convirtieran en lugares de peregrinación para los nazis que quedaban.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"que se hizo\">¿Qué se hizo con los cuerpos?</div><div class=\"h2 red tw in\" data-cue=\"lugares de peregrinacion\" style=\"margin-top:30px\">Que no hubiera tumbas que venerar</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/f_final.mp4",
+     "cap": "La sala 600, agosto de 1946 · últimas palabras de los acusados, agosto de 1946 (Ejército de EE. UU.)"
+    }
+   ]
   },
   {
    "say": "Esa misma mañana, los once ataúdes se cargaron en camiones del ejército estadounidense y salieron de Núremberg con escolta, sin decir adónde iban. Su destino era Múnich, a unos 170 kilómetros.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"los once ataudes\">Once ataúdes</div><div class=\"h3 in\" data-cue=\"sin decir adonde\">Destino secreto</div><div class=\"h2 tw in\" data-cue=\"munich\" style=\"margin-top:30px\">Múnich</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_palacio.mp4",
+     "clipStart": 5
+    },
+    {
+     "img": "img/munich.jpg",
+     "fy": 0.4,
+     "cap": "Ostfriedhof de Múnich, sala del crematorio (foto actual)",
+     "cue": "su destino era munich"
+    }
+   ]
   },
   {
    "say": "Allí los llevaron al crematorio del Cementerio del Este, el Ostfriedhof. Al personal se le dijo que eran cuerpos de soldados estadounidenses. Los incineraron en secreto, vigilados por oficiales de las cuatro potencias, para que nadie pudiera quedarse con un resto.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el ostfriedhof\">Crematorio del Ostfriedhof</div><div class=\"h3 in\" data-cue=\"soldados estadounidenses\">«Soldados estadounidenses»</div><div class=\"h2 amber tw in\" data-cue=\"las cuatro potencias\" style=\"margin-top:30px\">Vigilados por las cuatro potencias</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/munich.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/munich.jpg",
+     "cap": "Ostfriedhof de Múnich (foto actual)"
+    },
+    {
+     "img": "img/palacio.jpg",
+     "zoom": 1.2,
+     "cue": "las cuatro potencias"
+    }
+   ]
   },
   {
    "say": "Después, de noche, sus cenizas se arrojaron a un pequeño arroyo que desemboca en el río Isar, que atraviesa Múnich, la ciudad donde Hitler había empezado su carrera política. No quedó ninguna tumba, ninguna lápida, ningún resto que pudiera visitarse.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"el rio isar\">El río Isar</div><div class=\"h3 dim in\" data-cue=\"la ciudad donde hitler\">La ciudad donde empezó Hitler</div><div class=\"h2 red tw in\" data-cue=\"ninguna tumba\" style=\"margin-top:30px\">Ninguna tumba · ninguna lápida</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/isar.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/isar.jpg",
+     "cap": "El río Isar a su paso por Múnich (foto actual)"
+    },
+    {
+     "img": "img/isar.jpg",
+     "zoom": 1.3,
+     "cue": "ninguna tumba"
+    }
+   ]
   },
   {
    "say": "Los aliados aplicaron la misma idea a otros. Himmler, que se suicidó al ser capturado por los británicos en 1945, fue enterrado en una fosa sin marcar en un bosque cerca de Lüneburg. Nadie sabe dónde. Y las cenizas de Adolf Eichmann, ahorcado en Israel en 1962, se arrojaron al mar fuera de las aguas israelíes.",
    "mood": "inquietud",
-   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">Sin tumbas</div><div class=\"tl\"><div class=\"e in\" data-cue=\"himmler\"><div class=\"d\">1945</div><div class=\"t\">Himmler: fosa sin marcar</div></div><div class=\"e in\" data-cue=\"los aliados aplicaron\"><div class=\"d\">1946</div><div class=\"t\">Núremberg: cenizas al Isar</div></div><div class=\"e in\" data-cue=\"adolf eichmann\"><div class=\"d\">1962</div><div class=\"t\">Eichmann: cenizas al mar</div></div></div></div>",
-   "bg": "img/sala.jpg"
+   "html": "<div class=\"ov left\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">Sin tumbas</div><div class=\"tl\"><div class=\"e in\" data-cue=\"himmler\"><div class=\"d\">1945</div><div class=\"t\">Himmler: fosa sin marcar</div></div><div class=\"e in\" data-cue=\"los aliados aplicaron\"><div class=\"d\">1946</div><div class=\"t\">Núremberg: cenizas al Isar</div></div><div class=\"e in\" data-cue=\"adolf eichmann\"><div class=\"d\">1962</div><div class=\"t\">Eichmann: cenizas al mar</div></div></div></div>",
+   "bg": "img/sala.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/himmler.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Heinrich Himmler",
+      "role": "Jefe de las SS"
+     }
+    },
+    {
+     "img": "personas/eichmann.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Adolf Eichmann",
+      "role": "Ahorcado en Israel en 1962"
+     },
+     "cue": "adolf eichmann"
+    }
+   ]
   },
   {
    "say": "Pero hubo una excepción, y demostró que el miedo estaba justificado. Rudolf Hess cumplió su cadena perpetua en la cárcel berlinesa de Spandau, adonde llegaron en 1947 los siete condenados a prisión. Los demás fueron saliendo. Desde 1966 fue su único preso. Murió allí en 1987, con 93 años: se ahorcó con un cable eléctrico.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"rudolf hess\">Rudolf Hess</div><div class=\"h3 in\" data-cue=\"su unico preso\">Único preso de Spandau desde 1966</div><div class=\"h3 dim in\" data-cue=\"murio alli en 1987\" style=\"margin-top:30px\">Muere en 1987, con 93 años</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/spandau.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/spandau.jpg",
+     "cap": "La prisión de Spandau, 1951 (Ejército de EE. UU.)"
+    }
+   ]
   },
   {
    "say": "Para que no se convirtiera en un santuario, la cárcel de Spandau fue demolida poco después. Pero Hess fue enterrado en la tumba familiar de un pueblo bávaro, Wunsiedel. Y durante años, miles de neonazis de toda Europa peregrinaron allí cada aniversario de su muerte.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"fue demolida\">Spandau, demolida</div><div class=\"h3 in\" data-cue=\"wunsiedel\">Tumba en Wunsiedel</div><div class=\"h2 red tw in\" data-cue=\"miles de neonazis\" style=\"margin-top:30px\">Miles de neonazis cada año</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/spandau.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/spandau2.jpg",
+     "cap": "La prisión de Spandau, 1983"
+    },
+    {
+     "img": "img/wunsiedel.jpg",
+     "cap": "Wunsiedel (Baviera), foto actual",
+     "cue": "wunsiedel"
+    }
+   ]
   },
   {
    "say": "En 2011, con el acuerdo de la familia, su tumba se levantó. Sus restos fueron incinerados y las cenizas se esparcieron en el mar. La lápida, que decía «Lo he osado», fue destruida.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 2011\">2011</div><div class=\"h3 in\" data-cue=\"su tumba se levanto\">Se levanta la tumba</div><div class=\"h2 amber tw in\" data-cue=\"en el mar\" style=\"margin-top:30px\">Cenizas al mar</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/wunsiedel.jpg",
+     "zoom": 1.2
+    }
+   ]
   },
   {
    "say": "Quedaba un nombre: Martin Bormann, condenado a muerte en ausencia. Durante décadas se le buscó por medio mundo. En 1972, unas obras en Berlín sacaron a la luz unos restos cerca de la estación de Lehrter. En 1998, un análisis de ADN confirmó que eran suyos: había muerto en mayo de 1945, al huir del búnker.",
    "mood": "inquietud",
-   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">Martin Bormann</div><div class=\"tl\"><div class=\"e in\" data-cue=\"condenado a muerte\"><div class=\"d\">1946</div><div class=\"t\">Condenado en ausencia</div></div><div class=\"e in\" data-cue=\"en 1972\"><div class=\"d\">1972</div><div class=\"t\">Restos en Berlín</div></div><div class=\"e in\" data-cue=\"en 1998\"><div class=\"d\">1998</div><div class=\"t\">El ADN lo confirma</div></div></div></div>",
-   "bg": "img/sala.jpg"
+   "html": "<div class=\"ov left\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">Martin Bormann</div><div class=\"tl\"><div class=\"e in\" data-cue=\"condenado a muerte\"><div class=\"d\">1946</div><div class=\"t\">Condenado en ausencia</div></div><div class=\"e in\" data-cue=\"en 1972\"><div class=\"d\">1972</div><div class=\"t\">Restos en Berlín</div></div><div class=\"e in\" data-cue=\"en 1998\"><div class=\"d\">1998</div><div class=\"t\">El ADN lo confirma</div></div></div></div>",
+   "bg": "img/sala.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "clip": "clips/s_escombros.mp4",
+     "cap": "Berlín en ruinas, 1945 (Ejército de EE. UU.)",
+     "cue": "en 1972"
+    }
+   ]
   },
   {
    "say": "Y se hizo con él lo mismo que con los demás. En 1999, sus restos fueron incinerados y las cenizas se esparcieron en el mar Báltico. Ninguno de los condenados de Núremberg tiene hoy una tumba.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"en 1999\">1999</div><div class=\"h2 tw in\" data-cue=\"el mar baltico\">Cenizas al Báltico</div><div class=\"h3 red in\" data-cue=\"una tumba\" style=\"margin-top:30px\">Ningún condenado tiene tumba</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/isar.jpg",
+     "fy": 0.7
+    }
+   ]
   },
   {
    "say": "¿Y el verdugo? John C. Woods presumió siempre de su trabajo en Núremberg. Murió en 1950, en las islas Marshall, electrocutado mientras reparaba un tendido eléctrico.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"john c. woods\">John C. Woods</div><div class=\"h3 in\" data-cue=\"murio en 1950\">Muere en 1950</div><div class=\"h3 dim in\" data-cue=\"electrocutado\" style=\"margin-top:30px\">Electrocutado en las islas Marshall</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/palacio.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/palacio.jpg",
+     "fy": 0.6,
+     "zoom": 1.1
+    }
+   ]
   },
   {
    "say": "El gran juicio de Núremberg fue solo el primero. Entre 1946 y 1949, los estadounidenses celebraron en la misma sala doce juicios más: contra médicos, jueces, industriales, generales y responsables de las SS. Uno de ellos fue el juicio de los médicos, del que hablamos en el capítulo de Mengele.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"doce juicios mas\">12 juicios más (1946-1949)</div><div class=\"h3 dim in\" data-cue=\"medicos, jueces, industriales\">Médicos · jueces · industriales · SS</div><div class=\"h2 tw in\" data-cue=\"el juicio de los medicos\" style=\"margin-top:30px\">El juicio de los médicos</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/f_habla4.mp4",
+     "cap": "La sala 600 · últimas palabras de los acusados, agosto de 1946 (Ejército de EE. UU.)"
+    },
+    {
+     "clip": "clips/t_cabina2.mp4",
+     "cap": "Las cabinas de traducción · traductores en Núremberg, 1946 (Ejército de EE. UU.)",
+     "cue": "medicos, jueces"
+    }
+   ]
   },
   {
    "say": "Pero con la Guerra Fría, el interés por juzgar a los nazis se enfrió. Muchos condenados a largas penas salieron a principios de los años cincuenta. Miles de responsables nunca fueron juzgados y rehicieron su vida en la nueva Alemania.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la guerra fria\">Llega la Guerra Fría</div><div class=\"h3 in\" data-cue=\"salieron a principios\">Liberados en los años 50</div><div class=\"h2 red tw in\" data-cue=\"nunca fueron juzgados\" style=\"margin-top:30px\">Miles, nunca juzgados</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/t_trad3.mp4",
+     "cap": "Intérpretes en Núremberg · traductores en Núremberg, 1946 (Ejército de EE. UU.)"
+    },
+    {
+     "clip": "clips/k_acusados.mp4",
+     "clipStart": 5,
+     "cue": "nunca fueron juzgados"
+    }
+   ]
   },
   {
    "say": "Aun así, Núremberg cambió el derecho para siempre. Estableció que «cumplir órdenes» no libra de la culpa, y que un jefe de Estado puede ser juzgado por crímenes contra la humanidad. De aquella sala salió la idea que, en 2002, dio lugar a la Corte Penal Internacional de La Haya.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"cumplir ordenes\">«Cumplir órdenes» no excusa</div><div class=\"h3 in\" data-cue=\"un jefe de estado\">Los jefes de Estado pueden ser juzgados</div><div class=\"h2 amber tw in\" data-cue=\"la corte penal internacional\" style=\"margin-top:30px\">2002: Corte Penal Internacional</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/f_sala.mp4",
+     "clipStart": 6
+    },
+    {
+     "img": "img/cpi.jpg",
+     "cap": "La Corte Penal Internacional, La Haya",
+     "cue": "la corte penal internacional"
+    }
+   ]
   },
   {
    "say": "Hoy, la sala 600 forma parte de un museo, el Memorium de los Juicios de Núremberg. Hasta 2020 se seguían celebrando allí juicios ordinarios. Cada año la visitan decenas de miles de personas.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"la sala 600\">La sala 600, hoy</div><div class=\"h3 in\" data-cue=\"memorium\">Memorium Nürnberger Prozesse</div><div class=\"h3 dim in\" data-cue=\"hasta 2020\" style=\"margin-top:30px\">Juicios ordinarios hasta 2020</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/memorium.jpg",
+     "cap": "La sala 600 hoy (Memorium Nürnberger Prozesse)"
+    }
+   ]
   },
   {
    "say": "Núremberg no fue perfecto. Fue un juicio de vencedores, y los crímenes de los aliados, como la matanza soviética de Katyn, que Moscú intentó atribuir a los alemanes, quedaron fuera. Pero por primera vez, en lugar de una venganza sin preguntas, hubo pruebas, defensa y sentencias razonadas.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"no fue perfecto\">No fue perfecto…</div><div class=\"h3 dim in\" data-cue=\"un juicio de vencedores\">Un juicio de vencedores</div><div class=\"h2 amber tw in\" data-cue=\"pruebas, defensa y sentencias\" style=\"margin-top:30px\">Pero con pruebas, defensa y sentencias</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/t_trad4.mp4",
+     "cap": "Intérpretes · traductores en Núremberg, 1946 (Ejército de EE. UU.)"
+    },
+    {
+     "clip": "clips/k_sala.mp4",
+     "clipStart": 5,
+     "cue": "pero por primera vez"
+    }
+   ]
   },
   {
    "say": "Porque la mejor respuesta a la barbarie no fue la venganza, sino la ley. Y la mejor forma de que no tuvieran santuarios fue que no quedara de ellos nada que venerar.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"la mejor respuesta a la barbarie\">La mejor respuesta a la barbarie no fue la venganza,<br>sino la ley.</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/palacio.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/memorium.jpg",
+     "zoom": 1.2
+    }
+   ]
   },
   {
    "say": "En el próximo capítulo saltamos al Pacífico: Iwo Jima, la isla de la foto más famosa de la guerra. Lo que hay detrás de aquella bandera. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿crees que fue justo el juicio de Núremberg?",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">Iwo Jima</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: United States Holocaust Memorial Museum, Memorium Nürnberger Prozesse, Harvard Law School (Nuremberg Trials Project), actas del Tribunal Militar Internacional (Avalon Project), Encyclopaedia Britannica, Gustave M. Gilbert («Diario de Núremberg»). Imágenes: NARA, US Army, Bundesarchiv y Wikimedia Commons (créditos en la descripción). Sin fotos de los ejecutados.</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/f_final.mp4",
+     "clipStart": 6
+    }
+   ]
   }
  ],
  "thumb": {

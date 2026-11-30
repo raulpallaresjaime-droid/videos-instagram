@@ -280,7 +280,7 @@ sc("Dresde no fue ni el mayor bombardeo de la guerra ni el más mortífero. Pero
    "y de cómo las cifras de una tragedia pueden convertirse en un arma.", M,
    bg='ruinas',
    html=H('center', ('h3', 'ni el mas mortifero', 'Ni el mayor, ni el más mortífero'), ('h2 tw', 'un simbolo', 'Pero sí un símbolo', G)))
-sc("Porque en la guerra, la primera víctima suele ser la verdad. Y recordar bien a los muertos también significa contarlos bien.", M,
+sc("Porque en la guerra, la primera víctima suele ser la verdad. Y recordar bien a los muertos también significa contarlos bien, sin inflarlos ni esconderlos.", M,
    bg='frauenkirche_ruinas',
    html=H('center', ('q', 'la primera victima', 'En la guerra, la primera víctima suele ser la verdad.<br>Recordar a los muertos también es contarlos bien.')))
 sc("En el próximo capítulo viajamos a Núremberg, a los juicios contra los jefes nazis. Y a una pregunta que pocos conocen: qué se hizo con los cuerpos de los ejecutados. Si no quieres perdértelo, suscríbete. "

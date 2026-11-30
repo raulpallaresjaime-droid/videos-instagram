@@ -14,183 +14,553 @@
    "mood": "tension",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">23 de febrero de 1945</div><div class=\"big in\" data-t=\"0.3\">Iwo Jima</div><div class=\"h2 red tw in\" data-cue=\"tres de esos seis\" style=\"margin-top:20px\">3 de los 6 no volvieron</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/bandera.jpg",
+   "imgs": [
+    {
+     "clip": "clips/genaust.mp4",
+     "cap": "La segunda bandera en el Suribachi · película en color de Bill Genaust, 23 de febrero de 1945 (NARA)"
+    },
+    {
+     "clip": "clips/n_bandera.mp4",
+     "cap": "La segunda bandera · película en color de Bill Genaust, 23 de febrero de 1945 (NARA)",
+     "cue": "esa foto"
+    },
+    {
+     "clip": "clips/r2_bandera.mp4",
+     "cap": "La bandera en el Suribachi · «To the Shores of Iwo Jima» (1945)",
+     "cue": "tres de esos seis"
+    }
+   ]
   },
   {
    "say": "Esta es la historia de Iwo Jima: una isla diminuta donde murieron decenas de miles de hombres en cinco semanas, y de la foto que se convirtió en símbolo, con todo lo que esa imagen no cuenta.",
    "mood": "melancolia",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 24</div><div class=\"h1 in\" data-cue=\"la historia de iwo jima\">Iwo Jima</div><div class=\"date in\" data-cue=\"lo que esa imagen no cuenta\" style=\"margin-top:30px\">La isla y la foto</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "imgs": [
+    {
+     "clip": "clips/i_isla.mp4",
+     "cap": "Iwo Jima desde el mar · «To the Shores of Iwo Jima» (1945)"
+    },
+    {
+     "clip": "clips/r2_avance.mp4",
+     "cap": "Marines avanzando · «To the Shores of Iwo Jima» (1945)",
+     "cue": "decenas de miles"
+    }
+   ]
   },
   {
    "say": "Iwo Jima significa «isla del azufre». Es un pedazo de roca volcánica de apenas 21 kilómetros cuadrados, a unos 1.200 kilómetros al sur de Tokio. Huele a huevos podridos, no hay agua dulce y sus playas son de una arena negra y suelta donde los pies se hunden hasta los tobillos.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"isla del azufre\">«Isla del azufre»</div><div class=\"h2 tw in\" data-cue=\"21 kilometros cuadrados\">21 km²</div><div class=\"h3 dim in\" data-cue=\"arena negra\" style=\"margin-top:30px\">Arena negra y volcánica</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/i_mapa.mp4",
+     "cap": "El camino hacia Japón · «To the Shores of Iwo Jima» (1945)"
+    },
+    {
+     "img": "img/suribachi.jpg",
+     "cap": "Iwo Jima y el monte Suribachi, 1945 (Cuerpo de Marines de EE. UU.)",
+     "cue": "roca volcanica"
+    },
+    {
+     "clip": "clips/r2_campo.mp4",
+     "cap": "El terreno volcánico de Iwo Jima · «To the Shores of Iwo Jima» (1945)",
+     "cue": "arena negra"
+    }
+   ]
   },
   {
    "say": "¿Por qué querían esa roca? Por su situación. Estaba a medio camino entre las islas Marianas, de donde despegaban los bombarderos B-29 estadounidenses, y Japón. Desde Iwo Jima, los japoneses avisaban de los ataques y lanzaban cazas contra los bombarderos.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"a medio camino\">A medio camino</div><div class=\"h3 in\" data-cue=\"los bombarderos b-29\">Marianas → Japón</div><div class=\"h2 tw in\" data-cue=\"avisaban de los ataques\" style=\"margin-top:30px\">Un puesto de alerta japonés</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/b29.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/b_vuelo.mp4",
+     "cap": "Un bombardero B-29 · «Birth of the B-29» (1945)"
+    },
+    {
+     "clip": "clips/i_aviones.mp4",
+     "cap": "Aviones sobre el Pacífico · «To the Shores of Iwo Jima» (1945)",
+     "cue": "los japoneses avisaban"
+    }
+   ]
   },
   {
    "say": "Para los estadounidenses, sus aeródromos serían además un refugio: un lugar donde los B-29 dañados o sin combustible pudieran aterrizar a la vuelta, en lugar de caer al mar. Y había algo más: Iwo Jima era territorio de Japón. La primera vez que pisarían suelo japonés.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"un refugio\">Un refugio para los B-29</div><div class=\"h2 amber tw in\" data-cue=\"territorio de japon\" style=\"margin-top:30px\">Suelo japonés</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/b29.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/b_aterriza.mp4",
+     "cap": "Un B-29 aterriza · «Birth of the B-29» (1945)"
+    },
+    {
+     "clip": "clips/r2_fuji.mp4",
+     "cap": "El monte Fuji desde un avión · «To the Shores of Iwo Jima» (1945)",
+     "cue": "territorio de japon"
+    }
+   ]
   },
   {
    "say": "Para defender la isla, Tokio envió al general Tadamichi Kuribayashi. Era un oficial poco común: había vivido en Estados Unidos a finales de los años veinte, había viajado por el país y sabía bien de su enorme capacidad industrial. Sabía que no podía ganar.",
    "mood": "inquietud",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"tadamichi kuribayashi\">Tadamichi Kuribayashi</div><div class=\"h3 in\" data-cue=\"en estados unidos\">Vivió en Estados Unidos</div><div class=\"h3 red in\" data-cue=\"no podia ganar\" style=\"margin-top:30px\">Sabía que no podía ganar</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/kuribayashi.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Tadamichi Kuribayashi",
+      "role": "General japonés, jefe de la defensa"
+     }
+    }
+   ]
   },
   {
    "say": "Así que su plan no era ganar, sino hacer que la victoria costara tanta sangre que Estados Unidos se lo pensara antes de invadir Japón. Para eso rompió con la costumbre japonesa: nada de defender las playas, y nada de cargas suicidas a la desesperada.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 red tw in\" data-cue=\"tanta sangre\">Que costara tanta sangre…</div><div class=\"h3 in\" data-cue=\"nada de defender las playas\">No defender las playas</div><div class=\"h3 in\" data-cue=\"nada de cargas suicidas\" style=\"margin-top:30px\">Ni cargas suicidas</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/kuribayashi.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/kuribayashi.jpg",
+     "fy": 0.2,
+     "zoom": 1.15
+    },
+    {
+     "clip": "clips/i_cuevas.mp4",
+     "cap": "Esquema de las defensas japonesas · «To the Shores of Iwo Jima» (1945)",
+     "cue": "nada de defender las playas"
+    }
+   ]
   },
   {
    "say": "Antes de la guerra, en la isla vivían unos mil civiles japoneses que cultivaban caña de azúcar y extraían azufre. En 1944, el ejército los evacuó a todos. Iwo Jima quedó solo para los soldados. Muchos de aquellos habitantes nunca pudieron volver a sus casas.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"unos mil civiles\">Unos 1.000 civiles</div><div class=\"date in\" data-cue=\"en 1944\">1944: evacuados</div><div class=\"h2 tw in\" data-cue=\"nunca pudieron volver\" style=\"margin-top:30px\">Nunca volvieron</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/i_costa.mp4",
+     "cap": "La costa de Iwo Jima · «To the Shores of Iwo Jima» (1945)"
+    },
+    {
+     "img": "img/suribachi2.jpg",
+     "cap": "El monte Suribachi, febrero de 1945 (Cuerpo de Marines de EE. UU.)",
+     "cue": "en 1944"
+    }
+   ]
   },
   {
    "say": "Sus unos 21.000 soldados se metieron bajo tierra. Durante meses excavaron, con un calor asfixiante y entre gases de azufre, kilómetros de túneles que unían cientos de búnkeres, cuevas y puestos de tiro. La isla se convirtió en una fortaleza invisible.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"big in\" data-cue=\"unos 21.000\">21.000</div><div class=\"h3 in\" data-cue=\"kilometros de tuneles\">Kilómetros de túneles</div><div class=\"h2 tw in\" data-cue=\"una fortaleza invisible\" style=\"margin-top:30px\">Una fortaleza invisible</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/tunel.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/i_cuevas.mp4",
+     "cap": "Las defensas subterráneas · «To the Shores of Iwo Jima» (1945)"
+    },
+    {
+     "img": "img/tunel.jpg",
+     "cap": "Un túnel japonés en Iwo Jima (Cuerpo de Marines de EE. UU.)",
+     "cue": "kilometros de tuneles"
+    },
+    {
+     "clip": "clips/r2_ladera.mp4",
+     "cap": "Marines ante las cuevas · «To the Shores of Iwo Jima» (1945)",
+     "cue": "una fortaleza invisible"
+    }
+   ]
   },
   {
    "say": "Cada soldado japonés recibió una orden escrita: no morir hasta haber matado a diez enemigos. Kuribayashi escribía cartas a su mujer y a sus hijos. En ellas les decía que no esperaran volver a verlo.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h2 red tw in\" data-cue=\"diez enemigos\">«Mata a diez antes de morir»</div><div class=\"h3 in\" data-cue=\"cartas a su mujer\">Cartas a su familia</div><div class=\"h3 dim in\" data-cue=\"no esperaran volver\" style=\"margin-top:30px\">«No esperéis volver a verme»</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/tunel.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/tunel.jpg",
+     "zoom": 1.2
+    },
+    {
+     "img": "img/kuribayashi.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Tadamichi Kuribayashi",
+      "role": "General japonés, jefe de la defensa"
+     },
+     "cue": "kuribayashi escribia"
+    }
+   ]
   },
   {
    "say": "Los estadounidenses bombardearon Iwo Jima desde el aire durante más de dos meses. Después, durante tres días, los cañones de la flota dispararon contra la isla. Muchos marines creían que, después de aquello, no quedaría nadie vivo. Algunos mandos calculaban que bastarían unos pocos días para tomar la isla.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"mas de dos meses\">Más de dos meses de bombas</div><div class=\"h3 in\" data-cue=\"durante tres dias\">Tres días de cañones</div><div class=\"h2 tw in\" data-cue=\"no quedaria nadie vivo\" style=\"margin-top:30px\">«No quedará nadie vivo»</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/i_bombardeo.mp4",
+     "cap": "Bombardeo de Iwo Jima · «To the Shores of Iwo Jima» (1945)"
+    },
+    {
+     "clip": "clips/i_canones.mp4",
+     "cap": "Un acorazado dispara contra la isla · «To the Shores of Iwo Jima» (1945)",
+     "cue": "los canones de la flota"
+    },
+    {
+     "clip": "clips/i_flota.mp4",
+     "cap": "La flota frente a Iwo Jima · «To the Shores of Iwo Jima» (1945)",
+     "cue": "algunos mandos"
+    }
+   ]
   },
   {
    "say": "Se equivocaban. Bajo tierra, los japoneses apenas habían sufrido. La mayoría de sus búnkeres seguían intactos, con los cañones apuntando a las playas. Esperaban.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h2 red tw in\" data-cue=\"se equivocaban\">Se equivocaban</div><div class=\"h3 in\" data-cue=\"seguian intactos\">Búnkeres intactos</div><div class=\"h3 dim in\" data-cue=\"esperaban\" style=\"margin-top:30px\">Esperando</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/tunel.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/i_costa.mp4",
+     "clipStart": 4
+    },
+    {
+     "img": "img/tunel.jpg",
+     "zoom": 1.3,
+     "cue": "esperaban"
+    }
+   ]
   },
   {
    "say": "El 19 de febrero de 1945, a las nueve de la mañana, las primeras oleadas de marines llegaron a la playa. Durante unos minutos, casi no hubo disparos. Los soldados avanzaban con dificultad por la arena negra, cargados de equipo.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 19 de febrero de 1945\">19 de febrero de 1945 · 9:00</div><div class=\"h3 in\" data-cue=\"casi no hubo disparos\">Al principio, silencio</div><div class=\"h3 dim in\" data-cue=\"arena negra\" style=\"margin-top:30px\">La arena negra</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/desembarco.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/i_lanchas.mp4",
+     "cap": "Las lanchas de desembarco · «To the Shores of Iwo Jima» (1945)"
+    },
+    {
+     "clip": "clips/i_marines.mp4",
+     "cap": "Marines camino de la playa · «To the Shores of Iwo Jima» (1945)",
+     "cue": "las primeras oleadas"
+    },
+    {
+     "clip": "clips/i_playa.mp4",
+     "cap": "La playa, 19 de febrero de 1945 · «To the Shores of Iwo Jima» (1945)",
+     "cue": "arena negra"
+    }
+   ]
   },
   {
    "say": "Kuribayashi había ordenado esperar a que la playa se llenara de hombres y vehículos. Entonces, la isla entera abrió fuego. Artillería, morteros y ametralladoras disparaban desde agujeros que los marines no podían ver.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la playa se llenara\">Esperar a que se llene la playa</div><div class=\"h2 red tw in\" data-cue=\"la isla entera abrio fuego\">La isla abre fuego</div><div class=\"h3 in\" data-cue=\"no podian ver\" style=\"margin-top:30px\">Enemigos invisibles</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/desembarco.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/desembarco.jpg",
+     "cap": "Desembarco en Iwo Jima, 19 de febrero de 1945 (Marina de EE. UU.)"
+    },
+    {
+     "clip": "clips/i_avance.mp4",
+     "cap": "Marines bajo el fuego · «To the Shores of Iwo Jima» (1945)",
+     "cue": "abrio fuego"
+    }
+   ]
   },
   {
    "say": "Los vehículos se atascaban en la arena. Los hombres no podían cavar trincheras: la ceniza volcánica se derrumbaba. Ese primer día desembarcaron unos 30.000 marines. Al anochecer, más de 2.000 eran bajas.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"se atascaban\">Vehículos atascados</div><div class=\"h3 in\" data-cue=\"unos 30.000 marines\">30.000 marines en tierra</div><div class=\"h2 red tw in\" data-cue=\"mas de 2.000\" style=\"margin-top:30px\">Más de 2.000 bajas el primer día</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/playa.jpg",
+     "cap": "Vehículos anfibios en la playa (Cuerpo de Marines de EE. UU.)"
+    },
+    {
+     "clip": "clips/i_trinchera.mp4",
+     "cap": "Marines a cubierto · «To the Shores of Iwo Jima» (1945)",
+     "cue": "unos 30.000"
+    }
+   ]
   },
   {
    "say": "En el extremo sur de la isla se alza el monte Suribachi, un volcán de 169 metros. Desde su cima, los japoneses veían cada movimiento en las playas y dirigían el fuego de su artillería. Había que tomarlo.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"el monte suribachi\">Monte Suribachi</div><div class=\"h3 in\" data-cue=\"169 metros\">169 metros</div><div class=\"h3 red in\" data-cue=\"habia que tomarlo\" style=\"margin-top:30px\">Había que tomarlo</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/suribachi.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/suribachi.jpg",
+     "cap": "El monte Suribachi (Cuerpo de Marines de EE. UU.)"
+    },
+    {
+     "clip": "clips/i_prismaticos.mp4",
+     "cap": "Observadores · «To the Shores of Iwo Jima» (1945)",
+     "cue": "desde su cima"
+    }
+   ]
   },
   {
    "say": "El 28.º Regimiento de marines tardó cuatro días en rodearlo, cueva a cueva, búnker a búnker, con lanzallamas y granadas. En la mañana del 23 de febrero, una patrulla de unos cuarenta hombres subió hasta el cráter.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"cuatro dias\">4 días de combate</div><div class=\"h3 in\" data-cue=\"cueva a cueva\">Cueva a cueva</div><div class=\"h2 tw in\" data-cue=\"el 23 de febrero\" style=\"margin-top:30px\">23 de febrero: hacia la cima</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/suribachi.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/i_ladera.mp4",
+     "cap": "Marines subiendo una ladera · «To the Shores of Iwo Jima» (1945)"
+    },
+    {
+     "clip": "clips/i_lanzallamas.mp4",
+     "cap": "Lanzallamas contra una posición japonesa · «To the Shores of Iwo Jima» (1945)",
+     "cue": "con lanzallamas"
+    },
+    {
+     "clip": "clips/i_corren.mp4",
+     "cap": "Una patrulla de marines · «To the Shores of Iwo Jima» (1945)",
+     "cue": "una patrulla"
+    }
+   ]
   },
   {
    "say": "Hacia las diez y media, aquellos marines ataron una pequeña bandera a un tubo de hierro y la levantaron en la cima. Desde las playas y los barcos estalló un griterío: los soldados lanzaban vítores y las sirenas de los barcos sonaron.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"hacia las diez y media\">10:30</div><div class=\"h2 tw in\" data-cue=\"una pequena bandera\">La primera bandera</div><div class=\"h3 amber in\" data-cue=\"las sirenas de los barcos\" style=\"margin-top:30px\">Las sirenas de los barcos</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/bandera1.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/bandera1.jpg",
+     "cap": "La primera bandera en el Suribachi · foto de Louis Lowery (Cuerpo de Marines de EE. UU.)"
+    },
+    {
+     "clip": "clips/r2_desembarco.mp4",
+     "cap": "Marines en la playa · «To the Shores of Iwo Jima» (1945)",
+     "cue": "desde las playas"
+    }
+   ]
   },
   {
    "say": "Pero esa no es la bandera de la foto famosa. La primera era pequeña, y casi no se veía desde abajo. Ese momento lo fotografió un fotógrafo de los marines, Louis Lowery. Su foto existe, pero casi nadie la conoce.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 red tw in\" data-cue=\"esa no es la bandera\">No es la bandera de la foto</div><div class=\"h3 in\" data-cue=\"louis lowery\">Fotografía de Louis Lowery</div><div class=\"h3 dim in\" data-cue=\"casi nadie la conoce\" style=\"margin-top:30px\">Casi nadie la conoce</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/bandera1.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/bandera1.jpg",
+     "fy": 0.3,
+     "cue": "louis lowery"
+    }
+   ]
   },
   {
    "say": "Unas horas después, el mando decidió cambiarla por una más grande, que se viera desde toda la isla. Según varias versiones, el secretario de Marina, James Forrestal, que acababa de desembarcar, quería la primera bandera como recuerdo, y el batallón prefirió quedársela.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"una mas grande\">Una bandera más grande</div><div class=\"h2 tw in\" data-cue=\"james forrestal\">James Forrestal</div><div class=\"h3 dim in\" data-cue=\"como recuerdo\" style=\"margin-top:30px\">¿Un recuerdo?</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/bandera1.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/suribachi2.jpg",
+     "zoom": 1.15,
+     "cue": "como recuerdo"
+    }
+   ]
   },
   {
    "say": "Seis hombres subieron con la segunda bandera y un tubo más largo. Con ellos iba un fotógrafo civil de la agencia Associated Press, Joe Rosenthal, de 33 años, que había llegado tarde a la primera.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"seis hombres\">Seis hombres</div><div class=\"h2 tw in\" data-cue=\"joe rosenthal\">Joe Rosenthal · Associated Press</div><div class=\"h3 dim in\" data-cue=\"llegado tarde\" style=\"margin-top:30px\">Llegó tarde a la primera</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/bandera.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "clip": "clips/n_playa.mp4",
+     "cap": "La playa vista desde el Suribachi · película en color de Bill Genaust, 23 de febrero de 1945 (NARA)"
+    }
+   ]
   },
   {
    "say": "Rosenthal estaba amontonando piedras para subirse encima y ganar altura cuando los hombres empezaron a levantar el mástil. Se giró y disparó casi sin mirar por el visor. Una sola foto, en una fracción de segundo, con una cámara Speed Graphic, la de casi todos los reporteros de su época.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"amontonando piedras\">Subido a unas piedras</div><div class=\"h3 in\" data-cue=\"casi sin mirar\">Casi sin mirar</div><div class=\"h2 amber tw in\" data-cue=\"una sola foto\" style=\"margin-top:30px\">Una sola foto</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/bandera.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/n_bandera.mp4",
+     "cap": "La segunda bandera · película en color de Bill Genaust, 23 de febrero de 1945 (NARA)"
+    },
+    {
+     "clip": "clips/genaust.mp4",
+     "cap": "El instante de la foto · película en color de Bill Genaust, 23 de febrero de 1945 (NARA)",
+     "cue": "una sola foto"
+    }
+   ]
   },
   {
    "say": "A su lado, un cámara de los marines, Bill Genaust, filmaba en color el mismo instante. Su película demuestra que la escena no fue preparada. Genaust murió en la isla días después, dentro de una cueva. Su cuerpo nunca se recuperó.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"bill genaust\">Bill Genaust</div><div class=\"h3 in\" data-cue=\"filmaba en color\">Lo filmó en color</div><div class=\"h3 red in\" data-cue=\"nunca se recupero\" style=\"margin-top:30px\">Su cuerpo nunca apareció</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/bandera.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/genaust.mp4",
+     "clipStart": 2
+    },
+    {
+     "clip": "clips/n_cima.mp4",
+     "cap": "La cima del Suribachi · película en color de Bill Genaust, 23 de febrero de 1945 (NARA)",
+     "cue": "genaust murio"
+    }
+   ]
   },
   {
    "say": "Rosenthal no vio su foto hasta días más tarde. La envió a Guam con otros carretes. Allí la revelaron, la vieron perfecta, y en menos de dos días estaba en las portadas de los periódicos de Estados Unidos.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no vio su foto\">Él no la había visto</div><div class=\"h3 in\" data-cue=\"a guam\">Revelada en Guam</div><div class=\"h2 tw in\" data-cue=\"en las portadas\" style=\"margin-top:30px\">En todas las portadas</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/n_bajada.mp4",
+     "cap": "Marines en el Suribachi · película en color de Bill Genaust, 23 de febrero de 1945 (NARA)",
+     "cue": "en las portadas"
+    }
+   ]
   },
   {
    "say": "Cuando alguien le preguntó si la foto era preparada, Rosenthal dijo que sí. Pensaba en otra foto que había hecho después, con los marines posando alegres bajo la bandera. Aquel malentendido le persiguió toda la vida.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"si la foto era preparada\">«¿Era preparada?»</div><div class=\"h3 in\" data-cue=\"posando alegres\">Confundió las fotos</div><div class=\"h2 red tw in\" data-cue=\"toda la vida\" style=\"margin-top:30px\">Un malentendido de por vida</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/n_vitores.mp4",
+     "cap": "La foto «gung-ho»: marines posando bajo la bandera · película en color de Bill Genaust, 23 de febrero de 1945 (NARA)"
+    }
+   ]
   },
   {
    "say": "La foto ganó el premio Pulitzer ese mismo año. El presidente Roosevelt ordenó buscar a los hombres que aparecían en ella y traerlos a casa para una gira de venta de bonos de guerra.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 amber tw in\" data-cue=\"el premio pulitzer\">Premio Pulitzer 1945</div><div class=\"h3 in\" data-cue=\"roosevelt\">Roosevelt pide encontrarlos</div><div class=\"h3 in\" data-cue=\"bonos de guerra\" style=\"margin-top:30px\">Gira de bonos de guerra</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/roosevelt.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Franklin D. Roosevelt",
+      "role": "Presidente de EE. UU."
+     },
+     "cue": "roosevelt"
+    }
+   ]
   },
   {
    "say": "Pero en Iwo Jima nadie tenía tiempo para fotos. Tomar el Suribachi solo era el principio. La mayor parte de la isla, al norte, seguía en manos japonesas. Y allí estaban las defensas más fuertes.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"solo era el principio\">Solo era el principio</div><div class=\"h2 red tw in\" data-cue=\"las defensas mas fuertes\" style=\"margin-top:30px\">Lo peor estaba al norte</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_tanque.mp4",
+     "cap": "Carros de combate en el norte de la isla · «To the Shores of Iwo Jima» (1945)"
+    },
+    {
+     "clip": "clips/r2_combate.mp4",
+     "cap": "Combates en el norte · «To the Shores of Iwo Jima» (1945)",
+     "cue": "las defensas mas fuertes"
+    }
+   ]
   },
   {
    "say": "Los marines pusieron nombre a los lugares donde más murieron: «la picadora de carne», «el anfiteatro», «la colina 382», «la garganta de la muerte». Avanzaban unos pocos metros al día.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la picadora de carne\">«La picadora de carne»</div><div class=\"h3 in\" data-cue=\"la garganta de la muerte\">«La garganta de la muerte»</div><div class=\"h2 red tw in\" data-cue=\"unos pocos metros\" style=\"margin-top:30px\">Unos metros al día</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_humo.mp4",
+     "cap": "Combate en el norte de Iwo Jima · «To the Shores of Iwo Jima» (1945)"
+    },
+    {
+     "clip": "clips/r2_avance2.mp4",
+     "cap": "Marines avanzando entre las rocas · «To the Shores of Iwo Jima» (1945)",
+     "cue": "unos pocos metros"
+    }
+   ]
   },
   {
    "say": "La forma de combatir era siempre la misma: localizar la entrada de una cueva, acercarse bajo el fuego, y atacarla con lanzallamas, granadas o explosivos. Muchas veces, los japoneses salían por otra entrada a sus espaldas.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la entrada de una cueva\">Encontrar la cueva</div><div class=\"h3 in\" data-cue=\"lanzallamas\">Lanzallamas y explosivos</div><div class=\"h2 red tw in\" data-cue=\"a sus espaldas\" style=\"margin-top:30px\">Y aparecían a su espalda</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_llamas.mp4",
+     "cap": "Lanzallamas contra una cueva · «To the Shores of Iwo Jima» (1945)"
+    },
+    {
+     "clip": "clips/r2_llamas2.mp4",
+     "cap": "Lanzallamas · «To the Shores of Iwo Jima» (1945)",
+     "cue": "lanzallamas"
+    },
+    {
+     "clip": "clips/r2_explosion.mp4",
+     "cap": "Una explosión · «To the Shores of Iwo Jima» (1945)",
+     "cue": "a sus espaldas"
+    }
+   ]
   },
   {
    "say": "En aquel infierno, los estadounidenses tenían un arma secreta: los navajos. Seis de sus operadores de radio, los «code talkers», transmitieron más de 800 mensajes en los dos primeros días sin un solo error. Hablaban en su lengua, y los japoneses nunca consiguieron descifrarla.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"los navajos\">Los navajos</div><div class=\"h3 in\" data-cue=\"mas de 800 mensajes\">Más de 800 mensajes en 2 días</div><div class=\"h3 amber in\" data-cue=\"nunca consiguieron descifrarla\" style=\"margin-top:30px\">Un código imposible de romper</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_marines.mp4",
+     "cap": "Marines en Iwo Jima · «To the Shores of Iwo Jima» (1945)",
+     "cue": "nunca consiguieron"
+    }
+   ]
   },
   {
    "say": "Uno de sus oficiales, el comandante Howard Connor, lo diría después sin rodeos: «Si no hubiera sido por los navajos, los marines nunca habrían tomado Iwo Jima».",
@@ -202,85 +572,236 @@
    "say": "Bajo tierra, la vida de los japoneses era un tormento. En los túneles se pasaba de 40 grados, el aire olía a azufre y el agua se racionaba a gotas. Muchos soldados bebían la que se acumulaba en el suelo. Y aun así, siguieron luchando.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"de 40 grados\">Más de 40 grados</div><div class=\"h3 in\" data-cue=\"a gotas\">El agua, a gotas</div><div class=\"h2 red tw in\" data-cue=\"siguieron luchando\" style=\"margin-top:30px\">Y siguieron luchando</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/tunel.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/tunel.jpg",
+     "fy": 0.6
+    },
+    {
+     "clip": "clips/i_cuevas.mp4",
+     "clipStart": 3,
+     "cue": "el agua se racionaba"
+    }
+   ]
   },
   {
    "say": "El 4 de marzo, en plena batalla, aterrizó en Iwo Jima el primer B-29 dañado, con problemas de combustible. Fue el primero de muchos. Hasta el final de la guerra, aviones estadounidenses hicieron más de 2.000 aterrizajes de emergencia en la isla.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 4 de marzo\">4 de marzo de 1945</div><div class=\"h3 in\" data-cue=\"el primer b-29\">Aterriza el primer B-29</div><div class=\"h2 amber tw in\" data-cue=\"mas de 2.000\" style=\"margin-top:30px\">Más de 2.000 aterrizajes de emergencia</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/b29.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/b29.jpg",
+     "cap": "El primer B-29 aterriza en Iwo Jima, 4 de marzo de 1945 (Fuerzas Aéreas de EE. UU.)"
+    },
+    {
+     "clip": "clips/r2_aerodromo.mp4",
+     "cap": "El aeródromo de Iwo Jima · «To the Shores of Iwo Jima» (1945)",
+     "cue": "el primero de muchos"
+    }
+   ]
   },
   {
    "say": "Mientras tanto, de los seis hombres de la foto, tres murieron en la isla. El sargento Michael Strank y el cabo Harlon Block cayeron el 1 de marzo. Franklin Sousley, de 19 años, murió el 21 de marzo, poco antes del final.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 red in\" data-cue=\"michael strank\">Michael Strank · 1 de marzo</div><div class=\"h3 red in\" data-cue=\"harlon block\">Harlon Block · 1 de marzo</div><div class=\"h3 red in\" data-cue=\"franklin sousley\" style=\"margin-top:30px\">Franklin Sousley · 21 de marzo · 19 años</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/bandera.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "clip": "clips/n_bandera.mp4",
+     "clipStart": 3
+    }
+   ]
   },
   {
    "say": "El 16 de marzo, los estadounidenses declararon la isla asegurada. Pero los combates siguieron. En la madrugada del 26 de marzo, unos 300 japoneses atacaron por sorpresa un campamento de pilotos y zapadores junto a un aeródromo. Fue el último gran combate.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 16 de marzo\">16 de marzo: «asegurada»</div><div class=\"h3 in\" data-cue=\"unos 300 japoneses\">26 de marzo: 300 japoneses atacan</div><div class=\"h2 tw in\" data-cue=\"el ultimo gran combate\" style=\"margin-top:30px\">El último gran combate</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_humo2.mp4",
+     "cap": "Combates en Iwo Jima · «To the Shores of Iwo Jima» (1945)"
+    },
+    {
+     "clip": "clips/r2_grupo.mp4",
+     "cap": "Marines · «To the Shores of Iwo Jima» (1945)",
+     "cue": "el ultimo gran combate"
+    }
+   ]
   },
   {
    "say": "Kuribayashi murió en esos últimos días. No se sabe exactamente cómo, y su cuerpo nunca fue identificado. De sus unos 21.000 hombres, solo unos 216 fueron hechos prisioneros. El resto murió, casi todos.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"nunca fue identificado\">Kuribayashi: nunca identificado</div><div class=\"big in\" data-cue=\"unos 216\">216</div><div class=\"h3 red in\" data-cue=\"el resto murio\" style=\"margin-top:30px\">prisioneros de unos 21.000</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/kuribayashi.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/kuribayashi.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Tadamichi Kuribayashi",
+      "role": "General japonés, jefe de la defensa"
+     }
+    },
+    {
+     "clip": "clips/r2_costa.mp4",
+     "cap": "La costa norte de Iwo Jima · «To the Shores of Iwo Jima» (1945)",
+     "cue": "solo unos 216"
+    }
+   ]
   },
   {
    "say": "Los estadounidenses sufrieron unas 26.000 bajas, entre ellas casi 7.000 muertos. Fue una de las pocas grandes batallas del Pacífico en que sus bajas totales superaron a las japonesas. Y el combate más sangriento de la historia del Cuerpo de Marines.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"big in\" data-cue=\"unas 26.000 bajas\">26.000</div><div class=\"h3 red in\" data-cue=\"casi 7.000 muertos\">Casi 7.000 muertos</div><div class=\"h2 tw in\" data-cue=\"el combate mas sangriento\" style=\"margin-top:30px\">La batalla más sangrienta de los marines</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/cementerio.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_cementerio.mp4",
+     "cap": "El cementerio de los marines en Iwo Jima · «To the Shores of Iwo Jima» (1945)"
+    },
+    {
+     "img": "img/cementerio.jpg",
+     "cap": "Entrada del cementerio de la 3.ª División de Marines (Cuerpo de Marines de EE. UU.)",
+     "cue": "el combate mas sangriento"
+    }
+   ]
   },
   {
    "say": "Se concedieron 27 Medallas de Honor, la máxima condecoración de Estados Unidos, por los combates de Iwo Jima: más que en ninguna otra batalla de la guerra. El almirante Chester Nimitz lo resumió en una frase: «Entre los que lucharon en Iwo Jima, el valor fuera de lo común fue una virtud común».",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"big in\" data-cue=\"27 medallas\">27</div><div class=\"h3 in\" data-cue=\"medallas de honor\">Medallas de Honor</div><div class=\"q in\" data-cue=\"una virtud comun\" style=\"margin-top:30px\">«El valor fuera de lo común<br>fue una virtud común»</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/cementerio.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/nimitz.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Chester Nimitz",
+      "role": "Almirante de EE. UU."
+     }
+    }
+   ]
   },
   {
    "say": "Los marines enterraron a sus muertos en tres cementerios provisionales al pie del Suribachi, con filas de cruces blancas. Años después, los restos se llevaron a Estados Unidos. En la isla solo quedó un pequeño monumento en lo alto del volcán.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"tres cementerios\">Tres cementerios provisionales</div><div class=\"h3 dim in\" data-cue=\"cruces blancas\">Cruces blancas</div><div class=\"h2 tw in\" data-cue=\"se llevaron a estados unidos\" style=\"margin-top:30px\">Repatriados a Estados Unidos</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/cementerio.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_cementerio.mp4",
+     "clipStart": 3,
+     "cue": "anos despues"
+    }
+   ]
   },
   {
    "say": "Y la batalla tuvo una consecuencia terrible. Iwo Jima, y poco después Okinawa, convencieron a los mandos estadounidenses de que invadir Japón costaría muchísimas vidas. Ese cálculo pesó en la decisión de usar la bomba atómica.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"y poco despues okinawa\">Iwo Jima · Okinawa</div><div class=\"h3 in\" data-cue=\"muchisimas vidas\">Invadir Japón, a qué precio</div><div class=\"h2 red tw in\" data-cue=\"la bomba atomica\" style=\"margin-top:30px\">Hacia la bomba atómica</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_b29.mp4",
+     "cap": "Bombarderos rumbo a Japón · «To the Shores of Iwo Jima» (1945)"
+    },
+    {
+     "clip": "clips/b_vuelo2.mp4",
+     "cap": "Un B-29 · «Birth of the B-29» (1945)",
+     "cue": "la bomba atomica"
+    }
+   ]
   },
   {
    "say": "Los tres supervivientes de la foto viajaron por todo el país con la gira de bonos. Se llamaban, según se dijo entonces, Rene Gagnon, John Bradley e Ira Hayes. Los aclamaban como héroes. La gira recaudó miles de millones de dólares para la guerra.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la gira de bonos\">La gira de bonos</div><div class=\"h3 in\" data-cue=\"gagnon, john bradley e ira hayes\">Gagnon · Bradley · Hayes</div><div class=\"h2 amber tw in\" data-cue=\"miles de millones\" style=\"margin-top:30px\">Miles de millones de dólares</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/hayes.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Ira Hayes",
+      "role": "Marine pima, uno de los seis de la foto"
+     },
+     "cue": "ira hayes"
+    }
+   ]
   },
   {
    "say": "Ira Hayes era un indio pima de Arizona. No soportaba que le llamaran héroe mientras sus compañeros estaban enterrados en la isla. Cayó en el alcohol. Murió en 1955, con 32 años, en una noche helada, cerca de su casa en la reserva.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"ira hayes\">Ira Hayes</div><div class=\"h3 in\" data-cue=\"un indio pima\">Indio pima de Arizona</div><div class=\"h3 red in\" data-cue=\"murio en 1955\" style=\"margin-top:30px\">Muere en 1955, con 32 años</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/hayes.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Ira Hayes",
+      "role": "Marine pima, uno de los seis de la foto"
+     }
+    }
+   ]
   },
   {
    "say": "Y aquí viene lo más sorprendente. Los nombres no eran del todo correctos. Ya en 1947 se corrigió el primero: uno de los muertos no era Hank Hansen, sino Harlon Block. La madre de Block lo había dicho desde el principio, mirando la foto.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 red tw in\" data-cue=\"no eran del todo correctos\">Los nombres estaban mal</div><div class=\"h3 in\" data-cue=\"harlon block\">1947: Harlon Block, no Hansen</div><div class=\"h3 dim in\" data-cue=\"la madre de block\" style=\"margin-top:30px\">Su madre lo supo al verla</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/bandera.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "clip": "clips/genaust.mp4",
+     "clipStart": 4
+    }
+   ]
   },
   {
    "say": "En 2016, tras una investigación de aficionados e historiadores, el Cuerpo de Marines reconoció que John Bradley no estaba en la foto. Era otro marine, Harold Schultz, que nunca había dicho nada. Y en 2019 se corrigió otro nombre: el de Rene Gagnon, sustituido por Harold Keller.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">Los nombres de la foto</div><div class=\"tl\"><div class=\"e in\" data-cue=\"tras una investigacion\"><div class=\"d\">1947</div><div class=\"t\">Block, no Hansen</div></div><div class=\"e in\" data-cue=\"en 2016\"><div class=\"d\">2016</div><div class=\"t\">Schultz, no Bradley</div></div><div class=\"e in\" data-cue=\"en 2019\"><div class=\"d\">2019</div><div class=\"t\">Keller, no Gagnon</div></div></div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/bandera.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/n_bandera.mp4",
+     "clipStart": 6
+    }
+   ]
   },
   {
    "say": "Es decir: de los tres hombres que hicieron la gira como héroes de la foto, solo Ira Hayes estaba realmente en ella. Los otros dos estuvieron en el Suribachi aquel día, pero no eran los de la imagen.",
    "mood": "tension",
-   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"de los tres hombres\">De los tres de la gira…</div><div class=\"h2 red tw in\" data-cue=\"solo ira hayes\" style=\"margin-top:30px\">…solo Ira Hayes estaba en la foto</div></div>",
-   "bg": "img/playa.jpg"
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"de los tres hombres\">De los tres de la gira…</div><div class=\"h2 red tw in\" data-cue=\"solo ira hayes\" style=\"margin-top:30px\">…solo Ira Hayes estaba en la foto</div></div>",
+   "bg": "img/playa.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/hayes.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Ira Hayes",
+      "role": "Marine pima, uno de los seis de la foto"
+     },
+     "cue": "solo ira hayes"
+    }
+   ]
   },
   {
    "say": "La foto se convirtió en sello de correos en 1945, en carteles, en películas. En 1954 se inauguró junto al cementerio de Arlington, cerca de Washington, una enorme estatua de bronce basada en ella: el monumento al Cuerpo de Marines.",
@@ -292,49 +813,131 @@
    "say": "Para los estadounidenses, aquellas seis figuras empujando un mástil representan el esfuerzo común y el sacrificio. Pero la imagen no muestra a ningún enemigo, ni a ningún muerto. Muestra un instante de esperanza en mitad de una carnicería.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el esfuerzo comun\">Esfuerzo común · sacrificio</div><div class=\"h3 dim in\" data-cue=\"ningun enemigo\">Ni enemigos ni muertos</div><div class=\"h2 amber tw in\" data-cue=\"un instante de esperanza\" style=\"margin-top:30px\">Un instante de esperanza</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/genaust.mp4",
+     "clipStart": 5,
+     "cue": "un instante de esperanza"
+    }
+   ]
   },
   {
    "say": "En Japón, Iwo Jima se recuerda de otra forma. Allí no hubo foto de victoria: hubo miles de soldados muertos en túneles oscuros, y muchos siguen allí. Hoy se calcula que los restos de más de 10.000 soldados japoneses aún no se han recuperado.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"de otra forma\">Japón lo recuerda de otra forma</div><div class=\"h3 dim in\" data-cue=\"tuneles oscuros\">Túneles oscuros</div><div class=\"h2 red tw in\" data-cue=\"mas de 10.000\" style=\"margin-top:30px\">Más de 10.000 sin recuperar</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/tunel.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/tunel.jpg",
+     "zoom": 1.15
+    },
+    {
+     "clip": "clips/i_costa.mp4",
+     "clipStart": 6,
+     "cue": "mas de 10.000"
+    }
+   ]
   },
   {
    "say": "Algunos japoneses no se rindieron nunca. Siguieron escondidos en las cuevas durante años, robando comida a los soldados estadounidenses de la base. Los dos últimos conocidos se entregaron en enero de 1949, casi cuatro años después del final de la batalla.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no se rindieron nunca\">Escondidos en las cuevas</div><div class=\"date in\" data-cue=\"en enero de 1949\">Enero de 1949</div><div class=\"h2 tw in\" data-cue=\"casi cuatro anos\" style=\"margin-top:30px\">Casi cuatro años después</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/tunel.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_ladera.mp4",
+     "clipStart": 3
+    },
+    {
+     "img": "img/tunel.jpg",
+     "fy": 0.3,
+     "cue": "en enero de 1949"
+    }
+   ]
   },
   {
    "say": "Estados Unidos devolvió la isla a Japón en 1968. En 2007, Japón le devolvió su nombre antiguo, Iwo To. Hoy es una base militar y apenas se puede visitar. Desde 1985, veteranos de los dos países se reunieron allí varias veces, en ceremonias de reconciliación.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">Después</div><div class=\"tl\"><div class=\"e in\" data-cue=\"en 1968\"><div class=\"d\">1968</div><div class=\"t\">Vuelve a Japón</div></div><div class=\"e in\" data-cue=\"desde 1985\"><div class=\"d\">1985</div><div class=\"t\">Ceremonias de reconciliación</div></div><div class=\"e in\" data-cue=\"en 2007\"><div class=\"d\">2007</div><div class=\"t\">Se llama Iwo To</div></div></div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/suribachi.jpg",
+     "zoom": 1.2,
+     "cue": "desde 1985"
+    }
+   ]
   },
   {
    "say": "Clint Eastwood contó la batalla en 2006 en dos películas, una desde cada lado: «Banderas de nuestros padres», sobre los hombres de la foto, y «Cartas desde Iwo Jima», basada en parte en las cartas de Kuribayashi a su familia.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 2006\">2006</div><div class=\"h3 in\" data-cue=\"banderas de nuestros padres\">«Banderas de nuestros padres»</div><div class=\"h3 in\" data-cue=\"cartas desde iwo jima\" style=\"margin-top:30px\">«Cartas desde Iwo Jima»</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "clip": "clips/i_isla.mp4",
+     "clipStart": 6
+    },
+    {
+     "img": "img/kuribayashi.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Tadamichi Kuribayashi",
+      "role": "General japonés, jefe de la defensa"
+     },
+     "cue": "las cartas de kuribayashi"
+    }
+   ]
   },
   {
    "say": "Una foto puede decir mucho, pero nunca lo dice todo. Detrás de aquella bandera hay tres hombres que no volvieron, nombres equivocados durante setenta años, un fotógrafo acusado de mentir y miles de soldados de los dos lados que nadie fotografió nunca.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"nunca lo dice todo\">Una foto nunca lo dice todo</div><div class=\"h3 dim in\" data-cue=\"nombres equivocados\">Nombres equivocados durante décadas</div><div class=\"h2 amber tw in\" data-cue=\"nadie fotografio\" style=\"margin-top:30px\">Y los que nadie fotografió</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/bandera.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_bandera.mp4",
+     "clipStart": 4
+    },
+    {
+     "clip": "clips/r2_cementerio.mp4",
+     "clipStart": 2,
+     "cue": "tres hombres que no volvieron"
+    }
+   ]
   },
   {
    "say": "Porque los símbolos nos ayudan a recordar. Pero recordar de verdad es saber también lo que el símbolo no enseña.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"porque los simbolos\">Los símbolos nos ayudan a recordar.<br>Recordar de verdad es saber lo que no enseñan.</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/genaust.mp4",
+     "clipStart": 3
+    }
+   ]
   },
   {
    "say": "En el próximo capítulo seguiremos contando las historias que marcaron la Segunda Guerra Mundial. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿sabías que la famosa foto fue en realidad la segunda bandera?",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">Muy pronto</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: NPS y USMC History Division («Closing In: Marines in the Seizure of Iwo Jima»), Marine Corps University, National WWII Museum, Encyclopaedia Britannica, Associated Press, informes del Cuerpo de Marines (2016 y 2019). Imágenes y película: US Marine Corps, US Navy y NARA (dominio público). Datos de bajas aproximados.</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/i_isla.mp4",
+     "clipStart": 2
+    }
+   ]
   }
  ],
  "thumb": {
