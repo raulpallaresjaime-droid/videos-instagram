@@ -33,7 +33,6 @@
    "shade": true,
    "html": "<div class=\"ov left\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 16</div><div class=\"h1 in\" data-cue=\"josef mengele\">Mengele</div><div class=\"date in\" data-cue=\"escapar durante 34 anos\" style=\"margin-top:30px\">34 años sin ser juzgado</div></div>",
    "bg": "img/rampa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/mengele.jpg",
@@ -49,7 +48,8 @@
      "cap": "La vía de Birkenau · Película soviética de la liberación de Auschwitz (1945)",
      "cue": "en la rampa"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Josef Mengele nació en 1911 en Günzburg, un pueblo de Baviera, en una familia rica. Su padre tenía una fábrica de maquinaria agrícola que daba trabajo a buena parte del pueblo. Era el hijo mayor, buen estudiante, educado, ambicioso.",
@@ -92,21 +92,20 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"otmar von verschuer\">Otmar von Verschuer</div><div class=\"h3 in\" data-cue=\"estudiaba a gemelos\">Estudiaba gemelos</div><div class=\"h3 red in\" data-cue=\"el destinatario\" style=\"margin-top:30px\">El destinatario</div></div>",
    "bg": "img/rampa.jpg",
-   "side": "right",
    "shade": true,
    "imgs": [
     {
      "clip": "clips/d_despacho.mp4",
      "cap": "«Why We Fight: Divide and Conquer» (1943)"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Mengele se afilió al partido nazi en 1937 y a las SS en 1938. Cuando empezó la guerra, sirvió como médico en una división de las Waffen-SS en el frente del este. Allí fue condecorado y herido en 1942.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">Su carrera</div><div class=\"tl\"><div class=\"e in\" data-cue=\"partido nazi\"><div class=\"d\">1937</div><div class=\"t\">Partido nazi</div></div><div class=\"e in\" data-cue=\"a las ss en 1938\"><div class=\"d\">1938</div><div class=\"t\">SS</div></div><div class=\"e in\" data-cue=\"herido en 1942\"><div class=\"d\">1942</div><div class=\"t\">Herido en el este</div></div></div></div>",
    "bg": "img/rampa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/mengele.jpg",
@@ -122,7 +121,8 @@
      "cap": "Tropas alemanas en el este · «Why We Fight: The Battle of Russia» (1943)",
      "cue": "frente del este"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "El 30 de mayo de 1943, con 32 años, llegó a Auschwitz como médico de las SS. Parece que pidió él mismo el destino. Para alguien obsesionado con la herencia y la raza, el campo era un laboratorio sin límites.",
@@ -301,7 +301,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no tenian valor cientifico\">Sin valor científico</div><div class=\"h3 in\" data-cue=\"una idea falsa\">Basados en una idea falsa</div><div class=\"h2 red in tw\" data-cue=\"al instituto de verschuer\" style=\"margin-top:30px\">Envíos a Berlín</div></div>",
    "bg": "img/rampa.jpg",
-   "side": "right",
    "shade": true,
    "imgs": [
     {
@@ -313,7 +312,8 @@
      "clipStart": 4,
      "cue": "enviaba muestras"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "También estudiaba a personas con enanismo, a gemelos adultos, a presos con heterocromía, es decir, con un ojo de cada color. Para él, las personas eran casos interesantes. Nada más.",
@@ -521,7 +521,6 @@
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"la argentina de peron\">La Argentina de Perón</div><div class=\"h3 in\" data-cue=\"decenas de criminales nazis\">Decenas de criminales nazis</div><div class=\"h3 in\" data-cue=\"su familia le enviaba dinero\" style=\"margin-top:20px\">Dinero de la familia · negocios</div></div>",
    "shade": true,
    "bg": "img/buenosaires.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/peron.jpg",
@@ -537,14 +536,14 @@
      "cap": "Buenos Aires, hacia 1950",
      "cue": "buenos aires"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Se sentía tan seguro que en 1956 recuperó su nombre verdadero. Viajó a Europa, se encontró con su hijo Rolf, al que presentaron como un «tío», y se casó con la viuda de su hermano. Nadie lo molestó.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1956\">1956</div><div class=\"h2 in tw\" data-cue=\"su nombre verdadero\">Recupera su nombre</div><div class=\"h3 in\" data-cue=\"su hijo rolf\" style=\"margin-top:20px\">Ve a su hijo Rolf</div><div class=\"h3 red in\" data-cue=\"nadie lo molesto\">Nadie lo molesta</div></div>",
    "bg": "img/rampa.jpg",
-   "side": "right",
    "shade": true,
    "imgs": [
     {
@@ -560,7 +559,8 @@
      },
      "cue": "recupero su nombre"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Todo cambió a finales de los años cincuenta. En Alemania, un fiscal se empeñó en buscarlo y en 1959 se dictó una orden de detención. Mengele huyó a Paraguay, gobernado por el dictador Alfredo Stroessner, de origen alemán, y consiguió la nacionalidad paraguaya.",
@@ -587,7 +587,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en mayo de 1960\">Mayo de 1960</div><div class=\"h3 in\" data-cue=\"adolf eichmann\">Capturan a Eichmann</div><div class=\"h2 red in tw\" data-cue=\"ya se habia ido\" style=\"margin-top:30px\">Mengele ya se había ido</div></div>",
    "bg": "img/rampa.jpg",
-   "side": "right",
    "shade": true,
    "imgs": [
     {
@@ -609,7 +608,8 @@
      "cap": "El tribunal de Jerusalén · Universal Newsreel (1961)",
      "cue": "llegaron a buscarlo"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Aterrorizado, Mengele se escondió en Brasil. Vivió en granjas del interior con un matrimonio de inmigrantes húngaros, y después en las afueras de São Paulo. Se volvió paranoico: tenía perros, una torre de vigilancia y miedo de cada desconocido.",
@@ -634,7 +634,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"vivia en paraguay\">«Vive en Paraguay»</div><div class=\"h2 in tw\" data-cue=\"simon wiesenthal\" style=\"margin-top:20px\">Simon Wiesenthal</div><div class=\"h3 red in\" data-cue=\"se equivocaban\" style=\"margin-top:20px\">Se equivocaban</div></div>",
    "bg": "img/rampa.jpg",
-   "side": "right",
    "shade": true,
    "imgs": [
     {
@@ -650,7 +649,8 @@
      },
      "cue": "simon wiesenthal"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "En 1978, Hollywood estrenó «Los niños del Brasil», una película en la que un Mengele de ficción, escondido en Sudamérica, intentaba crear clones de Hitler. El verdadero Mengele vivía entonces a pocos kilómetros de São Paulo. Murió unos meses después del estreno.",
@@ -689,7 +689,6 @@
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"cartas y diarios\">Cartas y diarios</div><div class=\"h3 in\" data-cue=\"en los que defendia\">Defendía la «higiene racial»</div><div class=\"h2 red in tw\" data-cue=\"solo por si mismo\" style=\"margin-top:30px\">Compasión solo por sí mismo</div></div>",
    "bg": "img/rampa.jpg",
-   "side": "right",
    "shade": true,
    "imgs": [
     {
@@ -697,14 +696,14 @@
      "clipStart": 4,
      "cue": "cartas y diarios"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "En 1977, su hijo Rolf viajó a Brasil para verlo y preguntarle por Auschwitz. Pasó unos días con él. Años después contó lo que encontró: un hombre que no se arrepentía de nada, que decía que no había hecho daño a nadie y que solo había cumplido su deber.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1977\">1977</div><div class=\"h2 in tw\" data-cue=\"su hijo rolf\">Su hijo Rolf</div><div class=\"h3 red in\" data-cue=\"no se arrepentia de nada\" style=\"margin-top:30px\">No se arrepentía de nada</div></div>",
    "bg": "img/rampa.jpg",
-   "side": "right",
    "shade": true,
    "imgs": [
     {
@@ -718,7 +717,8 @@
      "cap": "Supervivientes de Auschwitz · Película soviética de la liberación de Auschwitz (1945)",
      "cue": "no habia hecho dano"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Rolf no lo denunció. Más tarde dijo que no fue capaz de entregar a su propio padre. Pero se cambió el apellido, y condenó públicamente lo que había hecho. Dos años después de aquella visita, Mengele murió en la playa de Bertioga.",
@@ -793,7 +793,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"sus victimas\">Las víctimas</div><div class=\"h2 in tw\" data-cue=\"eva mozes\" style=\"margin-top:20px\">Eva y Miriam Mozes</div><div class=\"h3 in\" data-cue=\"diez anos\">10 años · gemelas</div></div>",
    "bg": "img/rampa.jpg",
-   "side": "right",
    "shade": true,
    "imgs": [
     {
@@ -809,7 +808,8 @@
      },
      "cue": "eva mozes"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "En la rampa las separaron de sus padres y de sus dos hermanas mayores. Nunca volvieron a verlas. Eva enfermó gravemente tras una inyección. Mengele dijo, riéndose, que solo le quedaban dos semanas de vida. Ella se juró sobrevivir.",
@@ -859,7 +859,6 @@
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"miriam murio en 1993\">Miriam · muere en 1993</div><div class=\"h2 in tw\" data-cue=\"eva fundo\" style=\"margin-top:20px\">Eva funda un museo</div><div class=\"h3 in\" data-cue=\"contar lo que habia pasado\">Contar lo que pasó</div></div>",
    "bg": "img/rampa.jpg",
-   "side": "right",
    "shade": true,
    "imgs": [
     {
@@ -867,14 +866,14 @@
      "cap": "Eva Mozes Kor con estudiantes, 2011",
      "cue": "eva fundo"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "En 1995, en Auschwitz, Eva leyó una declaración en la que perdonaba a Mengele. Fue muy discutida, incluso entre otros supervivientes. Ella explicaba que perdonar no era olvidar ni justificar, sino dejar de ser una víctima. Murió en 2019, durante una visita a Auschwitz con estudiantes.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1995\">1995 · Auschwitz</div><div class=\"h2 in tw\" data-cue=\"perdonaba a mengele\">Perdona a Mengele</div><div class=\"q in\" data-cue=\"perdonar no era olvidar\" style=\"margin-top:20px\">«Perdonar no es olvidar»</div><div class=\"h3 dim in\" data-cue=\"murio en 2019\">Muere en 2019</div></div>",
    "bg": "img/rampa.jpg",
-   "side": "right",
    "shade": true,
    "imgs": [
     {
@@ -891,7 +890,8 @@
      },
      "cue": "murio en 2019"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Aquel mismo día, en Auschwitz, la acompañaba un antiguo médico de las SS del campo, Hans Münch, que había sido absuelto tras la guerra. Münch firmó un documento en el que confirmaba la existencia de las cámaras de gas, para responder a quienes negaban el Holocausto.",
@@ -917,7 +917,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"otmar von verschuer\">Verschuer</div><div class=\"h3 in\" data-cue=\"nunca fue juzgado\">Nunca juzgado</div><div class=\"h3 red in\" data-cue=\"profesor universitario\" style=\"margin-top:30px\">Siguió de catedrático</div></div>",
    "bg": "img/rampa.jpg",
-   "side": "right",
    "shade": true,
    "imgs": [
     {
@@ -930,7 +929,8 @@
      "clipStart": 6,
      "cue": "muchos medicos"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Entre 1963 y 1965 se celebró en Frankfurt el gran juicio de Auschwitz contra 22 acusados. Mengele estaba en la lista de buscados, pero su silla estuvo vacía. Su familia, mientras tanto, siguió dirigiendo la fábrica de Günzburg.",
@@ -969,7 +969,6 @@
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h2 red in tw\" data-cue=\"murio libre\">Murió libre</div><div class=\"h3 in\" data-cue=\"gracias a victimas como eva\" style=\"margin-top:30px\">Gracias a sus víctimas, sabemos</div></div>",
    "bg": "img/rampa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/mengele.jpg",
@@ -984,7 +983,8 @@
      "clipStart": 6,
      "cue": "gracias a victimas como eva"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Porque la ciencia sin conciencia no es progreso. Es solo otra forma de crueldad.",
