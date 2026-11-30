@@ -123,7 +123,7 @@
    "imgs": [
     {
      "clip": "clips/n_himmler.mp4",
-     "cap": "Heinrich Himmler, jefe de las SS · «Why We Fight: The Nazis Strike» (1943)"
+     "dark": true
     },
     {
      "clip": "clips/d_civiles_miedo.mp4",
@@ -139,6 +139,10 @@
    "bg": "img/villa.jpg",
    "imgs": [
     {
+     "img": "img/babi_yar.jpg",
+     "cap": "El barranco de Babi Yar, Kiev"
+    },
+    {
      "clip": "clips/d_mujeres.mp4",
      "cap": "Mujeres y niños bajo la ocupación · «Why We Fight: Divide and Conquer» (1943)",
      "cue": "en solo dos dias"
@@ -151,6 +155,10 @@
    "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"eran lentos\">«Demasiado lentos»</div><div class=\"date in\" data-cue=\"el 8 de diciembre de 1941\" style=\"margin-top:30px\">8 de diciembre de 1941</div><div class=\"h1 red in tw\" data-cue=\"chelmno\">Chelmno</div><div class=\"h3 in\" data-cue=\"camiones\">Camiones de gas</div></div>",
    "bg": "img/villa.jpg",
    "imgs": [
+    {
+     "img": "img/chelmno.jpg",
+     "cap": "Chelmno, hoy lugar de memoria"
+    },
     {
      "clip": "clips/d_refugiados.mp4",
      "dark": true,
@@ -240,7 +248,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h1 in\" data-t=\"0.2\">Reinhard<br>Heydrich</div><div class=\"h3 in\" data-cue=\"tenia 37 anos\">37 años</div><div class=\"h3 in\" data-cue=\"gestapo\">Gestapo · SD · policía</div><div class=\"h3 red in\" data-cue=\"mas temidos\" style=\"margin-top:30px\">Uno de los más temidos</div></div>",
    "bg": "img/villa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/heydrich.jpg",
@@ -255,14 +262,14 @@
      "cap": "Oficiales de las SS · «Why We Fight: The Nazis Strike» (1943)",
      "cue": "la gestapo"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Su carrera había empezado con un fracaso. En 1931 lo expulsaron de la Marina alemana por un asunto de honor con una mujer. Sin trabajo, se afilió al partido nazi y Heinrich Himmler le encargó crear el servicio de espionaje de las SS. Diez años después, controlaba la policía de todo el Reich.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1931\">1931</div><div class=\"h3 in\" data-cue=\"lo expulsaron\">Expulsado de la Marina</div><div class=\"h3 in\" data-cue=\"heinrich himmler\">Himmler lo recluta</div><div class=\"h2 red in tw\" data-cue=\"controlaba la policia\" style=\"margin-top:30px\">Jefe de la policía del Reich</div></div>",
    "bg": "img/villa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/heydrich.jpg",
@@ -284,22 +291,28 @@
      "dark": true,
      "cue": "diez anos despues"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "A finales de noviembre de 1941 envió las invitaciones. La reunión estaba prevista para el 9 de diciembre. Pero se aplazó en el último momento. Dos días antes, Japón había atacado Pearl Harbor, y Alemania estaba a punto de declarar la guerra a Estados Unidos.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"envio las invitaciones\">Invitaciones</div><div class=\"date in\" data-cue=\"el 9 de diciembre\">9 de diciembre de 1941</div><div class=\"h2 red in tw\" data-cue=\"se aplazo\">Aplazada</div><div class=\"h3 in\" data-cue=\"pearl harbor\">Pearl Harbor</div></div>",
    "shade": true,
-   "bg": "img/villa.jpg",
+   "bg": "img/invitacion.jpg",
    "imgs": [
     {
      "clip": "clips/d_pasillo.mp4",
      "cap": "Funcionarios del régimen · «Why We Fight: Divide and Conquer» (1943)"
     },
     {
-     "img": "img/villa_lago.jpg",
-     "dark": true,
+     "img": "img/invitacion.jpg",
+     "cap": "Invitación de Heydrich a la reunión, noviembre de 1941",
+     "cue": "envio las invitaciones"
+    },
+    {
+     "clip": "clips/d_edificio.mp4",
+     "cap": "Un ministerio · «Why We Fight: Divide and Conquer» (1943)",
      "cue": "el 9 de diciembre"
     }
    ]
@@ -309,7 +322,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 12 de diciembre\">12 de diciembre de 1941</div><div class=\"h2 in tw\" data-cue=\"hitler hablo\">Hitler habla</div><div class=\"h3 red in\" data-cue=\"toda europa\" style=\"margin-top:30px\">Objetivo: toda Europa</div></div>",
    "bg": "img/villa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/hitler.jpg",
@@ -325,7 +337,8 @@
      "cap": "Hitler y su círculo · «Why We Fight: Divide and Conquer» (1943)",
      "cue": "el diario de goebbels"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Llegó el 20 de enero. Sentados a la mesa había quince hombres. Ocho eran altos cargos del Estado: secretarios de Estado de los ministerios de Interior, Justicia, Exteriores, del Plan Cuatrienal y de los territorios ocupados del este, más representantes de la Cancillería y del partido.",
@@ -342,6 +355,12 @@
      "clipStart": 6,
      "cap": "Altos cargos alrededor de una mesa · «Why We Fight: Divide and Conquer» (1943)",
      "cue": "quince hombres"
+    },
+    {
+     "clip": "clips/d_generales_mapa.mp4",
+     "clipStart": 3,
+     "dark": true,
+     "cue": "ocho eran altos cargos"
     }
    ]
   },
@@ -368,7 +387,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h1 in\" data-cue=\"adolf eichmann\">Adolf<br>Eichmann</div><div class=\"h3 in\" data-cue=\"las deportaciones\">Organizador de las deportaciones</div><div class=\"h3 amber in\" data-cue=\"redacto el acta\" style=\"margin-top:30px\">Él redactó el acta</div></div>",
    "bg": "img/villa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/eichmann.jpg",
@@ -385,14 +403,14 @@
      "dark": true,
      "cue": "redacto el acta"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Eichmann no era un ideólogo brillante. Había crecido en Austria y había sido vendedor de una compañía de petróleo. Entró en las SS en 1932 y se especializó en la «cuestión judía». En 1938, en Viena, dirigió la oficina que obligaba a los judíos a emigrar dejando atrás casi todo lo que tenían.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"vendedor\">Antes: vendedor</div><div class=\"date in\" data-cue=\"en 1932\">1932 · entra en las SS</div><div class=\"h2 in tw\" data-cue=\"en 1938, en viena\" style=\"margin-top:20px\">Viena, 1938</div><div class=\"h3 red in\" data-cue=\"dejando atras\">Expulsar y despojar</div></div>",
    "bg": "img/villa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/eichmann.jpg",
@@ -405,14 +423,14 @@
      "cap": "Viena, 1938 · «Why We Fight: The Nazis Strike» (1943)",
      "cue": "en 1938, en viena"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Heydrich abrió la sesión dejando claro quién mandaba: Göring le había encargado la solución final y todos los ministerios debían coordinarse con él. Después hizo balance. Hasta octubre de 1941, unos 537.000 judíos habían emigrado o habían sido expulsados del Reich.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"quien mandaba\">Heydrich toma el mando</div><div class=\"big in\" data-cue=\"unos 537.000\" style=\"margin-top:30px\">537.000</div><div class=\"h3 in\" data-cue=\"unos 537.000\">judíos emigrados o expulsados</div></div>",
    "bg": "img/villa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/heydrich.jpg",
@@ -428,21 +446,22 @@
      "cap": "Judíos obligados a emigrar · «Why We Fight: The Nazis Strike» (1943)",
      "cue": "unos 537.000"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Pero la emigración se había prohibido. A partir de ahora, dijo Heydrich, la «solución» sería otra: la «evacuación» de los judíos hacia el este. Era una palabra técnica, aséptica. Todos los presentes sabían lo que significaba.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"se habia prohibido\">Emigración: prohibida</div><div class=\"h1 red in tw\" data-cue=\"evacuacion\">«Evacuación»</div><div class=\"h3 in\" data-cue=\"todos los presentes\" style=\"margin-top:30px\">Todos sabían qué significaba</div></div>",
-   "bg": "img/villa.jpg",
+   "bg": "img/documento.jpg",
    "imgs": [
     {
-     "img": "img/carta.jpg",
-     "cap": "La «solución final» en los documentos del régimen"
+     "clip": "clips/n_multitud.mp4",
+     "cap": "Alemania, años treinta · «Why We Fight: The Nazis Strike» (1943)"
     },
     {
-     "clip": "clips/a_via_tren.mp4",
-     "dark": true,
+     "clip": "clips/a_alambrada_pasillo.mp4",
+     "cap": "Alambradas de Auschwitz · Película soviética de la liberación de Auschwitz (1945)",
      "cue": "evacuacion"
     }
    ]
@@ -544,8 +563,17 @@
    "bg": "img/villa.jpg",
    "imgs": [
     {
-     "clip": "clips/d_madre_bebe.mp4",
-     "cap": "Una madre con su hijo · «Why We Fight: Divide and Conquer» (1943)",
+     "img": "img/sanz_briz.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Ángel Sanz Briz",
+      "role": "Encargado de negocios de España en Budapest"
+     },
+     "cue": "angel sanz briz"
+    },
+    {
+     "clip": "clips/d_madre_nino.mp4",
+     "cap": "Una madre con su hija · «Why We Fight: Divide and Conquer» (1943)",
      "cue": "salvo a unos 5.000"
     }
    ]
@@ -554,11 +582,17 @@
    "say": "Luego llegó la parte más escalofriante del acta. Los judíos capaces de trabajar serían llevados en grandes columnas al este para construir carreteras. Y, según el acta, «una gran parte desaparecerá sin duda por disminución natural».",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"construir carreteras\">Columnas de trabajo hacia el este</div><div class=\"q in\" data-cue=\"una gran parte desaparecera\" style=\"margin-top:30px\">«Una gran parte desaparecerá<br>sin duda por disminución natural»</div></div>",
-   "bg": "img/villa.jpg",
+   "bg": "img/documento.jpg",
    "imgs": [
     {
-     "clip": "clips/d_refugiados.mp4",
+     "clip": "clips/d_refugiados2.mp4",
+     "clipStart": 6,
      "cap": "Columnas de civiles · «Why We Fight: Divide and Conquer» (1943)"
+    },
+    {
+     "img": "img/documento.jpg",
+     "cap": "El acta de la conferencia de Wannsee",
+     "cue": "una gran parte desaparecera"
     }
    ]
   },
@@ -566,8 +600,12 @@
    "say": "¿Y los que sobrevivieran? El acta lo decía así: tendrían que ser «tratados en consecuencia», porque eran los más resistentes y podrían dar origen a una nueva comunidad judía. Nadie escribió la palabra matar. No hacía falta.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"tratados en consecuencia\">«Tratados en consecuencia»</div><div class=\"h2 red in tw\" data-cue=\"nadie escribio\" style=\"margin-top:40px\">Nadie escribió «matar»</div></div>",
-   "bg": "img/villa.jpg",
+   "bg": "img/documento.jpg",
    "imgs": [
+    {
+     "img": "img/documento.jpg",
+     "dark": true
+    },
     {
      "clip": "clips/a_sup_caras.mp4",
      "cap": "Supervivientes de Auschwitz, 1945 · Película soviética de la liberación de Auschwitz (1945)",
@@ -580,7 +618,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"veinte anos despues\">1961 · Jerusalén</div><div class=\"h2 in tw\" data-cue=\"sin rodeos\">«Se habló sin rodeos»</div><div class=\"h3 in\" data-cue=\"lenguaje de oficina\" style=\"margin-top:30px\">El acta, en lenguaje de oficina</div></div>",
    "bg": "img/villa.jpg",
-   "side": "right",
    "imgs": [
     {
      "clip": "clips/e_eichmann.mp4",
@@ -591,7 +628,8 @@
      "cap": "El tribunal de Jerusalén · Noticiario Universal",
      "cue": "lenguaje de oficina"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "El acta también preveía una excepción. Los judíos alemanes de más de 65 años y los veteranos condecorados de la Primera Guerra Mundial no serían «evacuados», sino enviados a un «gueto para ancianos»: Theresienstadt, en la actual República Checa. Servía para tranquilizar a los alemanes que preguntaran.",
@@ -601,9 +639,18 @@
    "bg": "img/villa.jpg",
    "imgs": [
     {
+     "img": "img/theresienstadt.jpg",
+     "cap": "Theresienstadt"
+    },
+    {
      "clip": "clips/d_anciano.mp4",
      "cap": "Un anciano · «Why We Fight: Divide and Conquer» (1943)",
      "cue": "veteranos condecorados"
+    },
+    {
+     "clip": "clips/n_madre.mp4",
+     "dark": true,
+     "cue": "tranquilizar"
     }
    ]
   },
@@ -613,6 +660,10 @@
    "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"unas 35.000\">≈ 35.000</div><div class=\"h3 in\" data-cue=\"murieron alli\">muertos en el gueto</div><div class=\"big red in\" data-cue=\"unas 88.000\" style=\"margin-top:20px\">≈ 88.000</div><div class=\"h3 in\" data-cue=\"deportadas desde alli\">deportados al este</div></div>",
    "bg": "img/villa.jpg",
    "imgs": [
+    {
+     "img": "img/theresienstadt2.jpg",
+     "cap": "Theresienstadt"
+    },
     {
      "clip": "clips/a_anciano.mp4",
      "cap": "Un superviviente · Película soviética de la liberación de Auschwitz (1945)",
@@ -629,7 +680,7 @@
     {
      "clip": "clips/d_mesa.mp4",
      "clipStart": 3,
-     "dark": true
+     "cap": "Altos cargos reunidos · «Why We Fight: Divide and Conquer» (1943)"
     },
     {
      "clip": "clips/d_nina.mp4",
@@ -643,7 +694,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"wilhelm stuckart\">Wilhelm Stuckart · Interior</div><div class=\"h2 red in tw\" data-cue=\"esterilizarlos\">«Esterilizarlos»</div></div>",
    "bg": "img/villa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/stuckart.jpg",
@@ -660,14 +710,14 @@
      "dark": true,
      "cue": "esterilizarlos"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "El representante de la Polonia ocupada, Josef Bühler, pidió que se empezara por su territorio, donde vivían más de dos millones de judíos según la lista. Allí, dijo, el transporte no era un problema y la mayoría no podía trabajar. Quería que se los llevaran cuanto antes.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"josef buhler\">Josef Bühler · Gobierno General</div><div class=\"big in\" data-cue=\"mas de dos millones\">+2.000.000</div><div class=\"h2 red in tw\" data-cue=\"cuanto antes\" style=\"margin-top:20px\">«Cuanto antes»</div></div>",
    "bg": "img/villa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/buhler.jpg",
@@ -684,11 +734,12 @@
      "cue": "el transporte"
     },
     {
-     "img": "img/dep_lodz2.jpg",
+     "clip": "clips/a_mujeres_salen.mp4",
      "dark": true,
      "cue": "cuanto antes"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Y eso fue todo. Unos noventa minutos. Según contó Eichmann, al final Heydrich, satisfecho, se sentó junto a la chimenea con él y con Müller, y se sirvió coñac. Era, dijo, la primera vez que lo veía beber en horas de trabajo.",
@@ -712,13 +763,23 @@
    "say": "Eichmann redactó el acta, quince páginas, y se hicieron treinta copias numeradas, con el sello de «asunto secreto del Reich». Se enviaron a los ministerios. Casi todas se destruyeron al final de la guerra.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"redacto el acta\">El acta</div><div class=\"h3 in\" data-cue=\"treinta copias\">30 copias · «Asunto secreto del Reich»</div><div class=\"h3 red in\" data-cue=\"se destruyeron\" style=\"margin-top:30px\">Casi todas, destruidas</div></div>",
-   "bg": "img/villa.jpg",
+   "shade": true,
+   "bg": "img/documento.jpg",
    "imgs": [
+    {
+     "img": "img/documento.jpg",
+     "cap": "El acta de Wannsee"
+    },
     {
      "clip": "clips/d_papeles.mp4",
      "clipStart": 4,
-     "dark": true,
+     "cap": "Funcionarios con documentos · «Why We Fight: Divide and Conquer» (1943)",
      "cue": "treinta copias"
+    },
+    {
+     "clip": "clips/d_jovenes.mp4",
+     "dark": true,
+     "cue": "se destruyeron"
     }
    ]
   },
@@ -726,11 +787,16 @@
    "say": "Pero una sobrevivió: la copia número 16, la que había recibido el Ministerio de Asuntos Exteriores. En 1947, investigadores estadounidenses la encontraron entre los archivos del ministerio. Desde entonces es una de las pruebas más importantes del Holocausto.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"la copia numero 16\">Copia n.º 16</div><div class=\"date in\" data-cue=\"en 1947\">1947 · encontrada</div><div class=\"h3 amber in\" data-cue=\"una de las pruebas\" style=\"margin-top:30px\">Prueba clave del Holocausto</div></div>",
-   "bg": "img/villa.jpg",
+   "bg": "img/documento.jpg",
    "imgs": [
     {
-     "img": "img/carta.jpg",
+     "img": "img/invitacion.jpg",
      "dark": true
+    },
+    {
+     "clip": "clips/k_sala.mp4",
+     "cap": "La sala de los juicios de Núremberg · Noticiario Universal",
+     "cue": "en 1947"
     }
    ]
   },
@@ -739,8 +805,17 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"robert kempner\">Robert Kempner</div><div class=\"h3 in\" data-cue=\"habia huido\">Huyó del nazismo · vuelve como fiscal</div><div class=\"date in\" data-cue=\"en 1948\" style=\"margin-top:20px\">1948 · Núremberg</div><div class=\"h3 red in\" data-cue=\"los altos cargos\">Juicio a los ministerios</div></div>",
    "shade": true,
-   "bg": "img/villa.jpg",
+   "bg": "img/documento.jpg",
    "imgs": [
+    {
+     "img": "personas/kempner.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Robert Kempner",
+      "role": "Fiscal estadounidense en Núremberg"
+     },
+     "cue": "robert kempner"
+    },
     {
      "clip": "clips/k_fiscal.mp4",
      "cap": "Un fiscal en la sala de Núremberg · Noticiario Universal",
@@ -754,6 +829,15 @@
    "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">Operación Reinhard</div><div class=\"tl\"><div class=\"e in\" data-cue=\"belzec\"><div class=\"d\">Mar. 1942</div><div class=\"t\">Belzec</div></div><div class=\"e in\" data-cue=\"sobibor\"><div class=\"d\">May. 1942</div><div class=\"t\">Sobibor</div></div><div class=\"e in\" data-cue=\"treblinka\"><div class=\"d\">Jul. 1942</div><div class=\"t\">Treblinka</div></div></div></div>",
    "bg": "img/villa.jpg",
    "imgs": [
+    {
+     "img": "img/treblinka.jpg",
+     "cap": "Treblinka, hoy: una piedra por cada comunidad destruida"
+    },
+    {
+     "img": "img/belzec.jpg",
+     "cap": "Belzec, hoy lugar de memoria",
+     "cue": "belzec"
+    },
     {
      "clip": "clips/a_birk_panorama.mp4",
      "dark": true,
@@ -790,9 +874,14 @@
      "cap": "La vía de Birkenau · Película soviética de la liberación de Auschwitz (1945)"
     },
     {
+     "clip": "clips/n_maletines.mp4",
+     "dark": true,
+     "cue": "tarifa de grupo"
+    },
+    {
      "clip": "clips/a_maletas.mp4",
      "clipStart": 6,
-     "dark": true,
+     "cap": "Maletas de los deportados · Película soviética de la liberación de Auschwitz (1945)",
      "cue": "bienes robados"
     }
    ]
@@ -819,7 +908,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 27 de mayo de 1942\">27 de mayo de 1942 · Praga</div><div class=\"h2 in tw\" data-cue=\"atacaron su coche\">Atentado</div><div class=\"h3 red in\" data-cue=\"el 4 de junio\">Muere el 4 de junio</div></div>",
    "bg": "img/villa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/heydrich.jpg",
@@ -829,7 +917,8 @@
       "role": "Jefe de la Oficina Central de Seguridad del Reich"
      }
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "La venganza nazi fue terrible. El pueblo checo de Lidice fue arrasado: fusilaron a todos los hombres y deportaron a las mujeres y a los niños, la mayoría de los cuales fueron asesinados. Y el nombre de Heydrich se dio a la operación que puso en marcha los campos de exterminio: Operación Reinhard.",
@@ -841,6 +930,11 @@
     {
      "img": "img/lidice.jpg",
      "cap": "Lidice tras su destrucción, junio de 1942"
+    },
+    {
+     "img": "img/lidice_ninos.jpg",
+     "cap": "Memorial a los niños de Lidice",
+     "cue": "operacion reinhard"
     }
    ]
   },
@@ -851,6 +945,24 @@
    "shade": true,
    "bg": "img/villa.jpg",
    "imgs": [
+    {
+     "img": "personas/freisler.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Roland Freisler",
+      "role": "Secretario de Estado de Justicia"
+     },
+     "cue": "roland freisler"
+    },
+    {
+     "img": "personas/meyer.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Alfred Meyer",
+      "role": "Secretario de Estado de los territorios del este"
+     },
+     "cue": "alfred meyer"
+    },
     {
      "clip": "clips/g_acusados.mp4",
      "cap": "Los acusados de Núremberg · Noticiario Universal",
@@ -875,9 +987,18 @@
      "cue": "wilhelm stuckart"
     },
     {
+     "img": "personas/klopfer.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Gerhard Klopfer",
+      "role": "Representante del partido nazi"
+     },
+     "cue": "gerhard klopfer"
+    },
+    {
      "clip": "clips/g_banquillo.mp4",
      "cap": "Banquillo de los acusados en Núremberg · Noticiario Universal",
-     "cue": "gerhard klopfer"
+     "cue": "asesor fiscal"
     }
    ]
   },
@@ -886,7 +1007,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h1 in\" data-t=\"0.2\">Eichmann</div><div class=\"h3 in\" data-cue=\"huyo a argentina\">Huye a Argentina</div><div class=\"date in\" data-cue=\"en mayo de 1960\">Mayo de 1960 · capturado</div><div class=\"h2 red in\" data-cue=\"ahorcado en 1962\">Ahorcado en 1962</div></div>",
    "bg": "img/villa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/eichmann.jpg",
@@ -897,24 +1017,39 @@
      }
     },
     {
+     "clip": "clips/e_cabina.mp4",
+     "cap": "Eichmann en la cabina de cristal, Jerusalén 1961 · Noticiario Universal",
+     "cue": "en mayo de 1960"
+    },
+    {
      "clip": "clips/e_publico.mp4",
      "cap": "El público del juicio · Noticiario Universal",
      "cue": "ahorcado en 1962"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "En su juicio repitió una y otra vez la misma idea: que él solo era un funcionario que cumplía órdenes. La filósofa Hannah Arendt, que siguió el juicio, acuñó una expresión para describirlo que todavía usamos: la banalidad del mal.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"cumplia ordenes\">«Solo cumplía órdenes»</div><div class=\"h3 in\" data-cue=\"hannah arendt\" style=\"margin-top:20px\">Hannah Arendt</div><div class=\"h1 red in tw\" data-cue=\"la banalidad del mal\">La banalidad<br>del mal</div></div>",
    "bg": "img/villa.jpg",
-   "side": "right",
    "imgs": [
     {
      "clip": "clips/e_eichmann2.mp4",
      "cap": "Eichmann escucha la sentencia · Noticiario Universal"
+    },
+    {
+     "img": "img/arendt.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Hannah Arendt",
+      "role": "Filósofa"
+     },
+     "cue": "hannah arendt"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "La villa sigue allí, a orillas del lago. Desde el 20 de enero de 1992, cincuenta años después de la reunión, es un museo y un lugar de memoria. En el salón donde se sentaron aquellos quince hombres hay hoy una exposición sobre las víctimas.",
@@ -937,11 +1072,18 @@
    "say": "Wannsee nos recuerda algo incómodo. El Holocausto no lo hicieron solo los que disparaban o los que cerraban las puertas de las cámaras de gas. También lo hicieron hombres en despachos, que se aseguraron de que los trenes salieran a su hora y de que los papeles estuvieran en orden.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"los que disparaban\">Los que disparaban</div><div class=\"h3 in\" data-cue=\"hombres en despachos\">Los que firmaban</div><div class=\"h3 red in tw\" data-cue=\"los trenes salieran\" style=\"margin-top:30px\">Los trenes, a su hora</div></div>",
-   "bg": "img/villa.jpg",
+   "bg": "img/documento.jpg",
    "imgs": [
     {
      "clip": "clips/n_firma.mp4",
+     "clipStart": 5,
      "cap": "Firmar papeles · «Why We Fight: The Nazis Strike» (1943)"
+    },
+    {
+     "clip": "clips/d_pasillo.mp4",
+     "clipStart": 4,
+     "cap": "Funcionarios del régimen · «Why We Fight: Divide and Conquer» (1943)",
+     "cue": "hombres en despachos"
     },
     {
      "clip": "clips/a_via_tren.mp4",
@@ -969,7 +1111,7 @@
    "bg": "img/villa_hoy.jpg",
    "imgs": [
     {
-     "img": "img/villa_hoy.jpg",
+     "img": "img/villa2.jpg",
      "dark": true
     }
    ]
@@ -978,7 +1120,14 @@
  "thumb": {
   "img": "img/villa.jpg",
   "fy": 0.5,
-  "l1": "90 minutos",
+  "face": {
+   "img": "personas/heydrich.jpg",
+   "fx": 0.52,
+   "fy": 0.26,
+   "zoom": 2.2,
+   "w": 40
+  },
+  "l1": "Café<br>y coñac",
   "l2": "11.000.000"
  }
 }

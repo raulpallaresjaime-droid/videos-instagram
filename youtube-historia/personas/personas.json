@@ -214,5 +214,23 @@
   "role": "Secretario de Estado de Justicia",
   "fx": 0.5,
   "fy": 0.25
+ },
+ "kempner": {
+  "name": "Robert Kempner",
+  "role": "Fiscal estadounidense en Núremberg",
+  "fx": 0.5,
+  "fy": 0.3
+ },
+ "klopfer": {
+  "name": "Gerhard Klopfer",
+  "role": "Representante del partido nazi en Wannsee",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "meyer": {
+  "name": "Alfred Meyer",
+  "role": "Secretario de Estado de los territorios del este",
+  "fx": 0.5,
+  "fy": 0.25
  }
 }

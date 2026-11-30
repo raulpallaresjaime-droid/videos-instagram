@@ -34,3 +34,6 @@ stuckart.jpg	Wikimedia Commons, File:Wilhelm Stuckart.jpg	Dominio público (Gobi
 buhler.jpg	Wikimedia Commons, File:Bühler Josef.jpg	Dominio público (PD-Polonia)	
 buhler_grupo.jpg	Wikimedia Commons, File:Krüger, Himmler, Frank, Bühler.jpg	Dominio público (PD-Polonia, Narodowe Archiwum Cyfrowe)	
 freisler.jpg	Bundesarchiv, Bild 183-J03238 (Portr\u00e4t Roland Freisler)	CC BY-SA 3.0 DE	
+kempner.jpg	Wikimedia Commons, File:Dr. Robert M.W. Kempner.jpg	Dominio público (Gobierno de EE. UU.)	
+klopfer.jpg	Wikimedia Commons, File:Bundesarchiv Bild 119-06-44-12, Gerhard Klopfer.jpg	CC BY-SA 3.0 DE (Bundesarchiv)	
+meyer.jpg	Wikimedia Commons, File:Bundesarchiv Bild 183-1991-0712-500, Alfred Meyer.jpg	CC BY-SA 3.0 DE (Bundesarchiv)	
