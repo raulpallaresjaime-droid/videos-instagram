@@ -916,6 +916,12 @@
       "name": "Reinhard Heydrich",
       "role": "Jefe de la Oficina Central de Seguridad del Reich"
      }
+    },
+    {
+     "clip": "clips/n_ss_mapa.mp4",
+     "clipStart": 6,
+     "dark": true,
+     "cue": "atacaron su coche"
     }
    ],
    "side": "right"

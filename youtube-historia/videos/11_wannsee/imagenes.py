@@ -73,7 +73,7 @@ M = {
  40: ([L(C+'a_barracones_vista.mp4', cap='Auschwitz-Birkenau'+AU), L(C+'a_maletas.mp4', 'francia', cap='Maletas de los deportados'+AU)], {'shade': True}),
  42: ([L(C+'a_zapatos.mp4', cap='Zapatos de las víctimas'+AU), L(C+'a_ninos_salen.mp4', 'dos de cada tres', cap='Niños supervivientes de Auschwitz'+AU)], {}),
  41: ([L(C+'a_via_tren.mp4', cap='La vía de Birkenau'+AU), L(C+'n_maletines.mp4', 'tarifa de grupo', dark=True), L(C+'a_maletas.mp4', 'bienes robados', clipStart=6, cap='Maletas de los deportados'+AU)], {}),
- 43: ([L(P+'heydrich.jpg', fy=0.2, who=HEYDRICH), L(I+'atentado.jpg', 'atacaron su coche', cap='El coche de Heydrich tras el atentado, Praga')], {'side': 'right'}),
+ 43: ([L(P+'heydrich.jpg', fy=0.2, who=HEYDRICH), L(C+'n_ss_mapa.mp4', 'atacaron su coche', clipStart=6, dark=True)], {'side': 'right'}),
  44: ([L(I+'lidice.jpg', cap='Lidice tras su destrucción, junio de 1942'), L(I+'lidice_ninos.jpg', 'operacion reinhard', cap='Memorial a los niños de Lidice')], {'shade': True}),
  45: ([L(P+'freisler.jpg', 'roland freisler', fy=0.2, who=who('Roland Freisler', 'Secretario de Estado de Justicia')), L(P+'meyer.jpg', 'alfred meyer', fy=0.2, who=who('Alfred Meyer', 'Secretario de Estado de los territorios del este')), L(C+'g_acusados.mp4', 'josef buhler', cap='Los acusados de Núremberg'+UN)], {'shade': True}),
  46: ([L(P+'stuckart.jpg', 'wilhelm stuckart', fy=0.2, who=STUCKART), L(P+'klopfer.jpg', 'gerhard klopfer', fy=0.2, who=who('Gerhard Klopfer', 'Representante del partido nazi')), L(C+'g_banquillo.mp4', 'asesor fiscal', cap='Banquillo de los acusados en Núremberg'+UN)], {'shade': True}),
