@@ -14,7 +14,7 @@
    "mood": "tension",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">16 de julio de 1969 · Florida</div><div class=\"big in\" data-t=\"0.3\">Saturno V</div><div class=\"h2 red tw in\" data-cue=\"para hitler\" style=\"margin-top:20px\">Su diseñador trabajó para Hitler</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/saturno.jpg"
   },
   {
    "say": "Esta es la historia de las armas secretas de los nazis: cómo se fabricaron, quién pagó el precio, y qué pasó con ellas y con sus creadores cuando Alemania perdió la guerra.",
@@ -33,13 +33,13 @@
    "say": "Las más famosas se llamaron con una letra: V. Venía de «Vergeltungswaffe», arma de venganza. La V-1 y la V-2 no se diseñaron para ganar batallas, sino para aterrorizar a la población de las ciudades enemigas.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"con una letra\">V</div><div class=\"h3 in\" data-cue=\"arma de venganza\">Vergeltungswaffe = arma de venganza</div><div class=\"h2 red tw in\" data-cue=\"aterrorizar\" style=\"margin-top:30px\">Para aterrorizar ciudades</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/v1.jpg"
   },
   {
    "say": "La V-1 era una bomba con alas y un motor ruidoso, un avión sin piloto. Desde junio de 1944 cayeron miles sobre Inglaterra. Los londinenses aprendieron a temer el momento en que el zumbido se apagaba: significaba que la bomba empezaba a caer.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"la v-1\">V-1</div><div class=\"h3 in\" data-cue=\"un avion sin piloto\">Un avión sin piloto</div><div class=\"h3 red in\" data-cue=\"el zumbido se apagaba\" style=\"margin-top:30px\">Cuando el zumbido se apagaba…</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/v1.jpg"
   },
   {
    "say": "La V-2 era algo completamente nuevo: el primer misil balístico de la historia. Subía hasta el borde del espacio y caía a más de cinco veces la velocidad del sonido. No se oía llegar. No había forma de detenerla.",
@@ -93,7 +93,7 @@
   {
    "say": "El historiador Michael Neufeld, del Museo del Aire y del Espacio de Washington, calcula que al menos 10.000 presos murieron por fabricar la V-2. Los ataques con la V-2 mataron a entre 5.000 y 9.000 personas. Es una de las pocas armas de la historia que mató a más gente al fabricarla que al usarla.",
    "mood": "melancolia",
-   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"al menos 10.000\">Al fabricarla: ≥ 10.000 muertos</div><div class=\"h3 in\" data-cue=\"entre 5.000 y 9.000\">Al usarla: 5.000-9.000</div><div class=\"h2 red tw in\" data-cue=\"al fabricarla que al usarla\" style=\"margin-top:30px\">Mató más al fabricarla</div></div>",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"al menos 10.000\">Al fabricarla: al menos 10.000</div><div class=\"h3 in\" data-cue=\"entre 5.000 y 9.000\">Al usarla: 5.000-9.000</div><div class=\"h2 red tw in\" data-cue=\"al fabricarla que al usarla\" style=\"margin-top:30px\">Mató más al fabricarla</div></div>",
    "bg": "img/v2.jpg"
   },
   {
@@ -191,7 +191,7 @@
    "say": "Von Braun y su equipo empezaron lanzando V-2 capturadas en el desierto de Nuevo México. Después se instalaron en Huntsville, Alabama, donde diseñaron misiles para el ejército. En 1958 lanzaron el primer satélite estadounidense, el Explorer 1.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">En Estados Unidos</div><div class=\"tl\"><div class=\"e in\" data-cue=\"nuevo mexico\"><div class=\"d\">1946</div><div class=\"t\">V-2 capturadas en Nuevo México</div></div><div class=\"e in\" data-cue=\"huntsville\"><div class=\"d\">1950</div><div class=\"t\">Huntsville, Alabama</div></div><div class=\"e in\" data-cue=\"en 1958\"><div class=\"d\">1958</div><div class=\"t\">Explorer 1</div></div></div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/white_sands.jpg"
   },
   {
    "say": "Con la NASA, el equipo de Von Braun diseñó el Saturno V. El 20 de julio de 1969, Neil Armstrong pisó la Luna. Von Braun se convirtió en un héroe nacional, y durante años casi nadie preguntó por los túneles de Dora.",
@@ -215,7 +215,7 @@
    "say": "Kurt Debus, que había dirigido lanzamientos de V-2 y había sido miembro de las SS, se convirtió en el primer director del centro espacial Kennedy, en Florida. Desde allí despegaron las misiones Apolo.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"kurt debus\">Kurt Debus</div><div class=\"h3 red in\" data-cue=\"miembro de las ss\">Ex miembro de las SS</div><div class=\"h3 amber in\" data-cue=\"centro espacial kennedy\" style=\"margin-top:30px\">1.er director del Centro Espacial Kennedy</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/saturno.jpg"
   },
   {
    "say": "En los años sesenta, el cantante satírico Tom Lehrer resumió la polémica en una canción. Ponía en boca de Von Braun esta frase: una vez que los cohetes suben, ¿a quién le importa dónde caen? Ese no es mi departamento.",
@@ -312,7 +312,7 @@
    "say": "En Huntsville, en Estados Unidos, el centro espacial exhibe con orgullo un Saturno V. Durante décadas, sus visitantes no oyeron hablar de Dora. Hoy los museos de la NASA y del Smithsonian ya cuentan esa parte de la historia.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"huntsville\">Huntsville · Saturno V</div><div class=\"h3 red in\" data-cue=\"no oyeron hablar de dora\">Décadas sin hablar de Dora</div><div class=\"h3 amber in\" data-cue=\"ya cuentan esa parte\" style=\"margin-top:30px\">Hoy ya se cuenta</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/saturno.jpg"
   },
   {
    "say": "Von Braun murió en 1977 sin haber respondido nunca de verdad por lo que pasó en los túneles. Fue un genio que llevó al ser humano a la Luna. Y también un hombre que aceptó que miles de personas murieran para que sus cohetes despegaran.",

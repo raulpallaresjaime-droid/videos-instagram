@@ -111,7 +111,7 @@ sc("Lo más inquietante es quién hizo el plan. No fueron solo soldados: fueron 
 sc("¿Eran solo papeles? No. En la región polaca de Zamosc, entre 1942 y 1943, los alemanes empezaron a aplicar el plan. Expulsaron de sus casas a unos 110.000 polacos "
    "para dejar sitio a colonos alemanes. Miles de niños fueron separados de sus familias.", M,
    bg='polonia',
-   html=H('left', ('h3', 'zamosc', 'Zamość, Polonia (1942-1943)'), ('h2 red', 'unos 110.000', '≈ 110.000 expulsados'),
+   html=H('left', ('h3', 'zamosc', 'Zamosc, Polonia (1942-1943)'), ('h2 red', 'unos 110.000', '≈ 110.000 expulsados'),
           ('h3 dim', 'miles de ninos', 'Miles de niños separados', G)))
 sc("Los niños de rasgos «arios» eran examinados por expertos raciales. Si los consideraban aptos, se los llevaban a Alemania para que familias alemanas los criaran con otro nombre. "
    "Muchos nunca supieron quiénes eran sus padres.", M,

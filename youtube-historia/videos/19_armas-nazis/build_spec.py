@@ -103,7 +103,7 @@ sc("Por el sistema de campos de Dora pasaron unos 60.000 presos de toda Europa: 
 sc("El historiador Michael Neufeld, del Museo del Aire y del Espacio de Washington, calcula que al menos 10.000 presos murieron por fabricar la V-2. "
    "Los ataques con la V-2 mataron a entre 5.000 y 9.000 personas. Es una de las pocas armas de la historia que mató a más gente al fabricarla que al usarla.", M,
    bg='v2',
-   html=H('center', ('h3', 'al menos 10.000', 'Al fabricarla: ≥ 10.000 muertos'), ('h3', 'entre 5.000 y 9.000', 'Al usarla: 5.000-9.000'),
+   html=H('center', ('h3', 'al menos 10.000', 'Al fabricarla: al menos 10.000'), ('h3', 'entre 5.000 y 9.000', 'Al usarla: 5.000-9.000'),
           ('h2 red tw', 'al fabricarla que al usarla', 'Mató más al fabricarla', G)))
 sc("Los presos acusados de sabotaje eran ahorcados delante de los demás, a veces en las grúas de la propia fábrica. Von Braun visitó los túneles varias veces. "
    "Después de la guerra dijo que no sabía nada. Los historiadores han demostrado que conocía las condiciones de los presos.", T,
