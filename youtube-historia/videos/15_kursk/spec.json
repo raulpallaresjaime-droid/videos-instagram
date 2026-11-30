@@ -14,355 +14,1024 @@
    "mood": "tension",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">5 de julio de 1943 · madrugada</div><div class=\"big in\" data-t=\"0.3\" style=\"font-size:190px\">Kursk</div><div class=\"h2 red in tw\" data-cue=\"sabian exactamente\" style=\"margin-top:20px\">Los estaban esperando</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_artilleria.mp4",
+     "t": 0,
+     "cap": "Artillería soviética · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/c_katiusha.mp4",
+     "cap": "Lanzacohetes soviéticos · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "el cielo se ilumina"
+    },
+    {
+     "img": "img/inicio.jpg",
+     "cap": "Carros alemanes al empezar la operación Ciudadela, julio de 1943",
+     "cue": "sabian exactamente"
+    }
+   ]
   },
   {
    "say": "Así empezó la batalla de Kursk, en el corazón de Rusia. Miles de carros de combate, millones de hombres y un objetivo para Hitler: recuperar la iniciativa en el este. Fue la última vez que lo intentó.",
    "mood": "melancolia",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 15</div><div class=\"h1 in\" data-cue=\"la batalla de kursk\">Kursk</div><div class=\"date in\" data-cue=\"la ultima vez\" style=\"margin-top:30px\">La última ofensiva de Hitler en el este</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_carros.mp4",
+     "cap": "Carros en la estepa · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "img": "img/tiger.jpg",
+     "cap": "Un Tiger alemán en Kursk, julio de 1943",
+     "cue": "la batalla de kursk"
+    }
+   ]
   },
   {
    "say": "Para entender Kursk hay que volver a febrero de 1943. En Stalingrado se había rendido el 6.º Ejército alemán. Unos 90.000 prisioneros caminaban hacia los campos soviéticos. Por primera vez, la Wehrmacht parecía vencible.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"febrero de 1943\">Febrero de 1943</div><div class=\"h2 in tw\" data-cue=\"en stalingrado\">Stalingrado</div><div class=\"h3 in\" data-cue=\"unos 90.000 prisioneros\">≈ 90.000 prisioneros</div><div class=\"h3 red in\" data-cue=\"parecia vencible\" style=\"margin-top:20px\">La Wehrmacht, vencible</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/c_prisioneros.mp4",
+     "cap": "Prisioneros alemanes tras Stalingrado · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/c_mapa_41_43.mp4",
+     "cap": "El frente del este, 1941-1943 · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "parecia vencible"
+    }
+   ]
   },
   {
    "say": "Pero en marzo, el mariscal Erich von Manstein lanzó un contraataque brillante y recuperó la ciudad de Járkov. El frente se estabilizó. Y en el mapa quedó una forma extraña: un enorme saliente soviético que se metía en las líneas alemanas, alrededor de la ciudad de Kursk.",
    "mood": "inquietud",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"erich von manstein\">Erich von Manstein</div><div class=\"h3 in\" data-cue=\"jarkov\">Recupera Járkov</div><div class=\"h3 red in\" data-cue=\"un enorme saliente\" style=\"margin-top:30px\">El saliente de Kursk</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "personas/manstein.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Erich von Manstein",
+      "role": "Mariscal, jefe del Grupo de Ejércitos Sur"
+     },
+     "cue": "erich von manstein"
+    },
+    {
+     "clip": "clips/k_mapa_kursk.mp4",
+     "cap": "Kursk en el mapa del frente · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "un enorme saliente"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Aquel saliente medía unos 250 kilómetros de norte a sur y se adentraba unos 150 hacia el oeste. Para los generales alemanes era una tentación: si lo atacaban a la vez por el norte y por el sur, podían cortarlo y rodear a cientos de miles de soldados soviéticos.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"unos 250 kilometros\">≈ 250 km de norte a sur</div><div class=\"h2 in tw\" data-cue=\"por el norte y por el sur\" style=\"margin-top:20px\">Norte + sur = cerco</div><div class=\"h3 red in\" data-cue=\"cientos de miles\">Cientos de miles de soldados</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_mapa_kursk.mp4",
+     "clipStart": 3,
+     "dark": true
+    },
+    {
+     "clip": "clips/k_carros_campo.mp4",
+     "cap": "Blindados en campo abierto · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "por el norte y por el sur"
+    }
+   ]
   },
   {
    "say": "La ciudad de Kursk, una capital de provincia de unos cien mil habitantes antes de la guerra, había sido liberada por el Ejército Rojo en febrero de 1943, tras más de un año de ocupación alemana. Sus vecinos sabían lo que significaba volver a caer: hambre, deportaciones a Alemania para trabajar y fusilamientos. Por eso muchos se pusieron a cavar.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"la ciudad de kursk\">La ciudad de Kursk</div><div class=\"date in\" data-cue=\"en febrero de 1943\">Liberada en febrero de 1943</div><div class=\"h3 red in\" data-cue=\"volver a caer\" style=\"margin-top:30px\">No querían volver a caer</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_campesino.mp4",
+     "cap": "Un campesino ruso · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/k_liberados.mp4",
+     "cap": "Civiles liberados por el Ejército Rojo · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "liberada"
+    },
+    {
+     "clip": "clips/k_aldea_arde.mp4",
+     "dark": true,
+     "cue": "volver a caer"
+    }
+   ]
   },
   {
    "say": "Manstein quería atacar enseguida, en mayo, antes de que los soviéticos se recuperaran y fortificaran el saliente. Su idea era golpear rápido, mientras el enemigo todavía estaba desordenado tras el invierno.",
    "mood": "inquietud",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"atacar enseguida\">Manstein: atacar ya</div><div class=\"h2 in tw\" data-cue=\"en mayo\">En mayo</div><div class=\"h3 red in\" data-cue=\"antes de que\" style=\"margin-top:30px\">Antes de que se fortificaran</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "personas/manstein.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Erich von Manstein",
+      "role": "Mariscal, jefe del Grupo de Ejércitos Sur"
+     }
+    },
+    {
+     "clip": "clips/c_columna.mp4",
+     "cap": "Columna alemana en el este · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "en mayo"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "La operación recibió un nombre: Ciudadela. El 15 de abril, Hitler firmó la orden. Decía que la victoria de Kursk debía ser «un faro para el mundo».",
    "mood": "tension",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h1 in\" data-cue=\"ciudadela\">Operación<br>Ciudadela</div><div class=\"date in\" data-cue=\"el 15 de abril\">15 de abril de 1943</div><div class=\"q in\" data-cue=\"un faro para el mundo\" style=\"margin-top:30px\">«Un faro para el mundo»</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "personas/hitler.jpg",
+     "fy": 0.25,
+     "who": {
+      "name": "Adolf Hitler",
+      "role": "Führer de Alemania"
+     },
+     "cue": "hitler firmo"
+    },
+    {
+     "clip": "clips/c_generales.mp4",
+     "cap": "Mandos alemanes · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "un faro para el mundo"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Pero Hitler dudó. Quería esperar a sus nuevas armas: el carro Panther, recién salido de fábrica, y más carros Tiger. La ofensiva se retrasó una y otra vez: mayo, junio… Al final, se fijó para el 5 de julio.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"hitler dudo\">Hitler duda</div><div class=\"h2 in tw\" data-cue=\"el carro panther\">Panther · Tiger</div><div class=\"h3 in\" data-cue=\"mayo, junio\">Mayo… junio…</div><div class=\"date in\" data-cue=\"el 5 de julio\" style=\"margin-top:20px\">5 de julio</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "img/tiger_municion.jpg",
+     "cap": "Cargando munición en un Tiger cerca de Bélgorod, 1943"
+    },
+    {
+     "img": "img/panzer3.jpg",
+     "cap": "Carros alemanes en Kursk",
+     "cue": "mayo, junio"
+    }
+   ]
   },
   {
    "say": "El general Heinz Guderian, el gran experto alemán en carros, le pidió que no atacara. Según contó en sus memorias, Hitler le respondió: «Tiene razón. Cada vez que pienso en este ataque, se me revuelve el estómago».",
    "mood": "inquietud",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"heinz guderian\">Heinz Guderian</div><div class=\"h3 in\" data-cue=\"que no atacara\">«No ataque»</div><div class=\"q in\" data-cue=\"se me revuelve el estomago\" style=\"margin-top:30px\">«Se me revuelve el estómago»</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "personas/guderian.jpg",
+     "fx": 0.83,
+     "fy": 0.27,
+     "who": {
+      "name": "Heinz Guderian",
+      "role": "Inspector general de las tropas blindadas"
+     },
+     "cue": "heinz guderian"
+    },
+    {
+     "img": "personas/hitler.jpg",
+     "fy": 0.25,
+     "dark": true,
+     "cue": "se me revuelve el estomago"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Cada semana de retraso fue un regalo para el enemigo. Porque al otro lado, los soviéticos sabían lo que se preparaba. Lo sabían por sus espías, por los informes británicos que descifraban las comunicaciones alemanas y por sus propios exploradores.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h2 in tw\" data-cue=\"un regalo\">Un regalo para el enemigo</div><div class=\"h3 in\" data-cue=\"sus espias\" style=\"margin-top:20px\">Espías · Descifrado británico · Exploradores</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "img/radio.jpg",
+     "cap": "Radiotelegrafistas alemanes durante Ciudadela"
+    },
+    {
+     "clip": "clips/k_generales.mp4",
+     "cap": "Mandos soviéticos ante el mapa · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "sus espias"
+    }
+   ]
   },
   {
    "say": "Uno de esos canales era un espía soviético dentro del propio servicio británico de descifrado: John Cairncross, que trabajaba en Bletchley Park. Pasó a Moscú información detallada sobre los preparativos alemanes, incluidos datos de la Luftwaffe en la zona.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"un espia sovietico\">Un espía soviético</div><div class=\"h2 in tw\" data-cue=\"john cairncross\" style=\"margin-top:20px\">John Cairncross</div><div class=\"h3 in\" data-cue=\"bletchley park\">Bletchley Park</div></div>",
-   "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_mapa_kursk.mp4",
+     "clipStart": 4,
+     "dark": true
+    }
+   ]
   },
   {
    "say": "En Moscú, Stalin quería atacar primero. Pero sus generales, Gueorgui Zhúkov y Aleksandr Vasilevski, le convencieron de algo distinto: esperar a los alemanes detrás de unas defensas enormes, desgastarlos, y solo entonces contraatacar.",
    "mood": "tension",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"stalin quería atacar\">Stalin quería atacar</div><div class=\"h2 in tw\" data-cue=\"zhukov\">Zhúkov · Vasilevski</div><div class=\"h3 red in\" data-cue=\"desgastarlos\" style=\"margin-top:30px\">Esperar, desgastar, contraatacar</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "personas/zhukov.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Gueorgui Zhúkov",
+      "role": "Mariscal, subcomandante supremo soviético"
+     },
+     "cue": "zhukov"
+    },
+    {
+     "img": "personas/vasilevsky.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Aleksandr Vasilevski",
+      "role": "Jefe del Estado Mayor soviético"
+     },
+     "cue": "vasilevski"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Y construyeron las defensas más profundas de la historia. Varias líneas de trincheras, campos de minas, búnkeres y cañones antitanque, una detrás de otra, hasta unos 300 kilómetros de profundidad.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"trincheras\">Trincheras · minas · búnkeres</div><div class=\"big red in\" data-cue=\"unos 300 kilometros\" style=\"margin-top:20px\">300 km</div><div class=\"h3 in\" data-cue=\"de profundidad\">de profundidad</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/k_ametralladora.mp4",
+     "cap": "Defensores soviéticos · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "canones antitanque"
+    }
+   ]
   },
   {
    "say": "Cavaron miles de kilómetros de trincheras. Pusieron cientos de miles de minas. Y trabajaron en ello no solo los soldados: cientos de miles de civiles de la región, muchos de ellos mujeres, cavaron con palas durante semanas.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"miles de kilometros\">Miles de km de trincheras</div><div class=\"h3 in\" data-cue=\"cientos de miles de minas\">Cientos de miles de minas</div><div class=\"h2 in tw\" data-cue=\"muchos de ellos mujeres\" style=\"margin-top:20px\">Civiles con palas</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_jovenes.mp4",
+     "cap": "Voluntarios soviéticos · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/b_campesinos.mp4",
+     "cap": "Campesinos soviéticos · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "muchos de ellos mujeres"
+    }
+   ]
   },
   {
    "say": "Detrás de las líneas alemanas actuaban además los partisanos soviéticos. En el verano de 1943 lanzaron la llamada «guerra de los raíles»: volaron vías de tren por miles de puntos para cortar el suministro de los ejércitos alemanes.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"los partisanos\">Los partisanos</div><div class=\"q in\" data-cue=\"guerra de los railes\" style=\"margin-top:20px\">«La guerra de los raíles»</div><div class=\"h3 red in\" data-cue=\"volaron vias\" style=\"margin-top:20px\">Vías voladas por miles</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_partisano.mp4",
+     "cap": "Un partisano soviético · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/k_partisanos.mp4",
+     "cap": "Partisanos · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "guerra de los railes"
+    },
+    {
+     "clip": "clips/k_partisano2.mp4",
+     "dark": true,
+     "cue": "volaron vias"
+    }
+   ]
   },
   {
    "say": "Dentro del saliente reunieron casi dos millones de soldados y unos 5.000 carros, según los historiadores David Glantz y Jonathan House. Al otro lado, los alemanes juntaron unos 780.000 hombres y casi 3.000 carros: la mayor concentración de blindados que habían reunido nunca.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"casi dos millones\">URSS</div><div class=\"h2 in\" data-cue=\"casi dos millones\">≈ 2.000.000 · ≈ 5.000 carros</div><div class=\"h3 dim in\" data-cue=\"al otro lado\" style=\"margin-top:30px\">Alemania</div><div class=\"h2 red in\" data-cue=\"unos 780.000\">≈ 780.000 · ≈ 3.000 carros</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_carros_campo.mp4",
+     "clipStart": 4,
+     "dark": true
+    },
+    {
+     "img": "img/columna.jpg",
+     "cap": "Columna alemana durante Ciudadela",
+     "cue": "al otro lado"
+    }
+   ]
   },
   {
    "say": "Los alemanes confiaban en sus nuevas máquinas. El Tiger, un carro pesado de 57 toneladas con un cañón capaz de destruir a otro carro a más de un kilómetro. Y el Panther, más rápido y moderno, que debutaba en combate.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"el tiger\">Tiger</div><div class=\"h3 in\" data-cue=\"57 toneladas\">57 toneladas · tiro a +1 km</div><div class=\"h2 in tw\" data-cue=\"y el panther\" style=\"margin-top:20px\">Panther</div><div class=\"h3 in\" data-cue=\"debutaba\">Debut en combate</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "img/tiger.jpg",
+     "cap": "Un Tiger I en Kursk, 1943"
+    },
+    {
+     "img": "img/tiger2.jpg",
+     "cap": "Carros Tiger en la batalla de Kursk",
+     "cue": "y el panther"
+    }
+   ]
   },
   {
    "say": "Pero el Panther llegó demasiado pronto. Tenía averías en el motor y en la transmisión. Algunos se incendiaron solos antes de entrar en combate. Y había muy pocos Tiger: la mayoría de los carros alemanes eran modelos más antiguos.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"demasiado pronto\">Demasiado pronto</div><div class=\"h3 red in\" data-cue=\"se incendiaron solos\">Averías · incendios</div><div class=\"h3 in\" data-cue=\"muy pocos tiger\" style=\"margin-top:30px\">Muy pocos Tiger</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "img/panzer3.jpg",
+     "cap": "Carros alemanes en Kursk"
+    },
+    {
+     "img": "img/marder.jpg",
+     "cap": "Cazacarros Marder III durante Ciudadela",
+     "cue": "muy pocos tiger"
+    }
+   ]
   },
   {
    "say": "Los soviéticos tenían sobre todo el T-34: menos blindado, pero sencillo, fiable y fabricado por decenas de miles. Y un avión de ataque que los alemanes temían: el Il-2 Shturmovik, que estrenó en Kursk unas pequeñas bombas contra carros que caían en racimo.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"el t-34\">T-34</div><div class=\"h3 in\" data-cue=\"sencillo, fiable\">Sencillo · fiable · masivo</div><div class=\"h2 in tw\" data-cue=\"shturmovik\" style=\"margin-top:20px\">Il-2 Shturmovik</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/c_tanque.mp4",
+     "cap": "Un T-34 soviético · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/k_il2.mp4",
+     "cap": "Un avión de ataque Il-2 · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "shturmovik"
+    }
+   ]
   },
   {
    "say": "Los alemanes respondieron también desde el aire. El piloto Hans-Ulrich Rudel probó en Kursk un bombardero en picado Stuka armado con dos cañones bajo las alas, pensado para cazar carros desde arriba, donde el blindaje era más fino.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"desde el aire\">Desde el aire</div><div class=\"h2 in tw\" data-cue=\"stuka\">Stuka con cañones</div><div class=\"h3 in\" data-cue=\"donde el blindaje era mas fino\" style=\"margin-top:20px\">Cazar carros desde arriba</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/c_aviones.mp4",
+     "cap": "Aviones sobre el frente · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/k_cielo.mp4",
+     "dark": true,
+     "cue": "donde el blindaje"
+    }
+   ]
   },
   {
    "say": "Y llegó el 5 de julio. Por la noche, los soviéticos dispararon sobre las posiciones alemanas antes de que empezara el ataque. Hicieron daño, pero no lo detuvieron. Al amanecer, los carros alemanes se lanzaron contra el saliente desde el norte y desde el sur.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 5 de julio\">5 de julio de 1943</div><div class=\"h3 in\" data-cue=\"dispararon\">Bombardeo soviético preventivo</div><div class=\"h2 red in tw\" data-cue=\"desde el norte y desde el sur\" style=\"margin-top:30px\">Ataque por el norte y por el sur</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_artilleria.mp4",
+     "clipStart": 3,
+     "cap": "Fuego de artillería · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "img": "img/inicio.jpg",
+     "cap": "5 de julio de 1943: empieza Ciudadela",
+     "cue": "al amanecer"
+    }
+   ]
   },
   {
    "say": "En el norte atacaba el 9.º Ejército del general Walter Model. Se encontró con las defensas del general Konstantín Rokossovski y avanzó muy despacio, metro a metro, entre minas y cañones. En una semana apenas ganó poco más de diez kilómetros.",
    "mood": "tension",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"walter model\">Norte: Walter Model</div><div class=\"h3 in\" data-cue=\"rokossovski\">Frente a Rokossovski</div><div class=\"h2 red in tw\" data-cue=\"poco mas de diez kilometros\" style=\"margin-top:30px\">≈ 10 km en una semana</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "personas/model.jpg",
+     "fx": 0.43,
+     "fy": 0.45,
+     "who": {
+      "name": "Walter Model",
+      "role": "Jefe del 9.º Ejército alemán"
+     },
+     "cue": "walter model"
+    },
+    {
+     "img": "personas/rokossovsky.jpg",
+     "fy": 0.25,
+     "who": {
+      "name": "Konstantín Rokossovski",
+      "role": "Jefe del Frente Central soviético"
+     },
+     "cue": "rokossovski"
+    },
+    {
+     "clip": "clips/k_explosion.mp4",
+     "dark": true,
+     "cue": "poco mas de diez kilometros"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Los campos de minas destrozaban las cadenas de los carros. Los cañones antitanque soviéticos, escondidos y agrupados, disparaban a la vez contra el mismo carro. Y desde el aire, los aviones de los dos bandos se disputaban el cielo.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"los campos de minas\">Minas</div><div class=\"h3 in\" data-cue=\"los canones antitanque\">Cañones antitanque agrupados</div><div class=\"h3 in\" data-cue=\"desde el aire\">Combate en el aire</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_explosion.mp4",
+     "cap": "Combates en la estepa · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/c_canon.mp4",
+     "cap": "Un cañón soviético · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "los canones antitanque"
+    },
+    {
+     "clip": "clips/k_cielo.mp4",
+     "cap": "Combate aéreo · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "desde el aire"
+    }
+   ]
   },
   {
    "say": "Muchos de los nuevos cazacarros alemanes Ferdinand quedaron inmovilizados. No tenían ametralladora para defenderse de cerca, y la infantería soviética los atacaba con granadas y botellas de gasolina.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"ferdinand\">Ferdinand</div><div class=\"h3 red in\" data-cue=\"no tenian ametralladora\">Sin ametralladora</div><div class=\"h3 in\" data-cue=\"botellas de gasolina\" style=\"margin-top:20px\">Granadas y botellas de gasolina</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_combate_humo.mp4",
+     "cap": "Infantería soviética al ataque · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "botellas de gasolina"
+    }
+   ]
   },
   {
    "say": "Los combates más duros del norte fueron en torno a Ponyri, un pueblo con una estación de tren. Cambió de manos varias veces en pocos días. Los soldados lo llamaron el pequeño Stalingrado de Kursk.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"ponyri\">Ponyri</div><div class=\"h3 in\" data-cue=\"cambio de manos\">Cambió de manos varias veces</div><div class=\"q red in\" data-cue=\"el pequeno stalingrado\" style=\"margin-top:30px\">«El pequeño Stalingrado»</div></div>",
-   "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_ataque.mp4",
+     "cap": "Infantería al ataque · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/k_soldado_campo.mp4",
+     "dark": true,
+     "cue": "cambio de manos"
+    },
+    {
+     "clip": "clips/c_bombardeo.mp4",
+     "dark": true,
+     "cue": "el pequeno stalingrado"
+    }
+   ],
+   "shade": true
   },
   {
    "say": "En el sur, el ataque era más fuerte. Lo dirigía Manstein, con las mejores divisiones blindadas, entre ellas tres divisiones de las SS. Avanzaron más, unos 30 o 35 kilómetros, a un precio enorme. Al otro lado resistía el general Nikolái Vatutin.",
    "mood": "tension",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"lo dirigia manstein\">Sur: Manstein</div><div class=\"h3 in\" data-cue=\"tres divisiones de las ss\">Divisiones blindadas · SS</div><div class=\"h2 in tw\" data-cue=\"unos 30 o 35 kilometros\" style=\"margin-top:20px\">≈ 30-35 km</div><div class=\"h3 in\" data-cue=\"nikolai vatutin\">Frente a Vatutin</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "personas/manstein.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Erich von Manstein",
+      "role": "Mariscal, jefe del Grupo de Ejércitos Sur"
+     },
+     "cue": "lo dirigia manstein"
+    },
+    {
+     "img": "personas/vatutin.jpg",
+     "fy": 0.25,
+     "who": {
+      "name": "Nikolái Vatutin",
+      "role": "Jefe del Frente de Vorónezh"
+     },
+     "cue": "nikolai vatutin"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "El objetivo era llegar a una pequeña estación de tren llamada Prójorovka, y desde allí romper hacia Kursk. Los soviéticos lanzaron contra ellos su reserva: el 5.º Ejército de Carros de la Guardia, con unos 800 blindados.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h2 in tw\" data-cue=\"projorovka\">Prójorovka</div><div class=\"h3 in\" data-cue=\"su reserva\" style=\"margin-top:20px\">La reserva soviética</div><div class=\"big red in\" data-cue=\"unos 800 blindados\">≈ 800</div><div class=\"h3 in\" data-cue=\"unos 800 blindados\">blindados</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_mapa_kursk.mp4",
+     "clipStart": 2,
+     "cap": "El frente de Kursk · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/b_barbarroja_tanques.mp4",
+     "cap": "Blindados soviéticos · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "su reserva"
+    }
+   ]
   },
   {
    "say": "El 12 de julio, junto a Prójorovka, cientos de carros chocaron en campos de trigo y colinas suaves. Los carros soviéticos cargaron a toda velocidad para acortar distancias, porque de lejos los cañones alemanes eran más precisos.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 12 de julio\">12 de julio de 1943</div><div class=\"h2 in tw\" data-cue=\"cientos de carros chocaron\">Choque de carros</div><div class=\"h3 red in\" data-cue=\"a toda velocidad\" style=\"margin-top:30px\">Carga a toda velocidad</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_trigo.mp4",
+     "cap": "Campos de trigo en Rusia · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/k_carros.mp4",
+     "clipStart": 2,
+     "cap": "Carros a la carga · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "a toda velocidad"
+    }
+   ]
   },
   {
    "say": "Algunos carros soviéticos ni siquiera llegaron a disparar. Lanzados a toda velocidad, cayeron en una profunda zanja antitanque que habían cavado sus propios ingenieros días antes. Los que lograron salir quedaron a tiro de los cañones alemanes.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"ni siquiera llegaron a disparar\">Ni siquiera dispararon</div><div class=\"h2 red in tw\" data-cue=\"una profunda zanja antitanque\" style=\"margin-top:20px\">Su propia zanja antitanque</div></div>",
-   "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_polvo.mp4",
+     "cap": "Polvo y explosiones · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/c_estepa.mp4",
+     "dark": true,
+     "cue": "a tiro de los canones"
+    }
+   ],
+   "shade": true
   },
   {
    "say": "Durante décadas, la propaganda soviética lo contó como el mayor choque de carros de la historia, con más de mil blindados por bando y una victoria aplastante. La realidad es más dura para los soviéticos.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"la propaganda sovietica\">La versión soviética</div><div class=\"h2 in tw\" data-cue=\"el mayor choque\" style=\"margin-top:20px\">«El mayor choque de la historia»</div><div class=\"h3 red in\" data-cue=\"la realidad\">La realidad</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_carros_campo.mp4",
+     "clipStart": 6,
+     "dark": true
+    },
+    {
+     "img": "img/tiger2.jpg",
+     "dark": true,
+     "cue": "la realidad"
+    }
+   ]
   },
   {
    "say": "Los estudios modernos, con los archivos de los dos bandos, muestran que los alemanes eran muchos menos de lo que se dijo, y que los soviéticos perdieron muchos más carros que ellos ese día: cientos frente a pocas decenas. Tácticamente, Prójorovka fue un desastre soviético.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"los archivos de los dos bandos\">Archivos de los dos bandos</div><div class=\"h2 red in tw\" data-cue=\"cientos frente a pocas decenas\" style=\"margin-top:20px\">Cientos frente a decenas</div><div class=\"h3 in\" data-cue=\"un desastre sovietico\">Un desastre táctico soviético</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "img/despues.jpg",
+     "cap": "Carros destruidos tras la operación Ciudadela"
+    },
+    {
+     "clip": "clips/k_combate_humo.mp4",
+     "clipStart": 4,
+     "dark": true,
+     "cue": "un desastre sovietico"
+    }
+   ]
   },
   {
    "say": "Stalin se enfureció al conocer las pérdidas de aquel día. Ordenó una investigación sobre lo ocurrido en Prójorovka. El informe se guardó en secreto durante décadas, y la versión oficial siguió hablando de una gran victoria.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"stalin se enfurecio\">Stalin, furioso</div><div class=\"h2 in tw\" data-cue=\"una investigacion\" style=\"margin-top:20px\">Una investigación</div><div class=\"h3 red in\" data-cue=\"se guardo en secreto\">Guardada en secreto</div></div>",
-   "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_generales.mp4",
+     "clipStart": 3,
+     "dark": true
+    },
+    {
+     "img": "img/despues.jpg",
+     "dark": true,
+     "cue": "se guardo en secreto"
+    }
+   ]
   },
   {
    "say": "Pero cumplió su objetivo. Los alemanes no pasaron de Prójorovka. La ofensiva estaba agotada. Y lo que pasaba en ese momento lejos de Kursk iba a decidir el resto.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h2 in tw\" data-cue=\"cumplio su objetivo\">Pero cumplió su objetivo</div><div class=\"h3 red in\" data-cue=\"no pasaron\" style=\"margin-top:20px\">Los alemanes no pasaron</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "img/soldados.jpg",
+     "cap": "Tripulantes de carros alemanes descansan"
+    },
+    {
+     "img": "img/comida.jpg",
+     "cap": "Soldados alemanes reciben comida",
+     "cue": "estaba agotada"
+    }
+   ]
   },
   {
    "say": "El 10 de julio, los aliados habían desembarcado en Sicilia. Italia, el gran aliado de Hitler, se tambaleaba. El 13 de julio, Hitler llamó a Manstein y a Model a su cuartel general y les anunció que suspendía la operación Ciudadela.",
    "mood": "inquietud",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 10 de julio\">10 de julio · Sicilia</div><div class=\"h3 in\" data-cue=\"italia\">Italia se tambalea</div><div class=\"date in\" data-cue=\"el 13 de julio\" style=\"margin-top:20px\">13 de julio</div><div class=\"h2 red in tw\" data-cue=\"suspendia la operacion\">Ciudadela, suspendida</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "personas/hitler.jpg",
+     "fy": 0.25,
+     "who": {
+      "name": "Adolf Hitler",
+      "role": "Führer de Alemania"
+     }
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Manstein protestó. Creía que en el sur estaba a punto de lograrlo. Pero ya no había tiempo. Necesitaban tropas para Italia. Y, además, en el norte había empezado algo mucho más peligroso para Alemania.",
    "mood": "inquietud",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"manstein protesto\">Manstein protesta</div><div class=\"h2 red in tw\" data-cue=\"mucho mas peligroso\" style=\"margin-top:30px\">Algo más peligroso</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "personas/manstein.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Erich von Manstein",
+      "role": "Mariscal, jefe del Grupo de Ejércitos Sur"
+     }
+    },
+    {
+     "img": "img/infanteria.jpg",
+     "cap": "Infantería alemana durante Ciudadela",
+     "cue": "ya no habia tiempo"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "El mismo 12 de julio, los soviéticos lanzaron su primera contraofensiva, la operación Kutúzov, contra la ciudad de Oriol, al norte del saliente. Y en agosto llegó la segunda, la operación Rumiántsev, en el sur.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el mismo 12 de julio\">12 de julio</div><div class=\"h2 in tw\" data-cue=\"operacion kutuzov\">Operación Kutúzov</div><div class=\"h3 in\" data-cue=\"oriol\">Oriol</div><div class=\"h2 in tw\" data-cue=\"rumiantsev\" style=\"margin-top:20px\">Operación Rumiántsev</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/b_contraofensiva.mp4",
+     "cap": "Contraofensiva soviética · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/k_ataque.mp4",
+     "clipStart": 3,
+     "dark": true,
+     "cue": "rumiantsev"
+    }
+   ]
   },
   {
    "say": "Esta vez eran los alemanes los que se retiraban. El 5 de agosto los soviéticos liberaron Oriol y Bélgorod. Esa noche, en Moscú, sonaron por primera vez en la guerra salvas de artillería para celebrar una victoria.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 5 de agosto\">5 de agosto de 1943</div><div class=\"h2 in tw\" data-cue=\"oriol y belgorod\">Oriol y Bélgorod</div><div class=\"h3 amber in\" data-cue=\"salvas de artilleria\" style=\"margin-top:30px\">Primeras salvas de victoria en Moscú</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/b_civiles_liberados.mp4",
+     "cap": "Civiles liberados · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/k_liberados.mp4",
+     "clipStart": 3,
+     "dark": true,
+     "cue": "salvas de artilleria"
+    }
+   ]
   },
   {
    "say": "El 23 de agosto cayó Járkov, la ciudad que Manstein había recuperado en marzo. Esta vez, para siempre. Aquí suele darse por terminada la batalla de Kursk.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 23 de agosto\">23 de agosto de 1943</div><div class=\"h2 in tw\" data-cue=\"cayo jarkov\">Járkov, liberada</div><div class=\"h3 in\" data-cue=\"para siempre\" style=\"margin-top:30px\">Para siempre</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_refugiados.mp4",
+     "cap": "Civiles vuelven a casa · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "img": "img/prisioneros.jpg",
+     "cap": "Prisioneros soviéticos durante Ciudadela",
+     "cue": "para siempre"
+    }
+   ]
   },
   {
    "say": "El precio fue terrible para los dos bandos. Los soviéticos perdieron muchos más hombres y carros que los alemanes, cientos de miles de soldados entre muertos, heridos y desaparecidos, y miles de blindados.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h2 in tw\" data-cue=\"el precio fue terrible\">Un precio terrible</div><div class=\"h3 red in\" data-cue=\"cientos de miles\" style=\"margin-top:20px\">URSS: cientos de miles de bajas · miles de carros</div></div>",
-   "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "img/despues.jpg",
+     "dark": true
+    },
+    {
+     "clip": "clips/k_polvo.mp4",
+     "clipStart": 2,
+     "dark": true,
+     "cue": "cientos de miles"
+    }
+   ]
   },
   {
    "say": "Pero había una diferencia decisiva. La Unión Soviética podía reponer sus pérdidas: sus fábricas, trasladadas más allá de los Urales, producían miles de carros al año. Alemania no podía. Cada carro destruido, cada tripulación veterana perdida, ya no volvía.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"podia reponer\">La URSS podía reponer</div><div class=\"h3 in\" data-cue=\"los urales\">Fábricas tras los Urales</div><div class=\"h2 red in tw\" data-cue=\"alemania no podia\" style=\"margin-top:30px\">Alemania no</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/c_fabrica.mp4",
+     "cap": "Fábrica soviética · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/k_obuses.mp4",
+     "cap": "Proyectiles en una fábrica · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "los urales"
+    }
+   ]
   },
   {
    "say": "En 1943, las fábricas soviéticas produjeron más del doble de carros y cañones autopropulsados que las alemanas. Y Estados Unidos y Gran Bretaña enviaban además camiones, comida y materias primas a la Unión Soviética.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h2 in tw\" data-cue=\"mas del doble\">URSS: más del doble de carros</div><div class=\"h3 in\" data-cue=\"camiones, comida\" style=\"margin-top:30px\">+ ayuda aliada: camiones · comida · materias primas</div></div>",
-   "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_obuses.mp4",
+     "clipStart": 3,
+     "dark": true
+    },
+    {
+     "clip": "clips/c_columna.mp4",
+     "clipStart": 3,
+     "dark": true,
+     "cue": "camiones, comida"
+    }
+   ]
   },
   {
    "say": "Guderian lo resumió así después de la batalla: Alemania había sufrido una derrota decisiva. Los blindados reunidos con tanto esfuerzo habían quedado fuera de combate por mucho tiempo.",
    "mood": "melancolia",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"guderian\">Guderian</div><div class=\"q red in\" data-cue=\"una derrota decisiva\" style=\"margin-top:30px\">«Una derrota decisiva»</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "personas/guderian.jpg",
+     "fx": 0.83,
+     "fy": 0.27,
+     "who": {
+      "name": "Heinz Guderian",
+      "role": "Inspector general de las tropas blindadas"
+     }
+    },
+    {
+     "img": "img/despues.jpg",
+     "dark": true,
+     "cue": "fuera de combate"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Después de Kursk, Alemania ya nunca volvió a lanzar una gran ofensiva en el frente del este. Desde entonces, solo se retiró. La iniciativa había pasado para siempre al Ejército Rojo.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"nunca volvio\">Ninguna gran ofensiva más</div><div class=\"h2 red in tw\" data-cue=\"solo se retiro\" style=\"margin-top:20px\">Solo retirada</div><div class=\"h3 in\" data-cue=\"la iniciativa\">La iniciativa, para el Ejército Rojo</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/b_contraofensiva.mp4",
+     "clipStart": 4,
+     "dark": true
+    },
+    {
+     "clip": "clips/k_avance.mp4",
+     "cap": "Avance soviético · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "solo se retiro"
+    }
+   ]
   },
   {
    "say": "Si Stalingrado fue el principio del fin, Kursk fue el momento en que el fin se volvió inevitable. En menos de dos años, los soldados soviéticos estarían en Berlín.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">El camino a Berlín</div><div class=\"tl\"><div class=\"e in\" data-cue=\"si stalingrado\"><div class=\"d\">Feb. 1943</div><div class=\"t\">Stalingrado</div></div><div class=\"e in\" data-cue=\"kursk fue\"><div class=\"d\">Jul. 1943</div><div class=\"t\">Kursk</div></div><div class=\"e in\" data-cue=\"en berlin\"><div class=\"d\">May. 1945</div><div class=\"t\">Berlín</div></div></div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/c_mapa_41_43.mp4",
+     "clipStart": 4,
+     "dark": true
+    }
+   ]
   },
   {
    "say": "Y en el oeste, Kursk tuvo otra consecuencia. Mientras Hitler gastaba sus mejores fuerzas en Rusia, los aliados avanzaban en Italia y preparaban el gran desembarco en Francia. Alemania tenía ya demasiados frentes.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"los aliados avanzaban en italia\">Italia</div><div class=\"h3 in\" data-cue=\"el gran desembarco\">Francia: el gran desembarco</div><div class=\"h2 red in tw\" data-cue=\"demasiados frentes\" style=\"margin-top:30px\">Demasiados frentes</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_mapa_kursk.mp4",
+     "clipStart": 5,
+     "dark": true
+    }
+   ]
   },
   {
    "say": "Detrás de las cifras había hombres. Soldados alemanes de veinte años, encerrados en carros que eran hornos bajo el sol de julio. Soldados soviéticos que esperaban en sus trincheras, sabiendo que los carros iban a pasarles por encima.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"soldados alemanes de veinte anos\">Carros como hornos</div><div class=\"h3 in\" data-cue=\"soldados sovieticos\" style=\"margin-top:20px\">Trincheras bajo los carros</div></div>",
-   "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "img/soldados.jpg",
+     "dark": true
+    },
+    {
+     "clip": "clips/k_ametralladora.mp4",
+     "clipStart": 3,
+     "dark": true,
+     "cue": "soldados sovieticos"
+    }
+   ]
   },
   {
    "say": "Y también hubo mujeres en primera línea. En el Ejército Rojo combatían cientos de miles de mujeres como francotiradoras, conductoras, enfermeras, pilotos y artilleras antiaéreas. Algunas estuvieron en Kursk.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"mujeres en primera linea\">Mujeres en primera línea</div><div class=\"h3 in\" data-cue=\"francotiradoras\" style=\"margin-top:20px\">Francotiradoras · conductoras · enfermeras · pilotos</div></div>",
-   "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_jovenes.mp4",
+     "clipStart": 3,
+     "dark": true,
+     "cue": "algunas estuvieron en kursk"
+    }
+   ]
   },
   {
    "say": "Detrás del frente, la guerra seguía siendo de exterminio. En las zonas ocupadas, los alemanes quemaban aldeas enteras en sus campañas contra los partisanos, y deportaban a la población a trabajos forzados.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"guerra seguia siendo de exterminio\">Una guerra de exterminio</div><div class=\"h3 red in\" data-cue=\"quemaban aldeas enteras\" style=\"margin-top:20px\">Aldeas quemadas</div><div class=\"h3 in\" data-cue=\"trabajos forzados\">Trabajos forzados</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_aldea_arde.mp4",
+     "cap": "Una aldea en llamas · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/k_refugiados.mp4",
+     "clipStart": 3,
+     "dark": true,
+     "cue": "trabajos forzados"
+    }
+   ]
   },
   {
    "say": "Y al retirarse después de Kursk, siguieron la política de tierra quemada: destruyeron puentes, fábricas, cosechas y pueblos, para que el enemigo no encontrara nada. Millones de civiles se quedaron sin casa.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h2 red in tw\" data-cue=\"tierra quemada\">Tierra quemada</div><div class=\"h3 in\" data-cue=\"puentes, fabricas\" style=\"margin-top:20px\">Puentes · fábricas · cosechas</div><div class=\"h3 in\" data-cue=\"millones de civiles\">Millones de civiles sin casa</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/b_tierra_quemada.mp4",
+     "cap": "Tierra quemada · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/k_aldea_arde.mp4",
+     "clipStart": 4,
+     "dark": true,
+     "cue": "millones de civiles"
+    }
+   ]
   },
   {
    "say": "¿Y los generales? Manstein fue destituido por Hitler en 1944. Después de la guerra fue condenado por crímenes de guerra, salió pronto de prisión y escribió unas memorias muy leídas, en las que se presentaba como un militar ajeno a los crímenes del régimen.",
    "mood": "inquietud",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"destituido\">Destituido en 1944</div><div class=\"h3 in\" data-cue=\"condenado\">Condenado por crímenes de guerra</div><div class=\"h3 red in\" data-cue=\"ajeno a los crimenes\" style=\"margin-top:30px\">El mito del militar «limpio»</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "personas/manstein.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Erich von Manstein",
+      "role": "Condenado en 1949, libre en 1953"
+     }
+    },
+    {
+     "clip": "clips/c_generales.mp4",
+     "clipStart": 3,
+     "dark": true,
+     "cue": "escribio unas memorias"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Model se suicidó en abril de 1945, cercado en el Ruhr. Vatutin murió en 1944, herido en una emboscada de nacionalistas ucranianos. Y Zhúkov y Rokossovski llegaron a Berlín: los dos participaron en el desfile de la victoria en Moscú en junio de 1945.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"model se suicido\">Model · suicidio, 1945</div><div class=\"h3 in\" data-cue=\"vatutin murio\">Vatutin · muere en 1944</div><div class=\"h3 amber in\" data-cue=\"el desfile de la victoria\" style=\"margin-top:30px\">Zhúkov y Rokossovski · desfile de la victoria</div></div>",
    "shade": true,
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "img": "personas/model.jpg",
+     "fx": 0.43,
+     "fy": 0.45,
+     "who": {
+      "name": "Walter Model",
+      "role": "Se suicidó en 1945"
+     }
+    },
+    {
+     "img": "personas/vatutin.jpg",
+     "fy": 0.25,
+     "who": {
+      "name": "Nikolái Vatutin",
+      "role": "Murió en 1944"
+     },
+     "cue": "vatutin murio"
+    },
+    {
+     "img": "personas/zhukov.jpg",
+     "fy": 0.2,
+     "dark": true,
+     "cue": "el desfile de la victoria"
+    }
+   ]
   },
   {
    "say": "Hoy, en el campo de Prójorovka, hay un gran monumento, una iglesia y un museo con carros de la época. Cada julio se recuerda allí la batalla. En las colinas de alrededor, los agricultores todavía encuentran restos de metralla al arar.",
@@ -375,13 +1044,32 @@
    "say": "Kursk demostró que en la guerra moderna no basta con tener las armas más avanzadas. Ganó quien supo esperar, quien conocía los planes del enemigo y quien podía fabricar más que el otro, aunque perdiera muchos más hombres por el camino.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"las armas mas avanzadas\">No bastan las mejores armas</div><div class=\"h3 in\" data-cue=\"supo esperar\" style=\"margin-top:20px\">Esperar · saber · fabricar</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_carros.mp4",
+     "clipStart": 4,
+     "dark": true
+    },
+    {
+     "img": "img/tiger.jpg",
+     "dark": true,
+     "cue": "supo esperar"
+    }
+   ]
   },
   {
    "say": "Porque las guerras no las gana siempre el que golpea más fuerte, sino el que aguanta el golpe y puede devolverlo una y otra vez.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"no las gana siempre\">Las guerras no las gana siempre el que golpea más fuerte,<br>sino el que aguanta el golpe y puede devolverlo.</div></div>",
-   "bg": "img/tanques.jpg"
+   "bg": "img/tanques.jpg",
+   "imgs": [
+    {
+     "clip": "clips/k_combate_humo.mp4",
+     "clipStart": 2,
+     "dark": true
+    }
+   ]
   },
   {
    "say": "En el próximo capítulo volvemos a Auschwitz, a uno de sus personajes más siniestros: Josef Mengele, el médico que nunca fue juzgado. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿conocías el mito de Prójorovka?",

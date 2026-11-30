@@ -53,3 +53,7 @@ szpilman.jpg	Wikimedia Commons, File:Władysław Szpilman 1934.jpg	Dominio públ
 stroop.jpg	Wikimedia Commons, File:Jürgen Stroop.jpg	Dominio público (Ejército de EE. UU.)	
 sendler.jpg	Wikimedia Commons, File:Irena Sendlerowa 2005.02.jpg	CC BY 3.0	
 edelman.jpg	Wikimedia Commons, File:Marek Edelman by Kubik.JPG	CC BY 2.5 (Mariusz Kubik)	
+model.jpg	Bundesarchiv, Bild 183-1992-0617-506 (Walter Model)	CC BY-SA 3.0 DE	
+guderian.jpg	Bundesarchiv, Bild 101I-139-1112-17 (Sowjetunion-Mitte.- Soldat vor Generaloberst Heinz Guderian salutierend; PK 689)	CC BY-SA 3.0 DE	
+vatutin.jpg	Wikimedia Commons, File:Николай Фёдорович Ватутин. 1943 год.jpg	CC BY 4.0 (Ministerio de Defensa de Rusia)	
+rokossovsky.jpg	Wikimedia Commons, File:Konstanty Rokossowski 21.jpg	CC BY 4.0 (Ministerio de Defensa de Rusia)	

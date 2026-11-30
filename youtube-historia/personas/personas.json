@@ -328,5 +328,29 @@
   "role": "Uno de los jefes del levantamiento",
   "fx": 0.5,
   "fy": 0.25
+ },
+ "model": {
+  "name": "Walter Model",
+  "role": "Jefe del 9.º Ejército alemán",
+  "fx": 0.5,
+  "fy": 0.3
+ },
+ "guderian": {
+  "name": "Heinz Guderian",
+  "role": "Inspector general de las tropas blindadas",
+  "fx": 0.55,
+  "fy": 0.3
+ },
+ "vatutin": {
+  "name": "Nikolái Vatutin",
+  "role": "Jefe del Frente de Vorónezh",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "rokossovsky": {
+  "name": "Konstantín Rokossovski",
+  "role": "Jefe del Frente Central",
+  "fx": 0.5,
+  "fy": 0.3
  }
 }
