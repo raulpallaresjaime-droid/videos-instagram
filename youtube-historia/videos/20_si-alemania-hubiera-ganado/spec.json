@@ -14,317 +14,914 @@
    "mood": "tension",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">Berlín, 1950 · lo que planearon</div><div class=\"big in\" data-t=\"0.3\">Germania</div><div class=\"h2 red tw in\" data-cue=\"por escrito\" style=\"margin-top:20px\">Todo estaba por escrito</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "imgs": [
+    {
+     "img": "img/germania.jpg",
+     "cap": "Maqueta de Germania, la nueva Berlín de Hitler y Speer"
+    },
+    {
+     "clip": "clips/p_desfile.mp4",
+     "cap": "Desfile nazi · «Why We Fight» (1942-1945)",
+     "cue": "millones de eslavos"
+    },
+    {
+     "clip": "clips/d_papeles.mp4",
+     "cap": "Documentos · «Why We Fight» (1942-1945)",
+     "cue": "por escrito"
+    }
+   ]
   },
   {
    "say": "Hoy nos hacemos una pregunta incómoda: ¿qué habría pasado si Alemania hubiera ganado la guerra? Sin inventar nada: solo con los planes, las órdenes y los documentos que dejaron escritos los propios nazis.",
    "mood": "melancolia",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 20</div><div class=\"h1 in\" data-cue=\"si alemania hubiera ganado\">¿Y si hubieran ganado?</div><div class=\"date in\" data-cue=\"los propios nazis\" style=\"margin-top:30px\">Solo con sus propios documentos</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "imgs": [
+    {
+     "clip": "clips/n_escritorio.mp4",
+     "cap": "Oficinas del Reich · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/d_mapa_hombres.mp4",
+     "cap": "Planes sobre un mapa · «Why We Fight» (1942-1945)",
+     "cue": "los propios nazis"
+    }
+   ]
   },
   {
    "say": "Una advertencia antes de empezar. Nadie sabe cómo habría sido de verdad ese mundo: la historia no se puede repetir. Pero sí sabemos lo que querían hacer. Y en muchos lugares de Europa ya habían empezado a hacerlo.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"nadie sabe\">Nadie sabe cómo habría sido…</div><div class=\"h2 amber tw in\" data-cue=\"lo que querian hacer\" style=\"margin-top:30px\">…pero sí lo que querían hacer</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_despacho.mp4",
+     "cap": "Despachos del Reich · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/varsovia_calle.mp4",
+     "cap": "Varsovia, 1939 · «Why We Fight» (1942-1945)",
+     "cue": "ya habian empezado"
+    }
+   ]
   },
   {
    "say": "Todo partía de una idea que Hitler escribió en los años veinte, en su libro «Mi lucha»: Alemania necesitaba «espacio vital», tierras en el este para alimentar y expandir al pueblo alemán. Esas tierras no estaban vacías: eran Polonia, Ucrania, Bielorrusia, Rusia.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"mi lucha\">«Mi lucha»</div><div class=\"h2 tw in\" data-cue=\"espacio vital\">«Espacio vital»</div><div class=\"h3 red in\" data-cue=\"no estaban vacias\" style=\"margin-top:30px\">Tierras habitadas</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/p_rally.mp4",
+     "cap": "Concentración nazi · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/k_trigo.mp4",
+     "cap": "Campos del este · «Why We Fight» (1942-1945)",
+     "cue": "tierras en el este"
+    }
+   ]
   },
   {
    "say": "Para los nazis, los pueblos eslavos eran «subhumanos». Su destino en el nuevo orden sería desaparecer, ser expulsados o servir como esclavos a los colonos alemanes. Hitler comparaba la conquista del este con la del Oeste americano. Llegó a decir que el Volga sería «nuestro Misisipi».",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 red in\" data-cue=\"subhumanos\">«Subhumanos»</div><div class=\"h3 in\" data-cue=\"desaparecer, ser expulsados\">Expulsión · esclavitud · muerte</div><div class=\"q in\" data-cue=\"nuestro misisipi\" style=\"margin-top:30px\">«El Volga será nuestro Misisipi»</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/k_campesino.mp4",
+     "cap": "Un campesino ruso · «Why We Fight» (1942-1945)"
+    },
+    {
+     "img": "personas/hitler.jpg",
+     "fy": 0.25,
+     "who": {
+      "name": "Adolf Hitler",
+      "role": "Führer de Alemania"
+     },
+     "cue": "hitler comparaba"
+    }
+   ]
   },
   {
    "say": "La orden de invasión de la Unión Soviética, de diciembre de 1940, ya marcaba el objetivo: una línea desde Arcángel, en el Ártico, hasta Astracán, en el mar Caspio. Todo lo que quedara al oeste sería alemán.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la orden de invasion\">Orden de invasión, diciembre de 1940</div><div class=\"h2 tw in\" data-cue=\"desde arcangel\">Línea Arcángel-Astracán</div><div class=\"h3 red in\" data-cue=\"todo lo que quedara al oeste\" style=\"margin-top:30px\">Al oeste, todo alemán</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/c_mapa_41_43.mp4",
+     "cap": "El frente del este · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/n_ss_mapa.mp4",
+     "cap": "Mandos alemanes ante un mapa · «Why We Fight» (1942-1945)",
+     "cue": "todo lo que quedara"
+    }
+   ]
   },
   {
    "say": "Para ese futuro, las SS encargaron un plan detallado a un equipo de expertos: agrónomos, geógrafos, urbanistas. Su director era un profesor universitario, Konrad Meyer. El plan se llamó Generalplan Ost: Plan General para el Este.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"generalplan ost\">Generalplan Ost</div><div class=\"h3 in\" data-cue=\"konrad meyer\">Konrad Meyer, profesor universitario</div><div class=\"h3 dim in\" data-cue=\"agronomos, geografos\" style=\"margin-top:30px\">Agrónomos · geógrafos · urbanistas</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/generalplan3.jpg",
+     "cap": "Himmler en la exposición «Planificación y construcción en el Este», 1941"
+    },
+    {
+     "img": "img/generalplan4.jpg",
+     "cap": "Himmler ante una maqueta de colonización, 1941",
+     "cue": "generalplan ost"
+    }
+   ]
   },
   {
    "say": "Las versiones que se conservan hablan de expulsar hacia Siberia, en unos 25 o 30 años, a más de 30 millones de personas. Un funcionario del ministerio para el Este, Erhard Wetzel, calculó en un memorando de 1942 que en realidad serían entre 46 y 51 millones.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"25 o 30 anos\">En 25-30 años</div><div class=\"big red in\" data-cue=\"mas de 30 millones\">+30.000.000</div><div class=\"h3 dim in\" data-cue=\"erhard wetzel\" style=\"margin-top:30px\">Memorando Wetzel (1942): hasta 51 millones</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/mapa_colonos.jpg",
+     "cap": "Mapa nazi de «planificación de asentamientos»"
+    },
+    {
+     "clip": "clips/d_refugiados.mp4",
+     "cap": "Civiles expulsados · «Why We Fight» (1942-1945)",
+     "cue": "mas de 30 millones"
+    }
+   ]
   },
   {
    "say": "Para los polacos, el plan preveía expulsar a la gran mayoría, entre el 80 y el 85 %. Los que se quedaran, considerados «germanizables», trabajarían para los nuevos amos. Lo mismo, con otros porcentajes, para ucranianos, bielorrusos y checos.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"los polacos\">Polacos</div><div class=\"h2 red in\" data-cue=\"entre el 80 y el 85\">80-85 % expulsados</div><div class=\"h3 dim in\" data-cue=\"ucranianos, bielorrusos\" style=\"margin-top:30px\">Ucranianos · bielorrusos · checos</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/varsovia_calle.mp4",
+     "clipStart": 4,
+     "cap": "Polonia, 1939 · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/civiles_huyen.mp4",
+     "cap": "Civiles polacos · «Why We Fight» (1942-1945)",
+     "cue": "entre el 80 y el 85"
+    }
+   ]
   },
   {
    "say": "Nadie se engañaba sobre lo que significaba «expulsar a Siberia» a decenas de millones de personas sin casas, sin comida, en uno de los climas más duros del mundo. Los historiadores calculan que, de haberse cumplido, el plan habría costado decenas de millones de vidas.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"expulsar a siberia\">«Expulsar a Siberia»…</div><div class=\"h2 red tw in\" data-cue=\"decenas de millones de vidas\" style=\"margin-top:30px\">Decenas de millones de muertos</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_refugiados2.mp4",
+     "cap": "Refugiados · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/d_anciano.mp4",
+     "cap": "Un anciano · «Why We Fight» (1942-1945)",
+     "cue": "decenas de millones de vidas"
+    }
+   ]
   },
   {
    "say": "En su lugar llegarían colonos alemanes: unos 10 millones, según los planes, en granjas fortificadas. Los llamaban «campesinos soldado»: labrarían la tierra con el fusil al lado, en pueblos unidos por autopistas hasta los Urales.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"colonos alemanes\">Colonos alemanes</div><div class=\"h2 tw in\" data-cue=\"campesinos soldado\">«Campesinos soldado»</div><div class=\"h3 dim in\" data-cue=\"hasta los urales\" style=\"margin-top:30px\">Autopistas hasta los Urales</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/colonos.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/colonos.jpg",
+     "cap": "Colonos alemanes llegan a la Polonia ocupada, 1940"
+    },
+    {
+     "img": "img/colonos3.jpg",
+     "cap": "Colonos alemanes en camino",
+     "cue": "campesinos soldado"
+    }
+   ]
   },
   {
    "say": "Crimea se convertiría en una región alemana con un nombre nuevo, Gotengau, la tierra de los godos. Hitler quería llevar allí a los alemanes del Tirol del Sur, y unirla con Alemania por una autopista.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"gotengau\">Crimea → «Gotengau»</div><div class=\"h3 in\" data-cue=\"tirol del sur\">Colonos del Tirol del Sur</div><div class=\"h3 dim in\" data-cue=\"por una autopista\" style=\"margin-top:30px\">Una autopista hasta Alemania</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/k_trigo.mp4",
+     "clipStart": 5
+    },
+    {
+     "clip": "clips/presa_dnieper.mp4",
+     "cap": "Ucrania · «Why We Fight» (1942-1945)",
+     "cue": "por una autopista"
+    }
+   ]
   },
   {
    "say": "¿Y los que se quedaran? En mayo de 1940, Himmler escribió un memorando para Hitler sobre los pueblos del este. Los niños solo aprenderían a contar hasta 500, a escribir su nombre y que obedecer a los alemanes era un mandato divino. Leer no lo consideraba necesario.",
    "mood": "tension",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en mayo de 1940\">Memorando de Himmler, 1940</div><div class=\"h3 in\" data-cue=\"contar hasta 500\">Contar hasta 500</div><div class=\"h3 red in\" data-cue=\"obedecer a los alemanes\" style=\"margin-top:30px\">Obedecer a los alemanes</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "imgs": [
+    {
+     "img": "personas/himmler.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Heinrich Himmler",
+      "role": "Jefe de las SS"
+     }
+    },
+    {
+     "clip": "clips/p_escuela.mp4",
+     "cap": "Una escuela · «Why We Fight» (1942-1945)",
+     "cue": "contar hasta 500"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "En 1942, Martin Bormann, el secretario de Hitler, resumió en una carta lo que el Führer quería para los territorios del este: que los eslavos tuvieran pocos hijos, nada de vacunas ni de higiene alemana, y solo la educación imprescindible para trabajar.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"martin bormann\">Martin Bormann, 1942</div><div class=\"h3 in\" data-cue=\"pocos hijos\">Pocos hijos</div><div class=\"h3 red in\" data-cue=\"nada de vacunas\" style=\"margin-top:30px\">Sin vacunas · sin escuelas</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/bormann.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Martin Bormann",
+      "role": "Secretario de Hitler"
+     },
+     "cue": "martin bormann"
+    },
+    {
+     "clip": "clips/d_madre_nino.mp4",
+     "cap": "Una madre y su hijo · «Why We Fight» (1942-1945)",
+     "cue": "pocos hijos"
+    }
+   ]
   },
   {
    "say": "Lo más inquietante es quién hizo el plan. No fueron solo soldados: fueron científicos, financiados con dinero público para la investigación. En 2006, la propia Fundación Alemana para la Investigación, que lo había pagado, dedicó una exposición a reconocerlo.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"cientificos\">Lo diseñaron científicos</div><div class=\"h3 in\" data-cue=\"dinero publico\">Con dinero público</div><div class=\"h2 amber tw in\" data-cue=\"en 2006\" style=\"margin-top:30px\">2006: Alemania lo reconoce</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/generalplan3.jpg",
+     "cue": "cientificos"
+    },
+    {
+     "clip": "clips/n_firma.mp4",
+     "cue": "en 2006"
+    }
+   ]
   },
   {
    "say": "¿Eran solo papeles? No. En la región polaca de Zamosc, entre 1942 y 1943, los alemanes empezaron a aplicar el plan. Expulsaron de sus casas a unos 110.000 polacos para dejar sitio a colonos alemanes. Miles de niños fueron separados de sus familias.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"zamosc\">Zamość, Polonia (1942-1943)</div><div class=\"h2 red in\" data-cue=\"unos 110.000\">≈ 110.000 expulsados</div><div class=\"h3 dim in\" data-cue=\"miles de ninos\" style=\"margin-top:30px\">Miles de niños separados</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_refugiados.mp4",
+     "clipStart": 4
+    },
+    {
+     "clip": "clips/d_nina.mp4",
+     "cap": "Una niña refugiada · «Why We Fight» (1942-1945)",
+     "cue": "miles de ninos"
+    }
+   ]
   },
   {
    "say": "Los niños de rasgos «arios» eran examinados por expertos raciales. Si los consideraban aptos, se los llevaban a Alemania para que familias alemanas los criaran con otro nombre. Muchos nunca supieron quiénes eran sus padres.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"arios\">Examen racial</div><div class=\"h3 in\" data-cue=\"con otro nombre\">Criados en Alemania con otro nombre</div><div class=\"h2 red tw in\" data-cue=\"nunca supieron\" style=\"margin-top:30px\">Nunca supieron quiénes eran</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/p_ninos.mp4",
+     "cap": "Niños alemanes · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/d_madre_bebe.mp4",
+     "cap": "Una madre y su bebé · «Why We Fight» (1942-1945)",
+     "cue": "nunca supieron"
+    }
+   ]
   },
   {
    "say": "En Ucrania, el comisario del Reich, Erich Koch, lo dijo en público en 1943: «Somos una raza de señores. El más humilde trabajador alemán vale mil veces más que la población de aquí». Bajo su mando, el país fue saqueado y cientos de miles de jóvenes fueron enviados a Alemania a trabajar.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"erich koch\">Erich Koch, Ucrania</div><div class=\"q in\" data-cue=\"somos una raza de senores\">«Somos una raza de señores»</div><div class=\"h3 red in\" data-cue=\"saqueado\" style=\"margin-top:30px\">Saqueo y trabajo forzoso</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/b_campesinos.mp4",
+     "cap": "Campesinos ucranianos · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/b_tierra_quemada.mp4",
+     "cap": "Ucrania arrasada · «Why We Fight» (1942-1945)",
+     "cue": "saqueado"
+    }
+   ]
   },
   {
    "say": "Ese era otro pilar del nuevo orden: el trabajo esclavo. Durante la guerra, más de 12 millones de extranjeros trabajaron a la fuerza en el Reich. Unos tres millones eran civiles soviéticos, obligados a llevar cosida una insignia con la palabra «OST», este.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"mas de 12 millones\">12.000.000</div><div class=\"h3 in\" data-cue=\"trabajaron a la fuerza\">trabajadores forzosos</div><div class=\"h3 red in\" data-cue=\"ost\" style=\"margin-top:30px\">La insignia «OST»</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/trabajo2.jpg",
+     "cap": "Trabajadoras forzosas del este rumbo a Alemania (foto de propaganda alemana)"
+    },
+    {
+     "clip": "clips/n_maletas.mp4",
+     "cap": "Deportados · «Why We Fight» (1942-1945)",
+     "cue": "ost"
+    }
+   ]
   },
   {
    "say": "En la parte de Polonia anexionada al Reich, los habitantes fueron clasificados en una lista racial. Según su origen y su «valor racial», podían quedarse, perder sus casas o acabar en un campo. Un papel decidía el futuro de cada familia.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"una lista racial\">La lista racial</div><div class=\"h3 in\" data-cue=\"valor racial\">Según su «valor racial»</div><div class=\"h3 red in\" data-cue=\"un papel decidia\" style=\"margin-top:30px\">Un papel decidía su futuro</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/civiles_huyen.mp4",
+     "clipStart": 3
+    },
+    {
+     "clip": "clips/n_escritorio.mp4",
+     "clipStart": 4,
+     "cue": "un papel decidia"
+    }
+   ]
   },
   {
    "say": "Había otro plan, todavía más directo. El 2 de mayo de 1941, siete semanas antes de invadir la Unión Soviética, altos funcionarios alemanes se reunieron para organizar el abastecimiento. El acta dice que, si se alimentaba al ejército con la comida del este, morirían de hambre «millones y millones de personas».",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 2 de mayo de 1941\">2 de mayo de 1941</div><div class=\"h2 tw in\" data-cue=\"otro plan\">El Plan del Hambre</div><div class=\"q in\" data-cue=\"millones y millones\" style=\"margin-top:30px\">«Millones y millones morirán de hambre»</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/k_trigo.mp4",
+     "clipStart": 2,
+     "cap": "Trigo de Ucrania · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/d_papeles.mp4",
+     "clipStart": 4,
+     "cue": "millones y millones"
+    }
+   ]
   },
   {
    "say": "Su autor principal fue Herbert Backe, secretario de Estado de Agricultura. Calculaba que en la Unión Soviética «sobraban» entre 20 y 30 millones de personas. El grano de Ucrania iría a Alemania. Las ciudades soviéticas se quedarían sin comida.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"herbert backe\">Herbert Backe</div><div class=\"h3 red in\" data-cue=\"entre 20 y 30 millones\">«Sobran» 20-30 millones</div><div class=\"h3 dim in\" data-cue=\"el grano de ucrania\" style=\"margin-top:30px\">El grano, para Alemania</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/p_darre.mp4",
+     "cap": "Ministerio de Agricultura del Reich (Darré, jefe de Backe) · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/racion_pan.mp4",
+     "cap": "Ración de pan · «Why We Fight» (1942-1945)",
+     "cue": "sin comida"
+    }
+   ]
   },
   {
    "say": "No se cumplió entero, porque Alemania no ganó. Pero sí se aplicó en parte. De unos 5,7 millones de soldados soviéticos capturados, murieron unos 3,3 millones, la mayoría de hambre y frío en campos al aire libre.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"unos 5,7 millones\">5,7 millones de prisioneros soviéticos</div><div class=\"big red in\" data-cue=\"unos 3,3 millones\">3.300.000</div><div class=\"h3 in\" data-cue=\"de hambre y frio\" style=\"margin-top:30px\">muertos, sobre todo de hambre</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/c_prisioneros.mp4",
+     "cap": "Prisioneros · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/prisioneros_columna.mp4",
+     "cap": "Columna de prisioneros · «Why We Fight» (1942-1945)",
+     "cue": "de hambre y frio"
+    }
+   ]
   },
   {
    "say": "En julio de 1941, el jefe del Estado Mayor alemán, Franz Halder, anotó en su diario la decisión de Hitler sobre Moscú y Leningrado: arrasarlas hasta los cimientos, para no tener que alimentar a sus habitantes durante el invierno.",
    "mood": "tension",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"franz halder\">Diario de Franz Halder</div><div class=\"h3 in\" data-cue=\"moscu y leningrado\">Moscú · Leningrado</div><div class=\"h3 red in\" data-cue=\"arrasarlas hasta los cimientos\" style=\"margin-top:30px\">«Arrasarlas hasta los cimientos»</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "imgs": [
+    {
+     "img": "img/halder.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Franz Halder",
+      "role": "Jefe del Estado Mayor del ejército"
+     },
+     "cue": "franz halder"
+    },
+    {
+     "img": "img/halder2.jpg",
+     "cap": "Halder ante un mapa",
+     "cue": "arrasarlas"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Leningrado no cayó, pero los alemanes la cercaron durante casi 900 días. En el asedio murieron alrededor de un millón de civiles, la mayoría de hambre.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"casi 900 dias\">Casi 900 días de asedio</div><div class=\"big red in\" data-cue=\"un millon de civiles\">≈ 1.000.000</div><div class=\"h3 in\" data-cue=\"de hambre\" style=\"margin-top:30px\">civiles muertos</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/leningrado_calle.mp4",
+     "cap": "Leningrado sitiada · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/leningrado_agua.mp4",
+     "cap": "Agua del río helado · «Why We Fight» (1942-1945)",
+     "cue": "de hambre"
+    }
+   ]
   },
   {
    "say": "Y estaba, por supuesto, el plan contra los judíos. En la conferencia de Wannsee, en enero de 1942, los nazis hicieron una lista de los judíos de Europa que pensaban asesinar: unos 11 millones. No solo los de los países ocupados.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en enero de 1942\">Wannsee, enero de 1942</div><div class=\"big red in\" data-cue=\"unos 11 millones\">11.000.000</div><div class=\"h3 in\" data-cue=\"no solo los de los paises ocupados\" style=\"margin-top:30px\">No solo en los países ocupados</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/n_himmler.mp4",
+     "cap": "Himmler · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/n_maletas.mp4",
+     "clipStart": 4,
+     "cue": "unos 11 millones"
+    }
+   ]
   },
   {
    "say": "En la lista figuraban los 330.000 judíos de Gran Bretaña, los de Suiza, Suecia, Irlanda, Portugal, Turquía. Y los de España: 6.000. Si Alemania hubiera ganado, la lista estaba hecha.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"330.000\">Gran Bretaña: 330.000</div><div class=\"h3 dim in\" data-cue=\"suiza, suecia\">Suiza · Suecia · Irlanda · Portugal · Turquía</div><div class=\"h2 red tw in\" data-cue=\"y los de espana\" style=\"margin-top:30px\">España: 6.000</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_mapa_hombres.mp4",
+     "clipStart": 4,
+     "cap": "Europa sobre el mapa · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/d_multitud.mp4",
+     "cue": "la lista estaba hecha"
+    }
+   ]
   },
   {
    "say": "Antes de Wannsee, en 1940, los nazis llegaron a planear deportar a unos cuatro millones de judíos a la isla de Madagascar, una colonia francesa, cuando ganaran la guerra a Gran Bretaña. Aquel plan se abandonó. Lo sustituyeron las cámaras de gas.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1940\">1940</div><div class=\"h2 tw in\" data-cue=\"madagascar\">El Plan Madagascar</div><div class=\"h3 red in\" data-cue=\"las camaras de gas\" style=\"margin-top:30px\">Lo sustituyeron las cámaras de gas</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_mapa_hombres.mp4",
+     "clipStart": 8,
+     "cue": "madagascar"
+    }
+   ]
   },
   {
    "say": "¿Y si hubieran invadido Gran Bretaña en 1940? Para la Operación León Marino, las SS prepararon una lista negra con unos 2.800 nombres de personas que serían detenidas en cuanto llegaran.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"operacion leon marino\">Operación León Marino</div><div class=\"h3 in\" data-cue=\"una lista negra\">La lista negra</div><div class=\"big red in\" data-cue=\"unos 2.800\" style=\"margin-top:30px\">2.800</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_generales_mapa.mp4",
+     "cap": "Generales alemanes · «Why We Fight» (1942-1945)"
+    }
+   ]
   },
   {
    "say": "En ella estaban Winston Churchill, por supuesto, pero también escritores como Virginia Woolf o H. G. Wells, el psicoanalista Sigmund Freud, que había muerto el año anterior, políticos, periodistas, sindicalistas y exiliados alemanes.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"winston churchill\">Winston Churchill</div><div class=\"h3 in\" data-cue=\"virginia woolf\">Virginia Woolf · H. G. Wells</div><div class=\"h3 dim in\" data-cue=\"sigmund freud\" style=\"margin-top:30px\">Sigmund Freud (ya muerto)</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "personas/churchill.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Winston Churchill",
+      "role": "Primer ministro británico, n.º 1 de la lista"
+     },
+     "cue": "winston churchill"
+    },
+    {
+     "clip": "clips/d_multitud.mp4",
+     "clipStart": 2,
+     "cue": "periodistas, sindicalistas"
+    }
+   ]
   },
   {
    "say": "Una orden del ejército alemán de septiembre de 1940 preveía además llevar al continente a los hombres británicos de entre 17 y 45 años. Gran Bretaña habría perdido a su población en edad de luchar.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"septiembre de 1940\">Septiembre de 1940</div><div class=\"h2 red tw in\" data-cue=\"entre 17 y 45 anos\" style=\"margin-top:30px\">Hombres de 17 a 45 años → al continente</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_multitud.mp4",
+     "clipStart": 6
+    },
+    {
+     "clip": "clips/d_refugiados2.mp4",
+     "clipStart": 8,
+     "cue": "en edad de luchar"
+    }
+   ]
   },
   {
    "say": "¿Y España? Franco simpatizaba con Hitler, pero su país estaba arruinado por la Guerra Civil. En octubre de 1940 se reunieron en la estación de Hendaya. Hitler quería que España entrara en la guerra. Franco pidió a cambio tanto que no hubo acuerdo.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en octubre de 1940\">23 de octubre de 1940</div><div class=\"h2 tw in\" data-cue=\"hendaya\">Hendaya</div><div class=\"h3 amber in\" data-cue=\"no hubo acuerdo\" style=\"margin-top:30px\">No hubo acuerdo</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "imgs": [
+    {
+     "img": "personas/hitler.jpg",
+     "fy": 0.25,
+     "who": {
+      "name": "Adolf Hitler",
+      "role": "Führer de Alemania"
+     },
+     "cue": "hitler queria"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Aun así, Hitler firmó planes para España. La Operación Félix preveía atravesar el país con tropas alemanas para conquistar Gibraltar y cerrar el Mediterráneo a los británicos. Y la Operación Isabel, en 1941, preparaba la ocupación de la península si los aliados desembarcaban en ella.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"operacion felix\">Operación Félix: Gibraltar</div><div class=\"h3 in\" data-cue=\"operacion isabel\">Operación Isabel (1941)</div><div class=\"h3 red in\" data-cue=\"ocupacion de la peninsula\" style=\"margin-top:30px\">Ocupar la península</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/n_ss_mapa.mp4",
+     "clipStart": 6,
+     "cap": "Mandos alemanes · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/d_generales_mapa.mp4",
+     "clipStart": 8,
+     "cue": "operacion isabel"
+    }
+   ]
   },
   {
    "say": "En un mundo dominado por Alemania, España habría sido, en el mejor de los casos, un país satélite. Y sus 6.000 judíos ya estaban en la lista de Wannsee.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"un pais satelite\">España: un satélite</div><div class=\"h2 red tw in\" data-cue=\"6.000 judios\" style=\"margin-top:30px\">6.000 judíos, en la lista</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_mapa_hombres.mp4",
+     "clipStart": 10
+    }
+   ]
   },
   {
    "say": "Las ambiciones no terminaban en Europa. En 1940, la oficina de política colonial del partido preparaba un imperio alemán en África central, con leyes raciales ya redactadas. Y la Luftwaffe encargó diseños de un «bombardero América», capaz de atacar Nueva York. Nunca llegó a fabricarse en serie.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"africa central\">Un imperio en África</div><div class=\"h3 in\" data-cue=\"leyes raciales ya redactadas\">Leyes raciales ya escritas</div><div class=\"h2 tw in\" data-cue=\"bombardero america\" style=\"margin-top:30px\">«Bombardero América»</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_mapa_hombres.mp4",
+     "clipStart": 2
+    }
+   ]
   },
   {
    "say": "Los países que los nazis consideraban «germánicos», como Noruega, Dinamarca u Holanda, no serían independientes: se integrarían en un Gran Reich Germánico. Alsacia y Lorena, arrebatadas a Francia en 1940, ya estaban siendo germanizadas a la fuerza.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"noruega, dinamarca\">Noruega · Dinamarca · Holanda</div><div class=\"h2 tw in\" data-cue=\"gran reich germanico\">Gran Reich Germánico</div><div class=\"h3 red in\" data-cue=\"alsacia y lorena\" style=\"margin-top:30px\">Alsacia y Lorena, germanizadas</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/p_filas.mp4",
+     "clipStart": 3
+    },
+    {
+     "clip": "clips/d_generales_mapa.mp4",
+     "clipStart": 2,
+     "cue": "alsacia y lorena"
+    }
+   ]
   },
   {
    "say": "Mientras tanto, Hitler soñaba con su capital. Junto a su arquitecto favorito, Albert Speer, diseñó una nueva Berlín, que se llamaría Germania, la capital del mundo. Debía estar terminada hacia 1950.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"albert speer\">Albert Speer</div><div class=\"h3 in\" data-cue=\"germania\">Berlín → «Germania»</div><div class=\"date in\" data-cue=\"hacia 1950\" style=\"margin-top:30px\">Prevista para 1950</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "imgs": [
+    {
+     "img": "personas/speer.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Albert Speer",
+      "role": "Arquitecto de Hitler"
+     },
+     "cue": "albert speer"
+    },
+    {
+     "img": "img/germania.jpg",
+     "cue": "germania"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Una gran avenida de cinco kilómetros cruzaría la ciudad. En un extremo, un arco de triunfo de más de 100 metros. En el otro, la Gran Sala: una cúpula de unos 290 metros de altura, con sitio para 180.000 personas. La cúpula de San Pedro del Vaticano habría cabido dentro varias veces.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"cinco kilometros\">Avenida de 5 km</div><div class=\"h3 in\" data-cue=\"arco de triunfo\">Arco de más de 100 m</div><div class=\"h2 amber in\" data-cue=\"unos 290 metros\" style=\"margin-top:30px\">Cúpula de 290 m · 180.000 personas</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/germania.jpg",
+     "cap": "Maqueta de Germania: la gran avenida y la cúpula al fondo"
+    }
+   ]
   },
   {
    "say": "Para levantarla hacían falta millones de toneladas de granito. Por eso las SS abrieron campos de concentración junto a canteras, como Mauthausen o Flossenbürg. Los presos, entre ellos miles de republicanos españoles, picaban la piedra de la capital del Reich.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"granito\">Millones de toneladas de granito</div><div class=\"h2 tw in\" data-cue=\"mauthausen\">Mauthausen · Flossenbürg</div><div class=\"h3 red in\" data-cue=\"republicanos espanoles\" style=\"margin-top:30px\">Republicanos españoles en las canteras</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/mauthausen.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/mauthausen.jpg",
+     "cap": "Cantera del campo de Mauthausen-Gusen"
+    },
+    {
+     "img": "img/mauthausen2.jpg",
+     "cap": "Cantera de Mauthausen-Gusen",
+     "cue": "republicanos espanoles"
+    }
+   ]
   },
   {
    "say": "En Berlín todavía queda un resto de aquel sueño: un enorme cilindro de hormigón de 12.650 toneladas. Lo construyeron en 1941 para comprobar si el suelo aguantaría el peso del arco de triunfo. Se hundió 18 centímetros. El suelo de Berlín no habría soportado Germania.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"12.650 toneladas\">Cilindro de 12.650 toneladas</div><div class=\"h2 tw in\" data-cue=\"se hundio 18 centimetros\">Se hundió 18 cm</div><div class=\"h3 amber in\" data-cue=\"no habria soportado\" style=\"margin-top:30px\">El suelo no aguantaba</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg"
   },
   {
    "say": "Hitler también quería convertir Linz, la ciudad austriaca de su juventud, en la capital cultural del Reich, con un gran museo lleno de obras de arte. Muchas de ellas, robadas por los nazis a familias judías y a museos de toda Europa. Al final de la guerra, los aliados encontraron miles escondidas en una mina de sal de Austria, en Altaussee.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"linz\">Linz</div><div class=\"h3 in\" data-cue=\"un gran museo\">El Museo del Führer</div><div class=\"h3 red in\" data-cue=\"robadas\" style=\"margin-top:30px\">Arte robado</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg"
   },
   {
    "say": "¿Y cómo habrían vivido los propios alemanes? En un Estado policial sin elecciones, sin prensa libre, con las SS cada vez más poderosas. Los enfermos y discapacitados seguirían en peligro: el programa de «eutanasia» ya había asesinado a unas 70.000 personas en 1941.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"un estado policial\">Estado policial</div><div class=\"h3 dim in\" data-cue=\"sin elecciones\">Sin elecciones · sin prensa libre</div><div class=\"h2 red in\" data-cue=\"unas 70.000\" style=\"margin-top:30px\">«Eutanasia»: 70.000 asesinados</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/p_filas.mp4",
+     "cap": "Formaciones nazis · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/p_saludo.mp4",
+     "cap": "Saludo nazi · «Why We Fight» (1942-1945)",
+     "cue": "eutanasia"
+    }
+   ]
   },
   {
    "say": "Himmler lo dejó claro en un discurso ante oficiales de las SS en octubre de 1943. Dijo que le daba igual si 10.000 mujeres rusas morían de agotamiento cavando una zanja antitanque. Solo le importaba que la zanja se terminara.",
    "mood": "tension",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en octubre de 1943\">Posen, octubre de 1943</div><div class=\"h2 tw in\" data-cue=\"himmler\">Heinrich Himmler</div><div class=\"q in\" data-cue=\"que la zanja se terminara\" style=\"margin-top:30px\">«Solo me importa que la zanja se termine»</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "imgs": [
+    {
+     "img": "personas/himmler.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Heinrich Himmler",
+      "role": "Jefe de las SS"
+     }
+    },
+    {
+     "clip": "clips/p_filas.mp4",
+     "clipStart": 6,
+     "cue": "que la zanja se terminara"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Ese era el tono del nuevo orden. Una Europa dividida por razas: alemanes arriba, pueblos «germanizables» en medio, y abajo, millones de personas destinadas a trabajar hasta morir, o a desaparecer.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"alemanes arriba\">Arriba: los alemanes</div><div class=\"h3 dim in\" data-cue=\"germanizables\">En medio: los «germanizables»</div><div class=\"h2 red tw in\" data-cue=\"a desaparecer\" style=\"margin-top:30px\">Abajo: trabajar hasta morir</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/p_desfile.mp4",
+     "clipStart": 4
+    },
+    {
+     "clip": "clips/d_refugiados2.mp4",
+     "clipStart": 4,
+     "cue": "a desaparecer"
+    }
+   ]
   },
   {
    "say": "Alemania perdió la guerra. Pero no hay que olvidar que en los territorios que llegó a ocupar empezó a aplicar estos planes. En Bielorrusia murió aproximadamente una de cada cuatro personas. Cientos de aldeas fueron quemadas con sus habitantes dentro.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"empezo a aplicar\">Empezaron a aplicarlo</div><div class=\"h2 red tw in\" data-cue=\"una de cada cuatro\">Bielorrusia: 1 de cada 4 murió</div><div class=\"h3 dim in\" data-cue=\"cientos de aldeas\" style=\"margin-top:30px\">Cientos de aldeas quemadas</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/k_aldea_arde.mp4",
+     "cap": "Una aldea en llamas · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/k_refugiados.mp4",
+     "cap": "Civiles soviéticos · «Why We Fight» (1942-1945)",
+     "cue": "cientos de aldeas"
+    }
+   ]
   },
   {
    "say": "Y el Holocausto, la parte del plan que sí avanzó hasta el final, mató a unos seis millones de judíos. El nuevo orden nazi no era una hipótesis. Fue una realidad durante cuatro años, en media Europa.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"big red in\" data-cue=\"unos seis millones\">6.000.000</div><div class=\"h3 in\" data-cue=\"de judios\">judíos asesinados</div><div class=\"h2 tw in\" data-cue=\"no era una hipotesis\" style=\"margin-top:30px\">No era una hipótesis</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_via_tren.mp4",
+     "cap": "La vía de Birkenau · película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/a_zapatos.mp4",
+     "cap": "Zapatos de las víctimas · película soviética (1945)",
+     "cue": "no era una hipotesis"
+    }
+   ]
   },
   {
    "say": "Detener ese plan costó un precio enorme. La Unión Soviética perdió unos 27 millones de personas, entre soldados y civiles. Polonia, alrededor de una sexta parte de su población. Fue el precio de que esos documentos se quedaran, en gran parte, solo en papel.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"big red in\" data-cue=\"unos 27 millones\">27.000.000</div><div class=\"h3 in\" data-cue=\"entre soldados y civiles\">muertos soviéticos</div><div class=\"h3 dim in\" data-cue=\"una sexta parte\" style=\"margin-top:30px\">Polonia: 1 de cada 6</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/b_tierra_quemada.mp4",
+     "clipStart": 4
+    },
+    {
+     "clip": "clips/varsovia_calle.mp4",
+     "clipStart": 6,
+     "cue": "una sexta parte"
+    }
+   ]
   },
   {
    "say": "¿Y los autores de estos planes? Konrad Meyer, el profesor del Generalplan Ost, fue juzgado en Núremberg en 1948. Solo lo condenaron por pertenecer a las SS. Salió en libertad y volvió a la universidad: fue catedrático en Hannover hasta su jubilación.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"konrad meyer\">Konrad Meyer</div><div class=\"h3 in\" data-cue=\"solo lo condenaron\">Condenado solo por ser de las SS</div><div class=\"h3 red in\" data-cue=\"catedratico en hannover\" style=\"margin-top:30px\">Catedrático en Hannover</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_acusados.mp4",
+     "cap": "Acusados en Núremberg · noticiario de EE. UU."
+    },
+    {
+     "clip": "clips/k_sala.mp4",
+     "cue": "catedratico en hannover"
+    }
+   ]
   },
   {
    "say": "Herbert Backe, el autor del Plan del Hambre, se ahorcó en su celda en 1947, antes de ser juzgado. Albert Speer pasó veinte años en la cárcel de Spandau y después escribió libros de éxito en los que aseguraba no haber sabido nada del Holocausto. Los historiadores han demostrado que mentía.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"herbert backe\">Backe: suicidio en 1947</div><div class=\"h3 in\" data-cue=\"albert speer\">Speer: 20 años en Spandau</div><div class=\"h2 red tw in\" data-cue=\"mentia\" style=\"margin-top:30px\">Mintió</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_banquillo.mp4",
+     "cap": "Núremberg · noticiario de EE. UU."
+    },
+    {
+     "img": "personas/speer.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Albert Speer",
+      "role": "20 años en la cárcel de Spandau"
+     },
+     "cue": "albert speer"
+    }
+   ]
   },
   {
    "say": "No sabemos cómo sería hoy un mundo con la esvástica en el poder. Pero los documentos dicen con claridad lo que se perdió y lo que se salvó en 1945: decenas de millones de vidas, países enteros, culturas, idiomas.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"no sabemos\">No sabemos cómo sería…</div><div class=\"h2 amber tw in\" data-cue=\"lo que se salvo\" style=\"margin-top:30px\">…pero sí lo que se salvó</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_mapa_hombres.mp4",
+     "clipStart": 6
+    }
+   ]
   },
   {
    "say": "Por eso, cuando alguien diga que la guerra fue solo una lucha entre potencias, recuerda estos papeles. Porque los planes más terribles de la historia no se escribieron en secreto: se escribieron en despachos, con mapas, tablas y presupuestos.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"en despachos\">Los planes más terribles no se escribieron en secreto:<br>se escribieron en despachos, con mapas y presupuestos.</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_papeles.mp4",
+     "clipStart": 6
+    }
+   ]
   },
   {
    "say": "En el próximo capítulo vamos a la primavera de 1945: la batalla de Berlín y los últimos días de Hitler en su búnker. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿qué plan te ha impresionado más?",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">La batalla de Berlín</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: Generalplan Ost y memorando Wetzel (1942), acta del 2 de mayo de 1941 (Plan del Hambre), diario de Franz Halder, protocolo de Wannsee, Imperial War Museums (lista negra), USHMM, Deutsches Historisches Museum, Stiftung Gedenkstätten. Imágenes: Bundesarchiv, US Army, NARA y Wikimedia Commons (créditos en la descripción).</div></div>",
-   "bg": "img/mapa.jpg"
+   "bg": "img/germania.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_generales_mapa.mp4",
+     "clipStart": 4
+    }
+   ]
   }
  ],
  "thumb": {
