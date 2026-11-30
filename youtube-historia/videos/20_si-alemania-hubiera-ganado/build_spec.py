@@ -37,7 +37,7 @@ sc("Berlín, 1950. En el centro de la ciudad se levanta una cúpula de casi 300 
    bg='germania', shade=True,
    html=H('center', ('date', 0, 'Berlín, 1950 · lo que planearon'), ('big', 0.3, 'Germania'),
           ('h2 red tw', 'por escrito', 'Todo estaba por escrito', 'margin-top:20px')))
-sc("Hoy nos hacemos una pregunta incómoda: ¿qué habría pasado si Alemania hubiera ganado la guerra? Sin inventar nada: solo con los planes, las órdenes y los documentos que dejaron los propios nazis.", M,
+sc("Hoy nos hacemos una pregunta incómoda: ¿qué habría pasado si Alemania hubiera ganado la guerra? Sin inventar nada: solo con los planes, las órdenes y los documentos que dejaron escritos los propios nazis.", M,
    bg='documentos', shade=True,
    html=H('center', ('tag', 0.4, 'Capítulo 20'), ('h1', 'si alemania hubiera ganado', '¿Y si hubieran ganado?'),
           ('date', 'los propios nazis', 'Solo con sus propios documentos', G)))
@@ -266,7 +266,7 @@ sc("Y el Holocausto, la parte del plan que sí avanzó hasta el final, mató a u
    html=H('center', ('big red', 'unos seis millones', '6.000.000'), ('h3', 'de judios', 'judíos asesinados'), ('h2 tw', 'no era una hipotesis', 'No era una hipótesis', G)))
 
 sc("Detener ese plan costó un precio enorme. La Unión Soviética perdió unos 27 millones de personas, entre soldados y civiles. Polonia, alrededor de una sexta parte de su población. "
-   "Fue el precio de que esos documentos se quedaran en papel.", M,
+   "Fue el precio de que esos documentos se quedaran, en gran parte, solo en papel.", M,
    bg='aldea',
    html=H('center', ('big red', 'unos 27 millones', '27.000.000'), ('h3', 'entre soldados y civiles', 'muertos soviéticos'),
           ('h3 dim', 'una sexta parte', 'Polonia: 1 de cada 6', G)))

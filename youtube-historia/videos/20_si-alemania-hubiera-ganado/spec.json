@@ -17,7 +17,7 @@
    "bg": "img/mapa.jpg"
   },
   {
-   "say": "Hoy nos hacemos una pregunta incómoda: ¿qué habría pasado si Alemania hubiera ganado la guerra? Sin inventar nada: solo con los planes, las órdenes y los documentos que dejaron los propios nazis.",
+   "say": "Hoy nos hacemos una pregunta incómoda: ¿qué habría pasado si Alemania hubiera ganado la guerra? Sin inventar nada: solo con los planes, las órdenes y los documentos que dejaron escritos los propios nazis.",
    "mood": "melancolia",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 20</div><div class=\"h1 in\" data-cue=\"si alemania hubiera ganado\">¿Y si hubieran ganado?</div><div class=\"date in\" data-cue=\"los propios nazis\" style=\"margin-top:30px\">Solo con sus propios documentos</div></div>",
@@ -291,7 +291,7 @@
    "bg": "img/mapa.jpg"
   },
   {
-   "say": "Detener ese plan costó un precio enorme. La Unión Soviética perdió unos 27 millones de personas, entre soldados y civiles. Polonia, alrededor de una sexta parte de su población. Fue el precio de que esos documentos se quedaran en papel.",
+   "say": "Detener ese plan costó un precio enorme. La Unión Soviética perdió unos 27 millones de personas, entre soldados y civiles. Polonia, alrededor de una sexta parte de su población. Fue el precio de que esos documentos se quedaran, en gran parte, solo en papel.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"big red in\" data-cue=\"unos 27 millones\">27.000.000</div><div class=\"h3 in\" data-cue=\"entre soldados y civiles\">muertos soviéticos</div><div class=\"h3 dim in\" data-cue=\"una sexta parte\" style=\"margin-top:30px\">Polonia: 1 de cada 6</div></div>",
    "bg": "img/mapa.jpg"
