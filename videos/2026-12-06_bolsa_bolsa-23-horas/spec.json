@@ -22,8 +22,8 @@
   },
   {
    "title": "Qué <em class=\"c-teal\">cambia</em>",
-   "say": "Ahora, el Nasdaq, uno de los dos grandes mercados de Estados Unidos, pasa a negociar veintitrés horas al día, de lunes a viernes. La fecha prevista es el domingo 6 de diciembre a las nueve de la noche de Nueva York. En España, las tres de la madrugada del lunes. Eso sí, si los sistemas de datos y de liquidación están listos a tiempo.",
-   "html": "<div class=\"big c-teal in\" data-cue=\"veintitrés horas\" style=\"text-align:center\">23 h / 5 días</div><div class=\"card navy in\" data-cue=\"las tres de la madrugada\" style=\"margin-top:40px;width:100%\"><div class=\"lab\">Inicio previsto</div><div class=\"val\">Lunes 7 dic · 03:00 (España)</div></div><div class=\"note in\" data-cue=\"listos a tiempo\" style=\"margin-top:30px\">Si los sistemas están listos a tiempo</div>"
+   "say": "Ahora, el Nasdaq, uno de los dos grandes mercados de Estados Unidos, pasa a negociar veintitrés horas al día, de lunes a viernes. Y también NYSE Arca, una de las bolsas de Nueva York. La fecha prevista es el domingo 6 de diciembre a las nueve de la noche de Nueva York. En España, las tres de la madrugada del lunes. Eso sí, si los sistemas de datos y de liquidación están listos a tiempo.",
+   "html": "<div class=\"big c-teal in\" data-cue=\"veintitrés horas\" style=\"text-align:center\">23 h / 5 días</div><div class=\"row\" style=\"margin-top:30px\"><span class=\"pill navy lg in\" data-cue=\"el nasdaq\">Nasdaq</span><span class=\"pill navy lg in\" data-cue=\"nyse arca\">NYSE Arca</span></div><div class=\"card navy in\" data-cue=\"las tres de la madrugada\" style=\"margin-top:40px;width:100%\"><div class=\"lab\">Inicio previsto</div><div class=\"val\">Lunes 7 dic · 03:00 (España)</div></div><div class=\"note in\" data-cue=\"listos a tiempo\" style=\"margin-top:30px\">Si los sistemas están listos a tiempo</div>"
   },
   {
    "title": "El nuevo horario, <em class=\"c-navy\">en España</em>",
@@ -51,7 +51,7 @@
   {
    "dark": true,
    "say": "Que la bolsa no cierre no significa que tú tengas que estar despierto.",
-   "html": "<div class=\"final in\" data-t=\"0\">Que la bolsa no cierre no significa que tú tengas que estar <em class=\"c-teal\">despierto</em>.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Fuentes: Nasdaq (solicitud a la SEC, nov. 2026), Databento y WilmerHale. Fecha prevista, sujeta a los sistemas SIP y DTCC.<br>Contenido educativo, no es recomendación de inversión.</div>"
+   "html": "<div class=\"final in\" data-t=\"0\">Que la bolsa no cierre no significa que tú tengas que estar <em class=\"c-teal\">despierto</em>.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Fuentes: Nasdaq (solicitud a la SEC, nov. 2026) y NYSE Arca (memorando RM-26-08, 10 nov. 2026). Fecha prevista, sujeta a los sistemas SIP y DTCC.<br>Contenido educativo, no es recomendación de inversión.</div>"
   }
  ]
 }
