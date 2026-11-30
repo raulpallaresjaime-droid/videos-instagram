@@ -1,0 +1,332 @@
+{
+ "title": "Dresde",
+ "brand": "Sombras del 39",
+ "voice": "hyKxCTlAqtnW188CgltM",
+ "model": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75
+ },
+ "tail": 4,
+ "scenes": [
+  {
+   "say": "13 de febrero de 1945, martes de carnaval. Pasadas las diez de la noche, las sirenas suenan en Dresde, una de las ciudades más bellas de Europa. En las horas siguientes, cientos de bombarderos convertirán su centro histórico en un mar de fuego.",
+   "mood": "tension",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">13 de febrero de 1945 · 22:00</div><div class=\"big in\" data-t=\"0.3\">Dresde</div><div class=\"h2 red tw in\" data-cue=\"un mar de fuego\" style=\"margin-top:20px\">Un mar de fuego</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Esta es la historia del bombardeo de Dresde: lo que pasó, por qué pasó, cuántos murieron de verdad, y por qué, ochenta años después, todavía divide a los historiadores.",
+   "mood": "melancolia",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 22</div><div class=\"h1 in\" data-cue=\"el bombardeo de dresde\">Dresde</div><div class=\"date in\" data-cue=\"todavia divide\" style=\"margin-top:30px\">El bombardeo que todavía divide</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Dresde era la capital de Sajonia. La llamaban la «Florencia del Elba» por sus iglesias y palacios barrocos, sus museos y su ópera. Su gran símbolo era la Frauenkirche, una iglesia con una enorme cúpula de piedra que dominaba el horizonte desde el siglo XVIII.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"florencia del elba\">«La Florencia del Elba»</div><div class=\"h3 in\" data-cue=\"iglesias y palacios barrocos\">Barroco · museos · ópera</div><div class=\"h3 amber in\" data-cue=\"la frauenkirche\" style=\"margin-top:30px\">La Frauenkirche</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Hasta 1945, Dresde casi no había sufrido bombardeos. Muchos de sus habitantes creían que nunca la atacarían. Corría incluso el rumor de que los aliados la respetaban porque querían quedársela después de la guerra.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"casi no habia sufrido\">Casi intacta hasta 1945</div><div class=\"h2 tw in\" data-cue=\"nunca la atacarian\" style=\"margin-top:30px\">«A nosotros no nos tocará»</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Pero Dresde no era solo una ciudad de arte. Era un nudo de ferrocarriles y carreteras hacia el frente del este, y tenía decenas de fábricas que trabajaban para la guerra: piezas ópticas, aparatos eléctricos, munición.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"nudo de ferrocarriles\">Nudo ferroviario hacia el este</div><div class=\"h3 in\" data-cue=\"decenas de fabricas\">Decenas de fábricas de guerra</div><div class=\"h2 red tw in\" data-cue=\"municion\" style=\"margin-top:30px\">Óptica · electricidad · munición</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Y en febrero de 1945 estaba llena de refugiados. Cientos de miles de alemanes huían hacia el oeste delante del Ejército Rojo, que ya estaba a poco más de cien kilómetros. Muchos dormían en estaciones, parques y escuelas.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"llena de refugiados\">Llena de refugiados</div><div class=\"h3 in\" data-cue=\"poco mas de cien kilometros\">Los soviéticos, a ≈ 100 km</div><div class=\"h2 red tw in\" data-cue=\"dormian en estaciones\" style=\"margin-top:30px\">Dormían en estaciones y parques</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "También quedaban en la ciudad unos pocos judíos. Antes de la guerra vivían en Dresde varios miles. En febrero de 1945 apenas quedaban unos 200, casi todos casados con personas no judías. El régimen había decidido deportarlos también a ellos.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"varios miles\">Antes: varios miles de judíos</div><div class=\"h2 red in\" data-cue=\"apenas quedaban unos 200\">1945: apenas 200</div><div class=\"h3 dim in\" data-cue=\"deportarlos tambien\" style=\"margin-top:30px\">Iban a ser deportados</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Para entender Dresde hay que recordar cómo había cambiado la guerra en el aire. En 1937, la aviación alemana de la Legión Cóndor había arrasado Guernica, en España. En 1940, la Luftwaffe bombardeó Londres y Coventry durante meses.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">La guerra contra las ciudades</div><div class=\"tl\"><div class=\"e in\" data-cue=\"guernica\"><div class=\"d\">1937</div><div class=\"t\">Guernica</div></div><div class=\"e in\" data-cue=\"londres y coventry\"><div class=\"d\">1940</div><div class=\"t\">Londres · Coventry</div></div></div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Guernica fue un ensayo: el 26 de abril de 1937, aviones alemanes e italianos bombardearon durante horas una villa vasca en día de mercado. Picasso la convirtió en un símbolo universal. Ocho años después, la misma lógica de destruir ciudades enteras volvía a Alemania multiplicada.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 26 de abril de 1937\">26 de abril de 1937</div><div class=\"h2 tw in\" data-cue=\"picasso\">Guernica, de Picasso</div><div class=\"h3 red in\" data-cue=\"multiplicada\" style=\"margin-top:30px\">La misma lógica, multiplicada</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Los británicos respondieron. Desde 1942, el Mando de Bombarderos de la RAF, dirigido por el mariscal Arthur Harris, adoptó una estrategia de bombardeo de zona: atacar de noche los centros de las ciudades alemanas para destruir la industria y quebrar la moral de la población.",
+   "mood": "tension",
+   "side": "right",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"arthur harris\">Arthur «Bombardero» Harris</div><div class=\"h3 in\" data-cue=\"bombardeo de zona\">Bombardeo de zona</div><div class=\"h3 red in\" data-cue=\"quebrar la moral\" style=\"margin-top:30px\">Quebrar la moral de la población</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "En julio de 1943, en Hamburgo, una tormenta de fuego mató a unas 35.000 personas en pocos días. Colonia, Berlín, Kassel o Darmstadt sufrieron ataques parecidos. Cuando llegó el turno de Dresde, la técnica ya estaba perfeccionada.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en julio de 1943\">Hamburgo, julio de 1943</div><div class=\"h2 red in\" data-cue=\"unas 35.000\">≈ 35.000 muertos</div><div class=\"h3 dim in\" data-cue=\"colonia, berlin\" style=\"margin-top:30px\">Colonia · Berlín · Kassel · Darmstadt</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "En toda la guerra, los bombardeos aliados mataron a entre 400.000 y 600.000 civiles en Alemania, según las distintas estimaciones. Las bombas alemanas habían matado a unos 60.000 civiles británicos.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h2 red in\" data-cue=\"entre 400.000 y 600.000\">Alemania: 400.000-600.000 civiles</div><div class=\"h3 in\" data-cue=\"unos 60.000\" style=\"margin-top:30px\">Reino Unido: ≈ 60.000 civiles</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "¿Por qué Dresde? A principios de febrero de 1945, en la conferencia de Yalta, los soviéticos pidieron a sus aliados que atacaran las comunicaciones alemanas detrás del frente del este, para impedir que llegaran refuerzos. Dresde estaba en la lista de objetivos.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"conferencia de yalta\">Yalta, febrero de 1945</div><div class=\"h3 in\" data-cue=\"atacaran las comunicaciones\">Atacar las comunicaciones alemanas</div><div class=\"h2 tw in\" data-cue=\"en la lista\" style=\"margin-top:30px\">Dresde, en la lista</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Una nota interna de la RAF, leída a las tripulaciones antes del ataque, decía que el objetivo era golpear donde más se notaría, detrás de un frente que se derrumbaba, y mostrar a los soviéticos lo que podía hacer el Mando de Bombarderos.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"una nota interna\">Nota interna de la RAF</div><div class=\"h3 in\" data-cue=\"donde mas se notaria\">«Golpear donde más se note»</div><div class=\"h2 red tw in\" data-cue=\"mostrar a los sovieticos\" style=\"margin-top:30px\">Y mostrar a los soviéticos</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Hacia las diez y diez de la noche del 13 de febrero, aviones guía lanzaron bengalas que iluminaron el centro de la ciudad. Detrás llegó la primera oleada: unos 250 bombarderos Lancaster británicos.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"diez y diez\">13 de febrero · 22:10</div><div class=\"h3 in\" data-cue=\"bengalas\">Bengalas sobre el centro</div><div class=\"h2 tw in\" data-cue=\"unos 250 bombarderos\" style=\"margin-top:30px\">≈ 250 Lancaster</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Primero cayeron bombas explosivas de gran tamaño, que arrancaban tejados y ventanas. Después, cientos de miles de bombas incendiarias, que prendían fuego al interior de los edificios. Era una técnica estudiada para provocar el mayor incendio posible.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"bombas explosivas\">Primero: bombas explosivas</div><div class=\"h3 in\" data-cue=\"bombas incendiarias\">Después: incendiarias</div><div class=\"h2 red tw in\" data-cue=\"el mayor incendio posible\" style=\"margin-top:30px\">El mayor incendio posible</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "La ciudad apenas tenía defensas antiaéreas: muchos cañones se habían enviado al frente. Los refugios eran sótanos de casas antiguas, no búnkeres de verdad. Y no había un gran refugio para los refugiados que dormían en la calle.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"apenas tenia defensas\">Casi sin defensas antiaéreas</div><div class=\"h3 in\" data-cue=\"sotanos de casas antiguas\">Refugios: sótanos</div><div class=\"h2 red tw in\" data-cue=\"dormian en la calle\" style=\"margin-top:30px\">Los refugiados, en la calle</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Tres horas después, a la una y media de la madrugada, llegó la segunda oleada: más de 500 Lancaster. Esta vez las tripulaciones vieron la ciudad ardiendo desde decenas de kilómetros. Y la segunda oleada alcanzó a los equipos de rescate y a los que habían salido de los sótanos.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"tres horas despues\">14 de febrero · 01:30</div><div class=\"h2 tw in\" data-cue=\"mas de 500 lancaster\">+500 Lancaster</div><div class=\"h3 red in\" data-cue=\"los equipos de rescate\" style=\"margin-top:30px\">Alcanza a los equipos de rescate</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Entre una oleada y otra, miles de personas habían huido del fuego hacia el Gran Jardín, el enorme parque del centro, y hacia las orillas del Elba. Creían que allí estarían a salvo. La segunda oleada también alcanzó el parque.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el gran jardin\">Huida al Gran Jardín</div><div class=\"h3 in\" data-cue=\"las orillas del elba\">Y a las orillas del Elba</div><div class=\"h2 red tw in\" data-cue=\"tambien alcanzo el parque\" style=\"margin-top:30px\">Las bombas llegaron también allí</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Los miles de incendios se unieron en uno solo. El aire caliente subía con tanta fuerza que creaba vientos huracanados hacia el centro del fuego: una tormenta de fuego. Arrastraba a las personas, arrancaba árboles y hacía que el asfalto se derritiera.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"se unieron en uno solo\">Miles de incendios, uno solo</div><div class=\"h1 red in\" data-cue=\"una tormenta de fuego\">Tormenta de fuego</div><div class=\"h3 dim in\" data-cue=\"el asfalto se derritiera\" style=\"margin-top:30px\">Vientos huracanados · asfalto derretido</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "En los sótanos, muchas personas murieron sin una sola herida: el fuego consumía el oxígeno y el monóxido de carbono las asfixiaba mientras dormían o esperaban. Otras murieron al intentar huir por las calles en llamas.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"sin una sola herida\">Murieron sin una herida</div><div class=\"h2 red tw in\" data-cue=\"monoxido de carbono\" style=\"margin-top:30px\">Asfixiados por el humo</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Muchos tripulantes británicos recordarían toda su vida aquella noche. Algunos contaron que, desde el aire, la ciudad parecía una alfombra de fuego. Para ellos era una misión más, en una guerra en la que habían visto morir a cientos de compañeros.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"toda su vida\">Los recuerdos de las tripulaciones</div><div class=\"h2 red tw in\" data-cue=\"una alfombra de fuego\">«Una alfombra de fuego»</div><div class=\"h3 dim in\" data-cue=\"una mision mas\" style=\"margin-top:30px\">Para ellos, una misión más</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Al mediodía del 14 de febrero llegaron los estadounidenses: más de 300 bombarderos B-17 atacaron sobre todo la zona de las estaciones. Al día siguiente volvieron. En total, más de mil bombarderos participaron en el ataque.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"al mediodia del 14\">14 de febrero · mediodía</div><div class=\"h3 in\" data-cue=\"mas de 300 bombarderos\">+300 B-17 estadounidenses</div><div class=\"h2 tw in\" data-cue=\"mas de mil bombarderos\" style=\"margin-top:30px\">+1.000 bombarderos en total</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Algunos supervivientes contaron que vieron aviones de caza disparando a la gente en las orillas del Elba. Los historiadores de la comisión que estudió el bombardeo no encontraron pruebas de esos ametrallamientos. Pero el recuerdo quedó grabado en muchos testimonios.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"aviones de caza disparando\">¿Ametrallamientos?</div><div class=\"h2 tw in\" data-cue=\"no encontraron pruebas\">Sin pruebas documentales</div><div class=\"h3 dim in\" data-cue=\"muchos testimonios\" style=\"margin-top:30px\">Pero sí en muchos recuerdos</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "La Frauenkirche resistió la noche del bombardeo. Pero el calor dentro de la iglesia era tan intenso que las columnas de piedra se debilitaron. En la mañana del 15 de febrero, la gran cúpula se derrumbó.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"resistio la noche\">Resistió la noche…</div><div class=\"h3 in\" data-cue=\"las columnas de piedra\">Pero el calor debilitó la piedra</div><div class=\"h2 red tw in\" data-cue=\"la gran cupula se derrumbo\" style=\"margin-top:30px\">15 de febrero: la cúpula se derrumba</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "El centro histórico de Dresde quedó arrasado: unos 15 kilómetros cuadrados destruidos. Desaparecieron la ópera Semper, gran parte del palacio del Zwinger, iglesias, museos y miles de viviendas.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"unos 15 kilometros cuadrados\">15 km²</div><div class=\"h3 in\" data-cue=\"destruidos\">destruidos</div><div class=\"h3 dim in\" data-cue=\"la opera semper\" style=\"margin-top:30px\">Ópera · Zwinger · iglesias · museos</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Durante días, equipos de rescate, soldados y prisioneros buscaron supervivientes entre las ruinas. Ante el miedo a las epidemias, las autoridades ordenaron incinerar miles de cuerpos en la plaza del Mercado Viejo. Muchas víctimas nunca pudieron ser identificadas.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"buscaron supervivientes\">Días buscando supervivientes</div><div class=\"h2 red tw in\" data-cue=\"nunca pudieron ser identificadas\" style=\"margin-top:30px\">Muchas víctimas, sin nombre</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "En mayo de 1945 llegó el Ejército Rojo. Los soviéticos se llevaron a Moscú los grandes cuadros de los museos de Dresde, que se habían salvado escondidos en minas y túneles, entre ellos la Madonna Sixtina de Rafael. La Unión Soviética los devolvió en 1955.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en mayo de 1945\">Mayo de 1945</div><div class=\"h2 tw in\" data-cue=\"madonna sixtina\">La Madonna Sixtina, a Moscú</div><div class=\"h3 amber in\" data-cue=\"los devolvio en 1955\" style=\"margin-top:30px\">Devuelta en 1955</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Entre los que sobrevivieron había un prisionero de guerra estadounidense de 22 años, Kurt Vonnegut. Estaba encerrado con otros prisioneros en un antiguo matadero, y se salvó porque los guardias los bajaron a una cámara frigorífica subterránea. Pasaron allí toda la noche, oyendo las explosiones sobre sus cabezas.",
+   "mood": "inquietud",
+   "side": "right",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"kurt vonnegut\">Kurt Vonnegut</div><div class=\"h3 in\" data-cue=\"un antiguo matadero\">Prisionero en un matadero</div><div class=\"h3 amber in\" data-cue=\"una camara frigorifica\" style=\"margin-top:30px\">Se salvó en una cámara frigorífica</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Al día siguiente, los alemanes obligaron a los prisioneros a sacar cuerpos de los sótanos. Vonnegut tardó más de veinte años en poder escribir sobre ello. En 1969 publicó «Matadero cinco», una de las novelas antibelicistas más famosas del siglo XX.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"sacar cuerpos de los sotanos\">Obligado a sacar cuerpos</div><div class=\"h2 tw in\" data-cue=\"matadero cinco\">«Matadero cinco» (1969)</div><div class=\"h3 dim in\" data-cue=\"mas de veinte anos\" style=\"margin-top:30px\">24 años para poder contarlo</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Hubo otro testigo con una historia extraordinaria: Victor Klemperer, un profesor judío que había sobrevivido en Dresde porque estaba casado con una mujer no judía. Tenía 63 años. El 13 de febrero recibió la orden de presentarse para ser deportado tres días después.",
+   "mood": "tension",
+   "side": "right",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"victor klemperer\">Victor Klemperer</div><div class=\"h3 in\" data-cue=\"un profesor judio\">Profesor judío en Dresde</div><div class=\"h3 red in\" data-cue=\"para ser deportado\" style=\"margin-top:30px\">Citado para la deportación</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Esa noche llegaron las bombas. En el caos, Klemperer se arrancó la estrella amarilla y huyó con su mujer. Sobrevivió a la guerra. Sus diarios, escritos en secreto durante todo el nazismo, son hoy uno de los testimonios más importantes de aquellos años.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la estrella amarilla\">Se arranca la estrella amarilla</div><div class=\"h2 amber tw in\" data-cue=\"sobrevivio a la guerra\">Sobrevive</div><div class=\"h3 dim in\" data-cue=\"sus diarios\" style=\"margin-top:30px\">Sus diarios: un testimonio único</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "¿Cuántas personas murieron? Esta es la gran batalla de Dresde, la que empezó después de las bombas. Pocos días después del ataque, la propaganda de Goebbels difundió por el mundo cifras de más de 200.000 muertos.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"cuantas personas murieron\">¿Cuántos murieron?</div><div class=\"big red in\" data-cue=\"mas de 200.000\">200.000</div><div class=\"h3 dim in\" data-cue=\"la propaganda de goebbels\" style=\"margin-top:30px\">según la propaganda de Goebbels</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Era una cifra falsa, inflada a propósito: Goebbels quería presentar a los aliados como criminales y ganar la simpatía de los países neutrales. Durante la Guerra Fría, la Alemania comunista usó Dresde para acusar a los occidentales, y mantuvo cifras muy altas.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 red tw in\" data-cue=\"una cifra falsa\">Falsa, inflada a propósito</div><div class=\"h3 in\" data-cue=\"paises neutrales\">Para ganar a los neutrales</div><div class=\"h3 dim in\" data-cue=\"la alemania comunista\" style=\"margin-top:30px\">La RDA mantuvo cifras altas</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "En los años sesenta, el escritor británico David Irving difundió cifras de más de 100.000 muertos, y llegó a apoyarse en un documento de la época que resultó ser una falsificación. Décadas después, un tribunal británico lo declaró negacionista del Holocausto y manipulador de la historia.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"david irving\">David Irving</div><div class=\"h3 red in\" data-cue=\"una falsificacion\">Cifras infladas · un documento falso</div><div class=\"h3 dim in\" data-cue=\"negacionista del holocausto\" style=\"margin-top:30px\">Declarado negacionista por un tribunal</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Para aclararlo, la ciudad de Dresde creó en 2004 una comisión de historiadores. Durante seis años revisaron registros de cementerios, listas de desaparecidos, archivos de la policía y testimonios. En 2010 publicaron su conclusión: murieron hasta 25.000 personas.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"una comision de historiadores\">Comisión de historiadores (2004-2010)</div><div class=\"big red in\" data-cue=\"hasta 25.000\">25.000</div><div class=\"h3 in\" data-cue=\"murieron\" style=\"margin-top:30px\">muertos como máximo</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Veinticinco mil personas: una tragedia enorme. Pero ocho veces menos que la cifra de la propaganda nazi. Y menos que en Hamburgo. Aun así, hoy algunos grupos de extrema derecha siguen usando las cifras falsas, y hablan de un «holocausto de bombas» para comparar a los aliados con los nazis.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"una tragedia enorme\">Una tragedia enorme…</div><div class=\"h3 dim in\" data-cue=\"ocho veces menos\">…ocho veces menos que la propaganda</div><div class=\"h2 red tw in\" data-cue=\"holocausto de bombas\" style=\"margin-top:30px\">«Holocausto de bombas»: manipulación</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Entonces, ¿fue Dresde un crimen de guerra? Los historiadores no se ponen de acuerdo, y el debate sigue abierto. Unos recuerdan que era un objetivo militar legítimo: un nudo de comunicaciones y una ciudad con industria de guerra, en una guerra que Alemania había empezado.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"un crimen de guerra\">¿Un crimen de guerra?</div><div class=\"h3 in\" data-cue=\"objetivo militar legitimo\">Unos: objetivo militar legítimo</div><div class=\"h3 dim in\" data-cue=\"alemania habia empezado\" style=\"margin-top:30px\">En una guerra que empezó Alemania</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Otros señalan que, en febrero de 1945, la guerra estaba casi ganada, que el ataque se dirigió al centro histórico y no a las fábricas, y que la ciudad estaba llena de civiles y refugiados. Para ellos, fue un castigo desproporcionado.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"casi ganada\">Otros: la guerra estaba casi ganada</div><div class=\"h3 in\" data-cue=\"al centro historico\">Atacaron el centro, no las fábricas</div><div class=\"h2 red tw in\" data-cue=\"desproporcionado\" style=\"margin-top:30px\">Un castigo desproporcionado</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Hasta Churchill tomó distancia. El 28 de marzo de 1945 escribió a sus jefes militares que había llegado el momento de revisar si se bombardeaban ciudades alemanas «simplemente para aumentar el terror». Le pidieron que retirara la nota, y la reescribió con palabras más suaves.",
+   "mood": "tension",
+   "side": "right",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 28 de marzo de 1945\">28 de marzo de 1945</div><div class=\"h2 tw in\" data-cue=\"churchill\">Churchill duda</div><div class=\"q in\" data-cue=\"para aumentar el terror\" style=\"margin-top:30px\">«Simplemente para aumentar el terror»</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Arthur Harris nunca se arrepintió. Defendió hasta su muerte que los bombardeos acortaron la guerra. En 1992, la inauguración de una estatua suya en Londres provocó protestas en Alemania e Inglaterra, y la estatua tuvo que estar vigilada durante meses.",
+   "mood": "inquietud",
+   "side": "right",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"arthur harris\">Arthur Harris</div><div class=\"h3 in\" data-cue=\"nunca se arrepintio\">Nunca se arrepintió</div><div class=\"h3 red in\" data-cue=\"en 1992\" style=\"margin-top:30px\">1992: su estatua, entre protestas</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Las tripulaciones también pagaron un precio. El Mando de Bombarderos perdió a unos 55.000 aviadores durante la guerra, casi la mitad de los que volaron. Durante décadas, muchos se sintieron olvidados por su propio país por culpa de Dresde.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"unos 55.000\">55.000</div><div class=\"h3 in\" data-cue=\"aviadores\">aviadores británicos muertos</div><div class=\"h3 dim in\" data-cue=\"se sintieron olvidados\" style=\"margin-top:30px\">Olvidados por su propio país</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Después de la guerra, Dresde quedó en la Alemania comunista. Las ruinas de la Frauenkirche se dejaron tal como estaban, en medio de la ciudad, como un monumento contra la guerra. Allí se reunían en silencio, cada 13 de febrero, los que no querían olvidar.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la alemania comunista\">En la RDA</div><div class=\"h2 tw in\" data-cue=\"tal como estaban\">Las ruinas, tal como estaban</div><div class=\"h3 amber in\" data-cue=\"cada 13 de febrero\" style=\"margin-top:30px\">Cada 13 de febrero, velas</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "En 1959, Dresde se hermanó con Coventry, la ciudad inglesa destruida por la Luftwaffe en 1940. Dos ciudades bombardeadas por los dos bandos decidieron convertir sus ruinas en un mensaje de reconciliación. La Alemania comunista reconstruyó también el Zwinger y la ópera Semper, que reabrió en 1985.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1959\">1959</div><div class=\"h2 amber tw in\" data-cue=\"coventry\">Dresde y Coventry, hermanadas</div><div class=\"h3 dim in\" data-cue=\"la opera semper\" style=\"margin-top:30px\">La ópera Semper reabre en 1985</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Tras la caída del Muro, se decidió reconstruir la iglesia con las piedras originales. Los arquitectos numeraron miles de bloques ennegrecidos y los volvieron a colocar en su sitio. Por eso hoy la fachada parece un tablero de ajedrez: piedras claras nuevas y piedras oscuras de 1945.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"las piedras originales\">Con las piedras originales</div><div class=\"h3 in\" data-cue=\"numeraron miles de bloques\">Miles de bloques numerados</div><div class=\"h2 amber tw in\" data-cue=\"un tablero de ajedrez\" style=\"margin-top:30px\">Un tablero de ajedrez: piedras nuevas y de 1945</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "La cruz dorada que corona la cúpula la regalaron ciudadanos británicos. El orfebre que la hizo era hijo de uno de los pilotos que habían bombardeado Dresde. La iglesia volvió a abrirse en octubre de 2005.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la cruz dorada\">La cruz dorada</div><div class=\"h2 amber tw in\" data-cue=\"hijo de uno de los pilotos\">Hecha por el hijo de un piloto del bombardeo</div><div class=\"date in\" data-cue=\"en octubre de 2005\" style=\"margin-top:30px\">Reabierta en 2005</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "En los años siguientes se reconstruyeron también las casas barrocas de la plaza que rodea la iglesia, el Neumarkt. Hoy, quien pasea por allí ve una ciudad que parece antigua, pero que en gran parte tiene menos de veinte años.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"el neumarkt\">El Neumarkt</div><div class=\"h3 amber in\" data-cue=\"menos de veinte anos\" style=\"margin-top:30px\">Parece antigua… pero es casi nueva</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Hoy, cada 13 de febrero, miles de vecinos de Dresde forman una cadena humana alrededor del centro histórico. Es una forma de recordar a las víctimas, y también de impedir que la extrema derecha se apropie de su memoria.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"una cadena humana\">Una cadena humana</div><div class=\"h3 dim in\" data-cue=\"la extrema derecha\" style=\"margin-top:30px\">Contra la manipulación de la memoria</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Dresde no fue ni el mayor bombardeo de la guerra ni el más mortífero. Pero se convirtió en un símbolo para alemanes, británicos y estadounidenses: de lo que puede hacer la guerra total a una ciudad, y de cómo las cifras de una tragedia pueden convertirse en un arma.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"ni el mas mortifero\">Ni el mayor, ni el más mortífero</div><div class=\"h2 tw in\" data-cue=\"un simbolo\" style=\"margin-top:30px\">Pero sí un símbolo</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "Porque en la guerra, la primera víctima suele ser la verdad. Y recordar bien a los muertos también significa contarlos bien.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"la primera victima\">En la guerra, la primera víctima suele ser la verdad.<br>Recordar a los muertos también es contarlos bien.</div></div>",
+   "bg": "img/ruinas.jpg"
+  },
+  {
+   "say": "En el próximo capítulo viajamos a Núremberg, a los juicios contra los jefes nazis. Y a una pregunta que pocos conocen: qué se hizo con los cuerpos de los ejecutados. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿crees que el bombardeo de Dresde estuvo justificado?",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">Núremberg</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: Comisión de Historiadores de Dresde (informe final, 2010), RAF Museum, Air Force Historical Support Division (USAF), Frederick Taylor («Dresde», 2004), Victor Klemperer («Quiero dar testimonio hasta el final»), Kurt Vonnegut («Matadero cinco»), International Churchill Society. Imágenes: Bundesarchiv, Deutsche Fotothek, IWM, USAF y Wikimedia Commons (créditos en la descripción).</div></div>",
+   "bg": "img/ruinas.jpg"
+  }
+ ],
+ "thumb": {
+  "img": "img/ruinas.jpg",
+  "fy": 0.5,
+  "l1": "¿200.000",
+  "l2": "o 25.000?"
+ }
+}
