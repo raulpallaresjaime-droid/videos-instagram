@@ -10,6 +10,8 @@ Reels de finanzas en español (España) con la voz clonada de Raúl. Tres series
 
 (Elegidos con el mapa de mejores horas de Metricool: jueves, martes y domingo a las 10:00.
 Ojo: en `getBestTimeToPostByNetwork`, `dayOfWeek` 1 = domingo.) Se publica también en festivos.
+**Desde el 6-12-2026** (reel urgente de la bolsa 23 h) todo se desplazó un hueco y las series ya no caen en su día fijo:
+rotan. Raúl lo aprobó así (30-11-2026): no reordenar; manda la fecha de `calendario.json`.
 
 `calendario.json` es la fuente de verdad: fecha, serie, tema y estado de cada publicación
 (`pendiente` → `hecho` → `programado` → `publicado`).
