@@ -60,6 +60,10 @@ sc("El 30 de mayo de 1943, con 32 años, llegó a Auschwitz como médico de las 
    bg='rampa',
    html='<div class="ov left"><div class="date in" data-cue="el 30 de mayo de 1943">30 de mayo de 1943</div><div class="h2 in tw" data-cue="llego a auschwitz">Llega a Auschwitz</div>'
         '<div class="h3 red in" data-cue="un laboratorio sin limites" style="margin-top:30px">«Un laboratorio sin límites»</div></div>', shade=True)
+sc("Auschwitz era entonces el mayor centro de exterminio de la Alemania nazi. Allí murieron al menos 1,1 millones de personas, casi todas judías. "
+   "Mengele llegó cuando el campo funcionaba a pleno rendimiento.", M,
+   bg='rampa',
+   html='<div class="ov center"><div class="big red in" data-cue="al menos 1,1 millones">1.100.000</div><div class="h3 in" data-cue="casi todas judias">asesinados en Auschwitz</div></div>', shade=True)
 sc("Los supervivientes lo recordaban siempre igual: impecable, con el uniforme planchado, las botas brillantes y guantes blancos. Silbaba melodías de ópera. "
    "Sonreía. Y esa calma era lo que más miedo daba.", I,
    bg='rampa',

@@ -58,6 +58,13 @@
    "bg": "img/rampa.jpg"
   },
   {
+   "say": "Auschwitz era entonces el mayor centro de exterminio de la Alemania nazi. Allí murieron al menos 1,1 millones de personas, casi todas judías. Mengele llegó cuando el campo funcionaba a pleno rendimiento.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"big red in\" data-cue=\"al menos 1,1 millones\">1.100.000</div><div class=\"h3 in\" data-cue=\"casi todas judias\">asesinados en Auschwitz</div></div>",
+   "shade": true,
+   "bg": "img/rampa.jpg"
+  },
+  {
    "say": "Los supervivientes lo recordaban siempre igual: impecable, con el uniforme planchado, las botas brillantes y guantes blancos. Silbaba melodías de ópera. Sonreía. Y esa calma era lo que más miedo daba.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"impecable\">Impecable · guantes blancos</div><div class=\"h3 in\" data-cue=\"silbaba\">Silbaba ópera</div><div class=\"h2 red in tw\" data-cue=\"mas miedo daba\" style=\"margin-top:30px\">Su calma daba miedo</div></div>",
