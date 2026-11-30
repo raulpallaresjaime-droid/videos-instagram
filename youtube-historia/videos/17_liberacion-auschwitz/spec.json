@@ -1,0 +1,920 @@
+{
+ "title": "La liberación de Auschwitz",
+ "brand": "Sombras del 39",
+ "voice": "hyKxCTlAqtnW188CgltM",
+ "model": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75
+ },
+ "tail": 4,
+ "scenes": [
+  {
+   "say": "27 de enero de 1945. Hace un frío terrible en el sur de Polonia. Unos soldados soviéticos con capas blancas de camuflaje avanzan entre la nieve hacia unas alambradas. No saben qué hay al otro lado. Nadie les ha dicho que están a punto de entrar en el mayor lugar de asesinato de la historia.",
+   "mood": "tension",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">27 de enero de 1945</div><div class=\"big in\" data-t=\"0.3\">Auschwitz</div><div class=\"h2 red tw in\" data-cue=\"el mayor lugar de asesinato\" style=\"margin-top:20px\">No sabían lo que iban a encontrar</div></div>",
+   "bg": "img/puerta.jpg",
+   "imgs": [
+    {
+     "clip": "clips/a_sup_nieve.mp4",
+     "cap": "Auschwitz, enero de 1945 · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/a_alambrada_pasillo.mp4",
+     "cue": "hacia unas alambradas"
+    },
+    {
+     "clip": "clips/a_birk_panorama.mp4",
+     "cue": "el mayor lugar de asesinato"
+    }
+   ]
+  },
+  {
+   "say": "Esta es la historia de la liberación de Auschwitz. De lo que encontraron aquellos soldados, de los que seguían vivos dentro, y de los que nunca llegaron a ese día.",
+   "mood": "melancolia",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 17</div><div class=\"h1 in\" data-cue=\"la liberacion de auschwitz\">La liberación</div><div class=\"date in\" data-cue=\"nunca llegaron\" style=\"margin-top:30px\">Lo que encontraron los soldados</div></div>",
+   "bg": "img/puerta.jpg",
+   "imgs": [
+    {
+     "clip": "clips/a_arbeit_puerta.mp4",
+     "cap": "La puerta de Auschwitz I · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/r_caras.mp4",
+     "cap": "Supervivientes · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "los que seguian vivos"
+    }
+   ]
+  },
+  {
+   "say": "A principios de 1945, la guerra estaba perdida para Alemania. El 12 de enero, el Ejército Rojo lanzó una enorme ofensiva desde el río Vístula. En pocos días, sus carros avanzaban hacia el oeste a toda velocidad, y Auschwitz quedaba de pronto en su camino.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 12 de enero\">12 de enero de 1945</div><div class=\"h2 tw in\" data-cue=\"una enorme ofensiva\">Ofensiva soviética del Vístula</div><div class=\"h3 red in\" data-cue=\"auschwitz quedaba\" style=\"margin-top:30px\">Auschwitz, en su camino</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/f_contraofensiva.mp4",
+     "cap": "Ofensiva soviética de invierno · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/f_avance.mp4",
+     "cap": "Tropas soviéticas · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "a toda velocidad"
+    }
+   ]
+  },
+  {
+   "say": "Auschwitz no era un solo campo. Era un complejo enorme: Auschwitz I, el campo principal; Birkenau, el gran centro de exterminio; Monowitz, junto a una fábrica de la empresa IG Farben; y decenas de subcampos repartidos por la región.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"auschwitz i\">Auschwitz I · campo principal</div><div class=\"h3 red in\" data-cue=\"birkenau\">Birkenau · exterminio</div><div class=\"h3 in\" data-cue=\"monowitz\">Monowitz · IG Farben</div><div class=\"h3 dim in\" data-cue=\"decenas de subcampos\" style=\"margin-top:30px\">+ decenas de subcampos</div></div>",
+   "bg": "img/aereo.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/aereo.jpg",
+     "cap": "Auschwitz-Birkenau desde el aire, 1944"
+    },
+    {
+     "clip": "clips/r_monowitz.mp4",
+     "cap": "La fábrica de IG Farben en Monowitz · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "monowitz"
+    }
+   ]
+  },
+  {
+   "say": "Desde 1940, los nazis habían deportado allí a unos 1,3 millones de personas. Al menos 1,1 millones fueron asesinadas, casi un millón de ellas judías. También murieron allí polacos, gitanos, prisioneros de guerra soviéticos y presos de toda Europa.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"unos 1,3 millones\">≈ 1.300.000 deportados</div><div class=\"big red in\" data-cue=\"al menos 1,1 millones\">1.100.000</div><div class=\"h3 in\" data-cue=\"casi un millon\" style=\"margin-top:30px\">asesinados · casi un millón, judíos</div></div>",
+   "bg": "img/rampa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/rampa.jpg",
+     "cap": "Selección en la rampa de Birkenau · Álbum de Auschwitz, 1944"
+    },
+    {
+     "clip": "clips/a_via_tren.mp4",
+     "cap": "La vía de Birkenau · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "tambien murieron"
+    }
+   ]
+  },
+  {
+   "say": "Pero cuando llegaron los soviéticos, las cámaras de gas ya no funcionaban. Desde el otoño de 1944, las SS sabían que la guerra estaba perdida, y empezaron a borrar las huellas de lo que habían hecho.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"otono de 1944\">Otoño de 1944</div><div class=\"h2 tw in\" data-cue=\"borrar las huellas\">Borrar las huellas</div></div>",
+   "bg": "img/birkenau.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_barracones_nieve.mp4",
+     "cap": "Birkenau · Película soviética de la liberación de Auschwitz (1945)"
+    }
+   ]
+  },
+  {
+   "say": "En noviembre dejaron de gasear a los presos. Empezaron a desmontar los crematorios para que no quedara rastro. Quemaron montañas de documentos: listas de deportados, registros, fichas. Querían que el mundo no pudiera saber nunca cuántos habían muerto.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en noviembre\">Noviembre de 1944</div><div class=\"h3 in\" data-cue=\"desmontar los crematorios\">Desmontan los crematorios</div><div class=\"h3 in\" data-cue=\"quemaron montanas\">Queman los archivos</div><div class=\"h3 red in\" data-cue=\"cuantos habian muerto\" style=\"margin-top:30px\">Que nadie sepa cuántos</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/pruebas.jpg",
+     "cap": "Documentos del campo · Museo de Auschwitz"
+    },
+    {
+     "clip": "clips/r_fotos.mp4",
+     "cap": "Fotos y papeles hallados en el campo · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "quemaron montanas"
+    }
+   ]
+  },
+  {
+   "say": "Un mes antes, en octubre, los presos del Sonderkommando, los que eran obligados a trabajar en los crematorios, se habían rebelado. Sabían que las SS acabarían matándolos como testigos. Incendiaron el crematorio IV. Casi todos murieron en la revuelta o fueron ejecutados.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en octubre\">7 de octubre de 1944</div><div class=\"h2 tw in\" data-cue=\"se habian rebelado\">La revuelta del Sonderkommando</div><div class=\"h3 red in\" data-cue=\"incendiaron el crematorio iv\" style=\"margin-top:30px\">Crematorio IV en llamas</div></div>",
+   "bg": "img/birkenau.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/ruinas.jpg",
+     "cap": "Ruinas de un crematorio de Birkenau",
+     "cue": "incendiaron el crematorio iv"
+    }
+   ]
+  },
+  {
+   "say": "Algunos de aquellos hombres enterraron cerca de los crematorios botellas y latas con notas escritas a escondidas. Contaban lo que habían visto, para que alguien lo encontrara algún día. Varios de esos manuscritos aparecieron después de la guerra.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"botellas y latas\">Notas enterradas en latas</div><div class=\"h2 amber tw in\" data-cue=\"para que alguien lo encontrara\" style=\"margin-top:30px\">«Para que alguien lo encuentre»</div></div>",
+   "bg": "img/puerta.jpg"
+  },
+  {
+   "say": "El 17 de enero de 1945 se pasó en Auschwitz la última lista. Ese día había en el complejo y sus subcampos unos 67.000 presos. Esa misma noche empezó la evacuación.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"el 17 de enero\">17 de enero de 1945 · última lista</div><div class=\"big in\" data-cue=\"unos 67.000\">67.000</div><div class=\"h3 red in\" data-cue=\"empezo la evacuacion\" style=\"margin-top:30px\">Empieza la evacuación</div></div>",
+   "bg": "img/barracones.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_literas.mp4",
+     "cap": "Barracones de Birkenau · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/a_sup_multitud.mp4",
+     "cap": "Presos de Auschwitz · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "empezo la evacuacion"
+    }
+   ]
+  },
+  {
+   "say": "Las SS no querían que ningún preso capaz de caminar cayera en manos de los soviéticos. Podían seguir trabajando para Alemania. Y podían contar lo que habían visto. Así que los sacaron a pie, en columnas, en pleno invierno.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"capaz de caminar\">Todos los que podían andar</div><div class=\"h3 in\" data-cue=\"seguir trabajando\">Mano de obra</div><div class=\"h3 red in\" data-cue=\"podian contar\" style=\"margin-top:30px\">Testigos</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_sup_rayas.mp4",
+     "cap": "Presos con el uniforme de rayas · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/a_mujer_manta.mp4",
+     "cap": "Una presa envuelta en una manta · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "en pleno invierno"
+    }
+   ]
+  },
+  {
+   "say": "Entre el 17 y el 21 de enero salieron unos 56.000 presos. Muchos llevaban solo el uniforme de rayas, unos zuecos de madera y una manta. Caminaron decenas de kilómetros sobre la nieve, a veces a veinte grados bajo cero, hacia las estaciones de Gliwice y Wodzislaw.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"entre el 17 y el 21\">17-21 de enero</div><div class=\"big red in\" data-cue=\"unos 56.000\">56.000</div><div class=\"h3 in\" data-cue=\"a veinte grados bajo cero\" style=\"margin-top:30px\">A pie · en la nieve · −20 °C</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_sup_salen.mp4",
+     "cap": "Presos en la nieve · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/a_alambrada_pasillo.mp4",
+     "clipStart": 3,
+     "cue": "caminaron decenas"
+    }
+   ]
+  },
+  {
+   "say": "Las SS disparaban a quien se quedaba atrás. Los supervivientes contaban que, durante días, el camino quedó marcado por los que caían. Por eso aquellas columnas se recuerdan con un nombre terrible: las marchas de la muerte.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"disparaban\">Quien se quedaba atrás…</div><div class=\"h1 red in\" data-cue=\"las marchas de la muerte\" style=\"margin-top:30px\">Las marchas de la muerte</div></div>",
+   "bg": "img/puerta.jpg"
+  },
+  {
+   "say": "En las estaciones los subieron a vagones de mercancías abiertos, sin comida, bajo la nieve, rumbo a otros campos: Gross-Rosen, Buchenwald, Mauthausen, Bergen-Belsen. Se calcula que en la evacuación de Auschwitz murieron hasta 15.000 personas.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"vagones de mercancias abiertos\">Vagones abiertos</div><div class=\"h3 dim in\" data-cue=\"gross-rosen\">Gross-Rosen · Buchenwald · Mauthausen · Bergen-Belsen</div><div class=\"h2 red tw in\" data-cue=\"hasta 15.000\" style=\"margin-top:30px\">Hasta 15.000 muertos</div></div>",
+   "bg": "img/puerta.jpg"
+  },
+  {
+   "say": "En el campo se quedaron los que no podían andar: unos 9.000 enfermos, agotados, niños. Las SS los dejaron atrás pensando que morirían solos. Hubo órdenes de matarlos, y en algunos lugares los guardias asesinaron a cientos antes de huir. Pero no hubo tiempo para acabar con todos.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"se quedaron\">Los que se quedaron</div><div class=\"h3 in\" data-cue=\"unos 9.000\">≈ 9.000 enfermos y niños</div><div class=\"h3 red in\" data-cue=\"no hubo tiempo\" style=\"margin-top:30px\">No hubo tiempo de matarlos a todos</div></div>",
+   "bg": "img/barracones.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_anciana_litera.mp4",
+     "cap": "Una presa enferma en su litera · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/a_anciano.mp4",
+     "cap": "Un superviviente · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "no hubo tiempo"
+    }
+   ]
+  },
+  {
+   "say": "Durante diez días, Auschwitz quedó en un extraño vacío. Los guardias iban y venían, cada vez menos. No había comida ni calefacción. Los presos rebuscaban algo que comer, derretían nieve para beber y se ayudaban unos a otros como podían.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"durante diez dias\">Diez días de vacío</div><div class=\"h3 in\" data-cue=\"no habia comida\">Sin comida · sin calefacción</div><div class=\"h3 amber in\" data-cue=\"se ayudaban\" style=\"margin-top:30px\">Se ayudaban como podían</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_barracones_nieve.mp4",
+     "clipStart": 4
+    },
+    {
+     "clip": "clips/r_bultos.mp4",
+     "cap": "Supervivientes en el campo · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "se ayudaban"
+    }
+   ]
+  },
+  {
+   "say": "El 20 de enero, las SS volaron con explosivos los crematorios II y III, que ya estaban medio desmontados. Unos días después prendieron fuego a los almacenes donde guardaban lo que robaban a los deportados. El 26 de enero, la víspera de la liberación, volaron el último crematorio.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">Destruir las pruebas</div><div class=\"tl\"><div class=\"e in\" data-cue=\"el 20 de enero\"><div class=\"d\">20 ene</div><div class=\"t\">Vuelan los crematorios II y III</div></div><div class=\"e in\" data-cue=\"prendieron fuego\"><div class=\"d\">23 ene</div><div class=\"t\">Arden los almacenes</div></div><div class=\"e in\" data-cue=\"el 26 de enero\"><div class=\"d\">26 ene</div><div class=\"t\">Vuelan el último crematorio</div></div></div></div>",
+   "bg": "img/ruinas.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/ruinas.jpg",
+     "cap": "Ruinas del crematorio II de Birkenau"
+    },
+    {
+     "clip": "clips/r2_sacos.mp4",
+     "cap": "Almacenes del campo · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "prendieron fuego"
+    }
+   ]
+  },
+  {
+   "say": "Uno de los presos que se quedaron era un químico italiano de 25 años: Primo Levi. Estaba en la enfermería de Monowitz, enfermo de escarlatina. Esa enfermedad le salvó la vida: muchos de los que se fueron en la marcha murieron, entre ellos su mejor amigo, Alberto.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"primo levi\">Primo Levi</div><div class=\"h3 in\" data-cue=\"un quimico italiano\">Químico italiano · 25 años</div><div class=\"h3 amber in\" data-cue=\"escarlatina\" style=\"margin-top:30px\">La escarlatina le salvó</div><div class=\"h3 dim in\" data-cue=\"alberto\">Su amigo Alberto murió en la marcha</div></div>",
+   "bg": "img/puerta.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/primo_levi.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Primo Levi",
+      "role": "Químico italiano, preso en Monowitz"
+     },
+     "cue": "primo levi"
+    },
+    {
+     "clip": "clips/r_monowitz.mp4",
+     "clipStart": 6,
+     "cue": "monowitz"
+    }
+   ]
+  },
+  {
+   "say": "Años después lo contó en sus libros. Describió aquellos diez días en la enfermería, entre enfermos que morían en las literas de al lado, y cómo él y otros dos presos consiguieron una estufa y unas patatas para sobrevivir hasta el final.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"aquellos diez dias\">Diez días en la enfermería</div><div class=\"h2 amber tw in\" data-cue=\"para sobrevivir\" style=\"margin-top:30px\">Una estufa y unas patatas</div></div>",
+   "bg": "img/barracones.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_literas.mp4",
+     "clipStart": 3
+    },
+    {
+     "clip": "clips/r_medico.mp4",
+     "cap": "Supervivientes · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "una estufa"
+    }
+   ]
+  },
+  {
+   "say": "Mientras tanto, el 60.º Ejército soviético combatía alrededor de la ciudad de Oswiecim, el nombre polaco de Auschwitz. Los alemanes se defendían en las carreteras y los bosques. En los combates de aquellos días murieron 231 soldados soviéticos, según el Memorial de Auschwitz.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 60.\">60.º Ejército soviético</div><div class=\"h3 in\" data-cue=\"oswiecim\">Oświęcim = Auschwitz</div><div class=\"h2 red tw in\" data-cue=\"231 soldados\" style=\"margin-top:30px\">231 soldados soviéticos muertos</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/f_artilleria.mp4",
+     "cap": "Artillería soviética · «Why We Fight: The Battle of Russia» (1943)"
+    },
+    {
+     "clip": "clips/f_contraofensiva.mp4",
+     "clipStart": 4,
+     "cue": "231 soldados"
+    }
+   ]
+  },
+  {
+   "say": "La mañana del 27 de enero, los primeros soldados llegaron a Monowitz. Por la tarde, a Birkenau y al campo principal. No era una operación para liberar un campo: para ellos, era un punto más en el mapa de su avance.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">27 de enero de 1945</div><div class=\"tl\"><div class=\"e in\" data-cue=\"la manana del 27\"><div class=\"d\">Mañana</div><div class=\"t\">Monowitz</div></div><div class=\"e in\" data-cue=\"por la tarde\"><div class=\"d\">Tarde</div><div class=\"t\">Birkenau y Auschwitz I</div></div></div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_sup_nieve.mp4",
+     "clipStart": 6
+    },
+    {
+     "clip": "clips/a_birk_panorama.mp4",
+     "clipStart": 5,
+     "cue": "por la tarde"
+    }
+   ]
+  },
+  {
+   "say": "Uno de aquellos soldados era el teniente Iván Martyniushkin, de 21 años. Muchos años después recordaba que, al ver a los presos detrás de las alambradas, al principio no entendió qué era aquel lugar. Después vio sus caras: estaban agotados, consumidos por el hambre.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"ivan martyniushkin\">Iván Martyniushkin</div><div class=\"h3 in\" data-cue=\"de 21 anos\">Teniente · 21 años</div><div class=\"h3 red in\" data-cue=\"consumidos por el hambre\" style=\"margin-top:30px\">«Consumidos por el hambre»</div></div>",
+   "bg": "img/puerta.jpg",
+   "side": "right",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r_caras.mp4",
+     "clipStart": 5,
+     "cap": "Presos tras las alambradas · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/a_sup_caras.mp4",
+     "cap": "Supervivientes · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "consumidos por el hambre"
+    }
+   ]
+  },
+  {
+   "say": "Otro oficial, el comandante Anatoli Shapiro, un judío ucraniano, contó que su batallón fue de los primeros en entrar y que él mismo abrió una de las puertas. Recordaba el olor, el silencio y a unos presos que no creían que aquellos soldados fueran de verdad.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"anatoli shapiro\">Anatoli Shapiro</div><div class=\"h3 in\" data-cue=\"un judio ucraniano\">Comandante · judío ucraniano</div><div class=\"h3 amber in\" data-cue=\"abrio una de las puertas\" style=\"margin-top:30px\">Abrió una de las puertas</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_arbeit_puerta.mp4",
+     "clipStart": 2,
+     "cap": "La puerta de Auschwitz I · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/r2_hombres.mp4",
+     "cap": "Supervivientes · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "no creian"
+    }
+   ]
+  },
+  {
+   "say": "Primo Levi describió así la llegada: cuatro jóvenes soldados a caballo, que se acercaron despacio a las alambradas. No saludaban. No sonreían. Parecían aplastados, escribió, por una vergüenza que no era la suya: la vergüenza de ver lo que otros seres humanos habían hecho.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"cuatro jovenes soldados\">Cuatro soldados a caballo</div><div class=\"h3 dim in\" data-cue=\"no saludaban\">No saludaban. No sonreían.</div><div class=\"q in\" data-cue=\"una verguenza\" style=\"margin-top:30px\">«Una vergüenza que no era la suya»</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_sup_nieve.mp4",
+     "clipStart": 10
+    },
+    {
+     "clip": "clips/a_dos_mujeres.mp4",
+     "cap": "Supervivientes · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "una verguenza"
+    }
+   ]
+  },
+  {
+   "say": "En los tres campos principales encontraron con vida a unas 7.000 personas, y a unas 500 más en los subcampos. Muchos estaban tan débiles que no podían levantarse de las literas.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"unas 7.000 personas\">7.000</div><div class=\"h3 in\" data-cue=\"con vida\">supervivientes</div><div class=\"h3 dim in\" data-cue=\"no podian levantarse\" style=\"margin-top:30px\">Muchos no podían levantarse</div></div>",
+   "bg": "img/supervivientes.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/supervivientes.jpg",
+     "cap": "Supervivientes de Auschwitz tras la liberación"
+    },
+    {
+     "clip": "clips/a_mujeres_salen.mp4",
+     "cap": "Supervivientes · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "no podian levantarse"
+    }
+   ]
+  },
+  {
+   "say": "Entre ellos había más de 500 niños. Algunos eran gemelos que habían sobrevivido a los experimentos de Mengele. Y más de 60 habían nacido en el propio campo.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"big amber in\" data-cue=\"mas de 500 ninos\">500 niños</div><div class=\"h3 in\" data-cue=\"gemelos\">Gemelos de Mengele</div><div class=\"h3 in\" data-cue=\"mas de 60\" style=\"margin-top:30px\">+60 nacidos en el campo</div></div>",
+   "bg": "img/ninos.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_ninos.mp4",
+     "cap": "Niños supervivientes · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/a_ninos_salen.mp4",
+     "cap": "Niños supervivientes · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "gemelos"
+    }
+   ]
+  },
+  {
+   "say": "También encontraron cientos de muertos: presos asesinados por las SS en los últimos días, o que no habían resistido el hambre y el frío. Los soldados, endurecidos por cuatro años de guerra, se quedaron en silencio.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"cientos de muertos\">Cientos de muertos</div><div class=\"h2 tw in\" data-cue=\"se quedaron en silencio\" style=\"margin-top:30px\">Silencio</div></div>",
+   "bg": "img/alambrada.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/alambrada.jpg",
+     "cap": "Auschwitz I, hoy"
+    },
+    {
+     "clip": "clips/r2_cortejo.mp4",
+     "cap": "Funeral de las víctimas, febrero de 1945 · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "se quedaron en silencio"
+    }
+   ]
+  },
+  {
+   "say": "Y encontraron los almacenes que las SS no habían llegado a quemar. Los presos los llamaban «Canadá», porque para ellos Canadá era un país lleno de riquezas. Allí se amontonaba todo lo que les habían quitado a los deportados al llegar.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"canada\">«Canadá»</div><div class=\"h3 in\" data-cue=\"lleno de riquezas\">El país de la abundancia</div><div class=\"h3 red in\" data-cue=\"todo lo que les habian quitado\" style=\"margin-top:30px\">Todo lo robado a los deportados</div></div>",
+   "bg": "img/ropa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/canada.jpg",
+     "cap": "Clasificando las pertenencias de los deportados junto a los almacenes «Canadá» · Álbum de Auschwitz, 1944"
+    },
+    {
+     "clip": "clips/a_maletas.mp4",
+     "cap": "Maletas de los deportados · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "todo lo que les habian quitado"
+    }
+   ]
+  },
+  {
+   "say": "En los pocos barracones que quedaban en pie contaron unos 370.000 trajes de hombre y más de 800.000 prendas de mujer. Miles de zapatos, gafas, cepillos, maletas con el nombre de su dueño escrito a mano.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h2 in\" data-cue=\"unos 370.000\">≈ 370.000 trajes de hombre</div><div class=\"h2 in\" data-cue=\"mas de 800.000\">+800.000 prendas de mujer</div><div class=\"h3 dim in\" data-cue=\"maletas con el nombre\" style=\"margin-top:30px\">Zapatos · gafas · maletas con nombre</div></div>",
+   "bg": "img/ropa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_ropa.mp4",
+     "cap": "Ropa de los deportados · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/a_zapatos.mp4",
+     "cap": "Zapatos · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "miles de zapatos"
+    },
+    {
+     "clip": "clips/a_gafas.mp4",
+     "cap": "Gafas · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "gafas"
+    }
+   ]
+  },
+  {
+   "say": "Y encontraron unas siete toneladas de pelo humano, cortado a las mujeres antes de matarlas, empaquetado para venderlo a fábricas textiles alemanas. Cada uno de esos objetos había sido de una persona.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"big red in\" data-cue=\"unas siete toneladas\">7 toneladas</div><div class=\"h3 in\" data-cue=\"pelo humano\">de pelo humano</div><div class=\"h2 amber tw in\" data-cue=\"habia sido de una persona\" style=\"margin-top:30px\">Cada objeto era una persona</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_almacen_pelo.mp4",
+     "cap": "Pelo humano en los almacenes · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/a_cepillos.mp4",
+     "cap": "Cepillos · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "cada uno de esos objetos"
+    }
+   ]
+  },
+  {
+   "say": "Entre los liberados del campo principal estaba un holandés de 55 años, Otto Frank. Había llegado en septiembre de 1944 con su mujer y sus dos hijas. Las había perdido de vista en la rampa.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"otto frank\">Otto Frank</div><div class=\"h3 in\" data-cue=\"con su mujer y sus dos hijas\">Con su mujer y sus dos hijas</div><div class=\"h3 red in\" data-cue=\"en la rampa\" style=\"margin-top:30px\">Separados en la rampa</div></div>",
+   "bg": "img/puerta.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/rampa.jpg",
+     "cue": "en la rampa"
+    }
+   ]
+  },
+  {
+   "say": "Al volver a Ámsterdam supo que ninguna había sobrevivido. Su mujer, Edith, murió en Birkenau. Sus hijas, Margot y Ana, fueron llevadas a Bergen-Belsen y murieron allí de tifus semanas antes del final de la guerra. Miep Gies, una de las personas que los habían escondido, le entregó el diario que Ana había escrito escondida. Otto lo publicó en 1947.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"edith\">Edith · Birkenau</div><div class=\"h3 in\" data-cue=\"margot y ana\">Margot y Ana · Bergen-Belsen</div><div class=\"h2 amber tw in\" data-cue=\"el diario\" style=\"margin-top:30px\">El diario de Ana Frank</div></div>",
+   "bg": "img/puerta.jpg"
+  },
+  {
+   "say": "En Birkenau seguían también las gemelas Eva y Miriam Mozes, de diez años, de las que hablamos en el capítulo anterior. Habían sobrevivido a Mengele. Ahora tenían que sobrevivir a la libertad.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"eva y miriam\">Eva y Miriam Mozes</div><div class=\"h3 amber in\" data-cue=\"sobrevivir a la libertad\" style=\"margin-top:30px\">Sobrevivir a la libertad</div></div>",
+   "bg": "img/ninos.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/gemelas_liberacion.jpg",
+     "cap": "Eva y Miriam Mozes, entre los niños liberados, 1945"
+    },
+    {
+     "clip": "clips/a_ninos_salen2.mp4",
+     "cap": "Niños supervivientes · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "sobrevivir a la libertad"
+    }
+   ]
+  },
+  {
+   "say": "Porque la liberación no fue el final del sufrimiento. Muchos supervivientes estaban tan enfermos que ya no podían salvarse. Otros comieron demasiado de golpe después de meses de hambre, y sus cuerpos no lo soportaron.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"no fue el final\">La liberación no fue el final</div><div class=\"h3 red in\" data-cue=\"no lo soportaron\" style=\"margin-top:30px\">Muchos no lo soportaron</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_supervivientes.mp4",
+     "cap": "Supervivientes · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/r_salen.mp4",
+     "cap": "Supervivientes · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "no lo soportaron"
+    }
+   ]
+  },
+  {
+   "say": "El ejército soviético montó hospitales de campaña en el mismo campo. Voluntarios de la Cruz Roja Polaca llegaron desde Cracovia: médicos, enfermeras y vecinos de Oswiecim que se ofrecieron a ayudar. Atendieron a unos 4.500 enfermos.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"hospitales de campana\">Hospitales de campaña</div><div class=\"h3 in\" data-cue=\"cruz roja polaca\">Cruz Roja Polaca</div><div class=\"h2 amber tw in\" data-cue=\"unos 4.500\" style=\"margin-top:30px\">≈ 4.500 enfermos atendidos</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_medicos.mp4",
+     "cap": "Médicos soviéticos y polacos con los supervivientes · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/r2_medico_nina.mp4",
+     "cap": "Un médico atiende a una superviviente · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "cruz roja polaca"
+    }
+   ]
+  },
+  {
+   "say": "Aun así, cientos de liberados murieron en las semanas siguientes. Habían llegado vivos al día de la liberación, pero Auschwitz los mató igual.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"cientos de liberados\">Cientos murieron después</div><div class=\"h2 red tw in\" data-cue=\"los mato igual\" style=\"margin-top:30px\">Auschwitz los mató igual</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r_medico.mp4",
+     "clipStart": 4
+    },
+    {
+     "img": "img/supervivientes.jpg",
+     "cue": "los mato igual"
+    }
+   ]
+  },
+  {
+   "say": "Primo Levi tardó nueve meses en volver a casa, en Turín. Viajó en trenes y campamentos por media Europa, una odisea que contó en su libro «La tregua». Otros supervivientes no tenían adónde volver: sus casas estaban ocupadas y sus familias, asesinadas.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"nueve meses\">9 meses para volver a Turín</div><div class=\"h2 tw in\" data-cue=\"la tregua\">«La tregua»</div><div class=\"h3 red in\" data-cue=\"no tenian adonde volver\" style=\"margin-top:30px\">Sin casa · sin familia</div></div>",
+   "bg": "img/puerta.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/primo_levi.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Primo Levi",
+      "role": "«La tregua» (1963)"
+     }
+    },
+    {
+     "clip": "clips/f_civiles_liberados.mp4",
+     "cap": "Civiles liberados · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "no tenian adonde volver"
+    }
+   ]
+  },
+  {
+   "say": "En los días siguientes llegaron los cámaras del ejército soviético. Filmaron el campo, los barracones, los almacenes, a los supervivientes. Uno de ellos, Alexander Vorontsov, contó después que algunas escenas se repitieron para la cámara, días o semanas más tarde.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"los camaras\">Los cámaras soviéticos</div><div class=\"h3 in\" data-cue=\"alexander vorontsov\">Alexander Vorontsov</div><div class=\"h3 amber in\" data-cue=\"se repitieron para la camara\" style=\"margin-top:30px\">Escenas repetidas para la cámara</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r_creditos.mp4",
+     "cap": "Los créditos de la película: Oshurkov, Vorontsov y otros cámaras · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/r_fotos.mp4",
+     "clipStart": 6,
+     "cue": "filmaron el campo"
+    }
+   ]
+  },
+  {
+   "say": "Es el caso de una de las imágenes más famosas: un grupo de niños detrás de una alambrada, con uniformes de rayas que les quedan grandes, enseñando los números tatuados en el brazo. Se rodó después de la liberación. Pero los niños, y sus números, eran reales.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"un grupo de ninos\">Los niños de la alambrada</div><div class=\"h3 dim in\" data-cue=\"se rodo despues\">Rodado después de la liberación</div><div class=\"h2 amber tw in\" data-cue=\"eran reales\" style=\"margin-top:30px\">Pero los niños eran reales</div></div>",
+   "bg": "img/ninos.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_ninos_salen.mp4",
+     "clipStart": 4,
+     "cue": "un grupo de ninos"
+    },
+    {
+     "clip": "clips/a_tatuaje.mp4",
+     "cap": "Números tatuados · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "numeros tatuados"
+    },
+    {
+     "img": "img/ninos.jpg",
+     "cap": "Niños supervivientes de Auschwitz, 1945",
+     "cue": "eran reales"
+    }
+   ]
+  },
+  {
+   "say": "Lo sorprendente es que, en aquel momento, la noticia apenas tuvo eco. El 2 de febrero, el periodista Boris Polevoi publicó en el diario soviético Pravda el primer reportaje. Pero la prensa soviética casi no mencionaba que la mayoría de las víctimas eran judías.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 2 de febrero\">2 de febrero de 1945 · Pravda</div><div class=\"h3 in\" data-cue=\"boris polevoi\">Boris Polevoi</div><div class=\"h3 red in\" data-cue=\"la mayoria de las victimas eran judias\" style=\"margin-top:30px\">Silencio sobre las víctimas judías</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_comision.mp4",
+     "cap": "La comisión soviética en Auschwitz · Película soviética de la liberación de Auschwitz (1945)"
+    }
+   ]
+  },
+  {
+   "say": "En mayo de 1945, una comisión soviética anunció que en Auschwitz habían muerto 4 millones de personas. Esa cifra estuvo durante décadas en las placas del campo. Era falsa: un número de propaganda, sin base en documentos.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"una comision sovietica\">Comisión soviética, mayo de 1945</div><div class=\"big in\" data-cue=\"4 millones\">4.000.000</div><div class=\"h2 red tw in\" data-cue=\"era falsa\" style=\"margin-top:30px\">Falso</div></div>",
+   "bg": "img/memorial.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r2_comision.mp4",
+     "clipStart": 6
+    },
+    {
+     "img": "img/memorial.jpg",
+     "cap": "Memorial de Birkenau (placa actual)",
+     "cue": "en las placas"
+    }
+   ]
+  },
+  {
+   "say": "Tras la caída del comunismo, los historiadores del Museo de Auschwitz, con Franciszek Piper al frente, revisaron todas las fuentes: listas de transportes, registros, testimonios. Llegaron a la cifra que hoy se acepta: al menos 1,1 millones de muertos.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"franciszek piper\">Franciszek Piper · Museo de Auschwitz</div><div class=\"big red in\" data-cue=\"al menos 1,1 millones\">1.100.000</div><div class=\"h3 dim in\" data-cue=\"listas de transportes\" style=\"margin-top:30px\">Transportes · registros · testimonios</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/pruebas.jpg",
+     "cap": "Documentos en el Museo de Auschwitz"
+    }
+   ]
+  },
+  {
+   "say": "Algunos negacionistas usan aquella cifra falsa de 4 millones para decir que todo es mentira. Es al revés: la corrección se hizo con documentos, y lo que confirman los documentos es igual de terrible. Más de un millón de personas asesinadas en un solo lugar.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"algunos negacionistas\">Los negacionistas…</div><div class=\"h2 tw in\" data-cue=\"es al reves\">Es al revés</div><div class=\"h3 red in\" data-cue=\"en un solo lugar\" style=\"margin-top:30px\">Más de un millón en un solo lugar</div></div>",
+   "bg": "img/puerta.jpg"
+  },
+  {
+   "say": "Y mientras Auschwitz quedaba libre, la pesadilla seguía para los que habían salido en las marchas. En los campos de Alemania, llenos hasta reventar, morían de hambre y de tifus.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"la pesadilla seguia\">La pesadilla seguía</div><div class=\"h3 red in\" data-cue=\"de hambre y de tifus\" style=\"margin-top:30px\">Hambre · tifus</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/f_columna.mp4",
+     "cap": "Columnas en la nieve · «Why We Fight: The Battle of Russia» (1943)"
+    }
+   ]
+  },
+  {
+   "say": "Muchos fueron liberados meses después, en abril y mayo de 1945, por los soldados británicos y estadounidenses que entraron en Bergen-Belsen, Buchenwald o Dachau. Las imágenes que filmaron allí conmocionaron al mundo.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"abril y mayo de 1945\">Abril-mayo de 1945</div><div class=\"h3 in\" data-cue=\"bergen-belsen\">Bergen-Belsen · Buchenwald · Dachau</div><div class=\"h3 amber in\" data-cue=\"conmocionaron al mundo\" style=\"margin-top:30px\">El mundo lo ve</div></div>",
+   "bg": "img/puerta.jpg"
+  },
+  {
+   "say": "El general estadounidense Dwight Eisenhower visitó uno de esos campos en abril de 1945. Ordenó que se filmara y fotografiara todo, y que lo vieran periodistas y políticos. Dijo que lo hacía porque algún día alguien diría que aquello nunca había pasado.",
+   "mood": "tension",
+   "side": "right",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"dwight eisenhower\">Dwight Eisenhower</div><div class=\"h3 in\" data-cue=\"que se filmara y fotografiara todo\">«Filmadlo todo»</div><div class=\"h3 red in\" data-cue=\"nunca habia pasado\" style=\"margin-top:30px\">«Alguien dirá que nunca pasó»</div></div>",
+   "bg": "img/puerta.jpg"
+  },
+  {
+   "say": "En 1947, Polonia convirtió Auschwitz y Birkenau en un museo. Muchos de los primeros trabajadores eran antiguos presos, que guiaban a los visitantes por los lugares donde habían sufrido.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1947\">1947</div><div class=\"h2 tw in\" data-cue=\"en un museo\">Museo de Auschwitz</div><div class=\"h3 amber in\" data-cue=\"antiguos presos\" style=\"margin-top:30px\">Guiado por antiguos presos</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/arbeit_1955.jpg",
+     "cap": "Auschwitz I hoy, museo"
+    },
+    {
+     "img": "img/barracones.jpg",
+     "cap": "Barracón de Birkenau, museo",
+     "cue": "antiguos presos"
+    }
+   ]
+  },
+  {
+   "say": "En 1979, la UNESCO lo declaró Patrimonio de la Humanidad: no por su belleza, sino como advertencia. Y en 2005, las Naciones Unidas eligieron el 27 de enero, el día de la liberación, como Día Internacional en Memoria de las Víctimas del Holocausto.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">Memoria</div><div class=\"tl\"><div class=\"e in\" data-cue=\"en 1979\"><div class=\"d\">1979</div><div class=\"t\">Patrimonio de la Humanidad</div></div><div class=\"e in\" data-cue=\"y en 2005\"><div class=\"d\">2005</div><div class=\"t\">ONU: 27 de enero, Día de la Memoria del Holocausto</div></div></div></div>",
+   "bg": "img/memorial.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/memorial.jpg",
+     "cap": "Memorial internacional de Birkenau"
+    },
+    {
+     "img": "img/torre.jpg",
+     "cap": "Birkenau, hoy",
+     "cue": "y en 2005"
+    }
+   ]
+  },
+  {
+   "say": "Hoy lo visitan cada año más de un millón de personas. Caminan por la misma vía del tren, delante de los mismos barracones, junto a las ruinas de los crematorios que las SS volaron para esconder lo que habían hecho.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"mas de un millon de personas\">Más de un millón de visitantes al año</div><div class=\"h3 dim in\" data-cue=\"la misma via del tren\" style=\"margin-top:30px\">La misma vía · los mismos barracones</div></div>",
+   "bg": "img/birkenau.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/birkenau.jpg",
+     "cap": "La puerta de Birkenau, hoy"
+    },
+    {
+     "img": "img/puerta.jpg",
+     "cap": "Auschwitz I, hoy",
+     "cue": "delante de los mismos"
+    }
+   ]
+  },
+  {
+   "say": "Las ruinas siguen ahí, tal como quedaron en enero de 1945. No se han reconstruido. Son la prueba de que intentaron borrarlo todo y no lo consiguieron.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"las ruinas siguen ahi\">Las ruinas siguen ahí</div><div class=\"h2 amber tw in\" data-cue=\"no lo consiguieron\" style=\"margin-top:30px\">No consiguieron borrarlo</div></div>",
+   "bg": "img/ruinas.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/ruinas.jpg",
+     "cap": "Ruinas del crematorio II, Birkenau",
+     "cue": "las ruinas siguen ahi"
+    }
+   ]
+  },
+  {
+   "say": "Iván Martyniushkin, aquel teniente de 21 años, fue durante años uno de los últimos liberadores vivos de Auschwitz. Murió en 2022, con 98 años.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"ivan martyniushkin\">Iván Martyniushkin</div><div class=\"h3 dim in\" data-cue=\"murio en 2022\" style=\"margin-top:30px\">1923-2022</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/f_avance.mp4",
+     "clipStart": 4
+    }
+   ]
+  },
+  {
+   "say": "Primo Levi escribió toda su vida sobre Auschwitz para que nadie pudiera decir que no lo sabía. Murió en 1987. Dejó una frase que se repite en todos los aniversarios: sucedió, y por lo tanto puede volver a suceder.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"primo levi\">Primo Levi</div><div class=\"q in\" data-cue=\"sucedio, y por lo tanto\" style=\"margin-top:30px\">«Sucedió, y por lo tanto puede volver a suceder»</div></div>",
+   "bg": "img/puerta.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/primo_levi.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Primo Levi",
+      "role": "1919-1987"
+     }
+    }
+   ]
+  },
+  {
+   "say": "En 2020, en el 75 aniversario, unos 200 supervivientes volvieron a la puerta de Birkenau. En 2025, en el 80, quedaban apenas unas decenas. Muy pronto no quedará nadie que pueda decir: yo estuve allí.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"en 2020\">2020 · ≈ 200 supervivientes</div><div class=\"h3 in\" data-cue=\"en 2025\">2025 · unas decenas</div><div class=\"h2 red tw in\" data-cue=\"yo estuve alli\" style=\"margin-top:30px\">«Yo estuve allí»</div></div>",
+   "bg": "img/memorial.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/birkenau.jpg",
+     "cue": "en 2020"
+    },
+    {
+     "clip": "clips/a_sup_caras.mp4",
+     "clipStart": 4,
+     "cue": "yo estuve alli"
+    }
+   ]
+  },
+  {
+   "say": "El 27 de enero de 1945 se abrieron las puertas de Auschwitz. Pero para la mayoría ya era demasiado tarde. Por cada persona que los soldados encontraron con vida, más de cien habían sido asesinadas antes de que llegaran.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"el 27 de enero de 1945\">27 de enero de 1945</div><div class=\"h2 red tw in\" data-cue=\"mas de cien\" style=\"margin-top:30px\">Por cada superviviente, más de cien asesinados</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_arbeit_puerta.mp4",
+     "clipStart": 3
+    },
+    {
+     "clip": "clips/r_caras.mp4",
+     "clipStart": 8,
+     "cue": "mas de cien"
+    }
+   ]
+  },
+  {
+   "say": "Porque liberar un campo no es lo mismo que liberar a quienes estuvieron dentro. Muchos llevaron Auschwitz consigo el resto de su vida. Recordarlos es lo único que todavía podemos hacer por ellos.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"liberar un campo\">Liberar un campo no es lo mismo<br>que liberar a quienes estuvieron dentro.</div></div>",
+   "bg": "img/alambrada.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_mujeres_salen.mp4",
+     "clipStart": 6
+    }
+   ]
+  },
+  {
+   "say": "En el próximo capítulo cambiamos de frente: el 6 de junio de 1944, las playas de Normandía. El Día D, las 24 horas que decidieron el destino de Europa. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿has visitado Auschwitz, o te gustaría hacerlo algún día?",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">Día D</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: Memorial y Museo de Auschwitz-Birkenau, USHMM, Yad Vashem, Franciszek Piper («Ilu ludzi zginęło w KL Auschwitz», 1992), Primo Levi («Si esto es un hombre», «La tregua»). Imágenes: Memorial de Auschwitz, USHMM, NARA y Wikimedia Commons (créditos en la descripción).</div></div>",
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_ninos_salen2.mp4",
+     "clipStart": 6
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "img": "img/ninos.jpg",
+  "fy": 0.5,
+  "l1": "27 de enero",
+  "l2": "7.000 vivos"
+ }
+}
