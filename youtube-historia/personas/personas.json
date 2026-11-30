@@ -232,5 +232,53 @@
   "role": "Secretario de Estado de los territorios del este",
   "fx": 0.5,
   "fy": 0.25
+ },
+ "nimitz": {
+  "name": "Chester W. Nimitz",
+  "role": "Almirante, jefe de la Flota del Pacífico",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "spruance": {
+  "name": "Raymond A. Spruance",
+  "role": "Contraalmirante en Midway",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "fletcher": {
+  "name": "Frank Jack Fletcher",
+  "role": "Contraalmirante en Midway",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "rochefort": {
+  "name": "Joseph Rochefort",
+  "role": "Jefe de los descifradores de Pearl Harbor",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "mcclusky": {
+  "name": "C. Wade McClusky",
+  "role": "Jefe de los bombarderos del Enterprise",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "gay": {
+  "name": "George H. Gay",
+  "role": "Piloto del Torpedo 8",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "yamaguchi": {
+  "name": "Tamon Yamaguchi",
+  "role": "Contraalmirante, a bordo del Hiryu",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "ford": {
+  "name": "John Ford",
+  "role": "Director de cine y oficial de la Marina",
+  "fx": 0.5,
+  "fy": 0.25
  }
 }

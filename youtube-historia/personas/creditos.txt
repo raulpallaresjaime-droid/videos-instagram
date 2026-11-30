@@ -15,7 +15,7 @@ mengele_grupo.jpg	Wikimedia Commons, File:Kramer,_Mengele,_Baer,_Höcker,_Schmid
 hoss_2.jpg	Wikimedia Commons, File:Rudolf_Hoess,_Auschwitz._Album_Höcker_(cropped)(2).jpg	Dominio público (Commons; ver ficha)	
 hoss_1947.jpg	Wikimedia Commons, File:Rudolf_Höß_crop.jpg	Dominio público (Commons; ver ficha)	
 hoss_juicio.jpg	Wikimedia Commons, File:Rudolf_Hoess_Trial_Sentence.jpg	Dominio público (Commons; ver ficha)	
-primo_levi.jpg	Wikimedia Commons, File:Primo_Levi,_1942-1943.jpg	(ver licencia en Commons)	
+primo_levi.jpg	Wikimedia Commons, File:Primo_Levi,_1942-1943.jpg	Dominio público (US Navy / NARA)	
 paulus.jpg	Bundesarchiv, Bild 183-B24575 (Portr\u00e4t General Friedrich Paulus, sitzend)	CC BY-SA 3.0 DE	
 manstein.jpg	Bundesarchiv, Bild 183-H01757 (Portr\u00e4t Erich von Manstein)	CC BY-SA 3.0 DE	
 chuikov.jpg	Wikimedia Commons, File:Vasily Ivanovich Chuikov.jpg	CC BY 4.0	Ministerio de Defensa de Rusia (mil.ru)
@@ -37,3 +37,11 @@ freisler.jpg	Bundesarchiv, Bild 183-J03238 (Portr\u00e4t Roland Freisler)	CC BY-
 kempner.jpg	Wikimedia Commons, File:Dr. Robert M.W. Kempner.jpg	Dominio público (Gobierno de EE. UU.)	
 klopfer.jpg	Wikimedia Commons, File:Bundesarchiv Bild 119-06-44-12, Gerhard Klopfer.jpg	CC BY-SA 3.0 DE (Bundesarchiv)	
 meyer.jpg	Wikimedia Commons, File:Bundesarchiv Bild 183-1991-0712-500, Alfred Meyer.jpg	CC BY-SA 3.0 DE (Bundesarchiv)	
+nimitz.jpg	Wikimedia Commons, File:Adm Chester Nimitz-1942.jpg	Dominio público (US Navy / NARA)	
+spruance.jpg	Wikimedia Commons, File:Ray Spruance (cropped).jpg	Dominio público (US Navy / NARA)	
+fletcher.jpg	Wikimedia Commons, File:Frank Jack Fletcher-g14193.jpg	Dominio público (US Navy / NARA)	
+rochefort.jpg	Wikimedia Commons, File:Rochefort WWII naval intel.jpg	Dominio público (US Navy / NARA)	
+mcclusky.jpg	Wikimedia Commons, File:NH 93187 CDR C. Wade McClusky.jpg	Dominio público (US Navy / NARA)	
+gay.jpg	Wikimedia Commons, File:Vt8-g-gay-may42.jpg	Dominio público (US Navy / NARA)	
+yamaguchi.jpg	Wikimedia Commons, File:TamonYamaguchi.jpg	Dominio público (foto japonesa anterior a 1946)	
+ford.jpg	Wikimedia Commons, File:John Ford in admiral's uniform.jpg	Dominio público (US Navy)	
