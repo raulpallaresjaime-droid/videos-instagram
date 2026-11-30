@@ -134,8 +134,8 @@
      "cue": "erwin rommel"
     },
     {
-     "img": "img/rommel_muro.jpg",
-     "cap": "Rommel inspecciona el Muro del Atlántico, 1943",
+     "img": "img/rommel_inspeccion.jpg",
+     "cap": "Rommel inspecciona el Muro del Atlántico",
      "cue": "lleno las playas"
     },
     {
@@ -154,8 +154,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/rommel_inspeccion.jpg",
-     "cap": "Rommel con sus oficiales en el Muro del Atlántico"
+     "clip": "clips/u_muro.mp4",
+     "clipStart": 3
     },
     {
      "clip": "clips/u_bunker.mp4",
