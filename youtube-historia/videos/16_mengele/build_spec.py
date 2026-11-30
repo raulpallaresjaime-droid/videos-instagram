@@ -234,7 +234,7 @@ sc("Durante seis años, nadie fuera de su círculo supo que había muerto. En 19
 sc("La pista llegó desde Alemania: la policía encontró cartas de Brasil en casa de un amigo de la familia. En junio de 1985 se exhumó en Embu, cerca de São Paulo, "
    "la tumba de Wolfgang Gerhard ante cámaras de todo el mundo.", T,
    bg='exhumacion',
-   html='<div class="ov left"><div class="h3 in" data-cue="cartas de brasil">Cartas de Brasil</div><div class="date in" data-cue="en junio de 1985" style="margin-top:20px">Junio de 1985 · Embu</div>'
+   html='<div class="ov left"><div class="h3 in" data-cue="cartas de brasil">Cartas de Brasil</div><div class="date in" data-cue="en junio de 1985" style="margin-top:50px">Junio de 1985 · Embu</div>'
         '<div class="h2 in tw" data-cue="se exhumo">La exhumación</div></div>', shade=True)
 sc("Los forenses estudiaron los huesos, los dientes, una antigua fractura. Todo encajaba con Mengele. En 1992, una prueba de ADN comparada con la sangre de su hijo lo confirmó sin dudas. "
    "El ángel de la muerte llevaba años muerto. Nunca fue juzgado.", M,
