@@ -1,0 +1,351 @@
+{
+ "title": "Batalla de Berlín",
+ "brand": "Sombras del 39",
+ "voice": "hyKxCTlAqtnW188CgltM",
+ "model": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75
+ },
+ "tail": 4,
+ "scenes": [
+  {
+   "say": "Berlín, 30 de abril de 1945, hacia las tres y media de la tarde. Ocho metros bajo tierra, en un búnker de hormigón, se oye un disparo. Adolf Hitler acaba de quitarse la vida. Arriba, los soldados soviéticos están a pocos cientos de metros.",
+   "mood": "tension",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">30 de abril de 1945 · 15:30</div><div class=\"big in\" data-t=\"0.3\">El búnker</div><div class=\"h2 red tw in\" data-cue=\"a pocos cientos de metros\" style=\"margin-top:20px\">Los soviéticos, a unos cientos de metros</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Esta es la historia de la batalla de Berlín: las dos últimas semanas del Tercer Reich, contadas desde las calles destruidas y desde el búnker donde Hitler vivió sus últimos días.",
+   "mood": "melancolia",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 21</div><div class=\"h1 in\" data-cue=\"la batalla de berlin\">Berlín, 1945</div><div class=\"date in\" data-cue=\"sus ultimos dias\" style=\"margin-top:30px\">Los últimos días del Tercer Reich</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "A principios de 1945, Alemania estaba rodeada. En el este, el Ejército Rojo había llegado al río Oder, a unos 70 kilómetros de Berlín. En el oeste, británicos y estadounidenses cruzaban el Rin.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"al rio oder\">Este: el Oder, a 70 km de Berlín</div><div class=\"h3 in\" data-cue=\"cruzaban el rin\">Oeste: los aliados cruzan el Rin</div><div class=\"h2 red tw in\" data-cue=\"estaba rodeada\" style=\"margin-top:30px\">Alemania, rodeada</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "El 16 de enero, Hitler se había instalado en un búnker bajo el jardín de la Cancillería, en el centro de Berlín. Unas treinta habitaciones pequeñas, con un techo de hormigón de varios metros de grosor. Ya no volvería a salir de la ciudad.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 16 de enero\">16 de enero de 1945</div><div class=\"h2 tw in\" data-cue=\"un bunker\">El Führerbunker</div><div class=\"h3 dim in\" data-cue=\"unas treinta habitaciones\" style=\"margin-top:30px\">≈ 30 habitaciones bajo la Cancillería</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Tenía 55 años, pero parecía mucho mayor. Caminaba encorvado, arrastraba una pierna y le temblaba la mano izquierda. Los médicos que lo examinaron después creen que sufría párkinson.",
+   "mood": "melancolia",
+   "side": "right",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"parecia mucho mayor\">Parecía un anciano</div><div class=\"h3 in\" data-cue=\"le temblaba la mano\">Le temblaba la mano</div><div class=\"h2 red tw in\" data-cue=\"parkinson\" style=\"margin-top:30px\">¿Párkinson?</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "El 20 de marzo salió por última vez ante una cámara. En el jardín de la Cancillería condecoró a un grupo de niños de las Juventudes Hitlerianas que habían luchado en el frente. Algunos tenían doce años. Fue la última vez que los alemanes vieron a Hitler en un noticiario.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 20 de marzo\">20 de marzo de 1945</div><div class=\"h3 in\" data-cue=\"juventudes hitlerianas\">Niños de las Juventudes Hitlerianas</div><div class=\"h2 red tw in\" data-cue=\"doce anos\" style=\"margin-top:30px\">Algunos tenían 12 años</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Ese mismo mes, Hitler firmó una orden terrible: destruir todo lo que pudiera servir al enemigo. Puentes, fábricas, centrales eléctricas, depósitos de agua. Si Alemania perdía la guerra, pensaba, el pueblo alemán no merecía sobrevivir. Su ministro Albert Speer se dedicó a sabotear la orden.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"destruir todo\">«Destruidlo todo»</div><div class=\"h3 dim in\" data-cue=\"puentes, fabricas\">Puentes · fábricas · agua · luz</div><div class=\"h2 amber tw in\" data-cue=\"sabotear la orden\" style=\"margin-top:30px\">Speer la sabotea</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Para defender la ciudad, los nazis llamaron a todos los que quedaban. Junto a los restos del ejército formaron el Volkssturm: hombres mayores de sesenta años y chicos de catorce o quince, muchos con brazalete en lugar de uniforme.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"el volkssturm\">El Volkssturm</div><div class=\"h3 in\" data-cue=\"mayores de sesenta\">Ancianos de más de 60 años</div><div class=\"h3 red in\" data-cue=\"chicos de catorce\" style=\"margin-top:30px\">Chicos de 14 y 15 años</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Les daban unas horas de instrucción y un arma antitanque de un solo uso, el Panzerfaust. Muchos chicos de las Juventudes Hitlerianas murieron defendiendo puentes y calles que ya no tenían ninguna importancia.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"unas horas de instruccion\">Unas horas de instrucción</div><div class=\"h3 in\" data-cue=\"panzerfaust\">Un Panzerfaust</div><div class=\"h2 red tw in\" data-cue=\"ninguna importancia\" style=\"margin-top:30px\">Morir por nada</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "El jefe de las Juventudes Hitlerianas, Artur Axmann, envió a miles de chicos a defender los puentes de Pichelsdorf, al oeste de la ciudad, para mantener abierta una salida. Aguantaron varios días frente a los carros soviéticos. Cientos murieron.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"artur axmann\">Artur Axmann</div><div class=\"h2 tw in\" data-cue=\"pichelsdorf\">Los puentes de Pichelsdorf</div><div class=\"h3 red in\" data-cue=\"cientos murieron\" style=\"margin-top:30px\">Cientos de chicos muertos</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Al otro lado del Oder esperaban más de dos millones de soldados soviéticos, miles de carros de combate y decenas de miles de cañones. Los mandaban dos mariscales rivales: Gueorgui Zhúkov e Iván Kóniev.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"mas de dos millones\">2.000.000+</div><div class=\"h3 in\" data-cue=\"soldados sovieticos\">soldados soviéticos</div><div class=\"h3 amber in\" data-cue=\"zhukov\" style=\"margin-top:30px\">Zhúkov · Kóniev</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Stalin los puso a competir. Quería Berlín cuanto antes: antes de que llegaran los aliados occidentales y antes del 1 de mayo, el día de los trabajadores, la gran fiesta soviética.",
+   "mood": "inquietud",
+   "side": "right",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"stalin\">Stalin</div><div class=\"h3 in\" data-cue=\"a competir\">Zhúkov contra Kóniev</div><div class=\"h3 red in\" data-cue=\"antes del 1 de mayo\" style=\"margin-top:30px\">Antes del 1 de mayo</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Stalin trazó en el mapa una línea entre los dos frentes, pero la borró a propósito cerca de Berlín. El que llegara antes se llevaría la gloria. La rivalidad entre los dos mariscales costó miles de vidas.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"una linea\">Una línea en el mapa…</div><div class=\"h3 in\" data-cue=\"la borro a proposito\">…borrada cerca de Berlín</div><div class=\"h2 red tw in\" data-cue=\"costo miles de vidas\" style=\"margin-top:30px\">La rivalidad costó miles de vidas</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "El 16 de abril, de madrugada, empezó el ataque. Miles de cañones dispararon a la vez sobre las colinas de Seelow, al oeste del Oder. Zhúkov encendió además más de cien reflectores para cegar a los alemanes.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 16 de abril\">16 de abril de 1945</div><div class=\"h2 tw in\" data-cue=\"colinas de seelow\">Las colinas de Seelow</div><div class=\"h3 amber in\" data-cue=\"mas de cien reflectores\" style=\"margin-top:30px\">+100 reflectores</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Pero los reflectores se reflejaron en el humo y el polvo, y cegaron también a sus propios soldados. Los alemanes resistieron tres días en las colinas. Fue una de las batallas más sangrientas del final de la guerra: allí murieron decenas de miles de soldados de los dos bandos.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"cegaron tambien\">Cegaron a sus propios soldados</div><div class=\"h3 in\" data-cue=\"tres dias\">Tres días de resistencia</div><div class=\"h2 red tw in\" data-cue=\"mas sangrientas\" style=\"margin-top:30px\">Una carnicería</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "El 20 de abril, Hitler cumplió 56 años. Los jefes nazis acudieron al búnker por última vez a felicitarlo. Esa misma tarde, la artillería soviética empezó a disparar sobre Berlín. Göring y Himmler se marcharon de la ciudad.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 20 de abril\">20 de abril · 56 años</div><div class=\"h3 in\" data-cue=\"por ultima vez\">La última reunión</div><div class=\"h3 red in\" data-cue=\"goring y himmler se marcharon\" style=\"margin-top:30px\">Göring y Himmler huyen</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "El 22 de abril, en una reunión en el búnker, Hitler se derrumbó. Gritó que todos lo habían traicionado, que la guerra estaba perdida. Por primera vez lo reconoció. Y anunció que se quedaría en Berlín hasta el final.",
+   "mood": "tension",
+   "side": "right",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 22 de abril\">22 de abril</div><div class=\"h3 in\" data-cue=\"se derrumbo\">Hitler se derrumba</div><div class=\"h2 red tw in\" data-cue=\"la guerra estaba perdida\" style=\"margin-top:30px\">«La guerra está perdida»</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Al día siguiente, Göring le envió un telegrama desde Baviera: si no recibía respuesta, asumiría el mando del Reich. Hitler lo consideró una traición. Lo destituyó de todos sus cargos y ordenó detenerlo.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"un telegrama\">El telegrama de Göring</div><div class=\"h3 in\" data-cue=\"asumiria el mando\">«Asumiré el mando»</div><div class=\"h3 red in\" data-cue=\"ordeno detenerlo\" style=\"margin-top:30px\">Hitler ordena detenerlo</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Ese mismo día, Albert Speer bajó al búnker a despedirse. Según contó después, le confesó a Hitler que había saboteado su orden de destruirlo todo. Hitler no reaccionó. Speer salió de Berlín en avión esa misma noche.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"albert speer\">Albert Speer</div><div class=\"h3 in\" data-cue=\"a despedirse\">La despedida</div><div class=\"h3 amber in\" data-cue=\"habia saboteado\" style=\"margin-top:30px\">«Saboteé tu orden»</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "El 25 de abril, las tropas soviéticas cerraron el cerco alrededor de Berlín. Ese mismo día, a unos cien kilómetros, soldados soviéticos y estadounidenses se encontraron en el río Elba, en Torgau. Alemania quedaba partida en dos.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 25 de abril\">25 de abril de 1945</div><div class=\"h3 in\" data-cue=\"cerraron el cerco\">Berlín, cercada</div><div class=\"h2 amber tw in\" data-cue=\"torgau\" style=\"margin-top:30px\">Torgau: soviéticos y americanos se dan la mano</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Hitler puso su última esperanza en el 12.º Ejército del general Walther Wenck, que debía romper el cerco desde el oeste. Preguntaba por él una y otra vez. Pero Wenck no tenía fuerzas para llegar a Berlín. Lo que hizo fue abrir un pasillo para que decenas de miles de soldados y civiles huyeran hacia los estadounidenses.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"walther wenck\">El ejército de Wenck</div><div class=\"h3 in\" data-cue=\"una y otra vez\">«¿Dónde está Wenck?»</div><div class=\"h3 amber in\" data-cue=\"abrir un pasillo\" style=\"margin-top:30px\">Un pasillo hacia los americanos</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Dentro de la ciudad vivían todavía más de dos millones de civiles, sobre todo mujeres, niños y ancianos. Pasaban los días en sótanos y estaciones de metro, sin agua corriente, sin luz y con muy poca comida.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"mas de dos millones de civiles\">+2 millones de civiles</div><div class=\"h3 dim in\" data-cue=\"sotanos y estaciones de metro\">Sótanos · metro</div><div class=\"h2 red tw in\" data-cue=\"muy poca comida\" style=\"margin-top:30px\">Sin agua · sin luz · sin comida</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Los combates se libraban calle a calle, casa a casa. Los soldados soviéticos abrían agujeros en las paredes para pasar de un edificio a otro. Los alemanes disparaban desde los tejados y los sótanos.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"calle a calle\">Calle a calle</div><div class=\"h3 in\" data-cue=\"agujeros en las paredes\">Agujeros en las paredes</div><div class=\"h3 red in\" data-cue=\"tejados y los sotanos\" style=\"margin-top:30px\">Disparos desde tejados y sótanos</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "En la ciudad había también cientos de miles de trabajadores forzosos extranjeros, prisioneros de guerra y algunos judíos escondidos que habían sobrevivido años en Berlín con documentos falsos o en sótanos de amigos. Para ellos, la llegada del Ejército Rojo fue la libertad.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"trabajadores forzosos\">Trabajadores forzosos</div><div class=\"h3 in\" data-cue=\"judios escondidos\">Judíos escondidos durante años</div><div class=\"h2 amber tw in\" data-cue=\"fue la libertad\" style=\"margin-top:30px\">Para ellos, la libertad</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Mientras tanto, las SS ahorcaban en farolas a soldados y civiles acusados de cobardía, con carteles colgados al cuello. El régimen seguía matando a su propia gente hasta el último día.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"acusados de cobardia\">«Cobardes»</div><div class=\"h2 red tw in\" data-cue=\"a su propia gente\" style=\"margin-top:30px\">Matando a su propia gente</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Entre los defensores de la Cancillería había también un pequeño grupo de voluntarios españoles de las SS, restos de los que habían ido al frente ruso con la División Azul. Algunos lucharon hasta el final a pocos metros del búnker.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"voluntarios espanoles\">Voluntarios españoles</div><div class=\"h3 dim in\" data-cue=\"division azul\">Restos de la División Azul</div><div class=\"h2 amber tw in\" data-cue=\"hasta el final\" style=\"margin-top:30px\">Hasta el final, junto al búnker</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "En el búnker, la vida se volvió irreal. Hitler movía sobre el mapa ejércitos que ya no existían. Algunos de sus ayudantes bebían, otros escribían cartas de despedida. Su secretaria, Traudl Junge, contó años después que todos esperaban el final.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"ejercitos que ya no existian\">Ejércitos que ya no existían</div><div class=\"h3 in\" data-cue=\"traudl junge\">Traudl Junge, su secretaria</div><div class=\"h2 red tw in\" data-cue=\"esperaban el final\" style=\"margin-top:30px\">Todos esperaban el final</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "El 28 de abril llegó otra noticia por la radio británica: Himmler había intentado negociar en secreto la rendición con los aliados occidentales. Hitler, furioso, ordenó detenerlo. Su enlace en el búnker, Hermann Fegelein, cuñado de Eva Braun, fue fusilado.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 28 de abril\">28 de abril</div><div class=\"h3 in\" data-cue=\"himmler\">Himmler negocia a escondidas</div><div class=\"h2 red tw in\" data-cue=\"fue fusilado\" style=\"margin-top:30px\">Fegelein, fusilado</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Ese mismo día, en Italia, partisanos italianos fusilaron a Mussolini. Sus cuerpos fueron colgados boca abajo en una plaza de Milán. Hitler no quería acabar así: ordenó que su cadáver fuera quemado.",
+   "mood": "tension",
+   "side": "right",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"mussolini\">Mussolini, 28 de abril</div><div class=\"h3 dim in\" data-cue=\"una plaza de milan\">Colgado en Milán</div><div class=\"h3 red in\" data-cue=\"que su cadaver fuera quemado\" style=\"margin-top:30px\">«Quemad mi cuerpo»</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "En la madrugada del 29 de abril, Hitler se casó con Eva Braun, su pareja desde hacía más de diez años. Después dictó su testamento político. En él volvía a culpar a los judíos de la guerra y nombraba sucesor al almirante Karl Dönitz.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 29 de abril\">29 de abril</div><div class=\"h3 in\" data-cue=\"se caso con eva braun\">Se casa con Eva Braun</div><div class=\"h2 red tw in\" data-cue=\"culpar a los judios\" style=\"margin-top:30px\">Su testamento: odio hasta el final</div><div class=\"h3 in\" data-cue=\"karl donitz\">Sucesor: Karl Dönitz</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Eva Braun tenía 33 años. Había conocido a Hitler en Múnich, en la tienda de fotografía donde trabajaba, cuando tenía 17. Durante años, los alemanes ni siquiera supieron que existía. Había llegado al búnker por voluntad propia, a mediados de abril.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"eva braun\">Eva Braun</div><div class=\"h3 in\" data-cue=\"tenia 33 anos\">33 años</div><div class=\"h3 dim in\" data-cue=\"ni siquiera supieron\" style=\"margin-top:30px\">Los alemanes no sabían que existía</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Hitler desconfiaba hasta del veneno que le había dado Himmler. Ordenó probar una de las cápsulas de cianuro con su perra, Blondi. La perra murió en el acto.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"desconfiaba hasta del veneno\">Desconfiaba hasta del veneno</div><div class=\"h2 red tw in\" data-cue=\"su perra, blondi\" style=\"margin-top:30px\">Lo probó con su perra, Blondi</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "El 30 de abril, después de comer, Hitler se despidió de su personal. Se encerró con Eva Braun en una pequeña habitación. Hacia las tres y media, ella tomó veneno y él se disparó.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"el 30 de abril\">30 de abril</div><div class=\"h3 in\" data-cue=\"se despidio\">Se despide</div><div class=\"h2 red tw in\" data-cue=\"se disparo\" style=\"margin-top:30px\">Suicidio</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Sus ayudantes subieron los cuerpos al jardín de la Cancillería, los rociaron con gasolina y les prendieron fuego, mientras caían los proyectiles soviéticos. El hombre que había llevado a Europa a la guerra terminaba en un cráter de bomba.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"al jardin de la cancilleria\">El jardín de la Cancillería</div><div class=\"h3 in\" data-cue=\"gasolina\">Gasolina y fuego</div><div class=\"h2 red tw in\" data-cue=\"un crater de bomba\" style=\"margin-top:30px\">En un cráter de bomba</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Ese mismo día, los soldados soviéticos asaltaron el Reichstag, el antiguo Parlamento, convertido en símbolo de la Alemania nazi. Se luchó planta por planta. Por la noche, una bandera roja ondeaba en el tejado.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"el reichstag\">El Reichstag</div><div class=\"h3 in\" data-cue=\"planta por planta\">Planta por planta</div><div class=\"h3 red in\" data-cue=\"una bandera roja\" style=\"margin-top:30px\">Una bandera roja en el tejado</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "La famosa foto de la bandera soviética sobre el Reichstag la tomó el fotógrafo Yevgueni Jaldéi el 2 de mayo, repitiendo la escena para la cámara. Después se retocó: uno de los soldados llevaba dos relojes en las muñecas, probablemente robados, y hubo que borrar uno.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"yevgueni jaldei\">Yevgueni Jaldéi</div><div class=\"h3 in\" data-cue=\"repitiendo la escena\">Escena repetida para la cámara</div><div class=\"h2 amber tw in\" data-cue=\"dos relojes\" style=\"margin-top:30px\">Le borraron un reloj</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "El 1 de mayo, Joseph Goebbels, nombrado canciller en el testamento de Hitler, intentó negociar con los soviéticos. Exigían la rendición sin condiciones. Esa noche, Goebbels y su mujer, Magda, mataron a sus seis hijos con veneno y después se suicidaron.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 1 de mayo\">1 de mayo</div><div class=\"h3 in\" data-cue=\"joseph goebbels\">Goebbels intenta negociar</div><div class=\"h2 red tw in\" data-cue=\"sus seis hijos\" style=\"margin-top:30px\">Sus seis hijos, asesinados</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Esa misma noche, cientos de personas del búnker intentaron escapar. Martin Bormann, el secretario de Hitler, murió en el intento. Sus restos no se encontraron hasta 1972, durante unas obras, y una prueba de ADN los confirmó en 1998.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"intentaron escapar\">La huida del búnker</div><div class=\"h2 tw in\" data-cue=\"martin bormann\">Martin Bormann</div><div class=\"h3 dim in\" data-cue=\"hasta 1972\" style=\"margin-top:30px\">Encontrado en 1972 · ADN en 1998</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "El 1 de mayo por la noche, la radio alemana anunció la muerte de Hitler con una mentira: dijo que había caído luchando contra el bolchevismo hasta su último aliento. Ni siquiera al final contaron la verdad.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 1 de mayo por la noche\">1 de mayo · radio alemana</div><div class=\"q in\" data-cue=\"caido luchando\">«Cayó luchando»</div><div class=\"h2 red tw in\" data-cue=\"ni siquiera al final\" style=\"margin-top:30px\">Mentira hasta el final</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "El 2 de mayo, el general Helmuth Weidling, comandante de la defensa de Berlín, firmó la rendición de la ciudad. Altavoces soviéticos recorrieron las ruinas pidiendo a los soldados alemanes que dejaran las armas.",
+   "mood": "inquietud",
+   "side": "right",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 2 de mayo\">2 de mayo de 1945</div><div class=\"h2 tw in\" data-cue=\"helmuth weidling\">Helmuth Weidling</div><div class=\"h3 amber in\" data-cue=\"la rendicion de la ciudad\" style=\"margin-top:30px\">Berlín se rinde</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Seis días después, en el barrio berlinés de Karlshorst, el mariscal alemán Wilhelm Keitel firmó ante Zhúkov la rendición incondicional de Alemania. La guerra en Europa había terminado. En Moscú, por la diferencia horaria, ya era 9 de mayo: por eso Rusia celebra la victoria ese día.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"seis dias despues\">8 de mayo de 1945</div><div class=\"h3 in\" data-cue=\"karlshorst\">Karlshorst, Berlín</div><div class=\"h2 amber tw in\" data-cue=\"la guerra en europa\" style=\"margin-top:30px\">Fin de la guerra en Europa</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "El precio de la batalla fue enorme. Según las cifras oficiales rusas, el Ejército Rojo tuvo unos 81.000 muertos y desaparecidos en la ofensiva sobre Berlín. Murieron también alrededor de 100.000 soldados alemanes y decenas de miles de civiles.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"unos 81.000\">Soviéticos: ≈ 81.000 muertos</div><div class=\"h3 in\" data-cue=\"alrededor de 100.000\">Alemanes: ≈ 100.000 soldados</div><div class=\"h2 red tw in\" data-cue=\"decenas de miles de civiles\" style=\"margin-top:30px\">Y decenas de miles de civiles</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Y hubo otra violencia, silenciada durante décadas. En los días siguientes, soldados soviéticos violaron a decenas de miles de mujeres en Berlín. Muchas no lo contaron nunca. Un diario anónimo de una mujer berlinesa, publicado años después, rompió ese silencio.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"silenciada durante decadas\">Una violencia silenciada</div><div class=\"h2 red tw in\" data-cue=\"decenas de miles de mujeres\">Decenas de miles de mujeres</div><div class=\"h3 dim in\" data-cue=\"un diario anonimo\" style=\"margin-top:30px\">«Una mujer en Berlín», diario anónimo</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Berlín era una ciudad en ruinas. Las mujeres que sacaron los escombros con sus manos, ladrillo a ladrillo, se convirtieron en un símbolo de la posguerra: las «mujeres de los escombros».",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"una ciudad en ruinas\">Una ciudad en ruinas</div><div class=\"h2 amber tw in\" data-cue=\"mujeres de los escombros\" style=\"margin-top:30px\">«Mujeres de los escombros»</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Los vencedores se repartieron la ciudad en cuatro sectores: soviético, estadounidense, británico y francés. En julio, Stalin, Truman y Churchill se reunieron en Potsdam, a las afueras. La alianza contra Hitler empezaba a romperse. Berlín sería durante 45 años el centro de la Guerra Fría.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"cuatro sectores\">Cuatro sectores</div><div class=\"h2 tw in\" data-cue=\"potsdam\">Potsdam, julio de 1945</div><div class=\"h3 red in\" data-cue=\"la guerra fria\" style=\"margin-top:30px\">Comienza la Guerra Fría</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "¿Y el cuerpo de Hitler? Los servicios secretos soviéticos encontraron los restos calcinados en el jardín de la Cancillería a principios de mayo. Lo identificaron por los dientes: una ayudante de su dentista, Käthe Heusermann, reconoció sus puentes dentales.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"restos calcinados\">Restos calcinados</div><div class=\"h2 tw in\" data-cue=\"por los dientes\">Identificado por los dientes</div><div class=\"h3 dim in\" data-cue=\"kathe heusermann\" style=\"margin-top:30px\">Käthe Heusermann, ayudante del dentista</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Pero Stalin lo mantuvo en secreto. En la conferencia de Potsdam, en julio de 1945, llegó a decir a los aliados que Hitler podía haber escapado, quizá a España o a Argentina. Esa duda alimentó durante décadas las teorías de la huida.",
+   "mood": "tension",
+   "side": "right",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"potsdam\">Potsdam, julio de 1945</div><div class=\"h2 red tw in\" data-cue=\"a espana o a argentina\">«Quizá en España o Argentina»</div><div class=\"h3 dim in\" data-cue=\"las teorias de la huida\" style=\"margin-top:30px\">Nacen las teorías de la huida</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Los restos se enterraron en secreto varias veces y acabaron en una base soviética en Magdeburgo. En abril de 1970, el jefe del KGB, Yuri Andrópov, ordenó desenterrarlos y quemarlos. Las cenizas se tiraron a un río cercano. En Moscú se guardan solo un fragmento de mandíbula y otro de cráneo.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">Los restos</div><div class=\"tl\"><div class=\"e in\" data-cue=\"se enterraron en secreto\"><div class=\"d\">1945</div><div class=\"t\">Enterrado en secreto</div></div><div class=\"e in\" data-cue=\"en abril de 1970\"><div class=\"d\">1970</div><div class=\"t\">Quemado por el KGB</div></div><div class=\"e in\" data-cue=\"en moscu\"><div class=\"d\">Hoy</div><div class=\"t\">Mandíbula y cráneo en Moscú</div></div></div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "¿Y el búnker? Los soviéticos lo volaron en parte, y en los años ochenta, cuando Berlín estaba dividida, se construyeron encima bloques de pisos. Hoy, donde estuvo el búnker hay un aparcamiento. Solo un cartel informativo, colocado en 2006, explica qué hubo allí.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"bloques de pisos\">Encima, bloques de pisos</div><div class=\"h2 tw in\" data-cue=\"un aparcamiento\">Hoy: un aparcamiento</div><div class=\"h3 dim in\" data-cue=\"un cartel informativo\" style=\"margin-top:30px\">Solo un cartel (2006)</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Fue una decisión consciente: que el lugar donde murió Hitler no se convirtiera nunca en un sitio de peregrinación para nostálgicos. A pocos minutos de allí se levanta el monumento a los judíos asesinados de Europa.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"sitio de peregrinacion\">Que no sea un lugar de culto</div><div class=\"h2 amber tw in\" data-cue=\"monumento a los judios\" style=\"margin-top:30px\">Al lado: el monumento a los judíos asesinados</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "El Reichstag se reconstruyó tras la reunificación de Alemania. En sus paredes todavía se conservan las pintadas que dejaron los soldados soviéticos en 1945: nombres, fechas, ciudades de origen. Hoy es la sede del Parlamento alemán, y su cúpula de cristal permite a los visitantes mirar desde arriba a los diputados.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"el reichstag se reconstruyo\">El Reichstag hoy</div><div class=\"h3 amber in\" data-cue=\"las pintadas\" style=\"margin-top:30px\">Las pintadas soviéticas de 1945</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Hitler prometió un Reich que duraría mil años. Duró doce. Terminó en un búnker bajo tierra, entre las ruinas de la capital que había querido convertir en el centro del mundo.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"mil anos\">«Un Reich de mil años»</div><div class=\"h2 red tw in\" data-cue=\"duro doce\" style=\"margin-top:30px\">Duró doce</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "Porque los que prometen gloria eterna rara vez pagan el precio. Lo pagan las ciudades, los soldados de quince años y las madres en los sótanos.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"los que prometen gloria eterna\">Los que prometen gloria eterna rara vez pagan el precio.<br>Lo pagan los demás.</div></div>",
+   "bg": "img/karlshorst.jpg"
+  },
+  {
+   "say": "En el próximo capítulo viajamos unas semanas atrás, a febrero de 1945, a una ciudad que ardió en una sola noche: Dresde. Un bombardeo que todavía divide a los historiadores. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿crees que Hitler podría haber escapado, o te convencen las pruebas?",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">Dresde</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: Deutsches Historisches Museum, Encyclopaedia Britannica, G. F. Krivoshéiev (bajas soviéticas), archivos del FSB (restos de Hitler), MI5, Antony Beevor («Berlín. La caída: 1945»), Traudl Junge. Imágenes: Bundesarchiv, US Army, NARA y Wikimedia Commons (créditos en la descripción).</div></div>",
+   "bg": "img/karlshorst.jpg"
+  }
+ ],
+ "thumb": {
+  "img": "img/reichstag.jpg",
+  "fy": 0.5,
+  "l1": "15 días",
+  "l2": "de infierno"
+ }
+}
