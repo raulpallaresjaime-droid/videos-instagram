@@ -6,7 +6,7 @@
 import json, os
 here = os.path.dirname(os.path.abspath(__file__))
 has = lambda n: os.path.exists(os.path.join(here, 'img', n + '.jpg'))
-FB = 'karlshorst'
+FB = 'reichstag'
 
 S = []
 def sc(say, mood='inquietud', **kw):
@@ -294,7 +294,7 @@ sc("En el próximo capítulo viajamos unas semanas atrás, a febrero de 1945, a 
 
 spec = dict(title='Batalla de Berlín', brand='Sombras del 39', voice='hyKxCTlAqtnW188CgltM', model='eleven_v4',
             voice_settings=dict(stability=0.5, similarity_boost=0.75), tail=4, scenes=S,
-            thumb={'img': 'img/reichstag.jpg', 'fy': 0.5, 'l1': '15 días', 'l2': 'de infierno'})
+            thumb={'img': 'img/reichstag.jpg', 'fy': 0.5, 'l1': '8 metros', 'l2': 'bajo tierra'})
 json.dump(spec, open(os.path.join(here, 'spec.json'), 'w'), ensure_ascii=False, indent=1)
 txt = ' '.join(s['say'] for s in S)
 print(len(S), 'escenas ·', len(txt), 'caracteres · ~%.1f min' % (len(txt) / 13.8 / 60))

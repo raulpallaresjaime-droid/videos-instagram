@@ -116,7 +116,7 @@ sc("Primero cayeron bombas explosivas de gran tamaño, que arrancaban tejados y 
    html=H('left', ('h3', 'bombas explosivas', 'Primero: bombas explosivas'), ('h3', 'bombas incendiarias', 'Después: incendiarias'),
           ('h2 red tw', 'el mayor incendio posible', 'El mayor incendio posible', G)))
 sc("La ciudad apenas tenía defensas antiaéreas: muchos cañones se habían enviado al frente. Los refugios eran sótanos de casas antiguas, no búnkeres de verdad. "
-   "Y no había un gran refugio para los refugiados que dormían en la calle.", M,
+   "Y no había un gran refugio para los refugiados que dormían en la calle. Apenas despegaron cazas alemanes para defender la ciudad.", M,
    bg='sotano',
    html=H('left', ('h3', 'apenas tenia defensas', 'Casi sin defensas antiaéreas'), ('h3', 'sotanos de casas antiguas', 'Refugios: sótanos'),
           ('h2 red tw', 'dormian en la calle', 'Los refugiados, en la calle', G)))

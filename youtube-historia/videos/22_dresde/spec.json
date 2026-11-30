@@ -109,7 +109,7 @@
    "bg": "img/ruinas.jpg"
   },
   {
-   "say": "La ciudad apenas tenía defensas antiaéreas: muchos cañones se habían enviado al frente. Los refugios eran sótanos de casas antiguas, no búnkeres de verdad. Y no había un gran refugio para los refugiados que dormían en la calle.",
+   "say": "La ciudad apenas tenía defensas antiaéreas: muchos cañones se habían enviado al frente. Los refugios eran sótanos de casas antiguas, no búnkeres de verdad. Y no había un gran refugio para los refugiados que dormían en la calle. Apenas despegaron cazas alemanes para defender la ciudad.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"apenas tenia defensas\">Casi sin defensas antiaéreas</div><div class=\"h3 in\" data-cue=\"sotanos de casas antiguas\">Refugios: sótanos</div><div class=\"h2 red tw in\" data-cue=\"dormian en la calle\" style=\"margin-top:30px\">Los refugiados, en la calle</div></div>",
    "bg": "img/ruinas.jpg"
