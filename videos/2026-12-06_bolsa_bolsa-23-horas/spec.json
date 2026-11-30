@@ -1,0 +1,57 @@
+{
+ "series": "bolsa",
+ "topic": "La bolsa, casi <span class=\"c-teal\">24 horas</span>",
+ "title_post": "La bolsa de EE. UU., abierta casi 24 horas",
+ "coverScene": 1,
+ "scenes": [
+  {
+   "dark": true,
+   "say": "¿Sabías que desde el lunes vas a poder comprar acciones de Apple a las cuatro de la madrugada? No es una broma. La bolsa de Estados Unidos está a punto de cambiar su horario.",
+   "html": "<div class=\"big c-orange in\" data-t=\"0\" style=\"text-align:center\">04:00</div><div class=\"note in\" data-t=\"0.3\" style=\"margin-top:30px\">de la madrugada</div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill sand lg in\" data-cue=\"acciones de apple\">Comprar Apple</span></div><div class=\"q in\" data-cue=\"no es una broma\" style=\"\">¿Es <em class=\"c-teal\">broma</em>?</div>"
+  },
+  {
+   "dark": true,
+   "say": "Hoy, en finanzas desde cero: la bolsa americana, abierta casi veinticuatro horas.",
+   "html": "<div class=\"kicker in\" data-t=\"0\">Finanzas desde cero</div><div class=\"hero sm in\" data-t=\"0.2\">La bolsa de EE. UU., abierta casi <em class=\"c-teal\">24 horas</em></div>"
+  },
+  {
+   "title": "Hasta <em class=\"c-navy\">ahora</em>",
+   "say": "Hasta ahora, la sesión normal de Wall Street va de nueve y media de la mañana a cuatro de la tarde, hora de Nueva York. Desde España, de tres y media de la tarde a diez de la noche. Antes y después hay sesiones ampliadas, pero de madrugada, todo cerrado.",
+   "html": "<div class=\"card navy in\" data-cue=\"nueva york\" style=\"width:100%\"><div class=\"lab\">Sesión normal · hora de Nueva York</div><div class=\"val\">9:30 → 16:00</div></div><div class=\"card teal in\" data-cue=\"desde españa\" style=\"margin-top:30px;width:100%\"><div class=\"lab\">Desde España</div><div class=\"val\">15:30 → 22:00</div></div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill orange lg in\" data-cue=\"todo cerrado\">De madrugada: cerrado</span></div>",
+   "sub": "Horario de invierno"
+  },
+  {
+   "title": "Qué <em class=\"c-teal\">cambia</em>",
+   "say": "Ahora, el Nasdaq, uno de los dos grandes mercados de Estados Unidos, pasa a negociar veintitrés horas al día, de lunes a viernes. La fecha prevista es el domingo 6 de diciembre a las nueve de la noche de Nueva York. En España, las tres de la madrugada del lunes. Eso sí, si los sistemas de datos y de liquidación están listos a tiempo.",
+   "html": "<div class=\"big c-teal in\" data-cue=\"veintitrés horas\" style=\"text-align:center\">23 h / 5 días</div><div class=\"card navy in\" data-cue=\"las tres de la madrugada\" style=\"margin-top:40px;width:100%\"><div class=\"lab\">Inicio previsto</div><div class=\"val\">Lunes 7 dic · 03:00 (España)</div></div><div class=\"note in\" data-cue=\"listos a tiempo\" style=\"margin-top:30px\">Si los sistemas están listos a tiempo</div>"
+  },
+  {
+   "title": "El nuevo horario, <em class=\"c-navy\">en España</em>",
+   "say": "Así queda en hora de España. De tres de la madrugada a diez de la mañana, la nueva sesión nocturna. De diez a tres y media, la sesión previa a la apertura. De tres y media a diez de la noche, la sesión normal. De diez a dos, la sesión de después del cierre. Y de dos a tres, una hora de pausa. El fin de semana, cerrado.",
+   "html": "<div class=\"steps\" style=\"\"><div class=\"step teal in\" data-cue=\"nueva sesión nocturna\"><div class=\"n\">1</div><div><div class=\"t\">03:00 → 10:00</div><div class=\"d\">Sesión nocturna (nueva)</div></div></div><div class=\"step navy in\" data-cue=\"de diez a tres\"><div class=\"n\">2</div><div><div class=\"t\">10:00 → 15:30</div><div class=\"d\">Antes de la apertura</div></div></div><div class=\"step ink in\" data-cue=\"la sesión normal\"><div class=\"n\">3</div><div><div class=\"t\">15:30 → 22:00</div><div class=\"d\">Sesión normal</div></div></div><div class=\"step navy in\" data-cue=\"de diez a dos\"><div class=\"n\">4</div><div><div class=\"t\">22:00 → 02:00</div><div class=\"d\">Después del cierre</div></div></div><div class=\"step orange in\" data-cue=\"hora de pausa\"><div class=\"n\">5</div><div><div class=\"t\">02:00 → 03:00</div><div class=\"d\">Pausa de una hora</div></div></div></div>",
+   "sub": "Hora peninsular · horario de invierno",
+   "layout": "stage top"
+  },
+  {
+   "title": "¿Por qué <em class=\"c-teal\">de noche</em>?",
+   "say": "¿Y por qué de noche? Porque el mundo no duerme a la vez. Cuando en Nueva York es de madrugada, en Tokio, Seúl o Hong Kong es pleno día. Y muchos inversores asiáticos quieren comprar acciones americanas en su horario. De hecho, son buena parte de los que ya operan de noche.",
+   "html": "<div class=\"row\" style=\"\"><span class=\"pill teal lg in\" data-cue=\"tokio\">Tokio</span><span class=\"pill teal lg in\" data-cue=\"seúl\">Seúl</span><span class=\"pill teal lg in\" data-cue=\"hong kong\">Hong Kong</span></div><div class=\"card navy in\" data-cue=\"pleno día\" style=\"margin-top:40px;width:100%\"><div class=\"lab\">Nueva York: madrugada</div><div class=\"txt\">Asia: pleno día</div></div><div class=\"note in\" data-cue=\"inversores asiáticos\" style=\"margin-top:30px\">Inversores asiáticos, en su horario</div>"
+  },
+  {
+   "title": "Pero <em class=\"c-orange\">ojo</em>",
+   "say": "Pero ojo. Imagina un mercadillo a las cuatro de la madrugada: pocos puestos y pocos compradores. Con las acciones pasa igual. De noche habrá menos gente, menos liquidez, y más diferencia entre el precio al que puedes comprar y el precio al que puedes vender. Esa diferencia se llama horquilla. Y la pagas tú.",
+   "html": "<div class=\"row\" style=\"gap:30px\"><div class=\"card teal in\" data-cue=\"pasa igual\" style=\"min-width:420px\"><div class=\"lab\">De día</div><div class=\"txt\">Compra 100,05 · Venta 99,95</div></div><div class=\"card orange in\" data-cue=\"menos liquidez\" style=\"min-width:420px\"><div class=\"lab\">De noche</div><div class=\"txt\">Compra 100,50 · Venta 99,50</div></div></div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill orange lg in\" data-cue=\"la pagas tú\">Horquilla: la pagas tú</span></div>",
+   "sub": "Ejemplo ilustrativo"
+  },
+  {
+   "title": "¿Y a <em class=\"c-navy\">ti</em> qué te cambia?",
+   "say": "¿Y a ti, qué te cambia? Primero, la mayor parte del dinero seguirá moviéndose en el horario normal. Segundo, no todos los brókers lo van a ofrecer desde el primer día. Y tercero, si inviertes a largo plazo, casi nada: no necesitas comprar a las cuatro de la madrugada.",
+   "html": "<div class=\"steps\" style=\"\"><div class=\"step navy in\" data-cue=\"seguirá moviéndose\"><div class=\"n\">1</div><div><div class=\"t\">El volumen seguirá de día</div><div class=\"d\">En el horario normal</div></div></div><div class=\"step orange in\" data-cue=\"no todos los brókers\"><div class=\"n\">2</div><div><div class=\"t\">No todos los brókers</div><div class=\"d\">Al menos, no desde el primer día</div></div></div><div class=\"step teal in\" data-cue=\"a largo plazo\"><div class=\"n\">3</div><div><div class=\"t\">A largo plazo, casi nada</div><div class=\"d\">No hace falta madrugar</div></div></div></div>"
+  },
+  {
+   "dark": true,
+   "say": "Que la bolsa no cierre no significa que tú tengas que estar despierto.",
+   "html": "<div class=\"final in\" data-t=\"0\">Que la bolsa no cierre no significa que tú tengas que estar <em class=\"c-teal\">despierto</em>.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Fuentes: Nasdaq (solicitud a la SEC, nov. 2026), Databento y WilmerHale. Fecha prevista, sujeta a los sistemas SIP y DTCC.<br>Contenido educativo, no es recomendación de inversión.</div>"
+  }
+ ]
+}
