@@ -333,7 +333,7 @@ mv('Emanuel Ringelblum no vio el final', 'Irena Sendler'[:0] or 'Apuntó sus nom
 
 spec = dict(title='El gueto de Varsovia', brand='Sombras del 39', voice='hyKxCTlAqtnW188CgltM', model='eleven_v4',
             voice_settings=dict(stability=0.5, similarity_boost=0.75), tail=4, scenes=S,
-            thumb={'img': 'img/uprising.jpg', 'fy': 0.5, 'l1': '700 jóvenes', 'l2': 'contra las SS'})
+            thumb={'img': 'img/s2.jpg', 'fy': 0.3, 'l1': '700 jóvenes', 'l2': 'contra las SS'})
 json.dump(spec, open(os.path.join(here, 'spec.json'), 'w'), ensure_ascii=False, indent=1)
 txt = ' '.join(s['say'] for s in S)
 print(len(S), 'escenas ·', len(txt), 'caracteres · ~%.1f min' % (len(txt) / 13.8 / 60))
