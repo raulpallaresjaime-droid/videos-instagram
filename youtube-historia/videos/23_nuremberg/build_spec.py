@@ -293,7 +293,7 @@ sc("En el próximo capítulo saltamos al Pacífico: Iwo Jima, la isla de la foto
 
 spec = dict(title='Juicios de Núremberg', brand='Sombras del 39', voice='hyKxCTlAqtnW188CgltM', model='eleven_v4',
             voice_settings=dict(stability=0.5, similarity_boost=0.75), tail=4, scenes=S,
-            thumb={'img': 'img/acusados.jpg', 'fy': 0.5, 'l1': 'Sin tumba', 'l2': 'para siempre'})
+            thumb={'img': 'img/goring_hess2.jpg', 'fx': 0.62, 'fy': 0.5, 'zoom': 1.6, 'l2size': 112, 'l1': 'Sin tumba', 'l2': 'para siempre'})
 json.dump(spec, open(os.path.join(here, 'spec.json'), 'w'), ensure_ascii=False, indent=1)
 txt = ' '.join(s['say'] for s in S)
 print(len(S), 'escenas ·', len(txt), 'caracteres · ~%.1f min' % (len(txt) / 13.8 / 60))

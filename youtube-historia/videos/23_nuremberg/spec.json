@@ -135,6 +135,24 @@
     {
      "img": "img/acusados3.jpg",
      "cap": "Los acusados en el banquillo (Ejército de EE. UU.)"
+    },
+    {
+     "img": "img/ley.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Robert Ley",
+      "role": "Jefe del Frente del Trabajo"
+     },
+     "cue": "robert ley"
+    },
+    {
+     "img": "img/bormann.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Martin Bormann",
+      "role": "Secretario de Hitler · juzgado en ausencia"
+     },
+     "cue": "martin bormann"
     }
    ]
   },
@@ -159,6 +177,15 @@
      "cue": "hermann goring"
     },
     {
+     "img": "img/ribbentrop.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Joachim von Ribbentrop",
+      "role": "Ministro de Exteriores"
+     },
+     "cue": "joachim von ribbentrop"
+    },
+    {
      "clip": "clips/g_acusados3.mp4",
      "cap": "Los acusados · noticiario «21 Nazi Chiefs Guilty» (Universal, 1946)",
      "cue": "keitel y jodl"
@@ -173,6 +200,10 @@
    "side": "right",
    "imgs": [
     {
+     "img": "img/hess_celda.jpg",
+     "cap": "Rudolf Hess en la prisión de Núremberg (Ejército de EE. UU.)"
+    },
+    {
      "clip": "clips/k_goring.mp4",
      "cap": "Göring en la sala · juicio de Núremberg, diciembre de 1945 (Ejército de EE. UU.)",
      "cue": "goring saco"
@@ -183,7 +214,19 @@
    "say": "Tras el suicidio de Ley, los estadounidenses vigilaron a los presos día y noche. Un guardia miraba cada celda por una ventanilla, sin descanso. Las luces no se apagaban del todo, y los presos tenían que dormir con las manos fuera de la manta.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"dia y noche\">Vigilados día y noche</div><div class=\"h3 in\" data-cue=\"por una ventanilla\">Un guardia por celda</div><div class=\"h2 amber tw in\" data-cue=\"con las manos fuera\" style=\"margin-top:30px\">Las manos, fuera de la manta</div></div>",
-   "bg": "img/sala.jpg"
+   "bg": "img/sala.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/speer_celda.jpg",
+     "cap": "Albert Speer en su celda de Núremberg, 1945 (Ejército de EE. UU.)"
+    },
+    {
+     "img": "img/ribbentrop.jpg",
+     "cap": "Ribbentrop en su celda, 1945 (Ejército de EE. UU.)",
+     "cue": "las luces"
+    }
+   ]
   },
   {
    "say": "Rudolf Hess dijo que había perdido la memoria. No reconocía a sus antiguos compañeros. Pero el 30 de noviembre de 1945, cuando el tribunal estudiaba si podía ser juzgado, se levantó y confesó que la amnesia había sido una táctica. El tribunal lo declaró apto para el juicio.",
@@ -192,6 +235,14 @@
    "bg": "img/acusados.jpg",
    "side": "right",
    "imgs": [
+    {
+     "img": "img/hess_celda.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Rudolf Hess",
+      "role": "Lugarteniente de Hitler"
+     }
+    },
     {
      "clip": "clips/g_goring2.mp4",
      "cap": "Göring y Hess en el banquillo · noticiario «21 Nazi Chiefs Guilty» (Universal, 1946)",
@@ -309,14 +360,6 @@
    "side": "right",
    "imgs": [
     {
-     "img": "img/vaillant.jpg",
-     "fy": 0.2,
-     "who": {
-      "name": "Marie-Claude Vaillant-Couturier",
-      "role": "Superviviente de Auschwitz"
-     }
-    },
-    {
      "clip": "clips/m_tribunal2.mp4",
      "cap": "La sala del tribunal · declaración de Francisco Boix, enero de 1946 (Ejército de EE. UU.)",
      "cue": "al terminar"
@@ -420,6 +463,11 @@
       "role": "Fiscal británico"
      },
      "cue": "david maxwell fyfe"
+    },
+    {
+     "img": "img/goring_hess2.jpg",
+     "cap": "Göring y Hess en el juicio (Nationaal Archief)",
+     "cue": "que conocia"
     }
    ]
   },
@@ -494,6 +542,14 @@
    "side": "right",
    "imgs": [
     {
+     "img": "img/schacht.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Hjalmar Schacht",
+      "role": "Banquero · absuelto"
+     }
+    },
+    {
      "clip": "clips/g_sovieticos.mp4",
      "clipStart": 4,
      "cue": "el juez sovietico"
@@ -565,6 +621,15 @@
     {
      "img": "img/palacio.jpg",
      "fy": 0.3
+    },
+    {
+     "img": "img/ribbentrop.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Joachim von Ribbentrop",
+      "role": "El primero en ser ejecutado"
+     },
+     "cue": "ribbentrop"
     }
    ]
   },
@@ -710,6 +775,15 @@
     {
      "img": "img/spandau.jpg",
      "cap": "La prisión de Spandau, 1951 (Ejército de EE. UU.)"
+    },
+    {
+     "img": "img/hess_celda.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Rudolf Hess",
+      "role": "Lugarteniente de Hitler"
+     },
+     "cue": "su unico preso"
     }
    ]
   },
@@ -751,6 +825,14 @@
    "bg": "img/sala.jpg",
    "side": "right",
    "imgs": [
+    {
+     "img": "img/bormann.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Martin Bormann",
+      "role": "Condenado a muerte en ausencia"
+     }
+    },
     {
      "clip": "clips/s_escombros.mp4",
      "cap": "Berlín en ruinas, 1945 (Ejército de EE. UU.)",
@@ -898,8 +980,11 @@
   }
  ],
  "thumb": {
-  "img": "img/acusados.jpg",
+  "img": "img/goring_hess2.jpg",
+  "fx": 0.62,
   "fy": 0.5,
+  "zoom": 1.6,
+  "l2size": 112,
   "l1": "Sin tumba",
   "l2": "para siempre"
  }

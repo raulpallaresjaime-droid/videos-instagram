@@ -14,7 +14,7 @@
    "mood": "tension",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">13 de febrero de 1945 · 22:00</div><div class=\"big in\" data-t=\"0.3\">Dresde</div><div class=\"h2 red tw in\" data-cue=\"un mar de fuego\" style=\"margin-top:20px\">Un mar de fuego</div></div>",
-   "bg": "img/ruinas.jpg",
+   "bg": "img/frauenkirche_antes.jpg",
    "imgs": [
     {
      "clip": "clips/r_bengalas.mp4",
@@ -49,13 +49,42 @@
    "say": "Dresde era la capital de Sajonia. La llamaban la «Florencia del Elba» por sus iglesias y palacios barrocos, sus museos y su ópera. Su gran símbolo era la Frauenkirche, una iglesia con una enorme cúpula de piedra que dominaba el horizonte desde el siglo XVIII.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"florencia del elba\">«La Florencia del Elba»</div><div class=\"h3 in\" data-cue=\"iglesias y palacios barrocos\">Barroco · museos · ópera</div><div class=\"h3 amber in\" data-cue=\"la frauenkirche\" style=\"margin-top:30px\">La Frauenkirche</div></div>",
-   "bg": "img/ruinas.jpg"
+   "bg": "img/frauenkirche_antes.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/frauenkirche_antes.jpg",
+     "cap": "Dresde y la Frauenkirche hacia 1880"
+    },
+    {
+     "img": "img/dresde_antes.jpg",
+     "cap": "Dresde antes de la guerra (Deutsche Fotothek)",
+     "cue": "su gran simbolo"
+    },
+    {
+     "img": "img/frauenkirche_antes2.jpg",
+     "cap": "La Frauenkirche (Deutsche Fotothek)",
+     "cue": "una enorme cupula"
+    }
+   ]
   },
   {
    "say": "Hasta 1945, Dresde casi no había sufrido bombardeos. Muchos de sus habitantes creían que nunca la atacarían. Corría incluso el rumor de que los aliados la respetaban porque querían quedársela después de la guerra.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"casi no habia sufrido\">Casi intacta hasta 1945</div><div class=\"h2 tw in\" data-cue=\"nunca la atacarian\" style=\"margin-top:30px\">«A nosotros no nos tocará»</div></div>",
-   "bg": "img/ruinas.jpg"
+   "bg": "img/dresde_antes.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/dresde_antes.jpg",
+     "zoom": 1.15
+    },
+    {
+     "img": "img/frauenkirche_antes.jpg",
+     "fy": 0.3,
+     "cue": "corria incluso el rumor"
+    }
+   ]
   },
   {
    "say": "Pero Dresde no era solo una ciudad de arte. Era un nudo de ferrocarriles y carreteras hacia el frente del este, y tenía decenas de fábricas que trabajaban para la guerra: piezas ópticas, aparatos eléctricos, munición.",
@@ -102,7 +131,7 @@
    "say": "También quedaban en la ciudad unos pocos judíos. Antes de la guerra vivían en Dresde varios miles. En febrero de 1945 apenas quedaban unos 200, casi todos casados con personas no judías. El régimen había decidido deportarlos también a ellos.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"varios miles\">Antes: varios miles de judíos</div><div class=\"h2 red in\" data-cue=\"apenas quedaban unos 200\">1945: apenas 200</div><div class=\"h3 dim in\" data-cue=\"deportarlos tambien\" style=\"margin-top:30px\">Iban a ser deportados</div></div>",
-   "bg": "img/ruinas.jpg",
+   "bg": "img/dresde_antes.jpg",
    "side": "right",
    "imgs": [
     {
@@ -161,6 +190,14 @@
    "bg": "img/ruinas.jpg",
    "side": "right",
    "imgs": [
+    {
+     "img": "img/harris.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Arthur Harris",
+      "role": "Jefe del Mando de Bombarderos de la RAF"
+     }
+    },
     {
      "clip": "clips/raf_despegue.mp4",
      "cap": "Bombarderos de la RAF · «Why We Fight» (1942-1943)",
@@ -246,6 +283,11 @@
     {
      "clip": "clips/h_tripulacion.mp4",
      "cap": "Tripulaciones de bombarderos · «Bombing of Hamburg» (noticiario, 1943)"
+    },
+    {
+     "img": "img/lancaster.jpg",
+     "cap": "Un bombardero Lancaster (Museo de la RAF, Londres)",
+     "cue": "el objetivo era golpear"
     }
    ]
   },
@@ -253,12 +295,17 @@
    "say": "Hacia las diez y diez de la noche del 13 de febrero, aviones guía lanzaron bengalas que iluminaron el centro de la ciudad. Detrás llegó la primera oleada: unos 250 bombarderos Lancaster británicos.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"diez y diez\">13 de febrero · 22:10</div><div class=\"h3 in\" data-cue=\"bengalas\">Bengalas sobre el centro</div><div class=\"h2 tw in\" data-cue=\"unos 250 bombarderos\" style=\"margin-top:30px\">≈ 250 Lancaster</div></div>",
-   "bg": "img/ruinas.jpg",
+   "bg": "img/lancaster.jpg",
    "shade": true,
    "imgs": [
     {
      "clip": "clips/r_bengalas.mp4",
-     "cap": "Bengalas y bombas sobre una ciudad alemana · película de la RAF sobre los bombardeos nocturnos (1943-1945)"
+     "clipStart": 6
+    },
+    {
+     "img": "img/lancaster.jpg",
+     "zoom": 1.2,
+     "cue": "lancaster"
     }
    ]
   },
@@ -302,7 +349,7 @@
    "say": "Tres horas después, a la una y media de la madrugada, llegó la segunda oleada: más de 500 Lancaster. Esta vez las tripulaciones vieron la ciudad ardiendo desde decenas de kilómetros. Y la segunda oleada alcanzó a los equipos de rescate y a los que habían salido de los sótanos.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"tres horas despues\">14 de febrero · 01:30</div><div class=\"h2 tw in\" data-cue=\"mas de 500 lancaster\">+500 Lancaster</div><div class=\"h3 red in\" data-cue=\"los equipos de rescate\" style=\"margin-top:30px\">Alcanza a los equipos de rescate</div></div>",
-   "bg": "img/ruinas.jpg",
+   "bg": "img/lancaster.jpg",
    "shade": true,
    "imgs": [
     {
@@ -360,8 +407,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/ruinas3.jpg",
-     "cap": "Centro de Dresde destruido, 1945 (Bundesarchiv)"
+     "clip": "clips/s_vuelo2.mp4",
+     "clipStart": 4
     },
     {
      "clip": "clips/r_noche.mp4",
@@ -374,7 +421,7 @@
    "say": "Muchos tripulantes británicos recordarían toda su vida aquella noche. Algunos contaron que, desde el aire, la ciudad parecía una alfombra de fuego. Para ellos era una misión más, en una guerra en la que habían visto morir a cientos de compañeros.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"toda su vida\">Los recuerdos de las tripulaciones</div><div class=\"h2 red tw in\" data-cue=\"una alfombra de fuego\">«Una alfombra de fuego»</div><div class=\"h3 dim in\" data-cue=\"una mision mas\" style=\"margin-top:30px\">Para ellos, una misión más</div></div>",
-   "bg": "img/ruinas.jpg",
+   "bg": "img/lancaster.jpg",
    "shade": true,
    "imgs": [
     {
@@ -437,6 +484,9 @@
    "shade": true,
    "imgs": [
     {
+     "img": "img/frauenkirche_antes2.jpg"
+    },
+    {
      "img": "img/frauenkirche_ruinas.jpg",
      "cap": "Las ruinas de la Frauenkirche (Bundesarchiv)",
      "cue": "la gran cupula"
@@ -473,8 +523,8 @@
      "cap": "Desescombro en una ciudad alemana · Berlín, julio de 1945 (Ejército de EE. UU.)"
     },
     {
-     "img": "img/ruinas3.jpg",
-     "zoom": 1.15,
+     "img": "img/ruinas4.jpg",
+     "cap": "Escombros en el centro de Dresde, 1949 (Bundesarchiv)",
      "cue": "muchas victimas"
     }
    ]
@@ -487,9 +537,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/ruinas2.jpg",
-     "zoom": 1.2,
-     "fy": 0.3
+     "img": "img/ruinas5.jpg",
+     "cap": "Una calle de Dresde entre ruinas, 1949 (Bundesarchiv)"
     },
     {
      "clip": "clips/s_vuelo.mp4",
@@ -506,6 +555,14 @@
    "side": "right",
    "imgs": [
     {
+     "img": "img/vonnegut.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Kurt Vonnegut",
+      "role": "Prisionero de guerra en Dresde"
+     }
+    },
+    {
      "clip": "clips/h_tripulacion.mp4",
      "clipStart": 2,
      "cue": "un antiguo matadero"
@@ -520,8 +577,17 @@
    "side": "right",
    "imgs": [
     {
-     "img": "img/ruinas3.jpg",
-     "fy": 0.6
+     "clip": "clips/s_escombros.mp4",
+     "clipStart": 3
+    },
+    {
+     "img": "img/vonnegut.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Kurt Vonnegut",
+      "role": "Autor de «Matadero cinco» (1969)"
+     },
+     "cue": "matadero cinco"
     }
    ]
   },
@@ -573,7 +639,8 @@
    "imgs": [
     {
      "img": "personas/goebbels.jpg",
-     "fy": 0.2,
+     "fy": 0.0,
+     "zoom": 1.35,
      "who": {
       "name": "Joseph Goebbels",
       "role": "Ministro de Propaganda nazi"
@@ -596,7 +663,8 @@
    "imgs": [
     {
      "img": "personas/goebbels.jpg",
-     "fy": 0.2
+     "fy": 0.0,
+     "zoom": 1.35
     },
     {
      "clip": "clips/s_escombros.mp4",
@@ -684,7 +752,7 @@
      "clipStart": 4
     },
     {
-     "img": "img/ruinas3.jpg",
+     "img": "img/hamburgo.jpg",
      "zoom": 1.2,
      "cue": "castigo desproporcionado"
     }
@@ -715,20 +783,35 @@
   {
    "say": "Arthur Harris nunca se arrepintió. Defendió hasta su muerte que los bombardeos acortaron la guerra. En 1992, la inauguración de una estatua suya en Londres provocó protestas en Alemania e Inglaterra, y la estatua tuvo que estar vigilada durante meses.",
    "mood": "inquietud",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"arthur harris\">Arthur Harris</div><div class=\"h3 in\" data-cue=\"nunca se arrepintio\">Nunca se arrepintió</div><div class=\"h3 red in\" data-cue=\"en 1992\" style=\"margin-top:30px\">1992: su estatua, entre protestas</div></div>",
-   "bg": "img/ruinas.jpg"
+   "bg": "img/ruinas.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/harris.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Arthur Harris",
+      "role": "Jefe del Mando de Bombarderos de la RAF"
+     }
+    }
+   ]
   },
   {
    "say": "Las tripulaciones también pagaron un precio. El Mando de Bombarderos perdió a unos 55.000 aviadores durante la guerra, casi la mitad de los que volaron. Durante décadas, muchos se sintieron olvidados por su propio país por culpa de Dresde.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"unos 55.000\">55.000</div><div class=\"h3 in\" data-cue=\"aviadores\">aviadores británicos muertos</div><div class=\"h3 dim in\" data-cue=\"se sintieron olvidados\" style=\"margin-top:30px\">Olvidados por su propio país</div></div>",
-   "bg": "img/ruinas.jpg",
+   "bg": "img/lancaster.jpg",
    "shade": true,
    "imgs": [
     {
-     "clip": "clips/raf_despegue.mp4",
-     "clipStart": 4
+     "clip": "clips/raf_despegue.mp4"
+    },
+    {
+     "img": "img/lancaster.jpg",
+     "zoom": 1.3,
+     "fy": 0.4,
+     "cue": "casi la mitad"
     }
    ]
   },
@@ -740,7 +823,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/frauenkirche_ruinas.jpg"
+     "img": "img/recuerdo1990.jpg",
+     "cap": "Las ruinas de la Frauenkirche, 1990 (Bundesarchiv)"
     },
     {
      "clip": "clips/s_escombros2.mp4",
@@ -753,12 +837,16 @@
    "say": "En 1959, Dresde se hermanó con Coventry, la ciudad inglesa destruida por la Luftwaffe en 1940. Dos ciudades bombardeadas por los dos bandos decidieron convertir sus ruinas en un mensaje de reconciliación. La Alemania comunista reconstruyó también el Zwinger y la ópera Semper, que reabrió en 1985.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1959\">1959</div><div class=\"h2 amber tw in\" data-cue=\"coventry\">Dresde y Coventry, hermanadas</div><div class=\"h3 dim in\" data-cue=\"la opera semper\" style=\"margin-top:30px\">La ópera Semper reabre en 1985</div></div>",
-   "bg": "img/ruinas.jpg",
+   "bg": "img/frauenkirche_hoy.jpg",
    "shade": true,
    "imgs": [
     {
-     "clip": "clips/blitz_casas.mp4",
-     "clipStart": 4
+     "clip": "clips/blitz_casas.mp4"
+    },
+    {
+     "img": "img/dresde_antes.jpg",
+     "zoom": 1.1,
+     "cue": "la opera semper"
     }
    ]
   },
@@ -766,9 +854,13 @@
    "say": "Tras la caída del Muro, se decidió reconstruir la iglesia con las piedras originales. Los arquitectos numeraron miles de bloques ennegrecidos y los volvieron a colocar en su sitio. Por eso hoy la fachada parece un tablero de ajedrez: piedras claras nuevas y piedras oscuras de 1945.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"las piedras originales\">Con las piedras originales</div><div class=\"h3 in\" data-cue=\"numeraron miles de bloques\">Miles de bloques numerados</div><div class=\"h2 amber tw in\" data-cue=\"un tablero de ajedrez\" style=\"margin-top:30px\">Un tablero de ajedrez: piedras nuevas y de 1945</div></div>",
-   "bg": "img/ruinas.jpg",
+   "bg": "img/frauenkirche_hoy.jpg",
    "shade": true,
    "imgs": [
+    {
+     "img": "img/frauenkirche_hoy.jpg",
+     "cap": "La Frauenkirche reconstruida (2023)"
+    },
     {
      "img": "img/frauenkirche_ruinas.jpg",
      "zoom": 1.3,
@@ -780,19 +872,42 @@
    "say": "La cruz dorada que corona la cúpula la regalaron ciudadanos británicos. El orfebre que la hizo era hijo de uno de los pilotos que habían bombardeado Dresde. La iglesia volvió a abrirse en octubre de 2005.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la cruz dorada\">La cruz dorada</div><div class=\"h2 amber tw in\" data-cue=\"hijo de uno de los pilotos\">Hecha por el hijo de un piloto del bombardeo</div><div class=\"date in\" data-cue=\"en octubre de 2005\" style=\"margin-top:30px\">Reabierta en 2005</div></div>",
-   "bg": "img/ruinas.jpg"
+   "bg": "img/frauenkirche_hoy.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/frauenkirche_hoy.jpg",
+     "zoom": 1.3,
+     "fy": 0.1
+    }
+   ]
   },
   {
    "say": "En los años siguientes se reconstruyeron también las casas barrocas de la plaza que rodea la iglesia, el Neumarkt. Hoy, quien pasea por allí ve una ciudad que parece antigua, pero que en gran parte tiene menos de veinte años.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"el neumarkt\">El Neumarkt</div><div class=\"h3 amber in\" data-cue=\"menos de veinte anos\" style=\"margin-top:30px\">Parece antigua… pero es casi nueva</div></div>",
-   "bg": "img/ruinas.jpg"
+   "bg": "img/frauenkirche_hoy.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/frauenkirche_hoy.jpg",
+     "fy": 0.7
+    }
+   ]
   },
   {
    "say": "Hoy, cada 13 de febrero, miles de vecinos de Dresde forman una cadena humana alrededor del centro histórico. Es una forma de recordar a las víctimas, y también de impedir que la extrema derecha se apropie de su memoria.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"una cadena humana\">Una cadena humana</div><div class=\"h3 dim in\" data-cue=\"la extrema derecha\" style=\"margin-top:30px\">Contra la manipulación de la memoria</div></div>",
-   "bg": "img/ruinas.jpg"
+   "bg": "img/frauenkirche_hoy.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/frauenkirche_hoy.jpg",
+     "zoom": 1.15,
+     "fy": 0.5
+    }
+   ]
   },
   {
    "say": "Dresde no fue ni el mayor bombardeo de la guerra ni el más mortífero. Pero se convirtió en un símbolo para alemanes, británicos y estadounidenses: de lo que puede hacer la guerra total a una ciudad, y de cómo las cifras de una tragedia pueden convertirse en un arma.",
@@ -803,7 +918,7 @@
    "imgs": [
     {
      "clip": "clips/r_fuego2.mp4",
-     "clipStart": 10
+     "clipStart": 3
     },
     {
      "img": "img/ruinas.jpg",
@@ -820,8 +935,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/frauenkirche_ruinas.jpg",
-     "zoom": 1.1
+     "img": "img/recuerdo1988.jpg",
+     "cap": "Dresde junto al Elba, 1988 (Bundesarchiv)"
     }
    ]
   },
@@ -833,8 +948,13 @@
    "shade": true,
    "imgs": [
     {
-     "clip": "clips/r_bengalas.mp4",
-     "clipStart": 6
+     "clip": "clips/r_fuego3.mp4",
+     "clipStart": 2
+    },
+    {
+     "img": "img/frauenkirche_hoy.jpg",
+     "zoom": 1.1,
+     "cue": "suscribete"
     }
    ]
   }
