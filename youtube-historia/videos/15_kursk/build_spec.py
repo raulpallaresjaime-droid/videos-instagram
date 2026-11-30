@@ -313,7 +313,7 @@ sc("Hoy, en el campo de Prójorovka, hay un gran monumento, una iglesia y un mus
 
 # ======================= CIERRE =======================
 sc("Kursk demostró que en la guerra moderna no basta con tener las armas más avanzadas. Ganó quien supo esperar, quien conocía los planes del enemigo "
-   "y quien podía fabricar más que el otro.", M,
+   "y quien podía fabricar más que el otro, aunque perdiera muchos más hombres por el camino.", M,
    bg='tanques',
    html='<div class="ov center"><div class="h3 in" data-cue="las armas mas avanzadas">No bastan las mejores armas</div>'
         '<div class="h3 in" data-cue="supo esperar" style="margin-top:20px">Esperar · saber · fabricar</div></div>')
