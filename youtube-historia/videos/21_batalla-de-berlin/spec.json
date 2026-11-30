@@ -73,7 +73,7 @@
    ]
   },
   {
-   "say": "El 16 de enero, Hitler se había instalado en un búnker bajo el jardín de la Cancillería, en el centro de Berlín. Unas treinta habitaciones pequeñas, con un techo de hormigón de varios metros de grosor. Ya no volvería a salir de la ciudad.",
+   "say": "El 16 de enero, Hitler se había instalado en un búnker bajo el jardín de la Cancillería, en el centro de Berlín. Unas treinta habitaciones pequeñas, con un techo de hormigón de varios metros de grosor. El aire llegaba por ventiladores y la luz era siempre artificial. Ya no volvería a salir de la ciudad.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 16 de enero\">16 de enero de 1945</div><div class=\"h2 tw in\" data-cue=\"un bunker\">El Führerbunker</div><div class=\"h3 dim in\" data-cue=\"unas treinta habitaciones\" style=\"margin-top:30px\">≈ 30 habitaciones bajo la Cancillería</div></div>",
    "bg": "img/cancilleria.jpg",

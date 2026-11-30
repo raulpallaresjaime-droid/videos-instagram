@@ -77,7 +77,7 @@ sc("Antes de la guerra, en la isla vivían unos mil civiles japoneses que cultiv
 sc("Sus unos 21.000 soldados se metieron bajo tierra. Durante meses excavaron, con un calor asfixiante y entre gases de azufre, kilómetros de túneles que unían cientos de búnkeres, cuevas y puestos de tiro. "
    "La isla se convirtió en una fortaleza invisible.", T,
    bg='tunel',
-   html=H('left', ('big', 'unos 21.000', '21.000'), ('h3', 'kilometros de tuneles', 'Kilómetros de túneles'),
+   html=H('left', ('big', 'unos 21.000', '21.000'), ('h3 dim', 'se metieron bajo tierra', 'soldados, bajo tierra'), ('h3', 'kilometros de tuneles', 'Kilómetros de túneles', G),
           ('h2 tw', 'una fortaleza invisible', 'Una fortaleza invisible', G)))
 sc("Cada soldado japonés recibió una orden escrita: no morir hasta haber matado a diez enemigos. Kuribayashi escribía cartas a su mujer y a sus hijos. "
    "En ellas les decía que no esperaran volver a verlo.", M,

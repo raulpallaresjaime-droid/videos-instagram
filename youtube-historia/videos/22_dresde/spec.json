@@ -76,8 +76,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/dresde_antes.jpg",
-     "zoom": 1.15
+     "img": "img/zwinger_antes.jpg",
+     "cap": "El Zwinger y la Sophienkirche hacia 1900 (Detroit Publishing Co.)"
     },
     {
      "img": "img/frauenkirche_antes.jpg",
@@ -841,7 +841,8 @@
    "shade": true,
    "imgs": [
     {
-     "clip": "clips/blitz_casas.mp4"
+     "img": "img/coventry.jpg",
+     "cap": "Las ruinas de la catedral de Coventry (foto actual)"
     },
     {
      "img": "img/semperoper.jpg",

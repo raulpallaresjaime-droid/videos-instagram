@@ -47,7 +47,7 @@ sc("A principios de 1945, Alemania estaba rodeada. En el este, el Ejército Rojo
    bg='mapa',
    html=H('left', ('h3', 'al rio oder', 'Este: el Oder, a 70 km de Berlín'), ('h3', 'cruzaban el rin', 'Oeste: los aliados cruzan el Rin'),
           ('h2 red tw', 'estaba rodeada', 'Alemania, rodeada', G)))
-sc("El 16 de enero, Hitler se había instalado en un búnker bajo el jardín de la Cancillería, en el centro de Berlín. Unas treinta habitaciones pequeñas, con un techo de hormigón de varios metros de grosor. "
+sc("El 16 de enero, Hitler se había instalado en un búnker bajo el jardín de la Cancillería, en el centro de Berlín. Unas treinta habitaciones pequeñas, con un techo de hormigón de varios metros de grosor. El aire llegaba por ventiladores y la luz era siempre artificial. "
    "Ya no volvería a salir de la ciudad.", T,
    bg='cancilleria',
    html=H('left', ('date', 'el 16 de enero', '16 de enero de 1945'), ('h2 tw', 'un bunker', 'El Führerbunker'),
