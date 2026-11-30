@@ -245,7 +245,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en mayo de 1940\">Memorando de Himmler, 1940</div><div class=\"h3 in\" data-cue=\"contar hasta 500\">Contar hasta 500</div><div class=\"h3 red in\" data-cue=\"obedecer a los alemanes\" style=\"margin-top:30px\">Obedecer a los alemanes</div></div>",
    "bg": "img/germania.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/himmler.jpg",
@@ -260,7 +259,8 @@
      "cap": "Una escuela · «Why We Fight» (1942-1945)",
      "cue": "contar hasta 500"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "En 1942, Martin Bormann, el secretario de Hitler, resumió en una carta lo que el Führer quería para los territorios del este: que los eslavos tuvieran pocos hijos, nada de vacunas ni de higiene alemana, y solo la educación imprescindible para trabajar.",
@@ -452,7 +452,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"franz halder\">Diario de Franz Halder</div><div class=\"h3 in\" data-cue=\"moscu y leningrado\">Moscú · Leningrado</div><div class=\"h3 red in\" data-cue=\"arrasarlas hasta los cimientos\" style=\"margin-top:30px\">«Arrasarlas hasta los cimientos»</div></div>",
    "bg": "img/germania.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/halder.jpg",
@@ -468,7 +467,8 @@
      "cap": "Halder ante un mapa",
      "cue": "arrasarlas"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Leningrado no cayó, pero los alemanes la cercaron durante casi 900 días. En el asedio murieron alrededor de un millón de civiles, la mayoría de hambre.",
@@ -596,7 +596,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en octubre de 1940\">23 de octubre de 1940</div><div class=\"h2 tw in\" data-cue=\"hendaya\">Hendaya</div><div class=\"h3 amber in\" data-cue=\"no hubo acuerdo\" style=\"margin-top:30px\">No hubo acuerdo</div></div>",
    "bg": "img/germania.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/hitler.jpg",
@@ -607,7 +606,8 @@
      },
      "cue": "hitler queria"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Aun así, Hitler firmó planes para España. La Operación Félix preveía atravesar el país con tropas alemanas para conquistar Gibraltar y cerrar el Mediterráneo a los británicos. Y la Operación Isabel, en 1941, preparaba la ocupación de la península si los aliados desembarcaban en ella.",
@@ -682,7 +682,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"albert speer\">Albert Speer</div><div class=\"h3 in\" data-cue=\"germania\">Berlín → «Germania»</div><div class=\"date in\" data-cue=\"hacia 1950\" style=\"margin-top:30px\">Prevista para 1950</div></div>",
    "bg": "img/germania.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/speer.jpg",
@@ -697,7 +696,8 @@
      "img": "img/germania.jpg",
      "cue": "germania"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Una gran avenida de cinco kilómetros cruzaría la ciudad. En un extremo, un arco de triunfo de más de 100 metros. En el otro, la Gran Sala: una cúpula de unos 290 metros de altura, con sitio para 180.000 personas. La cúpula de San Pedro del Vaticano habría cabido dentro varias veces.",
@@ -765,7 +765,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en octubre de 1943\">Posen, octubre de 1943</div><div class=\"h2 tw in\" data-cue=\"himmler\">Heinrich Himmler</div><div class=\"q in\" data-cue=\"que la zanja se terminara\" style=\"margin-top:30px\">«Solo me importa que la zanja se termine»</div></div>",
    "bg": "img/germania.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/himmler.jpg",
@@ -780,7 +779,8 @@
      "clipStart": 6,
      "cue": "que la zanja se terminara"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Ese era el tono del nuevo orden. Una Europa dividida por razas: alemanes arriba, pueblos «germanizables» en medio, y abajo, millones de personas destinadas a trabajar hasta morir, o a desaparecer.",

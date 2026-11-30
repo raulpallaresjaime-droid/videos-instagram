@@ -14,330 +14,945 @@
    "mood": "tension",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">16 de julio de 1969 · Florida</div><div class=\"big in\" data-t=\"0.3\">Saturno V</div><div class=\"h2 red tw in\" data-cue=\"para hitler\" style=\"margin-top:20px\">Su diseñador trabajó para Hitler</div></div>",
-   "bg": "img/saturno.jpg"
+   "bg": "img/saturno.jpg",
+   "imgs": [
+    {
+     "clip": "clips/a_despegue.mp4",
+     "cap": "Despegue del Saturno V, 16 de julio de 1969 · «The Eagle Has Landed» (NASA, 1969)"
+    },
+    {
+     "clip": "clips/a_braun.mp4",
+     "cap": "Von Braun en el centro de control · «The Eagle Has Landed» (NASA, 1969)",
+     "who": {
+      "name": "Wernher von Braun",
+      "role": "Director del Centro Marshall de la NASA"
+     },
+     "cue": "wernher von braun"
+    },
+    {
+     "img": "img/braun_1941.jpg",
+     "cap": "Peenemünde, 1941",
+     "cue": "para hitler"
+    }
+   ]
   },
   {
    "say": "Esta es la historia de las armas secretas de los nazis: cómo se fabricaron, quién pagó el precio, y qué pasó con ellas y con sus creadores cuando Alemania perdió la guerra.",
    "mood": "melancolia",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 19</div><div class=\"h1 in\" data-cue=\"las armas secretas\">Las armas nazis</div><div class=\"date in\" data-cue=\"perdio la guerra\" style=\"margin-top:30px\">De la V-2 a la Luna</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/v2.jpg",
+   "imgs": [
+    {
+     "clip": "clips/v_cohete.mp4",
+     "cap": "Una V-2 capturada en Nuevo México · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)"
+    },
+    {
+     "img": "img/tunel.jpg",
+     "cap": "Los túneles de Mittelwerk, 1945",
+     "cue": "quien pago el precio"
+    }
+   ]
   },
   {
    "say": "A partir de 1943, Alemania iba perdiendo la guerra. Para mantener la moral, la propaganda de Goebbels empezó a hablar de las «armas milagrosas»: inventos secretos que, según prometía, cambiarían el curso de la guerra en el último momento.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"a partir de 1943\">Desde 1943</div><div class=\"h2 tw in\" data-cue=\"armas milagrosas\">«Armas milagrosas»</div><div class=\"h3 red in\" data-cue=\"en el ultimo momento\" style=\"margin-top:30px\">La promesa de un milagro</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_desierto.mp4"
+    },
+    {
+     "clip": "clips/v_cohete.mp4",
+     "clipStart": 3,
+     "cue": "armas milagrosas"
+    }
+   ]
   },
   {
    "say": "Las más famosas se llamaron con una letra: V. Venía de «Vergeltungswaffe», arma de venganza. La V-1 y la V-2 no se diseñaron para ganar batallas, sino para aterrorizar a la población de las ciudades enemigas.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"con una letra\">V</div><div class=\"h3 in\" data-cue=\"arma de venganza\">Vergeltungswaffe = arma de venganza</div><div class=\"h2 red tw in\" data-cue=\"aterrorizar\" style=\"margin-top:30px\">Para aterrorizar ciudades</div></div>",
-   "bg": "img/v1.jpg"
+   "bg": "img/v1.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/v1.jpg",
+     "cap": "Una V-1 en el museo de Peenemünde"
+    },
+    {
+     "img": "img/v2.jpg",
+     "cap": "Una V-2 en el museo de Peenemünde",
+     "cue": "la v-2"
+    }
+   ]
   },
   {
    "say": "La V-1 era una bomba con alas y un motor ruidoso, un avión sin piloto. Desde junio de 1944 cayeron miles sobre Inglaterra. Los londinenses aprendieron a temer el momento en que el zumbido se apagaba: significaba que la bomba empezaba a caer.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"la v-1\">V-1</div><div class=\"h3 in\" data-cue=\"un avion sin piloto\">Un avión sin piloto</div><div class=\"h3 red in\" data-cue=\"el zumbido se apagaba\" style=\"margin-top:30px\">Cuando el zumbido se apagaba…</div></div>",
-   "bg": "img/v1.jpg"
+   "bg": "img/v1.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/v1.jpg",
+     "fy": 0.4
+    },
+    {
+     "clip": "clips/v_estela.mp4",
+     "clipStart": 4,
+     "cue": "el zumbido se apagaba"
+    }
+   ]
   },
   {
    "say": "La V-2 era algo completamente nuevo: el primer misil balístico de la historia. Subía hasta el borde del espacio y caía a más de cinco veces la velocidad del sonido. No se oía llegar. No había forma de detenerla.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"la v-2\">V-2</div><div class=\"h3 in\" data-cue=\"el primer misil balistico\">Primer misil balístico</div><div class=\"h3 red in\" data-cue=\"no se oia llegar\" style=\"margin-top:30px\">No se oía llegar</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/v2.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_despegue.mp4",
+     "cap": "Lanzamiento de una V-2 · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)"
+    },
+    {
+     "clip": "clips/v_vuelo.mp4",
+     "cap": "Una V-2 en vuelo · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)",
+     "cue": "no se oia llegar"
+    }
+   ]
   },
   {
    "say": "En junio de 1944, en una prueba, una V-2 alcanzó unos 175 kilómetros de altura. Fue el primer objeto fabricado por el ser humano que llegó al espacio. Un logro científico enorme, al servicio de una guerra de exterminio.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"unos 175 kilometros\">175 km</div><div class=\"h3 in\" data-cue=\"llego al espacio\">Primer objeto humano en el espacio</div><div class=\"h3 red in\" data-cue=\"al servicio\" style=\"margin-top:30px\">Al servicio de Hitler</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/v2.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_estela.mp4",
+     "cap": "La estela de una V-2 · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)"
+    },
+    {
+     "img": "img/v2.jpg",
+     "cue": "un logro cientifico"
+    }
+   ]
   },
   {
    "say": "Las V-2 se diseñaron en Peenemünde, una base secreta en la costa del Báltico. Allí trabajaban miles de ingenieros y técnicos. Su director técnico era un joven aristócrata apasionado por el espacio: Wernher von Braun.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"peenemunde\">Peenemünde</div><div class=\"h3 in\" data-cue=\"costa del baltico\">Base secreta en el Báltico</div><div class=\"h3 amber in\" data-cue=\"wernher von braun\" style=\"margin-top:30px\">Director técnico: Wernher von Braun</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "imgs": [
+    {
+     "img": "img/braun_1941.jpg",
+     "cap": "Peenemünde, marzo de 1941: Von Braun (de civil) con mandos del ejército"
+    },
+    {
+     "img": "img/braun.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Wernher von Braun",
+      "role": "Ingeniero de cohetes"
+     },
+     "cue": "wernher von braun"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Von Braun soñaba desde niño con viajar a la Luna. Pero para construir sus cohetes aceptó el dinero del ejército de Hitler. Se afilió al partido nazi y en 1940 entró en las SS, donde llegó a comandante.",
    "mood": "tension",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"viajar a la luna\">Soñaba con la Luna</div><div class=\"h3 in\" data-cue=\"partido nazi\">Partido nazi</div><div class=\"h2 red tw in\" data-cue=\"entro en las ss\" style=\"margin-top:30px\">SS desde 1940</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "imgs": [
+    {
+     "img": "img/braun_1959.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Wernher von Braun",
+      "role": "Miembro de las SS desde 1940"
+     }
+    },
+    {
+     "clip": "clips/v_motor.mp4",
+     "clipStart": 2,
+     "cue": "el dinero del ejercito"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "En agosto de 1943, cientos de bombarderos británicos atacaron Peenemünde. Los nazis decidieron trasladar la fabricación de los cohetes a un lugar que las bombas no pudieran alcanzar: el interior de una montaña.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en agosto de 1943\">Agosto de 1943</div><div class=\"h3 in\" data-cue=\"bombarderos britanicos\">Bombardeo de Peenemünde</div><div class=\"h2 tw in\" data-cue=\"el interior de una montana\" style=\"margin-top:30px\">Dentro de una montaña</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_piezas.mp4",
+     "cap": "Piezas de V-2 · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)"
+    },
+    {
+     "img": "img/mittelwerk.jpg",
+     "cue": "el interior de una montana"
+    }
+   ]
   },
   {
    "say": "Bajo el monte Kohnstein, en el centro de Alemania, había unos túneles. Para agrandarlos y convertirlos en una fábrica, las SS llevaron allí a miles de presos de los campos de concentración. Así nació el campo de Mittelbau-Dora.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"monte kohnstein\">Monte Kohnstein</div><div class=\"h3 in\" data-cue=\"miles de presos\">Miles de presos</div><div class=\"h2 red tw in\" data-cue=\"mittelbau-dora\" style=\"margin-top:30px\">Mittelbau-Dora</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/tunel.jpg",
+     "cap": "La fábrica subterránea de Mittelwerk, 1945"
+    },
+    {
+     "img": "img/mittelwerk.jpg",
+     "cap": "Fuselajes de V-1 en los túneles, 1945",
+     "cue": "mittelbau-dora"
+    }
+   ]
   },
   {
    "say": "Los primeros meses fueron un infierno. Los presos vivían dentro de los túneles, sin luz natural, entre el polvo de las explosiones y el ruido constante. Dormían en literas junto a la roca. No había agua corriente ni letrinas de verdad.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"dentro de los tuneles\">Vivían dentro de los túneles</div><div class=\"h3 dim in\" data-cue=\"sin luz natural\">Sin luz · polvo · ruido</div><div class=\"h2 red tw in\" data-cue=\"un infierno\" style=\"margin-top:30px\">Un infierno</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/tunel.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/mittelwerk.jpg",
+     "fx": 0.6
+    },
+    {
+     "clip": "clips/v_montaje.mp4",
+     "clipStart": 3,
+     "cue": "el ruido constante"
+    }
+   ]
   },
   {
    "say": "Por el sistema de campos de Dora pasaron unos 60.000 presos de toda Europa: soviéticos, polacos, franceses, belgas, checos, judíos de Hungría. Unos 20.000 murieron de agotamiento, hambre, enfermedades o ejecutados.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"unos 60.000\">≈ 60.000 presos</div><div class=\"big red in\" data-cue=\"unos 20.000\">20.000</div><div class=\"h3 in\" data-cue=\"murieron\" style=\"margin-top:30px\">muertos en Dora</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/dora.jpg",
+     "cap": "Memorial de Mittelbau-Dora, hoy"
+    }
+   ]
   },
   {
    "say": "El historiador Michael Neufeld, del Museo del Aire y del Espacio de Washington, calcula que al menos 10.000 presos murieron por fabricar la V-2. Los ataques con la V-2 mataron a entre 5.000 y 9.000 personas. Es una de las pocas armas de la historia que mató a más gente al fabricarla que al usarla.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"al menos 10.000\">Al fabricarla: al menos 10.000</div><div class=\"h3 in\" data-cue=\"entre 5.000 y 9.000\">Al usarla: 5.000-9.000</div><div class=\"h2 red tw in\" data-cue=\"al fabricarla que al usarla\" style=\"margin-top:30px\">Mató más al fabricarla</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/v2.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_montaje.mp4",
+     "cap": "Montaje de una V-2 · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)"
+    },
+    {
+     "clip": "clips/v_cola.mp4",
+     "cap": "La cola de una V-2 · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)",
+     "cue": "los ataques con la v-2"
+    }
+   ]
   },
   {
    "say": "Los presos acusados de sabotaje eran ahorcados delante de los demás, a veces en las grúas de la propia fábrica. Von Braun visitó los túneles varias veces. Después de la guerra dijo que no sabía nada. Los historiadores han demostrado que conocía las condiciones de los presos.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"acusados de sabotaje\">Castigos por «sabotaje»</div><div class=\"h3 in\" data-cue=\"von braun visito\">Von Braun visitó los túneles</div><div class=\"h2 red tw in\" data-cue=\"conocia las condiciones\" style=\"margin-top:30px\">Lo sabía</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/tunel.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/mittelwerk.jpg",
+     "fx": 0.3
+    },
+    {
+     "img": "img/braun_1959.jpg",
+     "fy": 0.3,
+     "cue": "von braun visito"
+    }
+   ]
   },
   {
    "say": "A pesar de todo, en los túneles se montaron unas 6.000 V-2. Los presos trabajaban en turnos de doce horas, vigilados por las SS y por capataces civiles de las empresas. Algunos intentaban sabotear piezas en secreto, sabiendo que si los descubrían los ahorcarían.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"unas 6.000\">6.000 V-2</div><div class=\"h3 in\" data-cue=\"turnos de doce horas\">Turnos de 12 horas</div><div class=\"h3 red in\" data-cue=\"sabotear piezas\" style=\"margin-top:30px\">Sabotajes a escondidas</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/tunel.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_ojiva.mp4",
+     "cap": "Ojiva de una V-2 · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)"
+    },
+    {
+     "clip": "clips/v_piezas.mp4",
+     "clipStart": 6,
+     "cue": "sabotear piezas"
+    }
+   ]
   },
   {
    "say": "El 8 de septiembre de 1944 cayeron las primeras V-2 sobre París y Londres. Hasta marzo de 1945 se lanzaron más de 3.000, sobre todo contra Londres y el puerto belga de Amberes.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 8 de septiembre de 1944\">8 de septiembre de 1944</div><div class=\"h3 in\" data-cue=\"paris y londres\">París · Londres</div><div class=\"h2 tw in\" data-cue=\"mas de 3.000\" style=\"margin-top:30px\">+3.000 V-2 lanzadas</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_rampa.mp4",
+     "cap": "Una V-2 en la rampa · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)"
+    },
+    {
+     "clip": "clips/v_despegue2.mp4",
+     "cap": "Lanzamiento · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)",
+     "cue": "mas de 3.000"
+    }
+   ]
   },
   {
    "say": "Una de ellas cayó en noviembre de 1944 sobre unos grandes almacenes del barrio londinense de New Cross, a la hora de las compras. Murieron 168 personas. Pero ni la V-1 ni la V-2 cambiaron el curso de la guerra. Llegaron demasiado tarde y eran demasiado imprecisas.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"new cross\">New Cross, Londres</div><div class=\"h2 red in\" data-cue=\"168 personas\">168 muertos</div><div class=\"h3 dim in\" data-cue=\"demasiado tarde\" style=\"margin-top:30px\">Demasiado tarde · demasiado imprecisas</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_vuelo.mp4",
+     "clipStart": 4
+    }
+   ]
   },
   {
    "say": "La peor tragedia de una sola V-2 ocurrió en Amberes. El 16 de diciembre de 1944, un cohete cayó sobre el cine Rex en plena sesión. Murieron 567 personas, muchas de ellas soldados aliados de permiso.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 16 de diciembre de 1944\">16 de diciembre de 1944</div><div class=\"h3 in\" data-cue=\"el cine rex\">Cine Rex, Amberes</div><div class=\"h2 red in\" data-cue=\"567 personas\" style=\"margin-top:30px\">567 muertos</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_vuelo.mp4",
+     "clipStart": 2
+    }
+   ]
   },
   {
    "say": "Los aliados ya conocían el secreto. En 1944, una V-2 de prueba cayó en Polonia sin explotar. La resistencia polaca la escondió antes de que llegaran los alemanes, y en julio un avión británico aterrizó de noche en un campo ocupado para llevarse sus piezas a Londres.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"cayo en polonia\">Una V-2 cae en Polonia</div><div class=\"h3 in\" data-cue=\"la resistencia polaca\">La resistencia polaca la esconde</div><div class=\"h2 amber tw in\" data-cue=\"llevarse sus piezas a londres\" style=\"margin-top:30px\">Sus piezas vuelan a Londres</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/v2.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_cola.mp4",
+     "clipStart": 5
+    },
+    {
+     "clip": "clips/v_ojiva.mp4",
+     "clipStart": 6,
+     "cue": "un avion britanico"
+    }
+   ]
   },
   {
    "say": "No fueron las únicas. Alemania voló el primer avión de caza a reacción que entró en combate, el Messerschmitt 262, más rápido que cualquier caza aliado. Pero se fabricó tarde, con pocos pilotos y sin apenas combustible.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"messerschmitt 262\">Messerschmitt Me 262</div><div class=\"h3 in\" data-cue=\"a reaccion\">Primer caza a reacción en combate</div><div class=\"h3 red in\" data-cue=\"sin apenas combustible\" style=\"margin-top:30px\">Tarde · sin combustible</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/me262.jpg",
+     "cap": "Un Me 262 capturado en Stendal, abril de 1945 (USAF)"
+    }
+   ]
   },
   {
    "say": "También diseñó un submarino revolucionario, el Tipo XXI, capaz de navegar mucho tiempo sumergido; bombas guiadas por radio que hundieron barcos aliados; y un fusil de asalto, el StG 44, que inspiró a muchas armas de la posguerra.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el tipo xxi\">Submarino Tipo XXI</div><div class=\"h3 in\" data-cue=\"bombas guiadas\">Bombas guiadas por radio</div><div class=\"h3 in\" data-cue=\"stg 44\">Fusil de asalto StG 44</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_camion.mp4"
+    },
+    {
+     "clip": "clips/v_motor.mp4",
+     "clipStart": 6,
+     "cue": "stg 44"
+    }
+   ]
   },
   {
    "say": "Ninguna de esas armas salvó a Hitler. Pero cuando la guerra terminó, los vencedores entendieron que valían mucho. Y que valían todavía más los cerebros que las habían creado.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"ninguna de esas armas\">No salvaron a Hitler</div><div class=\"h2 amber tw in\" data-cue=\"los cerebros\" style=\"margin-top:30px\">Pero los cerebros valían oro</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/v2.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_desierto.mp4",
+     "clipStart": 3
+    },
+    {
+     "clip": "clips/v_reunion.mp4",
+     "cap": "Ingenieros en White Sands · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)",
+     "cue": "los cerebros"
+    }
+   ]
   },
   {
    "say": "El 11 de abril de 1945, soldados estadounidenses llegaron a los túneles de Dora. Encontraron cohetes a medio montar en las cadenas de producción. Y en un campo cercano, en Nordhausen, a miles de presos muertos o moribundos. Las imágenes que filmaron se usarían después en los juicios de Núremberg.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 11 de abril de 1945\">11 de abril de 1945</div><div class=\"h3 in\" data-cue=\"cohetes a medio montar\">Cohetes a medio montar</div><div class=\"h2 red tw in\" data-cue=\"nordhausen\" style=\"margin-top:30px\">Nordhausen</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/tunel.jpg",
+     "fx": 0.5,
+     "cap": "Mittelwerk, abril de 1945 (Ejército de EE. UU.)"
+    }
+   ]
   },
   {
    "say": "En la primavera de 1945 empezó una carrera paralela a la guerra: la caza de científicos alemanes. Estadounidenses, soviéticos, británicos y franceses tenían listas de nombres y equipos especiales para buscarlos.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en la primavera de 1945\">Primavera de 1945</div><div class=\"h2 tw in\" data-cue=\"la caza de cientificos\">La caza de cerebros</div><div class=\"h3 dim in\" data-cue=\"listas de nombres\" style=\"margin-top:30px\">Listas de nombres</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_reunion.mp4",
+     "clipStart": 5
+    }
+   ]
   },
   {
    "say": "Von Braun eligió bando. El 2 de mayo de 1945, su hermano Magnus se acercó en bicicleta a unos soldados estadounidenses en los Alpes bávaros y les dijo que el inventor de la V-2 quería rendirse. Prefería a los americanos antes que a los soviéticos.",
    "mood": "inquietud",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 2 de mayo de 1945\">2 de mayo de 1945</div><div class=\"h3 in\" data-cue=\"en bicicleta\">Su hermano, en bicicleta</div><div class=\"h2 amber tw in\" data-cue=\"preferia a los americanos\" style=\"margin-top:30px\">Eligió a EE. UU.</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/magnus.jpg",
+     "cap": "Magnus von Braun, 2 de mayo de 1945",
+     "cue": "su hermano magnus"
+    },
+    {
+     "img": "img/braun_1945.jpg",
+     "cap": "Wernher von Braun (con el brazo escayolado) tras rendirse, mayo de 1945",
+     "cue": "el inventor de la v-2"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Antes, su equipo había escondido toneladas de documentos técnicos en una mina abandonada. Los estadounidenses los recuperaron. Y en los túneles de Dora cargaron piezas para unas cien V-2 en trenes, días antes de que la zona pasara a manos soviéticas.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"una mina abandonada\">Documentos escondidos en una mina</div><div class=\"h2 tw in\" data-cue=\"unas cien v-2\">Piezas para ≈ 100 V-2</div><div class=\"h3 red in\" data-cue=\"manos sovieticas\" style=\"margin-top:30px\">Antes de que llegaran los soviéticos</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/tunel.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_transporte.mp4",
+     "cap": "Piezas de V-2 en Estados Unidos · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)"
+    },
+    {
+     "clip": "clips/v_camion.mp4",
+     "clipStart": 3,
+     "cue": "unas cien v-2"
+    }
+   ]
   },
   {
    "say": "Así empezó la Operación Paperclip, «sujetapapeles». Estados Unidos se llevó a más de 1.600 científicos, ingenieros y técnicos alemanes. El nombre venía de los clips con que se marcaban sus expedientes.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"operacion paperclip\">Operación Paperclip</div><div class=\"big in\" data-cue=\"mas de 1.600\">1.600+</div><div class=\"h3 in\" data-cue=\"cientificos, ingenieros\" style=\"margin-top:30px\">científicos, ingenieros y técnicos</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_lista.mp4",
+     "cap": "Ingenieros alemanes y estadounidenses · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)"
+    },
+    {
+     "clip": "clips/v_operadores.mp4",
+     "cap": "Sala de control · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)",
+     "cue": "mas de 1.600"
+    }
+   ]
   },
   {
    "say": "El presidente Truman había prohibido traer a nazis convencidos. Pero los responsables del programa limpiaron muchos expedientes: borraron o suavizaron el pasado de quienes les interesaban. La Guerra Fría con la Unión Soviética ya había empezado, y la ciencia pesaba más que la justicia.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"truman\">Truman: «nada de nazis convencidos»</div><div class=\"h3 red in\" data-cue=\"limpiaron muchos expedientes\">Expedientes limpiados</div><div class=\"h2 tw in\" data-cue=\"la ciencia pesaba mas\" style=\"margin-top:30px\">La ciencia pesó más que la justicia</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_bunker.mp4",
+     "cap": "White Sands · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)"
+    },
+    {
+     "clip": "clips/v_control.mp4",
+     "cap": "Control de lanzamiento · «V-2 Rocket Assembling and Launching» (Ejército de EE. UU., 1947)",
+     "cue": "la ciencia pesaba mas"
+    }
+   ]
   },
   {
    "say": "Von Braun y su equipo empezaron lanzando V-2 capturadas en el desierto de Nuevo México. Después se instalaron en Huntsville, Alabama, donde diseñaron misiles para el ejército. En 1958 lanzaron el primer satélite estadounidense, el Explorer 1.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">En Estados Unidos</div><div class=\"tl\"><div class=\"e in\" data-cue=\"nuevo mexico\"><div class=\"d\">1946</div><div class=\"t\">V-2 capturadas en Nuevo México</div></div><div class=\"e in\" data-cue=\"huntsville\"><div class=\"d\">1950</div><div class=\"t\">Huntsville, Alabama</div></div><div class=\"e in\" data-cue=\"en 1958\"><div class=\"d\">1958</div><div class=\"t\">Explorer 1</div></div></div></div>",
-   "bg": "img/white_sands.jpg"
+   "bg": "img/white_sands.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/white_sands.jpg",
+     "cap": "Una V-2 en White Sands, Nuevo México, 1946"
+    },
+    {
+     "clip": "clips/v_torre.mp4",
+     "cue": "huntsville"
+    },
+    {
+     "img": "img/explorer.jpg",
+     "cap": "Von Braun (dcha.) con el Explorer 1, 1958",
+     "cue": "en 1958"
+    }
+   ]
   },
   {
    "say": "Con la NASA, el equipo de Von Braun diseñó el Saturno V. El 20 de julio de 1969, Neil Armstrong pisó la Luna. Von Braun se convirtió en un héroe nacional, y durante años casi nadie preguntó por los túneles de Dora.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"saturno v\">Saturno V</div><div class=\"date in\" data-cue=\"el 20 de julio de 1969\">20 de julio de 1969</div><div class=\"h2 red tw in\" data-cue=\"casi nadie pregunto\" style=\"margin-top:30px\">Nadie preguntó por Dora</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_saturno.mp4",
+     "cap": "El Saturno V · «The Eagle Has Landed» (NASA, 1969)"
+    },
+    {
+     "clip": "clips/a_escalera.mp4",
+     "cap": "El primer paso en la Luna · «The Eagle Has Landed» (NASA, 1969)",
+     "cue": "neil armstrong"
+    },
+    {
+     "clip": "clips/a_braun.mp4",
+     "clipStart": 4,
+     "cue": "se convirtio en un heroe"
+    }
+   ]
   },
   {
    "say": "Pero el pasado volvió. Arthur Rudolph, director de la producción en Dora y después responsable del programa del Saturno V, fue investigado por la justicia estadounidense. En 1984 aceptó marcharse de Estados Unidos y renunciar a su nacionalidad. Murió en Alemania sin haber sido juzgado.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"arthur rudolph\">Arthur Rudolph</div><div class=\"h3 in\" data-cue=\"director de la produccion en dora\">Dora → Saturno V</div><div class=\"h3 red in\" data-cue=\"en 1984\" style=\"margin-top:30px\">1984: deja EE. UU.</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_torre.mp4",
+     "cap": "La torre del Saturno V · «The Eagle Has Landed» (NASA, 1969)"
+    },
+    {
+     "img": "img/tunel.jpg",
+     "fx": 0.6,
+     "cue": "director de la produccion en dora"
+    }
+   ]
   },
   {
    "say": "No fue el único caso incómodo. Hubertus Strughold, llamado el padre de la medicina espacial, había participado en reuniones donde se discutieron experimentos con presos de Dachau. En 2013, una asociación médica estadounidense retiró el premio que llevaba su nombre.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"hubertus strughold\">Hubertus Strughold</div><div class=\"h3 in\" data-cue=\"medicina espacial\">«Padre de la medicina espacial»</div><div class=\"h3 red in\" data-cue=\"retiro el premio\" style=\"margin-top:30px\">Su premio, retirado</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_operadores.mp4",
+     "clipStart": 6
+    }
+   ]
   },
   {
    "say": "Kurt Debus, que había dirigido lanzamientos de V-2 y había sido miembro de las SS, se convirtió en el primer director del centro espacial Kennedy, en Florida. Desde allí despegaron las misiones Apolo.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"kurt debus\">Kurt Debus</div><div class=\"h3 red in\" data-cue=\"miembro de las ss\">Ex miembro de las SS</div><div class=\"h3 amber in\" data-cue=\"centro espacial kennedy\" style=\"margin-top:30px\">1.er director del Centro Espacial Kennedy</div></div>",
-   "bg": "img/saturno.jpg"
+   "bg": "img/saturno.jpg",
+   "imgs": [
+    {
+     "img": "img/debus.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Kurt Debus",
+      "role": "Primer director del Centro Espacial Kennedy"
+     },
+     "cue": "kurt debus"
+    },
+    {
+     "clip": "clips/a_amanecer.mp4",
+     "cap": "El Saturno V en la rampa · «The Eagle Has Landed» (NASA, 1969)",
+     "cue": "las misiones apolo"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "En los años sesenta, el cantante satírico Tom Lehrer resumió la polémica en una canción. Ponía en boca de Von Braun esta frase: una vez que los cohetes suben, ¿a quién le importa dónde caen? Ese no es mi departamento.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"tom lehrer\">Tom Lehrer (1965)</div><div class=\"q in\" data-cue=\"a quien le importa\" style=\"margin-top:30px\">«Una vez que los cohetes suben,<br>¿a quién le importa dónde caen?»</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_despegue2.mp4",
+     "clipStart": 5
+    },
+    {
+     "clip": "clips/v_estela.mp4",
+     "clipStart": 8,
+     "cue": "a quien le importa"
+    }
+   ]
   },
   {
    "say": "Los soviéticos no se quedaron atrás. La noche del 22 de octubre de 1946, soldados y policías llamaron a la puerta de más de 2.000 especialistas alemanes en su zona de ocupación. Les dieron unas horas para hacer las maletas. Los subieron a trenes rumbo a la Unión Soviética, con sus familias.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"la noche del 22 de octubre de 1946\">22 de octubre de 1946</div><div class=\"h2 tw in\" data-cue=\"mas de 2.000\">+2.000 especialistas</div><div class=\"h3 red in\" data-cue=\"rumbo a la union sovietica\" style=\"margin-top:30px\">Deportados a la URSS con sus familias</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_lista.mp4",
+     "clipStart": 5
+    }
+   ]
   },
   {
    "say": "Fue la Operación Osoaviajim. Muchos de los ingenieros de cohetes acabaron en una isla de un lago, al noroeste de Moscú, ayudando a los soviéticos a copiar la V-2. Así nació el primer misil soviético, el R-1.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"osoaviajim\">Operación Osoaviajim</div><div class=\"h3 in\" data-cue=\"en una isla de un lago\">Una isla cerca de Moscú</div><div class=\"h3 amber in\" data-cue=\"el r-1\" style=\"margin-top:30px\">R-1: copia de la V-2</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_lista.mp4",
+     "clipStart": 8
+    },
+    {
+     "img": "img/v2.jpg",
+     "fy": 0.4,
+     "cue": "copiar la v-2"
+    }
+   ]
   },
   {
    "say": "Pero el gran cerebro del programa espacial soviético no era alemán: era Serguéi Koroliov, un ingeniero que había pasado años en el gulag. Cuando aprendieron lo que necesitaban, los soviéticos devolvieron a los alemanes a casa a principios de los cincuenta. En 1957 lanzaron el Sputnik, el primer satélite artificial.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"serguei koroliov\">Serguéi Koroliov</div><div class=\"h3 dim in\" data-cue=\"en el gulag\">Superviviente del gulag</div><div class=\"h3 amber in\" data-cue=\"el sputnik\" style=\"margin-top:30px\">1957: Sputnik</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "imgs": [
+    {
+     "img": "img/koroliov.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Serguéi Koroliov",
+      "role": "Ingeniero jefe del programa espacial soviético"
+     },
+     "cue": "serguei koroliov"
+    },
+    {
+     "img": "img/sputnik.jpg",
+     "cap": "El Sputnik 1",
+     "cue": "el sputnik"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "La carrera espacial entre Estados Unidos y la Unión Soviética fue, en parte, una carrera entre dos equipos que habían aprendido de la misma fuente: la V-2 de Peenemünde.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"la carrera espacial\">La carrera espacial</div><div class=\"h2 tw in\" data-cue=\"la misma fuente\" style=\"margin-top:30px\">Una misma fuente: la V-2</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_tierra.mp4",
+     "cap": "La Tierra vista desde la Luna · «The Eagle Has Landed» (NASA, 1969)"
+    },
+    {
+     "clip": "clips/v_despegue.mp4",
+     "clipStart": 4,
+     "cue": "la v-2 de peenemunde"
+    }
+   ]
   },
   {
    "say": "Los aviones también cambiaron. En mayo de 1945, ingenieros estadounidenses encontraron en Alemania estudios sobre alas en flecha, inclinadas hacia atrás, que permitían volar más rápido. Esas ideas se usaron en los primeros grandes reactores de la posguerra, como el caza F-86 o el bombardero B-47.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"alas en flecha\">Alas en flecha</div><div class=\"h3 in\" data-cue=\"volar mas rapido\">Más velocidad</div><div class=\"h3 amber in\" data-cue=\"f-86\" style=\"margin-top:30px\">F-86 · B-47</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/me262.jpg",
+     "fx": 0.6
+    },
+    {
+     "clip": "clips/v_reunion.mp4",
+     "clipStart": 8,
+     "cue": "f-86"
+    }
+   ]
   },
   {
    "say": "Gran Bretaña lanzó varias V-2 capturadas en 1945 para estudiarlas. Francia contrató a decenas de ingenieros alemanes para crear sus propios cohetes. Y otros países también buscaron a los técnicos de Hitler.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"gran bretana\">Gran Bretaña: V-2 de prueba</div><div class=\"h3 in\" data-cue=\"francia\">Francia: sus propios cohetes</div><div class=\"h3 amber in\" data-cue=\"otros paises\" style=\"margin-top:30px\">Y otros países…</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_rampa.mp4",
+     "clipStart": 6
+    }
+   ]
   },
   {
    "say": "El ingeniero aeronáutico Kurt Tank, creador del caza Focke-Wulf 190, se fue a la Argentina de Perón, donde diseñó un caza a reacción. Después trabajó en la India. En los años sesenta, científicos alemanes ayudaron a Egipto a fabricar misiles, hasta que los servicios secretos israelíes empezaron a amenazarlos.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"kurt tank\">Kurt Tank</div><div class=\"h3 in\" data-cue=\"argentina de peron\">Argentina · India</div><div class=\"h3 red in\" data-cue=\"egipto\" style=\"margin-top:30px\">Egipto: misiles con técnicos alemanes</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/tank.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Kurt Tank",
+      "role": "Ingeniero aeronáutico"
+     },
+     "cue": "kurt tank"
+    },
+    {
+     "img": "img/tank_peron.jpg",
+     "cap": "Kurt Tank con Perón en Argentina",
+     "cue": "argentina de peron"
+    },
+    {
+     "clip": "clips/v_bunker.mp4",
+     "clipStart": 5,
+     "cue": "egipto"
+    }
+   ]
   },
   {
    "say": "¿Y España? La España de Franco, que había sido aliada de Hitler aunque no entrara en la guerra, acogió a varios ingenieros alemanes famosos. Uno de ellos fue Willy Messerschmitt, el creador del caza más fabricado de la Luftwaffe.",
    "mood": "inquietud",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"y espana\">¿Y España?</div><div class=\"h3 in\" data-cue=\"willy messerschmitt\">Willy Messerschmitt</div><div class=\"h3 amber in\" data-cue=\"el caza mas fabricado\" style=\"margin-top:30px\">Creador del Bf 109</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "imgs": [
+    {
+     "img": "img/messerschmitt.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Willy Messerschmitt",
+      "role": "Ingeniero aeronáutico"
+     },
+     "cue": "willy messerschmitt"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Desde principios de los años cincuenta, Messerschmitt trabajó para la empresa Hispano Aviación, en Sevilla. Allí diseñó el HA-200 Saeta, que voló en 1955: uno de los primeros aviones a reacción diseñados y fabricados en España.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"hispano aviacion\">Hispano Aviación · Sevilla</div><div class=\"h2 tw in\" data-cue=\"ha-200 saeta\">HA-200 Saeta</div><div class=\"date in\" data-cue=\"que volo en 1955\" style=\"margin-top:30px\">1955</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/saeta.jpg",
+     "cap": "Un HA-200 Saeta en San Juan de Aznalfarache (Sevilla)"
+    }
+   ]
   },
   {
    "say": "Su siguiente proyecto, un caza supersónico llamado HA-300, no se terminó en España: acabó en Egipto, donde se probó en los años sesenta. Y en Madrid, otro gran nombre alemán, Claude Dornier, abrió una oficina técnica donde diseñó una avioneta que luego fabricó la empresa española CASA.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"ha-300\">HA-300 → Egipto</div><div class=\"h3 in\" data-cue=\"claude dornier\">Claude Dornier en Madrid</div><div class=\"h3 amber in\" data-cue=\"casa\" style=\"margin-top:30px\">Fabricada por CASA</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/saeta.jpg",
+     "fx": 0.6
+    },
+    {
+     "clip": "clips/v_reunion.mp4",
+     "clipStart": 3,
+     "cue": "claude dornier"
+    }
+   ]
   },
   {
    "say": "Hay una historia todavía más curiosa. España había comprado a Alemania la licencia para fabricar el Messerschmitt 109. Como faltaban motores alemanes, acabó montándoles motores británicos Rolls-Royce Merlin, los mismos de los Spitfire que lucharon contra ellos. Se llamaron Buchón.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"messerschmitt 109\">Messerschmitt 109 fabricado en España</div><div class=\"h3 in\" data-cue=\"rolls-royce merlin\">+ motor Rolls-Royce Merlin</div><div class=\"h2 amber tw in\" data-cue=\"buchon\" style=\"margin-top:30px\">El Buchón</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/buchon2.jpg",
+     "cap": "Un HA-1112 Buchón"
+    },
+    {
+     "img": "img/buchon.jpg",
+     "cap": "Buchones en formación",
+     "cue": "buchon"
+    }
+   ]
   },
   {
    "say": "El Ejército del Aire los usó hasta 1965. Después, los productores de la película «La batalla de Inglaterra», de 1969, compraron varios para hacer de cazas alemanes. Muchos aviones nazis que se ven en el cine son, en realidad, españoles.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"hasta 1965\">En servicio hasta 1965</div><div class=\"h2 tw in\" data-cue=\"la batalla de inglaterra\">«La batalla de Inglaterra» (1969)</div><div class=\"h3 amber in\" data-cue=\"en realidad, espanoles\" style=\"margin-top:30px\">Aviones «nazis»… españoles</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/buchon.jpg",
+     "fx": 0.4
+    }
+   ]
   },
   {
    "say": "En 1947, un tribunal militar estadounidense juzgó en Dachau a 19 responsables del campo de Dora: guardias de las SS, presos con cargos y un directivo de la fábrica. Solo uno fue condenado a muerte. Los ingenieros de los cohetes no se sentaron en el banquillo.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1947\">1947 · Dachau</div><div class=\"h3 in\" data-cue=\"19 responsables\">Juicio de Dora: 19 acusados</div><div class=\"h2 red tw in\" data-cue=\"no se sentaron en el banquillo\" style=\"margin-top:30px\">Los ingenieros, ni juzgados</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/k_sala.mp4",
+     "cap": "Un tribunal militar aliado · noticiario de EE. UU."
+    }
+   ]
   },
   {
    "say": "Hoy, en la entrada de los túneles de Dora, hay un memorial. Los visitantes pueden ver restos de cohetes oxidados en la oscuridad, y las listas con los nombres de los presos que murieron allí.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"hay un memorial\">Memorial de Mittelbau-Dora</div><div class=\"h3 dim in\" data-cue=\"los nombres de los presos\" style=\"margin-top:30px\">Los nombres de los presos</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/dora.jpg",
+     "fx": 0.6,
+     "cap": "Memorial de Mittelbau-Dora"
+    }
+   ]
   },
   {
    "say": "En Huntsville, en Estados Unidos, el centro espacial exhibe con orgullo un Saturno V. Durante décadas, sus visitantes no oyeron hablar de Dora. Hoy los museos de la NASA y del Smithsonian ya cuentan esa parte de la historia.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"huntsville\">Huntsville · Saturno V</div><div class=\"h3 red in\" data-cue=\"no oyeron hablar de dora\">Décadas sin hablar de Dora</div><div class=\"h3 amber in\" data-cue=\"ya cuentan esa parte\" style=\"margin-top:30px\">Hoy ya se cuenta</div></div>",
-   "bg": "img/saturno.jpg"
+   "bg": "img/saturno.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_torre.mp4",
+     "clipStart": 5
+    },
+    {
+     "clip": "clips/a_bandera.mp4",
+     "cap": "En la Luna · «The Eagle Has Landed» (NASA, 1969)",
+     "cue": "ya cuentan esa parte"
+    }
+   ]
   },
   {
    "say": "Von Braun murió en 1977 sin haber respondido nunca de verdad por lo que pasó en los túneles. Fue un genio que llevó al ser humano a la Luna. Y también un hombre que aceptó que miles de personas murieran para que sus cohetes despegaran.",
    "mood": "melancolia",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"murio en 1977\">1912-1977</div><div class=\"h3 in\" data-cue=\"a la luna\">Llevó al ser humano a la Luna</div><div class=\"h2 red tw in\" data-cue=\"miles de personas murieran\" style=\"margin-top:30px\">Y aceptó la muerte de miles</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "imgs": [
+    {
+     "img": "img/braun_1959.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Wernher von Braun",
+      "role": "1912-1977"
+     }
+    },
+    {
+     "clip": "clips/a_luna.mp4",
+     "cap": "En la Luna · «The Eagle Has Landed» (NASA, 1969)",
+     "cue": "a la luna"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Los vencedores se repartieron las armas y los cerebros de la Alemania nazi. Gracias a ellos llegaron los misiles nucleares, los satélites y los viajes al espacio. Pero casi nadie se acordó de los presos que habían levantado esos cohetes en la oscuridad.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"se repartieron\">Se repartieron armas y cerebros</div><div class=\"h3 dim in\" data-cue=\"misiles nucleares\">Misiles · satélites · espacio</div><div class=\"h2 red tw in\" data-cue=\"casi nadie se acordo\" style=\"margin-top:30px\">Y olvidaron a los presos</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/tunel.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/tunel.jpg",
+     "fx": 0.7
+    },
+    {
+     "clip": "clips/a_despegue2.mp4",
+     "cue": "misiles nucleares"
+    }
+   ]
   },
   {
    "say": "Porque la ciencia puede llevarnos a la Luna. Pero también puede construirse sobre el sufrimiento de otros, si nadie pregunta a qué precio.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"la ciencia puede llevarnos\">La ciencia puede llevarnos a la Luna.<br>Pero también puede construirse sobre el sufrimiento de otros.</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/braun_1959.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_tierra2.mp4"
+    }
+   ]
   },
   {
    "say": "En el próximo capítulo nos hacemos una pregunta incómoda: ¿y si Alemania hubiera ganado la guerra? No con fantasías, sino con los planes reales que los nazis escribieron para Europa. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿crees que Estados Unidos hizo bien en contratar a Von Braun?",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">¿Y si Alemania hubiera ganado?</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: Smithsonian National Air and Space Museum (Michael Neufeld), USHMM, Memorial de Mittelbau-Dora, NASA, Encyclopaedia Britannica, US National Archives (Operación Paperclip). Imágenes: NASA, US Army, Bundesarchiv, Imperial War Museums y Wikimedia Commons (créditos en la descripción).</div></div>",
-   "bg": "img/v2.jpg"
+   "bg": "img/v2.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_despegue.mp4",
+     "clipStart": 6
+    }
+   ]
   }
  ],
  "thumb": {
