@@ -6,7 +6,7 @@
 import json, os
 here = os.path.dirname(os.path.abspath(__file__))
 has = lambda n: os.path.exists(os.path.join(here, 'img', n + '.jpg'))
-FB = 'playa'
+FB = 'omaha'
 
 S = []
 def sc(say, mood='inquietud', **kw):

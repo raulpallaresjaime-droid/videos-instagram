@@ -37,7 +37,7 @@
    "mood": "melancolia",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 18</div><div class=\"h1 in\" data-cue=\"las 24 horas\">Día D</div><div class=\"date in\" data-cue=\"cada metro de arena\" style=\"margin-top:30px\">Las 24 horas que decidieron Europa</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "imgs": [
     {
      "img": "img/omaha.jpg",
@@ -54,7 +54,7 @@
    "say": "En 1944, Alemania llevaba casi cuatro años ocupando Francia. En el este, el Ejército Rojo avanzaba desde Stalingrado y Kursk. Stalin llevaba dos años pidiendo a británicos y estadounidenses que abrieran un segundo frente en el oeste.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"ocupando francia\">Francia ocupada desde 1940</div><div class=\"h3 in\" data-cue=\"stalingrado y kursk\">El este: Stalingrado · Kursk</div><div class=\"h2 red tw in\" data-cue=\"un segundo frente\" style=\"margin-top:30px\">«¡Un segundo frente!»</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -67,7 +67,7 @@
    "say": "Los aliados ya habían desembarcado en el norte de África, en Sicilia y en Italia. Pero para llegar a Berlín había que cruzar el Canal de la Mancha y entrar en Francia. El plan se llamó Operación Overlord. Su primera fase, el asalto por mar, Neptuno.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 dim in\" data-cue=\"norte de africa\">África · Sicilia · Italia</div><div class=\"h2 tw in\" data-cue=\"operacion overlord\">Operación Overlord</div><div class=\"h3 in\" data-cue=\"neptuno\" style=\"margin-top:30px\">Fase de asalto: Neptuno</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -81,7 +81,7 @@
    "say": "Al frente pusieron a un general estadounidense que nunca había mandado tropas en combate en primera línea, pero que sabía como nadie poner de acuerdo a gente muy distinta: Dwight Eisenhower.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"dwight eisenhower\">Dwight D. Eisenhower</div><div class=\"h3 in\" data-cue=\"poner de acuerdo\" style=\"margin-top:30px\">Comandante supremo aliado</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "imgs": [
     {
      "img": "img/eisenhower.jpg",
@@ -122,7 +122,7 @@
    "say": "En Normandía, la defensa estaba en manos del mariscal Erwin Rommel, el antiguo «zorro del desierto». Rommel llenó las playas de obstáculos: estacas, erizos de acero, millones de minas. En los campos plantó postes para destrozar planeadores. Los soldados los llamaban «los espárragos de Rommel».",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"erwin rommel\">Erwin Rommel</div><div class=\"h3 in\" data-cue=\"erizos de acero\">Erizos · estacas · minas</div><div class=\"h3 amber in\" data-cue=\"los esparragos de rommel\" style=\"margin-top:30px\">«Los espárragos de Rommel»</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "imgs": [
     {
      "img": "img/rommel.jpg",
@@ -168,7 +168,7 @@
    "say": "Los alemanes sabían que el desembarco llegaría. Lo que no sabían era dónde. El punto más lógico era Calais: el lugar donde el canal es más estrecho, a solo unos 33 kilómetros de Inglaterra.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"lo que no sabian\">¿Dónde?</div><div class=\"h2 tw in\" data-cue=\"calais\">Calais</div><div class=\"h3 dim in\" data-cue=\"unos 33 kilometros\" style=\"margin-top:30px\">A 33 km de Inglaterra</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -182,7 +182,7 @@
    "say": "Los aliados decidieron hacerles creer que sería allí. Fue la Operación Fortitude, uno de los mayores engaños de la historia militar. En el sureste de Inglaterra inventaron un ejército entero que no existía, con carros de combate hinchables, camiones de madera y miles de mensajes de radio falsos.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"operacion fortitude\">Operación Fortitude</div><div class=\"h3 in\" data-cue=\"un ejercito entero\">Un ejército que no existía</div><div class=\"h3 amber in\" data-cue=\"carros de combate hinchables\" style=\"margin-top:30px\">Carros hinchables</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/hinchable.jpg",
    "shade": true,
    "imgs": [
     {
@@ -199,15 +199,36 @@
   {
    "say": "Al frente de ese ejército fantasma pusieron al general George Patton, el que los alemanes consideraban el mejor general aliado. Si Patton estaba en Kent, frente a Calais, el ataque tenía que ir allí.",
    "mood": "tension",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"george patton\">George S. Patton</div><div class=\"h3 in\" data-cue=\"ejercito fantasma\">Jefe del ejército fantasma</div><div class=\"h3 red in\" data-cue=\"frente a calais\" style=\"margin-top:30px\">→ Calais</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/omaha.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/hinchable2.jpg",
+     "cap": "Un carro Sherman hinchable"
+    },
+    {
+     "img": "img/patton.jpg",
+     "fy": 0.25,
+     "who": {
+      "name": "George S. Patton",
+      "role": "General estadounidense"
+     },
+     "cue": "george patton"
+    },
+    {
+     "clip": "clips/u_generales.mp4",
+     "clipStart": 10,
+     "cue": "tenia que ir alli"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Y en el centro del engaño había un español. Juan Pujol García, un barcelonés que se ofreció a los alemanes como espía para poder traicionarlos. Los británicos le pusieron un nombre en clave: Garbo.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"juan pujol garcia\">Juan Pujol García</div><div class=\"h3 in\" data-cue=\"un barcelones\">Barcelonés · agente doble</div><div class=\"h2 amber tw in\" data-cue=\"garbo\" style=\"margin-top:30px\">«Garbo»</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "imgs": [
     {
      "img": "img/pujol.jpg",
@@ -225,19 +246,43 @@
    "say": "Pujol se inventó una red de 27 agentes que no existían, con nombres, familias y problemas personales. Los alemanes le pagaban a todos. Durante años les mandó cientos de informes: mezclaba datos verdaderos, pero inútiles, con mentiras muy bien construidas.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"big amber in\" data-cue=\"27 agentes\">27 agentes</div><div class=\"h3 in\" data-cue=\"que no existian\">que no existían</div><div class=\"h3 dim in\" data-cue=\"mentiras muy bien construidas\" style=\"margin-top:30px\">Verdades inútiles + mentiras útiles</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/omaha.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/u_generales.mp4",
+     "clipStart": 12
+    },
+    {
+     "clip": "clips/u_suministros.mp4",
+     "clipStart": 2,
+     "cue": "cientos de informes"
+    }
+   ]
   },
   {
    "say": "Después del desembarco, Garbo convenció a Berlín de que Normandía era solo una maniobra para despistar, y que el golpe principal seguía llegando por Calais. Hitler mantuvo allí durante semanas a un ejército entero esperando un ataque que nunca llegó.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"solo una maniobra\">Normandía = distracción</div><div class=\"h3 in\" data-cue=\"seguia llegando por calais\">El golpe real: Calais</div><div class=\"h2 red tw in\" data-cue=\"durante semanas\" style=\"margin-top:30px\">Semanas de espera inútil</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/omaha.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/u_muro.mp4",
+     "clipStart": 6,
+     "cap": "Tropas alemanas en la costa (imágenes alemanas) · United News, «D-Day» (1944)"
+    },
+    {
+     "img": "img/muro.jpg",
+     "cue": "durante semanas"
+    }
+   ]
   },
   {
    "say": "Pujol es el único hombre que recibió condecoraciones de los dos bandos: los alemanes le dieron la Cruz de Hierro, y los británicos la Orden del Imperio Británico. Después de la guerra fingió su muerte y desapareció en Venezuela.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"de los dos bandos\">Condecorado por los dos bandos</div><div class=\"h3 dim in\" data-cue=\"cruz de hierro\">Cruz de Hierro · Orden del Imperio Británico</div><div class=\"h3 amber in\" data-cue=\"fingio su muerte\" style=\"margin-top:30px\">Fingió su muerte</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -250,7 +295,7 @@
    "say": "Mientras tanto, el sur de Inglaterra se convirtió en un enorme campamento. Hubo que reunir a cientos de miles de soldados, miles de barcos y aviones, carros, camiones, combustible, munición, comida, hasta mapas de cada tramo de costa.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"un enorme campamento\">Inglaterra, un campamento gigante</div><div class=\"h3 dim in\" data-cue=\"cientos de miles\" style=\"margin-top:30px\">Hombres · barcos · aviones · gasolina · mapas</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -268,7 +313,7 @@
    "say": "Para no depender de un puerto, que los alemanes defenderían o destruirían, los aliados se llevaron uno con ellos: los puertos Mulberry, enormes bloques de hormigón que se remolcarían a través del canal y se montarían frente a la costa.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no depender de un puerto\">Sin puerto…</div><div class=\"h2 tw in\" data-cue=\"los puertos mulberry\">…se llevaron uno</div><div class=\"h3 amber in\" data-cue=\"bloques de hormigon\" style=\"margin-top:30px\">Puertos artificiales de hormigón</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/mulberry.jpg",
    "shade": true,
    "imgs": [
     {
@@ -286,13 +331,22 @@
    "say": "El día elegido era el 5 de junio. Pero el tiempo empeoró: viento, olas, nubes bajas. El meteorólogo jefe, el escocés James Stagg, predijo una breve mejoría para el día 6. Era una apuesta.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">El tiempo</div><div class=\"tl\"><div class=\"e in\" data-cue=\"el dia elegido\"><div class=\"d\">5 junio</div><div class=\"t\">Tormenta: se aplaza</div></div><div class=\"e in\" data-cue=\"una breve mejoria\"><div class=\"d\">6 junio</div><div class=\"t\">Una ventana de buen tiempo</div></div></div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
      "clip": "clips/u_mar.mp4",
      "clipStart": 3,
      "cap": "El canal de la Mancha · United News, «D-Day» (1944)"
+    },
+    {
+     "img": "img/stagg.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "James Stagg",
+      "role": "Meteorólogo jefe del desembarco"
+     },
+     "cue": "james stagg"
     }
    ]
   },
@@ -300,7 +354,7 @@
    "say": "En la madrugada del 5 de junio, Eisenhower escuchó a sus generales y tomó la decisión. Según los testigos, dijo solo unas palabras: de acuerdo, adelante. Ya no había vuelta atrás.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"tomo la decision\">Eisenhower decide</div><div class=\"q in\" data-cue=\"de acuerdo, adelante\" style=\"margin-top:30px\">«De acuerdo. Adelante.»</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "imgs": [
     {
      "img": "img/eisenhower.jpg",
@@ -322,7 +376,7 @@
    "say": "Esa tarde visitó a los paracaidistas estadounidenses que iban a saltar esa misma noche. Los miró a la cara sabiendo que muchos no volverían. Y escribió una nota por si todo salía mal: si el desembarco fracasaba, la culpa sería solo suya.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"visito a los paracaidistas\">Con los paracaidistas</div><div class=\"q in\" data-cue=\"la culpa seria solo suya\" style=\"margin-top:30px\">«La culpa es solo mía»</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -340,7 +394,7 @@
    "say": "A cada soldado le entregaron un mensaje impreso de Eisenhower: «Estáis a punto de embarcar en la Gran Cruzada… Los ojos del mundo están puestos en vosotros». Muchos lo guardaron en el bolsillo del uniforme. Algunos lo conservaron toda la vida.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"la gran cruzada\">«Estáis a punto de embarcar<br>en la Gran Cruzada»</div><div class=\"h3 dim in\" data-cue=\"los ojos del mundo\" style=\"margin-top:30px\">«Los ojos del mundo están puestos en vosotros»</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -358,7 +412,7 @@
    "say": "Al otro lado, los alemanes se relajaron. Con aquel tiempo, pensaban, nadie se atrevería a cruzar. Rommel se fue a Alemania: el 6 de junio era el cumpleaños de su mujer. Varios jefes alemanes estaban fuera de sus puestos, en unas maniobras.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"nadie se atreveria\">«Con este tiempo, nadie cruzará»</div><div class=\"h2 tw in\" data-cue=\"rommel se fue a alemania\">Rommel, en casa</div><div class=\"h3 amber in\" data-cue=\"el cumpleanos de su mujer\" style=\"margin-top:30px\">Cumpleaños de su mujer</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "imgs": [
     {
      "img": "img/rommel.jpg",
@@ -380,7 +434,7 @@
    "say": "Esa noche, la radio británica emitió unos versos del poeta Verlaine: «Los largos sollozos de los violines del otoño…». Era un mensaje en clave para la Resistencia francesa. Significaba que el desembarco empezaba en horas. Cientos de sabotajes cortaron vías de tren y líneas de teléfono.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"los largos sollozos\">«Los largos sollozos<br>de los violines del otoño…»</div><div class=\"h3 amber in\" data-cue=\"la resistencia francesa\" style=\"margin-top:30px\">Mensaje para la Resistencia</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -398,7 +452,7 @@
    "say": "Pasada la medianoche, los primeros en llegar fueron los paracaidistas. Unos 24.000 hombres, en aviones y planeadores, tenían que caer detrás de las playas para tomar puentes y cruces y frenar los contraataques.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"pasada la medianoche\">Pasada la medianoche</div><div class=\"big in\" data-cue=\"unos 24.000\">24.000</div><div class=\"h3 in\" data-cue=\"detras de las playas\" style=\"margin-top:30px\">paracaidistas tras las playas</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -421,13 +475,25 @@
    "say": "Un grupo de planeadores británicos aterrizó a pocos metros de un puente sobre el canal de Caen. En unos diez minutos lo tomaron. Hoy se llama el puente Pegasus, por el emblema de aquellos soldados.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"planeadores britanicos\">Planeadores británicos</div><div class=\"h2 tw in\" data-cue=\"el puente pegasus\">El puente Pegasus</div><div class=\"h3 amber in\" data-cue=\"en unos diez minutos\" style=\"margin-top:30px\">Tomado en minutos</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/pegasus.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/planeadores.jpg",
+     "cap": "Planeadores Horsa junto al puente del canal de Caen (IWM)"
+    },
+    {
+     "img": "img/pegasus.jpg",
+     "cap": "El puente Pegasus, junio de 1944 (IWM)",
+     "cue": "hoy se llama"
+    }
+   ]
   },
   {
    "say": "Los estadounidenses lo tuvieron más difícil. Con las nubes y el fuego antiaéreo, muchos pilotos soltaron a sus hombres lejos de donde tocaba. Los paracaidistas acabaron dispersos por los pantanos y los campos, solos o en pequeños grupos, buscándose en la oscuridad.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"lejos de donde tocaba\">Saltos fuera de sitio</div><div class=\"h3 red in\" data-cue=\"dispersos\" style=\"margin-top:30px\">Dispersos en la noche</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -445,7 +511,19 @@
    "say": "Uno de ellos, John Steele, quedó colgado de la torre de la iglesia de Sainte-Mère-Église, en mitad del combate. Se hizo el muerto durante horas. Sobrevivió. Aquel pueblo fue uno de los primeros de Francia en ser liberados.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"sainte-mere-eglise\">Sainte-Mère-Église</div><div class=\"h3 in\" data-cue=\"john steele\">John Steele, colgado del campanario</div><div class=\"h3 amber in\" data-cue=\"uno de los primeros\" style=\"margin-top:30px\">Uno de los primeros pueblos libres</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/iglesia.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/iglesia.jpg",
+     "cap": "Sainte-Mère-Église hoy, con un paracaidista de recuerdo en el campanario"
+    },
+    {
+     "clip": "clips/u_paracaidas.mp4",
+     "clipStart": 8,
+     "cue": "uno de los primeros"
+    }
+   ]
   },
   {
    "say": "Mientras tanto, en el mar, avanzaba la mayor flota de la historia: unos 7.000 barcos y embarcaciones de todos los tamaños, desde acorazados hasta lanchas de desembarco. Cuando amaneció, los soldados alemanes de la costa vieron el horizonte lleno de barcos.",
@@ -469,7 +547,7 @@
    "say": "Los acorazados abrieron fuego contra la costa. Miles de aviones bombardearon las defensas. El desembarco se repartió en cinco playas con nombre en clave: Utah y Omaha para los estadounidenses; Gold y Sword para los británicos; Juno para los canadienses.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"utah y omaha\">Utah · Omaha (EE. UU.)</div><div class=\"h3 in\" data-cue=\"gold y sword\">Gold · Sword (Reino Unido)</div><div class=\"h3 in\" data-cue=\"juno\">Juno (Canadá)</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -535,6 +613,15 @@
      "clipStart": 3
     },
     {
+     "img": "img/bradley.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Omar Bradley",
+      "role": "General, jefe del 1.er Ejército de EE. UU."
+     },
+     "cue": "omar bradley"
+    },
+    {
      "img": "img/omaha.jpg",
      "cue": "pequenos grupos"
     }
@@ -562,7 +649,7 @@
    "say": "Muy cerca, 225 rangers escalaron con cuerdas y escaleras un acantilado de 30 metros, la Pointe du Hoc, para destruir unos cañones alemanes. Arriba descubrieron que los habían movido. Los encontraron en un huerto cercano y los inutilizaron. Dos días después, solo unos 90 seguían en condiciones de combatir.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"la pointe du hoc\">Pointe du Hoc</div><div class=\"h3 in\" data-cue=\"225 rangers\">225 rangers · acantilado de 30 m</div><div class=\"h3 red in\" data-cue=\"solo unos 90\" style=\"margin-top:30px\">Dos días después: unos 90 en pie</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/hoc.jpg",
    "shade": true,
    "imgs": [
     {
@@ -580,7 +667,7 @@
    "say": "En Utah, la corriente empujó las lanchas lejos del punto previsto, y eso fue una suerte: allí las defensas eran más débiles. Desembarcaron unos 23.000 hombres con menos de 200 bajas. Entre los primeros iba un general de 56 años con bastón, Theodore Roosevelt hijo, el hijo del antiguo presidente.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"en utah\">Utah</div><div class=\"h3 in\" data-cue=\"unos 23.000\">23.000 hombres · menos de 200 bajas</div><div class=\"h3 amber in\" data-cue=\"theodore roosevelt\" style=\"margin-top:30px\">Theodore Roosevelt Jr., 56 años, con bastón</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -597,7 +684,7 @@
    "say": "En Gold y en Sword, los británicos usaron carros especiales, los «funnies» del general Hobart: carros que limpiaban minas con cadenas giratorias, que lanzaban puentes o que tendían alfombras sobre la arena blanda.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"gold y en sword\">Gold · Sword</div><div class=\"h3 amber in\" data-cue=\"funnies\">Los «funnies» de Hobart</div><div class=\"h3 in\" data-cue=\"cadenas giratorias\" style=\"margin-top:30px\">Desminado · puentes · alfombras</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -621,6 +708,12 @@
     {
      "img": "img/commandos.jpg",
      "cap": "Comandos del n.º 4 (con los franceses de Kieffer) hacia Ouistreham (IWM)"
+    },
+    {
+     "img": "img/kieffer.jpg",
+     "fy": 0.3,
+     "cap": "Estatua de Philippe Kieffer en Ouistreham",
+     "cue": "philippe kieffer"
     }
    ]
   },
@@ -646,8 +739,7 @@
    "say": "¿Y los alemanes? Su respuesta fue lenta. Las mejores divisiones de carros estaban en la reserva, y solo Hitler podía darles la orden de moverse. Hitler dormía, y sus generales no se atrevieron a despertarlo con noticias que todavía parecían confusas.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"su respuesta fue lenta\">Respuesta lenta</div><div class=\"h3 in\" data-cue=\"solo hitler\">Solo Hitler puede mover los carros</div><div class=\"h2 red tw in\" data-cue=\"hitler dormia\" style=\"margin-top:30px\">Hitler dormía</div></div>",
-   "bg": "img/playa.jpg",
-   "side": "right",
+   "bg": "img/omaha.jpg",
    "imgs": [
     {
      "clip": "clips/u_bunker.mp4",
@@ -662,13 +754,14 @@
      },
      "cue": "solo hitler"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Cuando por fin llegó la orden, ya era por la tarde. Los carros avanzaban de día bajo los cazabombarderos aliados, que dominaban el cielo. Solo una división atacó con fuerza el primer día, y no llegó al mar.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"ya era por la tarde\">La orden llega por la tarde</div><div class=\"h3 in\" data-cue=\"dominaban el cielo\">Cielo aliado</div><div class=\"h3 red in\" data-cue=\"no llego al mar\" style=\"margin-top:30px\">No llegaron al mar</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -683,17 +776,26 @@
    "say": "Muchos defensores de la costa no eran alemanes. En el Muro del Atlántico había prisioneros soviéticos, polacos o georgianos obligados a vestir el uniforme alemán. Algunos soldados aliados se quedaron asombrados al capturar a enemigos que no hablaban alemán.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no eran alemanes\">No todos eran alemanes</div><div class=\"h3 dim in\" data-cue=\"prisioneros sovieticos\">Soviéticos · polacos · georgianos</div><div class=\"h3 amber in\" data-cue=\"no hablaban aleman\" style=\"margin-top:30px\">Ni siquiera hablaban alemán</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/omaha.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/u_muro.mp4",
+     "clipStart": 9,
+     "cap": "Soldados del ejército alemán en la costa (imágenes alemanas) · United News, «D-Day» (1944)"
+    }
+   ]
   },
   {
    "say": "Al caer la noche del 6 de junio, unos 156.000 soldados aliados habían llegado a Francia por mar y por aire. No habían cumplido todos los objetivos: Caen, que debía caer el primer día, resistiría más de un mes. Pero estaban en tierra. Y ya nadie podría echarlos.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"unos 156.000\">156.000</div><div class=\"h3 in\" data-cue=\"por mar y por aire\">soldados aliados en Francia</div><div class=\"h2 amber tw in\" data-cue=\"ya nadie podria echarlos\" style=\"margin-top:30px\">Ya nadie podría echarlos</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
      "clip": "clips/u_vehiculos.mp4",
+     "clipStart": 4,
      "cap": "Vehículos en la playa · United News, «D-Day» (1944)"
     },
     {
@@ -707,7 +809,7 @@
    "say": "El precio fue enorme. Ese día, los aliados sufrieron unas 10.000 bajas, de ellas más de 4.400 muertos. Los alemanes perdieron entre 4.000 y 9.000 hombres; nadie lo sabe con exactitud.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"unas 10.000 bajas\">≈ 10.000 bajas aliadas</div><div class=\"big red in\" data-cue=\"mas de 4.400\">4.400 muertos</div><div class=\"h3 dim in\" data-cue=\"entre 4.000 y 9.000\" style=\"margin-top:30px\">Alemanes: 4.000-9.000</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/cementerio.jpg",
    "shade": true,
    "imgs": [
     {
@@ -724,13 +826,25 @@
    "say": "Y hay unas víctimas que casi nunca se recuerdan: los civiles franceses. Solo el Día D murieron unos 3.000, sobre todo por los bombardeos aliados. En toda la batalla de Normandía, unos 20.000. Ciudades como Caen, Saint-Lô o Le Havre quedaron casi borradas del mapa.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"los civiles franceses\">Civiles franceses</div><div class=\"h2 red in\" data-cue=\"unos 3.000\">≈ 3.000 el Día D · ≈ 20.000 en Normandía</div><div class=\"h3 dim in\" data-cue=\"caen, saint-lo\" style=\"margin-top:30px\">Caen · Saint-Lô · Le Havre</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/caen.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/caen.jpg",
+     "cap": "Caen en ruinas, julio de 1944 (IWM)"
+    },
+    {
+     "clip": "clips/u_explosiones.mp4",
+     "clipStart": 8,
+     "cue": "casi borradas"
+    }
+   ]
   },
   {
    "say": "En las semanas siguientes llegaron los puertos artificiales, y con ellos un río de hombres y material. A finales de junio ya habían desembarcado unos 850.000 soldados y casi 150.000 vehículos.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"los puertos artificiales\">Llegan los puertos Mulberry</div><div class=\"big in\" data-cue=\"unos 850.000\">850.000</div><div class=\"h3 in\" data-cue=\"150.000 vehiculos\" style=\"margin-top:30px\">soldados · 150.000 vehículos</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/mulberry.jpg",
    "shade": true,
    "imgs": [
     {
@@ -753,67 +867,170 @@
    "say": "Pero la batalla de Normandía fue larga y dura. Los campos de setos, el famoso «bocage», eran trampas perfectas para los defensores. Hasta finales de julio los aliados no lograron romper el frente.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"larga y dura\">Una batalla larga</div><div class=\"h2 tw in\" data-cue=\"bocage\">El bocage</div><div class=\"h3 red in\" data-cue=\"finales de julio\" style=\"margin-top:30px\">Ruptura: finales de julio</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/omaha.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/u_explosiones.mp4",
+     "clipStart": 10,
+     "cue": "trampas perfectas"
+    },
+    {
+     "clip": "clips/u_humo.mp4",
+     "clipStart": 4,
+     "cue": "finales de julio"
+    }
+   ]
   },
   {
    "say": "En agosto, el ejército alemán en Normandía quedó cercado cerca de Falaise. Decenas de miles de alemanes fueron capturados. El camino a París estaba abierto.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en agosto\">Agosto de 1944</div><div class=\"h2 tw in\" data-cue=\"falaise\">La bolsa de Falaise</div><div class=\"h3 amber in\" data-cue=\"el camino a paris\" style=\"margin-top:30px\">Camino a París</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/omaha.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/u_aviones.mp4",
+     "clipStart": 7
+    },
+    {
+     "img": "img/caen.jpg",
+     "cue": "decenas de miles"
+    }
+   ]
   },
   {
    "say": "Y aquí aparece otra historia española. El 24 de agosto por la noche, los primeros blindados aliados que entraron en París eran de la Nueve, la novena compañía de la división del general Leclerc. Casi todos sus soldados eran republicanos españoles que habían perdido la Guerra Civil.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 24 de agosto\">24 de agosto de 1944</div><div class=\"h2 tw in\" data-cue=\"la nueve\">La Nueve</div><div class=\"h3 amber in\" data-cue=\"republicanos espanoles\" style=\"margin-top:30px\">Republicanos españoles</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/paris.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/paris.jpg",
+     "cap": "París, agosto de 1944"
+    },
+    {
+     "clip": "clips/u_vehiculos.mp4",
+     "clipStart": 2,
+     "cue": "republicanos espanoles"
+    }
+   ]
   },
   {
    "say": "Sus semiorugas llevaban pintados nombres de batallas de la guerra de España: Guadalajara, Teruel, Ebro, Madrid, Guernica. Para ellos, liberar París era el primer paso para volver a liberar España. Ese segundo paso nunca llegó.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"guadalajara\">Guadalajara · Teruel · Ebro · Madrid · Guernica</div><div class=\"h2 tw in\" data-cue=\"el primer paso\">El primer paso…</div><div class=\"h3 red in\" data-cue=\"nunca llego\" style=\"margin-top:30px\">…el segundo nunca llegó</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/paris.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/u_embarque.mp4",
+     "clipStart": 9
+    },
+    {
+     "img": "img/paris.jpg",
+     "cue": "el primer paso"
+    }
+   ]
   },
   {
    "say": "El 25 de agosto, París quedó libre. Menos de tres meses después del Día D, casi toda Francia estaba liberada. Desde el este y desde el oeste, Alemania estaba ya cercada.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"el 25 de agosto\">25 de agosto de 1944</div><div class=\"h2 amber tw in\" data-cue=\"paris quedo libre\">París, libre</div><div class=\"h3 in\" data-cue=\"alemania estaba ya cercada\" style=\"margin-top:30px\">Alemania, entre dos frentes</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/paris.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/paris.jpg",
+     "cap": "Multitud en los Campos Elíseos, agosto de 1944"
+    },
+    {
+     "clip": "clips/u_flota.mp4",
+     "clipStart": 8,
+     "cue": "alemania estaba ya cercada"
+    }
+   ]
   },
   {
    "say": "Hoy, sobre la playa de Omaha, en Colleville-sur-Mer, hay un cementerio con más de 9.300 cruces y estrellas de David blancas, alineadas sobre la hierba frente al mar.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"colleville-sur-mer\">Colleville-sur-Mer</div><div class=\"h3 in\" data-cue=\"mas de 9.300\">+9.300 tumbas</div><div class=\"h3 dim in\" data-cue=\"frente al mar\" style=\"margin-top:30px\">frente al mar</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/cementerio.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/cementerio.jpg",
+     "cap": "Cementerio estadounidense de Colleville-sur-Mer"
+    }
+   ]
   },
   {
    "say": "Cerca hay cementerios británicos, canadienses, polacos. Y también alemanes: en La Cambe descansan más de 21.000 soldados alemanes. Muchos eran chicos de 18 o 19 años.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"britanicos, canadienses\">Británicos · canadienses · polacos</div><div class=\"h2 tw in\" data-cue=\"la cambe\">La Cambe</div><div class=\"h3 dim in\" data-cue=\"mas de 21.000\" style=\"margin-top:30px\">+21.000 soldados alemanes</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/lacambe.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/lacambe.jpg",
+     "cap": "Cementerio militar alemán de La Cambe",
+     "cue": "la cambe"
+    }
+   ]
   },
   {
    "say": "Cada 6 de junio, los últimos veteranos, ya centenarios, vuelven a esas playas. Cada año son menos. En 2024, en el 80 aniversario, apenas unas decenas pudieron hacer el viaje.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"cada 6 de junio\">Cada 6 de junio</div><div class=\"h2 amber tw in\" data-cue=\"cada ano son menos\" style=\"margin-top:30px\">Cada año son menos</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/omaha.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/u_mar.mp4",
+     "clipStart": 10
+    },
+    {
+     "img": "img/omaha.jpg",
+     "cue": "cada ano son menos"
+    }
+   ]
   },
   {
    "say": "El Día D no ganó la guerra en un solo día. Pero en esas 24 horas se decidió que Europa occidental no sería liberada solo por el Ejército Rojo, y que la Europa de la posguerra tendría dos mitades.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"en un solo dia\">No ganó la guerra en un día</div><div class=\"h2 tw in\" data-cue=\"dos mitades\" style=\"margin-top:30px\">Pero dibujó la Europa de la posguerra</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/omaha.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/u_soldados.mp4",
+     "clipStart": 4
+    },
+    {
+     "clip": "clips/u_flota.mp4",
+     "clipStart": 5,
+     "cue": "dos mitades"
+    }
+   ]
   },
   {
    "say": "Porque la libertad de un continente se ganó, metro a metro, en unas pocas playas de arena. Y la pagaron, sobre todo, chicos de veinte años.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"la libertad de un continente\">La libertad de un continente se ganó, metro a metro,<br>en unas pocas playas de arena.</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/cementerio.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/cementerio.jpg"
+    }
+   ]
   },
   {
    "say": "En el próximo capítulo: qué pasó con las armas secretas de Hitler cuando acabó la guerra. De los cohetes V-2 a la NASA, y su rastro en España. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿conocías la historia de Garbo o de la Nueve?",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">Las armas nazis</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: The National WWII Museum, Naval History and Heritage Command, American Battle Monuments Commission, MI5 (agente Garbo), Mémorial de Caen, Ayuntamiento de París (La Nueve), Encyclopaedia Britannica. Imágenes: US Army, US Navy, US Coast Guard, NARA, Imperial War Museums y Wikimedia Commons (créditos en la descripción).</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
