@@ -137,7 +137,7 @@ sc("Años después lo contó en sus libros. Describió aquellos diez días en la
 sc("Mientras tanto, el 60.º Ejército soviético combatía alrededor de la ciudad de Oswiecim, el nombre polaco de Auschwitz. Los alemanes se defendían en las carreteras y los bosques. "
    "En los combates de aquellos días murieron 231 soldados soviéticos, según el Memorial de Auschwitz.", T,
    bg='frente',
-   html=H('left', ('date', 'el 60.', '60.º Ejército soviético'), ('h3', 'oswiecim', 'Oświęcim = Auschwitz'),
+   html=H('left', ('date', 'el 60.', '60.º Ejército soviético'), ('h3', 'oswiecim', 'Oswiecim = Auschwitz'),
           ('h2 red tw', '231 soldados', '231 soldados soviéticos muertos', G)))
 sc("La mañana del 27 de enero, los primeros soldados llegaron a Monowitz. Por la tarde, a Birkenau y al campo principal. "
    "No era una operación para liberar un campo: para ellos, era un punto más en el mapa de su avance.", T,
@@ -315,7 +315,7 @@ sc("En el próximo capítulo cambiamos de frente: el 6 de junio de 1944, las pla
    html='<div class="ov center"><div class="tag in" data-t="0.2">Próximo capítulo</div><div class="h2 in tw" data-t="0.4">Día D</div>'
         '<div class="rule in" data-t="0.6"></div><div class="h3 dim in" data-cue="suscribete">Suscríbete para no perdértelo</div>'
         '<div class="who in" data-cue="suscribete" data-d="1.5" style="font-size:24px;margin-top:80px">Fuentes: Memorial y Museo de Auschwitz-Birkenau, USHMM, Yad Vashem, '
-        'Franciszek Piper («Ilu ludzi zginęło w KL Auschwitz», 1992), Primo Levi («Si esto es un hombre», «La tregua»). '
+        'Franciszek Piper (1992), Primo Levi («Si esto es un hombre», «La tregua»). '
         'Imágenes: Memorial de Auschwitz, USHMM, NARA y Wikimedia Commons (créditos en la descripción).</div></div>')
 
 spec = dict(title='La liberación de Auschwitz', brand='Sombras del 39', voice='hyKxCTlAqtnW188CgltM', model='eleven_v4',

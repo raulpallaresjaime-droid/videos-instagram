@@ -151,7 +151,18 @@
    "say": "Algunos de aquellos hombres enterraron cerca de los crematorios botellas y latas con notas escritas a escondidas. Contaban lo que habían visto, para que alguien lo encontrara algún día. Varios de esos manuscritos aparecieron después de la guerra.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"botellas y latas\">Notas enterradas en latas</div><div class=\"h2 amber tw in\" data-cue=\"para que alguien lo encontrara\" style=\"margin-top:30px\">«Para que alguien lo encuentre»</div></div>",
-   "bg": "img/puerta.jpg"
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/ruinas.jpg",
+     "cap": "Ruinas de los crematorios de Birkenau"
+    },
+    {
+     "img": "img/pruebas.jpg",
+     "cue": "aparecieron despues"
+    }
+   ]
   },
   {
    "say": "El 17 de enero de 1945 se pasó en Auschwitz la última lista. Ese día había en el complejo y sus subcampos unos 67.000 presos. Esa misma noche empezó la evacuación.",
@@ -211,13 +222,38 @@
    "say": "Las SS disparaban a quien se quedaba atrás. Los supervivientes contaban que, durante días, el camino quedó marcado por los que caían. Por eso aquellas columnas se recuerdan con un nombre terrible: las marchas de la muerte.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"disparaban\">Quien se quedaba atrás…</div><div class=\"h1 red in\" data-cue=\"las marchas de la muerte\" style=\"margin-top:30px\">Las marchas de la muerte</div></div>",
-   "bg": "img/puerta.jpg"
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_sup_salen.mp4",
+     "clipStart": 2
+    },
+    {
+     "clip": "clips/a_mujer_manta.mp4",
+     "clipStart": 3,
+     "cue": "las marchas de la muerte"
+    }
+   ]
   },
   {
    "say": "En las estaciones los subieron a vagones de mercancías abiertos, sin comida, bajo la nieve, rumbo a otros campos: Gross-Rosen, Buchenwald, Mauthausen, Bergen-Belsen. Se calcula que en la evacuación de Auschwitz murieron hasta 15.000 personas.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"vagones de mercancias abiertos\">Vagones abiertos</div><div class=\"h3 dim in\" data-cue=\"gross-rosen\">Gross-Rosen · Buchenwald · Mauthausen · Bergen-Belsen</div><div class=\"h2 red tw in\" data-cue=\"hasta 15.000\" style=\"margin-top:30px\">Hasta 15.000 muertos</div></div>",
-   "bg": "img/puerta.jpg"
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_via_tren.mp4",
+     "clipStart": 2,
+     "cap": "La vía de Birkenau · Película soviética de la liberación de Auschwitz (1945)"
+    },
+    {
+     "clip": "clips/a_sup_nieve.mp4",
+     "clipStart": 3,
+     "cue": "hasta 15.000"
+    }
+   ]
   },
   {
    "say": "En el campo se quedaron los que no podían andar: unos 9.000 enfermos, agotados, niños. Las SS los dejaron atrás pensando que morirían solos. Hubo órdenes de matarlos, y en algunos lugares los guardias asesinaron a cientos antes de huir. Pero no hubo tiempo para acabar con todos.",
@@ -317,7 +353,7 @@
   {
    "say": "Mientras tanto, el 60.º Ejército soviético combatía alrededor de la ciudad de Oswiecim, el nombre polaco de Auschwitz. Los alemanes se defendían en las carreteras y los bosques. En los combates de aquellos días murieron 231 soldados soviéticos, según el Memorial de Auschwitz.",
    "mood": "tension",
-   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 60.\">60.º Ejército soviético</div><div class=\"h3 in\" data-cue=\"oswiecim\">Oświęcim = Auschwitz</div><div class=\"h2 red tw in\" data-cue=\"231 soldados\" style=\"margin-top:30px\">231 soldados soviéticos muertos</div></div>",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 60.\">60.º Ejército soviético</div><div class=\"h3 in\" data-cue=\"oswiecim\">Oswiecim = Auschwitz</div><div class=\"h2 red tw in\" data-cue=\"231 soldados\" style=\"margin-top:30px\">231 soldados soviéticos muertos</div></div>",
    "bg": "img/puerta.jpg",
    "shade": true,
    "imgs": [
@@ -356,12 +392,22 @@
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"ivan martyniushkin\">Iván Martyniushkin</div><div class=\"h3 in\" data-cue=\"de 21 anos\">Teniente · 21 años</div><div class=\"h3 red in\" data-cue=\"consumidos por el hambre\" style=\"margin-top:30px\">«Consumidos por el hambre»</div></div>",
    "bg": "img/puerta.jpg",
    "side": "right",
-   "shade": true,
    "imgs": [
+    {
+     "img": "img/martynushkin.jpg",
+     "fx": 0.6,
+     "fy": 0.35,
+     "who": {
+      "name": "Iván Martyniushkin",
+      "role": "Teniente del Ejército Rojo en 1945"
+     },
+     "cue": "ivan martyniushkin"
+    },
     {
      "clip": "clips/r_caras.mp4",
      "clipStart": 5,
-     "cap": "Presos tras las alambradas · Película soviética de la liberación de Auschwitz (1945)"
+     "cap": "Presos tras las alambradas · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "al ver a los presos"
     },
     {
      "clip": "clips/a_sup_caras.mp4",
@@ -528,6 +574,15 @@
    "side": "right",
    "imgs": [
     {
+     "img": "img/otto_frank.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Otto Frank",
+      "role": "Liberado en Auschwitz I"
+     },
+     "cue": "otto frank"
+    },
+    {
      "img": "img/rampa.jpg",
      "cue": "en la rampa"
     }
@@ -537,7 +592,15 @@
    "say": "Al volver a Ámsterdam supo que ninguna había sobrevivido. Su mujer, Edith, murió en Birkenau. Sus hijas, Margot y Ana, fueron llevadas a Bergen-Belsen y murieron allí de tifus semanas antes del final de la guerra. Miep Gies, una de las personas que los habían escondido, le entregó el diario que Ana había escrito escondida. Otto lo publicó en 1947.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"edith\">Edith · Birkenau</div><div class=\"h3 in\" data-cue=\"margot y ana\">Margot y Ana · Bergen-Belsen</div><div class=\"h2 amber tw in\" data-cue=\"el diario\" style=\"margin-top:30px\">El diario de Ana Frank</div></div>",
-   "bg": "img/puerta.jpg"
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/miep_otto.jpg",
+     "cap": "Miep Gies y Otto Frank, 1961",
+     "cue": "miep gies"
+    }
+   ]
   },
   {
    "say": "En Birkenau seguían también las gemelas Eva y Miriam Mozes, de diez años, de las que hablamos en el capítulo anterior. Habían sobrevivido a Mengele. Ahora tenían que sobrevivir a la libertad.",
@@ -722,7 +785,19 @@
    "say": "Algunos negacionistas usan aquella cifra falsa de 4 millones para decir que todo es mentira. Es al revés: la corrección se hizo con documentos, y lo que confirman los documentos es igual de terrible. Más de un millón de personas asesinadas en un solo lugar.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"algunos negacionistas\">Los negacionistas…</div><div class=\"h2 tw in\" data-cue=\"es al reves\">Es al revés</div><div class=\"h3 red in\" data-cue=\"en un solo lugar\" style=\"margin-top:30px\">Más de un millón en un solo lugar</div></div>",
-   "bg": "img/puerta.jpg"
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r_fotos.mp4",
+     "clipStart": 12
+    },
+    {
+     "clip": "clips/a_maletas.mp4",
+     "clipStart": 4,
+     "cue": "en un solo lugar"
+    }
+   ]
   },
   {
    "say": "Y mientras Auschwitz quedaba libre, la pesadilla seguía para los que habían salido en las marchas. En los campos de Alemania, llenos hasta reventar, morían de hambre y de tifus.",
@@ -732,8 +807,13 @@
    "shade": true,
    "imgs": [
     {
-     "clip": "clips/f_columna.mp4",
-     "cap": "Columnas en la nieve · «Why We Fight: The Battle of Russia» (1943)"
+     "clip": "clips/a_sup_multitud.mp4",
+     "clipStart": 4
+    },
+    {
+     "clip": "clips/a_anciana_litera.mp4",
+     "clipStart": 2,
+     "cue": "de hambre y de tifus"
     }
    ]
   },
@@ -741,14 +821,37 @@
    "say": "Muchos fueron liberados meses después, en abril y mayo de 1945, por los soldados británicos y estadounidenses que entraron en Bergen-Belsen, Buchenwald o Dachau. Las imágenes que filmaron allí conmocionaron al mundo.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"abril y mayo de 1945\">Abril-mayo de 1945</div><div class=\"h3 in\" data-cue=\"bergen-belsen\">Bergen-Belsen · Buchenwald · Dachau</div><div class=\"h3 amber in\" data-cue=\"conmocionaron al mundo\" style=\"margin-top:30px\">El mundo lo ve</div></div>",
-   "bg": "img/puerta.jpg"
+   "bg": "img/puerta.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_dos_mujeres.mp4",
+     "clipStart": 6
+    },
+    {
+     "clip": "clips/r2_supervivientes.mp4",
+     "clipStart": 6,
+     "cue": "conmocionaron al mundo"
+    }
+   ]
   },
   {
    "say": "El general estadounidense Dwight Eisenhower visitó uno de esos campos en abril de 1945. Ordenó que se filmara y fotografiara todo, y que lo vieran periodistas y políticos. Dijo que lo hacía porque algún día alguien diría que aquello nunca había pasado.",
    "mood": "tension",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"dwight eisenhower\">Dwight Eisenhower</div><div class=\"h3 in\" data-cue=\"que se filmara y fotografiara todo\">«Filmadlo todo»</div><div class=\"h3 red in\" data-cue=\"nunca habia pasado\" style=\"margin-top:30px\">«Alguien dirá que nunca pasó»</div></div>",
-   "bg": "img/puerta.jpg"
+   "bg": "img/puerta.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/eisenhower.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Dwight D. Eisenhower",
+      "role": "Comandante supremo aliado"
+     },
+     "cue": "dwight eisenhower"
+    }
+   ]
   },
   {
    "say": "En 1947, Polonia convirtió Auschwitz y Birkenau en un museo. Muchos de los primeros trabajadores eran antiguos presos, que guiaban a los visitantes por los lugares donde habían sufrido.",
@@ -823,11 +926,22 @@
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"ivan martyniushkin\">Iván Martyniushkin</div><div class=\"h3 dim in\" data-cue=\"murio en 2022\" style=\"margin-top:30px\">1923-2022</div></div>",
    "bg": "img/puerta.jpg",
-   "shade": true,
+   "side": "right",
    "imgs": [
     {
+     "img": "img/martynushkin.jpg",
+     "fx": 0.6,
+     "fy": 0.35,
+     "who": {
+      "name": "Iván Martyniushkin",
+      "role": "1923-2022"
+     }
+    },
+    {
      "clip": "clips/f_avance.mp4",
-     "clipStart": 4
+     "clipStart": 4,
+     "cap": "Soldados soviéticos · «Why We Fight: The Battle of Russia» (1943)",
+     "cue": "ultimos liberadores"
     }
    ]
   },
@@ -900,7 +1014,7 @@
   {
    "say": "En el próximo capítulo cambiamos de frente: el 6 de junio de 1944, las playas de Normandía. El Día D, las 24 horas que decidieron el destino de Europa. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿has visitado Auschwitz, o te gustaría hacerlo algún día?",
    "mood": "melancolia",
-   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">Día D</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: Memorial y Museo de Auschwitz-Birkenau, USHMM, Yad Vashem, Franciszek Piper («Ilu ludzi zginęło w KL Auschwitz», 1992), Primo Levi («Si esto es un hombre», «La tregua»). Imágenes: Memorial de Auschwitz, USHMM, NARA y Wikimedia Commons (créditos en la descripción).</div></div>",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">Día D</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: Memorial y Museo de Auschwitz-Birkenau, USHMM, Yad Vashem, Franciszek Piper (1992), Primo Levi («Si esto es un hombre», «La tregua»). Imágenes: Memorial de Auschwitz, USHMM, NARA y Wikimedia Commons (créditos en la descripción).</div></div>",
    "bg": "img/puerta.jpg",
    "shade": true,
    "imgs": [
