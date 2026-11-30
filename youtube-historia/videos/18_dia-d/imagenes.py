@@ -54,6 +54,7 @@ M = {
  35: ([L(I+'sword.jpg', cap='Desembarco en Sword, 6 de junio de 1944 (IWM)'), L(C+'u_playa.mp4', 'cadenas giratorias', clipStart=4)], {'shade': True}),
  36: ([L(I+'commandos.jpg', cap='Comandos del n.º 4 (con los franceses de Kieffer) hacia Ouistreham (IWM)')], {'shade': True}),
  37: ([L(I+'juno.jpg', cap='Canadienses en Juno, 6 de junio de 1944'), L(C+'u_soldados.mp4', 'los que mas avanzaron', clipStart=10)], {'shade': True}),
+ 38: ([L(C+'u_bunker.mp4', clipStart=5), L(P+'hitler.jpg', 'solo hitler', fy=0.25, who=who('Adolf Hitler', 'Führer de Alemania'))], {'side': 'right'}),
  39: ([L(C+'u_aviones.mp4', 'dominaban el cielo', clipStart=5, cap='Aviones aliados'+UN)], {'shade': True}),
  41: ([L(C+'u_vehiculos.mp4', cap='Vehículos en la playa'+UN), L(C+'u_soldados.mp4', 'ya nadie podria echarlos', clipStart=6)], {'shade': True}),
  42: ([L(C+'u_humo.mp4', clipStart=1), L(I+'omaha.jpg', 'entre 4.000 y 9.000')], {'shade': True}),

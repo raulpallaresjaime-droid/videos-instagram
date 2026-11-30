@@ -82,7 +82,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"dwight eisenhower\">Dwight D. Eisenhower</div><div class=\"h3 in\" data-cue=\"poner de acuerdo\" style=\"margin-top:30px\">Comandante supremo aliado</div></div>",
    "bg": "img/playa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/eisenhower.jpg",
@@ -93,7 +92,8 @@
      },
      "cue": "dwight eisenhower"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Al otro lado esperaba el Muro del Atlántico: miles de búnkeres, cañones y nidos de ametralladoras desde Noruega hasta la frontera española. La propaganda nazi lo presentaba como una muralla imposible de atravesar.",
@@ -123,7 +123,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"erwin rommel\">Erwin Rommel</div><div class=\"h3 in\" data-cue=\"erizos de acero\">Erizos · estacas · minas</div><div class=\"h3 amber in\" data-cue=\"los esparragos de rommel\" style=\"margin-top:30px\">«Los espárragos de Rommel»</div></div>",
    "bg": "img/playa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/rommel.jpg",
@@ -144,7 +143,8 @@
      "cap": "Obstáculos en las playas · United News, «D-Day» (1944)",
      "cue": "esparragos de rommel"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Rommel estaba convencido de una cosa: la batalla se decidiría en la playa. Si los aliados lograban quedarse en tierra el primer día, la guerra estaba perdida. Según contó su ayudante, lo resumió así: para los aliados y para Alemania, será el día más largo.",
@@ -182,7 +182,19 @@
    "say": "Los aliados decidieron hacerles creer que sería allí. Fue la Operación Fortitude, uno de los mayores engaños de la historia militar. En el sureste de Inglaterra inventaron un ejército entero que no existía, con carros de combate hinchables, camiones de madera y miles de mensajes de radio falsos.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"operacion fortitude\">Operación Fortitude</div><div class=\"h3 in\" data-cue=\"un ejercito entero\">Un ejército que no existía</div><div class=\"h3 amber in\" data-cue=\"carros de combate hinchables\" style=\"margin-top:30px\">Carros hinchables</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/hinchable.jpg",
+     "cap": "Vehículos falsos para engañar a los alemanes (IWM)"
+    },
+    {
+     "img": "img/hinchable2.jpg",
+     "cap": "Un carro Sherman hinchable",
+     "cue": "carros de combate hinchables"
+    }
+   ]
   },
   {
    "say": "Al frente de ese ejército fantasma pusieron al general George Patton, el que los alemanes consideraban el mejor general aliado. Si Patton estaba en Kent, frente a Calais, el ataque tenía que ir allí.",
@@ -194,9 +206,20 @@
   {
    "say": "Y en el centro del engaño había un español. Juan Pujol García, un barcelonés que se ofreció a los alemanes como espía para poder traicionarlos. Los británicos le pusieron un nombre en clave: Garbo.",
    "mood": "inquietud",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"juan pujol garcia\">Juan Pujol García</div><div class=\"h3 in\" data-cue=\"un barcelones\">Barcelonés · agente doble</div><div class=\"h2 amber tw in\" data-cue=\"garbo\" style=\"margin-top:30px\">«Garbo»</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "imgs": [
+    {
+     "img": "img/pujol.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Juan Pujol García",
+      "role": "Agente doble «Garbo»"
+     },
+     "cue": "juan pujol garcia"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Pujol se inventó una red de 27 agentes que no existían, con nombres, familias y problemas personales. Los alemanes le pagaban a todos. Durante años les mandó cientos de informes: mezclaba datos verdaderos, pero inútiles, con mentiras muy bien construidas.",
@@ -251,6 +274,11 @@
     {
      "clip": "clips/u_puerto.mp4",
      "cap": "Lanchas de desembarco en un puerto inglés · United News, «D-Day» (1944)"
+    },
+    {
+     "img": "img/mulberry.jpg",
+     "cap": "El puerto Mulberry de Arromanches, junio de 1944 (IWM)",
+     "cue": "los puertos mulberry"
     }
    ]
   },
@@ -273,7 +301,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"tomo la decision\">Eisenhower decide</div><div class=\"q in\" data-cue=\"de acuerdo, adelante\" style=\"margin-top:30px\">«De acuerdo. Adelante.»</div></div>",
    "bg": "img/playa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/eisenhower.jpg",
@@ -288,7 +315,8 @@
      "clipStart": 8,
      "cue": "de acuerdo, adelante"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Esa tarde visitó a los paracaidistas estadounidenses que iban a saltar esa misma noche. Los miró a la cara sabiendo que muchos no volverían. Y escribió una nota por si todo salía mal: si el desembarco fracasaba, la culpa sería solo suya.",
@@ -297,6 +325,10 @@
    "bg": "img/playa.jpg",
    "shade": true,
    "imgs": [
+    {
+     "img": "img/ike_paras.jpg",
+     "cap": "Eisenhower con paracaidistas de la 101.ª División, 5 de junio de 1944"
+    },
     {
      "clip": "clips/u_embarque.mp4",
      "cap": "Embarque · United News, «D-Day» (1944)",
@@ -327,7 +359,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"nadie se atreveria\">«Con este tiempo, nadie cruzará»</div><div class=\"h2 tw in\" data-cue=\"rommel se fue a alemania\">Rommel, en casa</div><div class=\"h3 amber in\" data-cue=\"el cumpleanos de su mujer\" style=\"margin-top:30px\">Cumpleaños de su mujer</div></div>",
    "bg": "img/playa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/rommel.jpg",
@@ -342,7 +373,8 @@
      "clipStart": 4,
      "cue": "varios jefes alemanes"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Esa noche, la radio británica emitió unos versos del poeta Verlaine: «Los largos sollozos de los violines del otoño…». Era un mensaje en clave para la Resistencia francesa. Significaba que el desembarco empezaba en horas. Cientos de sabotajes cortaron vías de tren y líneas de teléfono.",
@@ -534,6 +566,10 @@
    "shade": true,
    "imgs": [
     {
+     "img": "img/hoc.jpg",
+     "cap": "Rangers en la Pointe du Hoc, junio de 1944"
+    },
+    {
      "clip": "clips/u_explosiones.mp4",
      "clipStart": 3,
      "cue": "los inutilizaron"
@@ -609,9 +645,24 @@
   {
    "say": "¿Y los alemanes? Su respuesta fue lenta. Las mejores divisiones de carros estaban en la reserva, y solo Hitler podía darles la orden de moverse. Hitler dormía, y sus generales no se atrevieron a despertarlo con noticias que todavía parecían confusas.",
    "mood": "tension",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"su respuesta fue lenta\">Respuesta lenta</div><div class=\"h3 in\" data-cue=\"solo hitler\">Solo Hitler puede mover los carros</div><div class=\"h2 red tw in\" data-cue=\"hitler dormia\" style=\"margin-top:30px\">Hitler dormía</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "clip": "clips/u_bunker.mp4",
+     "clipStart": 5
+    },
+    {
+     "img": "personas/hitler.jpg",
+     "fy": 0.25,
+     "who": {
+      "name": "Adolf Hitler",
+      "role": "Führer de Alemania"
+     },
+     "cue": "solo hitler"
+    }
+   ]
   },
   {
    "say": "Cuando por fin llegó la orden, ya era por la tarde. Los carros avanzaban de día bajo los cazabombarderos aliados, que dominaban el cielo. Solo una división atacó con fuerza el primer día, y no llegó al mar.",
@@ -682,6 +733,10 @@
    "bg": "img/playa.jpg",
    "shade": true,
    "imgs": [
+    {
+     "img": "img/mulberry.jpg",
+     "cap": "El puerto Mulberry de Arromanches (IWM)"
+    },
     {
      "clip": "clips/u_vehiculos.mp4",
      "clipStart": 5,
