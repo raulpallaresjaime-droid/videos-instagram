@@ -21,6 +21,11 @@
      "cap": "Lanchas de desembarco hacia Normandía · United News, «D-Day» (1944)"
     },
     {
+     "img": "img/lanchas.jpg",
+     "cap": "Lanchas hacia Omaha, 6 de junio de 1944",
+     "cue": "delante, una playa"
+    },
+    {
      "clip": "clips/u_playa.mp4",
      "cap": "El desembarco · United News, «D-Day» (1944)",
      "cue": "cuando baje la rampa"
@@ -77,7 +82,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"dwight eisenhower\">Dwight D. Eisenhower</div><div class=\"h3 in\" data-cue=\"poner de acuerdo\" style=\"margin-top:30px\">Comandante supremo aliado</div></div>",
    "bg": "img/playa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/eisenhower.jpg",
@@ -88,7 +92,8 @@
      },
      "cue": "dwight eisenhower"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Al otro lado esperaba el Muro del Atlántico: miles de búnkeres, cañones y nidos de ametralladoras desde Noruega hasta la frontera española. La propaganda nazi lo presentaba como una muralla imposible de atravesar.",
@@ -113,14 +118,28 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"erwin rommel\">Erwin Rommel</div><div class=\"h3 in\" data-cue=\"erizos de acero\">Erizos · estacas · minas</div><div class=\"h3 amber in\" data-cue=\"los esparragos de rommel\" style=\"margin-top:30px\">«Los espárragos de Rommel»</div></div>",
    "bg": "img/playa.jpg",
-   "side": "right",
    "imgs": [
+    {
+     "img": "img/rommel.jpg",
+     "fy": 0.25,
+     "who": {
+      "name": "Erwin Rommel",
+      "role": "Mariscal, defensa de la costa francesa"
+     },
+     "cue": "erwin rommel"
+    },
+    {
+     "img": "img/rommel_muro.jpg",
+     "cap": "Rommel inspecciona el Muro del Atlántico, 1943",
+     "cue": "lleno las playas"
+    },
     {
      "clip": "clips/u_obstaculos.mp4",
      "cap": "Obstáculos en las playas · United News, «D-Day» (1944)",
-     "cue": "obstaculos"
+     "cue": "esparragos de rommel"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Rommel estaba convencido de una cosa: la batalla se decidiría en la playa. Si los aliados lograban quedarse en tierra el primer día, la guerra estaba perdida. Según contó su ayudante, lo resumió así: para los aliados y para Alemania, será el día más largo.",
@@ -144,7 +163,15 @@
    "say": "Los alemanes sabían que el desembarco llegaría. Lo que no sabían era dónde. El punto más lógico era Calais: el lugar donde el canal es más estrecho, a solo unos 33 kilómetros de Inglaterra.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"lo que no sabian\">¿Dónde?</div><div class=\"h2 tw in\" data-cue=\"calais\">Calais</div><div class=\"h3 dim in\" data-cue=\"unos 33 kilometros\" style=\"margin-top:30px\">A 33 km de Inglaterra</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/u_generales.mp4",
+     "clipStart": 4,
+     "cap": "Estado mayor aliado · United News, «D-Day» (1944)"
+    }
+   ]
   },
   {
    "say": "Los aliados decidieron hacerles creer que sería allí. Fue la Operación Fortitude, uno de los mayores engaños de la historia militar. En el sureste de Inglaterra inventaron un ejército entero que no existía, con carros de combate hinchables, camiones de madera y miles de mensajes de radio falsos.",
@@ -187,8 +214,7 @@
    "imgs": [
     {
      "clip": "clips/u_mar.mp4",
-     "clipStart": 6,
-     "cue": "despues del desembarco"
+     "clipStart": 6
     }
    ]
   },
@@ -242,7 +268,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"tomo la decision\">Eisenhower decide</div><div class=\"q in\" data-cue=\"de acuerdo, adelante\" style=\"margin-top:30px\">«De acuerdo. Adelante.»</div></div>",
    "bg": "img/playa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/eisenhower.jpg",
@@ -257,7 +282,8 @@
      "clipStart": 8,
      "cue": "de acuerdo, adelante"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Esa tarde visitó a los paracaidistas estadounidenses que iban a saltar esa misma noche. Los miró a la cara sabiendo que muchos no volverían. Y escribió una nota por si todo salía mal: si el desembarco fracasaba, la culpa sería solo suya.",
@@ -300,20 +326,40 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"nadie se atreveria\">«Con este tiempo, nadie cruzará»</div><div class=\"h2 tw in\" data-cue=\"rommel se fue a alemania\">Rommel, en casa</div><div class=\"h3 amber in\" data-cue=\"el cumpleanos de su mujer\" style=\"margin-top:30px\">Cumpleaños de su mujer</div></div>",
    "bg": "img/playa.jpg",
-   "side": "right",
    "imgs": [
+    {
+     "img": "img/rommel.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Erwin Rommel",
+      "role": "Mariscal, defensa de la costa francesa"
+     }
+    },
     {
      "clip": "clips/u_bunker.mp4",
      "clipStart": 4,
      "cue": "varios jefes alemanes"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Esa noche, la radio británica emitió unos versos del poeta Verlaine: «Los largos sollozos de los violines del otoño…». Era un mensaje en clave para la Resistencia francesa. Significaba que el desembarco empezaba en horas. Cientos de sabotajes cortaron vías de tren y líneas de teléfono.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"los largos sollozos\">«Los largos sollozos<br>de los violines del otoño…»</div><div class=\"h3 amber in\" data-cue=\"la resistencia francesa\" style=\"margin-top:30px\">Mensaje para la Resistencia</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/u_suministros.mp4",
+     "clipStart": 4
+    },
+    {
+     "clip": "clips/u_aviones.mp4",
+     "clipStart": 2,
+     "cue": "cientos de sabotajes"
+    }
+   ]
   },
   {
    "say": "Pasada la medianoche, los primeros en llegar fueron los paracaidistas. Unos 24.000 hombres, en aviones y planeadores, tenían que caer detrás de las playas para tomar puentes y cruces y frenar los contraataques.",
@@ -378,6 +424,11 @@
     {
      "clip": "clips/u_flota.mp4",
      "cap": "La flota de invasión · United News, «D-Day» (1944)"
+    },
+    {
+     "img": "img/flota.jpg",
+     "cap": "Barcos frente a Normandía, junio de 1944",
+     "cue": "el horizonte lleno de barcos"
     }
    ]
   },
@@ -407,6 +458,10 @@
    "shade": true,
    "imgs": [
     {
+     "img": "img/lanchas.jpg",
+     "cap": "Lanchas hacia Omaha"
+    },
+    {
      "clip": "clips/u_explosiones.mp4",
      "clipStart": 6,
      "cue": "se hundieron en el mar"
@@ -423,6 +478,11 @@
     {
      "clip": "clips/u_playa.mp4",
      "cap": "La salida de las lanchas · United News, «D-Day» (1944)"
+    },
+    {
+     "img": "img/omaha2.jpg",
+     "cap": "Soldados vadean hacia Omaha",
+     "cue": "mas de 30 kilos"
     },
     {
      "clip": "clips/u_humo.mp4",
@@ -455,6 +515,10 @@
    "shade": true,
    "imgs": [
     {
+     "img": "img/omaha2.jpg",
+     "cue": "unas 2.400"
+    },
+    {
      "clip": "clips/u_humo.mp4",
      "clipStart": 2,
      "cue": "omaha la sangrienta"
@@ -465,19 +529,55 @@
    "say": "Muy cerca, 225 rangers escalaron con cuerdas y escaleras un acantilado de 30 metros, la Pointe du Hoc, para destruir unos cañones alemanes. Arriba descubrieron que los habían movido. Los encontraron en un huerto cercano y los inutilizaron. Dos días después, solo unos 90 seguían en condiciones de combatir.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"la pointe du hoc\">Pointe du Hoc</div><div class=\"h3 in\" data-cue=\"225 rangers\">225 rangers · acantilado de 30 m</div><div class=\"h3 red in\" data-cue=\"solo unos 90\" style=\"margin-top:30px\">Dos días después: unos 90 en pie</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/u_bunker.mp4",
+     "clipStart": 2,
+     "cue": "la pointe du hoc"
+    },
+    {
+     "clip": "clips/u_explosiones.mp4",
+     "clipStart": 3,
+     "cue": "los inutilizaron"
+    }
+   ]
   },
   {
    "say": "En Utah, la corriente empujó las lanchas lejos del punto previsto, y eso fue una suerte: allí las defensas eran más débiles. Desembarcaron unos 23.000 hombres con menos de 200 bajas. Entre los primeros iba un general de 56 años con bastón, Theodore Roosevelt hijo, el hijo del antiguo presidente.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"en utah\">Utah</div><div class=\"h3 in\" data-cue=\"unos 23.000\">23.000 hombres · menos de 200 bajas</div><div class=\"h3 amber in\" data-cue=\"theodore roosevelt\" style=\"margin-top:30px\">Theodore Roosevelt Jr., 56 años, con bastón</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/u_lanchas_aire.mp4",
+     "cap": "Lanchas hacia la costa · United News, «D-Day» (1944)"
+    },
+    {
+     "clip": "clips/u_vehiculos.mp4",
+     "cue": "unos 23.000"
+    }
+   ]
   },
   {
    "say": "En Gold y en Sword, los británicos usaron carros especiales, los «funnies» del general Hobart: carros que limpiaban minas con cadenas giratorias, que lanzaban puentes o que tendían alfombras sobre la arena blanda.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"gold y en sword\">Gold · Sword</div><div class=\"h3 amber in\" data-cue=\"funnies\">Los «funnies» de Hobart</div><div class=\"h3 in\" data-cue=\"cadenas giratorias\" style=\"margin-top:30px\">Desminado · puentes · alfombras</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/sword.jpg",
+     "cap": "Desembarco en Sword, 6 de junio de 1944 (IWM)"
+    },
+    {
+     "clip": "clips/u_playa.mp4",
+     "clipStart": 4,
+     "cue": "cadenas giratorias"
+    }
+   ]
   },
   {
    "say": "Con los británicos de Sword desembarcaron 177 comandos franceses del capitán Philippe Kieffer. Fueron los únicos franceses que pisaron las playas aquel día. Volvían a su país después de cuatro años.",
@@ -489,7 +589,19 @@
    "say": "En Juno, los canadienses encontraron mar gruesa y defensas intactas. Sufrieron muchas bajas en la primera hora, pero al final del día fueron los que más avanzaron tierra adentro.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"en juno\">Juno</div><div class=\"h3 red in\" data-cue=\"muchas bajas\">Primera hora durísima</div><div class=\"h3 amber in\" data-cue=\"los que mas avanzaron\" style=\"margin-top:30px\">Los que más avanzaron</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/juno.jpg",
+     "cap": "Canadienses en Juno, 6 de junio de 1944"
+    },
+    {
+     "clip": "clips/u_soldados.mp4",
+     "clipStart": 10,
+     "cue": "los que mas avanzaron"
+    }
+   ]
   },
   {
    "say": "¿Y los alemanes? Su respuesta fue lenta. Las mejores divisiones de carros estaban en la reserva, y solo Hitler podía darles la orden de moverse. Hitler dormía, y sus generales no se atrevieron a despertarlo con noticias que todavía parecían confusas.",
@@ -502,7 +614,16 @@
    "say": "Cuando por fin llegó la orden, ya era por la tarde. Los carros avanzaban de día bajo los cazabombarderos aliados, que dominaban el cielo. Solo una división atacó con fuerza el primer día, y no llegó al mar.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"ya era por la tarde\">La orden llega por la tarde</div><div class=\"h3 in\" data-cue=\"dominaban el cielo\">Cielo aliado</div><div class=\"h3 red in\" data-cue=\"no llego al mar\" style=\"margin-top:30px\">No llegaron al mar</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/u_aviones.mp4",
+     "clipStart": 5,
+     "cap": "Aviones aliados · United News, «D-Day» (1944)",
+     "cue": "dominaban el cielo"
+    }
+   ]
   },
   {
    "say": "Muchos defensores de la costa no eran alemanes. En el Muro del Atlántico había prisioneros soviéticos, polacos o georgianos obligados a vestir el uniforme alemán. Algunos soldados aliados se quedaron asombrados al capturar a enemigos que no hablaban alemán.",
@@ -532,7 +653,18 @@
    "say": "El precio fue enorme. Ese día, los aliados sufrieron unas 10.000 bajas, de ellas más de 4.400 muertos. Los alemanes perdieron entre 4.000 y 9.000 hombres; nadie lo sabe con exactitud.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"unas 10.000 bajas\">≈ 10.000 bajas aliadas</div><div class=\"big red in\" data-cue=\"mas de 4.400\">4.400 muertos</div><div class=\"h3 dim in\" data-cue=\"entre 4.000 y 9.000\" style=\"margin-top:30px\">Alemanes: 4.000-9.000</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/playa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/u_humo.mp4",
+     "clipStart": 1
+    },
+    {
+     "img": "img/omaha.jpg",
+     "cue": "entre 4.000 y 9.000"
+    }
+   ]
   },
   {
    "say": "Y hay unas víctimas que casi nunca se recuerdan: los civiles franceses. Solo el Día D murieron unos 3.000, sobre todo por los bombardeos aliados. En toda la batalla de Normandía, unos 20.000. Ciudades como Caen, Saint-Lô o Le Havre quedaron casi borradas del mapa.",
