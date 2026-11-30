@@ -329,7 +329,7 @@ sc("En el próximo capítulo entramos en el gueto de Varsovia, donde cientos de 
 
 spec = dict(title='Las SS por dentro', brand='Sombras del 39', voice='hyKxCTlAqtnW188CgltM', model='eleven_v4',
             voice_settings=dict(stability=0.5, similarity_boost=0.75), tail=4, scenes=S,
-            thumb={'img': 'img/juicio.jpg', 'fy': 0.5, 'l1': 'Gente<br>corriente', 'l2': '¿Por qué?'})
+            thumb={'img': 'img/guardianas.jpg', 'fy': 0.35, 'l1': 'Gente<br>corriente', 'l2': '¿Cómo?'})
 json.dump(spec, open(os.path.join(here, 'spec.json'), 'w'), ensure_ascii=False, indent=1)
 txt = ' '.join(s['say'] for s in S)
 print(len(S), 'escenas ·', len(txt), 'caracteres · ~%.1f min' % (len(txt) / 13.8 / 60))

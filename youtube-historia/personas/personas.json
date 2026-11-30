@@ -31,9 +31,9 @@
  },
  "eicke": {
   "name": "Theodor Eicke",
-  "role": "Inspector de los campos de concentración",
+  "role": "Comandante de Dachau e inspector de los campos",
   "fx": 0.5,
-  "fy": 0.3
+  "fy": 0.25
  },
  "goring": {
   "name": "Hermann Göring",
@@ -278,6 +278,54 @@
  "ford": {
   "name": "John Ford",
   "role": "Director de cine y oficial de la Marina",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "ohlendorf": {
+  "name": "Otto Ohlendorf",
+  "role": "Jefe del Einsatzgruppe D",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "browning": {
+  "name": "Christopher Browning",
+  "role": "Historiador",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "milgram": {
+  "name": "Stanley Milgram",
+  "role": "Psicólogo",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "korczak": {
+  "name": "Janusz Korczak",
+  "role": "Médico, escritor y educador",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "szpilman": {
+  "name": "Wladyslaw Szpilman",
+  "role": "Pianista",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "stroop": {
+  "name": "Jürgen Stroop",
+  "role": "General de las SS",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "sendler": {
+  "name": "Irena Sendler",
+  "role": "Trabajadora social, miembro de Zegota",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ "edelman": {
+  "name": "Marek Edelman",
+  "role": "Uno de los jefes del levantamiento",
   "fx": 0.5,
   "fy": 0.25
  }
