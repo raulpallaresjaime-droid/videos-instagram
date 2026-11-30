@@ -16,3 +16,8 @@ ruinas4.jpg	Bundesarchiv, Bild 183-W0209-002 ()	CC BY-SA 3.0 DE
 ruinas5.jpg	Bundesarchiv, Bild 183-W0207-0019 ()	CC BY-SA 3.0 DE	
 recuerdo1988.jpg	Bundesarchiv, Bild 183-1988-0212-015 ()	CC BY-SA 3.0 DE	
 recuerdo1990.jpg	Bundesarchiv, Bild 183-1990-0212-023 ()	CC BY-SA 3.0 DE	
+neumarkt.jpg	Wikimedia Commons, File:Dresden Germany Neumarkt-01.jpg	(ver licencia en Commons)	
+cruz.jpg	Wikimedia Commons, File:Dresden - Frauenkirche - Turmkreuz.jpg	(ver licencia en Commons)	
+cruz_vieja.jpg	Wikimedia Commons, File:DresdenFrauenkircheAltesTurmkreuz-pjt.jpg	(ver licencia en Commons)	
+cadena.jpg	Wikimedia Commons, File:20120213-Menschenkette-Dresden-Augustusbrücke.jpg	(ver licencia en Commons)	
+semperoper.jpg	Wikimedia Commons, File:Dresden Germany Exterior-of-Semperoper-02.jpg	(ver licencia en Commons)	

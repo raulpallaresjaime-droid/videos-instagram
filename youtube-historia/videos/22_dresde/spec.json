@@ -132,14 +132,14 @@
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"varios miles\">Antes: varios miles de judíos</div><div class=\"h2 red in\" data-cue=\"apenas quedaban unos 200\">1945: apenas 200</div><div class=\"h3 dim in\" data-cue=\"deportarlos tambien\" style=\"margin-top:30px\">Iban a ser deportados</div></div>",
    "bg": "img/dresde_antes.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/klemperer.jpg",
      "fy": 0.2,
      "cap": "Victor Klemperer, uno de los judíos que seguían en Dresde (Bundesarchiv)"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Para entender Dresde hay que recordar cómo había cambiado la guerra en el aire. En 1937, la aviación alemana de la Legión Cóndor había arrasado Guernica, en España. En 1940, la Luftwaffe bombardeó Londres y Coventry durante meses.",
@@ -188,7 +188,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"arthur harris\">Arthur «Bombardero» Harris</div><div class=\"h3 in\" data-cue=\"bombardeo de zona\">Bombardeo de zona</div><div class=\"h3 red in\" data-cue=\"quebrar la moral\" style=\"margin-top:30px\">Quebrar la moral de la población</div></div>",
    "bg": "img/ruinas.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/harris.jpg",
@@ -208,7 +207,8 @@
      "cap": "Bombardeo nocturno · película de la RAF sobre los bombardeos nocturnos (1943-1945)",
      "cue": "de noche"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "En julio de 1943, en Hamburgo, una tormenta de fuego mató a unas 35.000 personas en pocos días. Colonia, Berlín, Kassel o Darmstadt sufrieron ataques parecidos. Cuando llegó el turno de Dresde, la técnica ya estaba perfeccionada.",
@@ -256,7 +256,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"conferencia de yalta\">Yalta, febrero de 1945</div><div class=\"h3 in\" data-cue=\"atacaran las comunicaciones\">Atacar las comunicaciones alemanas</div><div class=\"h2 tw in\" data-cue=\"en la lista\" style=\"margin-top:30px\">Dresde, en la lista</div></div>",
    "bg": "img/ruinas.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/churchill.jpg",
@@ -271,7 +270,8 @@
      "cap": "Bombarderos en formación · «Bombing of Hamburg» (noticiario, 1943)",
      "cue": "dresde estaba en la lista"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Una nota interna de la RAF, leída a las tripulaciones antes del ataque, decía que el objetivo era golpear donde más se notaría, detrás de un frente que se derrumbaba, y mostrar a los soviéticos lo que podía hacer el Mando de Bombarderos.",
@@ -552,7 +552,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"kurt vonnegut\">Kurt Vonnegut</div><div class=\"h3 in\" data-cue=\"un antiguo matadero\">Prisionero en un matadero</div><div class=\"h3 amber in\" data-cue=\"una camara frigorifica\" style=\"margin-top:30px\">Se salvó en una cámara frigorífica</div></div>",
    "bg": "img/ruinas.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/vonnegut.jpg",
@@ -567,14 +566,14 @@
      "clipStart": 2,
      "cue": "un antiguo matadero"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Al día siguiente, los alemanes obligaron a los prisioneros a sacar cuerpos de los sótanos. Vonnegut tardó más de veinte años en poder escribir sobre ello. En 1969 publicó «Matadero cinco», una de las novelas antibelicistas más famosas del siglo XX.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"sacar cuerpos de los sotanos\">Obligado a sacar cuerpos</div><div class=\"h2 tw in\" data-cue=\"matadero cinco\">«Matadero cinco» (1969)</div><div class=\"h3 dim in\" data-cue=\"mas de veinte anos\" style=\"margin-top:30px\">24 años para poder contarlo</div></div>",
    "bg": "img/ruinas.jpg",
-   "side": "right",
    "imgs": [
     {
      "clip": "clips/s_escombros.mp4",
@@ -589,14 +588,14 @@
      },
      "cue": "matadero cinco"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Hubo otro testigo con una historia extraordinaria: Victor Klemperer, un profesor judío que había sobrevivido en Dresde porque estaba casado con una mujer no judía. Tenía 63 años. El 13 de febrero recibió la orden de presentarse para ser deportado tres días después.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"victor klemperer\">Victor Klemperer</div><div class=\"h3 in\" data-cue=\"un profesor judio\">Profesor judío en Dresde</div><div class=\"h3 red in\" data-cue=\"para ser deportado\" style=\"margin-top:30px\">Citado para la deportación</div></div>",
    "bg": "img/ruinas.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/klemperer.jpg",
@@ -606,14 +605,14 @@
       "role": "Profesor judío de Dresde"
      }
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Esa noche llegaron las bombas. En el caos, Klemperer se arrancó la estrella amarilla y huyó con su mujer. Sobrevivió a la guerra. Sus diarios, escritos en secreto durante todo el nazismo, son hoy uno de los testimonios más importantes de aquellos años.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la estrella amarilla\">Se arranca la estrella amarilla</div><div class=\"h2 amber tw in\" data-cue=\"sobrevivio a la guerra\">Sobrevive</div><div class=\"h3 dim in\" data-cue=\"sus diarios\" style=\"margin-top:30px\">Sus diarios: un testimonio único</div></div>",
    "bg": "img/ruinas.jpg",
-   "side": "right",
    "imgs": [
     {
      "clip": "clips/r_fuego1.mp4",
@@ -628,14 +627,14 @@
      },
      "cue": "sus diarios"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "¿Cuántas personas murieron? Esta es la gran batalla de Dresde, la que empezó después de las bombas. Pocos días después del ataque, la propaganda de Goebbels difundió por el mundo cifras de más de 200.000 muertos.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"cuantas personas murieron\">¿Cuántos murieron?</div><div class=\"big red in\" data-cue=\"mas de 200.000\">200.000</div><div class=\"h3 dim in\" data-cue=\"la propaganda de goebbels\" style=\"margin-top:30px\">según la propaganda de Goebbels</div></div>",
    "bg": "img/ruinas.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/goebbels.jpg",
@@ -652,14 +651,14 @@
      "fy": 0.6,
      "cue": "mas de 200.000"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Era una cifra falsa, inflada a propósito: Goebbels quería presentar a los aliados como criminales y ganar la simpatía de los países neutrales. Durante la Guerra Fría, la Alemania comunista usó Dresde para acusar a los occidentales, y mantuvo cifras muy altas.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 red tw in\" data-cue=\"una cifra falsa\">Falsa, inflada a propósito</div><div class=\"h3 in\" data-cue=\"paises neutrales\">Para ganar a los neutrales</div><div class=\"h3 dim in\" data-cue=\"la alemania comunista\" style=\"margin-top:30px\">La RDA mantuvo cifras altas</div></div>",
    "bg": "img/ruinas.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/goebbels.jpg",
@@ -671,7 +670,8 @@
      "clipStart": 6,
      "cue": "la guerra fria"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "En los años sesenta, el escritor británico David Irving difundió cifras de más de 100.000 muertos, y llegó a apoyarse en un documento de la época que resultó ser una falsificación. Décadas después, un tribunal británico lo declaró negacionista del Holocausto y manipulador de la historia.",
@@ -763,7 +763,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 28 de marzo de 1945\">28 de marzo de 1945</div><div class=\"h2 tw in\" data-cue=\"churchill\">Churchill duda</div><div class=\"q in\" data-cue=\"para aumentar el terror\" style=\"margin-top:30px\">«Simplemente para aumentar el terror»</div></div>",
    "bg": "img/ruinas.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/churchill.jpg",
@@ -778,14 +777,14 @@
      "cap": "Winston Churchill · «Why We Fight» (1942-1943)",
      "cue": "le pidieron"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Arthur Harris nunca se arrepintió. Defendió hasta su muerte que los bombardeos acortaron la guerra. En 1992, la inauguración de una estatua suya en Londres provocó protestas en Alemania e Inglaterra, y la estatua tuvo que estar vigilada durante meses.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"arthur harris\">Arthur Harris</div><div class=\"h3 in\" data-cue=\"nunca se arrepintio\">Nunca se arrepintió</div><div class=\"h3 red in\" data-cue=\"en 1992\" style=\"margin-top:30px\">1992: su estatua, entre protestas</div></div>",
    "bg": "img/ruinas.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/harris.jpg",
@@ -795,7 +794,8 @@
       "role": "Jefe del Mando de Bombarderos de la RAF"
      }
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Las tripulaciones también pagaron un precio. El Mando de Bombarderos perdió a unos 55.000 aviadores durante la guerra, casi la mitad de los que volaron. Durante décadas, muchos se sintieron olvidados por su propio país por culpa de Dresde.",
@@ -844,8 +844,8 @@
      "clip": "clips/blitz_casas.mp4"
     },
     {
-     "img": "img/dresde_antes.jpg",
-     "zoom": 1.1,
+     "img": "img/semperoper.jpg",
+     "cap": "La ópera Semper, reconstruida (foto actual)",
      "cue": "la opera semper"
     }
    ]
@@ -876,9 +876,14 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/frauenkirche_hoy.jpg",
-     "zoom": 1.3,
-     "fy": 0.1
+     "img": "img/cruz.jpg",
+     "fy": 0.3,
+     "cap": "La cruz de la cúpula, regalo de ciudadanos británicos (foto actual)"
+    },
+    {
+     "img": "img/cruz_vieja.jpg",
+     "cap": "La cruz original, quemada en 1945, hoy dentro de la iglesia (foto actual)",
+     "cue": "la iglesia volvio"
     }
    ]
   },
@@ -890,8 +895,13 @@
    "shade": true,
    "imgs": [
     {
+     "img": "img/neumarkt.jpg",
+     "cap": "El Neumarkt reconstruido (foto actual)"
+    },
+    {
      "img": "img/frauenkirche_hoy.jpg",
-     "fy": 0.7
+     "fy": 0.7,
+     "cue": "menos de veinte"
     }
    ]
   },
@@ -903,9 +913,14 @@
    "shade": true,
    "imgs": [
     {
+     "img": "img/cadena.jpg",
+     "cap": "La cadena humana del 13 de febrero, Dresde, 2012 (foto actual)"
+    },
+    {
      "img": "img/frauenkirche_hoy.jpg",
      "zoom": 1.15,
-     "fy": 0.5
+     "fy": 0.5,
+     "cue": "extrema derecha"
     }
    ]
   },

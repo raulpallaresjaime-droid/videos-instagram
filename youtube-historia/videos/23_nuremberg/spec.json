@@ -55,7 +55,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"que hacer con los jefes nazis\">¿Qué hacer con ellos?</div><div class=\"h3 in\" data-cue=\"fusilarlos sin juicio\">Churchill: fusilarlos sin juicio</div><div class=\"h2 red tw in\" data-cue=\"50.000 oficiales\" style=\"margin-top:30px\">Stalin: «50.000 oficiales»</div></div>",
    "bg": "img/potsdam.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/potsdam.jpg",
@@ -70,7 +69,8 @@
      },
      "cue": "churchill"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Fueron sobre todo los estadounidenses quienes defendieron otra idea: un juicio de verdad, con pruebas, abogados defensores y derecho a hablar. Querían demostrar al mundo, y a los propios alemanes, lo que había hecho el nazismo, con sus propios documentos.",
@@ -130,7 +130,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"big in\" data-cue=\"a 24 dirigentes\">24</div><div class=\"h3 dim in\" data-cue=\"hitler, himmler y goebbels\">Hitler, Himmler, Goebbels: muertos</div><div class=\"h3 in\" data-cue=\"juzgado en ausencia\" style=\"margin-top:30px\">Bormann, juzgado en ausencia</div></div>",
    "bg": "img/acusados.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/acusados3.jpg",
@@ -154,7 +153,8 @@
      },
      "cue": "martin bormann"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "En el banquillo se sentaron 21 hombres. Entre ellos, Hermann Göring, el número dos del régimen; Rudolf Hess, que había volado a Escocia en 1941; el ministro de Exteriores, Joachim von Ribbentrop; los jefes militares Keitel y Jodl, y el arquitecto Albert Speer.",
@@ -197,7 +197,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"gustave gilbert\">El psicólogo Gustave Gilbert</div><div class=\"h3 in\" data-cue=\"por encima de la media\">Inteligencia por encima de la media</div><div class=\"h2 red tw in\" data-cue=\"habian elegido el crimen\" style=\"margin-top:30px\">Eligieron el crimen</div></div>",
    "bg": "img/sala.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/hess_celda.jpg",
@@ -208,14 +207,14 @@
      "cap": "Göring en la sala · juicio de Núremberg, diciembre de 1945 (Ejército de EE. UU.)",
      "cue": "goring saco"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Tras el suicidio de Ley, los estadounidenses vigilaron a los presos día y noche. Un guardia miraba cada celda por una ventanilla, sin descanso. Las luces no se apagaban del todo, y los presos tenían que dormir con las manos fuera de la manta.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"dia y noche\">Vigilados día y noche</div><div class=\"h3 in\" data-cue=\"por una ventanilla\">Un guardia por celda</div><div class=\"h2 amber tw in\" data-cue=\"con las manos fuera\" style=\"margin-top:30px\">Las manos, fuera de la manta</div></div>",
    "bg": "img/sala.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/speer_celda.jpg",
@@ -226,14 +225,14 @@
      "cap": "Ribbentrop en su celda, 1945 (Ejército de EE. UU.)",
      "cue": "las luces"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Rudolf Hess dijo que había perdido la memoria. No reconocía a sus antiguos compañeros. Pero el 30 de noviembre de 1945, cuando el tribunal estudiaba si podía ser juzgado, se levantó y confesó que la amnesia había sido una táctica. El tribunal lo declaró apto para el juicio.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"rudolf hess\">Rudolf Hess</div><div class=\"h3 in\" data-cue=\"perdido la memoria\">«He perdido la memoria»</div><div class=\"h3 amber in\" data-cue=\"una tactica\" style=\"margin-top:30px\">Era una táctica</div></div>",
    "bg": "img/acusados.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/hess_celda.jpg",
@@ -248,7 +247,8 @@
      "cap": "Göring y Hess en el banquillo · noticiario «21 Nazi Chiefs Guilty» (Universal, 1946)",
      "cue": "el 30 de noviembre"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "El juicio empezó el 20 de noviembre de 1945, en la sala 600 del Palacio de Justicia. Cuatro jueces principales, uno por cada potencia vencedora. Todo se traducía simultáneamente a cuatro idiomas con auriculares: fue la primera vez que se usó la traducción simultánea en un gran juicio.",
@@ -278,7 +278,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"robert jackson\">Robert Jackson</div><div class=\"q in\" data-cue=\"renunciaban a la venganza\" style=\"margin-top:30px\">«Renunciamos a la venganza…»</div></div>",
    "bg": "img/sala.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/jackson.jpg",
@@ -288,7 +287,8 @@
       "role": "Fiscal jefe de Estados Unidos"
      }
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Todos los acusados se declararon no culpables. La mayoría se defendió igual: no sabían nada, o solo cumplían órdenes. Pero los fiscales tenían algo que los acusados no esperaban: toneladas de documentos firmados por ellos mismos.",
@@ -357,21 +357,24 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"marie-claude vaillant-couturier\">Marie-Claude Vaillant-Couturier</div><div class=\"h3 in\" data-cue=\"superviviente francesa\">Superviviente de Auschwitz</div><div class=\"h3 amber in\" data-cue=\"a la cara\" style=\"margin-top:30px\">Los miró a la cara</div></div>",
    "bg": "img/sala.jpg",
-   "side": "right",
    "imgs": [
+    {
+     "clip": "clips/t_trad4.mp4",
+     "clipStart": 2
+    },
     {
      "clip": "clips/m_tribunal2.mp4",
      "cap": "La sala del tribunal · declaración de Francisco Boix, enero de 1946 (Ejército de EE. UU.)",
      "cue": "al terminar"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "También declaró Otto Ohlendorf, jefe de uno de los Einsatzgruppen, las unidades que mataban detrás del frente. Cuando le preguntaron cuántas personas había asesinado su grupo en un año, respondió con calma: unas 90.000.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"otto ohlendorf\">Otto Ohlendorf</div><div class=\"h3 in\" data-cue=\"einsatzgruppen\">Jefe de un Einsatzgruppe</div><div class=\"h2 red tw in\" data-cue=\"unas 90.000\" style=\"margin-top:30px\">«Unas 90.000»</div></div>",
    "bg": "img/sala.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/ohlendorf.jpg",
@@ -381,14 +384,14 @@
       "role": "Jefe del Einsatzgruppe D"
      }
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Otro testimonio estremeció a la sala: el del excomandante de Auschwitz, Rudolf Höss, llamado como testigo de la defensa. Describió con frialdad, casi como un trámite administrativo, cómo se organizaba el asesinato en masa en el campo.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"rudolf hoss\">Rudolf Höss</div><div class=\"h3 in\" data-cue=\"testigo de la defensa\">Testigo de la defensa</div><div class=\"h3 red in\" data-cue=\"con frialdad\" style=\"margin-top:30px\">Con frialdad administrativa</div></div>",
    "bg": "img/sala.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/hoss_juicio.jpg",
@@ -398,7 +401,8 @@
       "role": "Excomandante de Auschwitz"
      }
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Hans Frank, el gobernador de la Polonia ocupada, fue el único que pareció arrepentirse en la sala. En abril de 1946 dijo una frase que se haría famosa: «Pasarán mil años y esta culpa de Alemania no se habrá borrado». Más tarde, al final del juicio, matizó sus palabras.",
@@ -423,11 +427,11 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"karl donitz\">Karl Dönitz</div><div class=\"h3 in\" data-cue=\"chester nimitz\">La declaración de Nimitz</div><div class=\"h3 amber in\" data-cue=\"estados unidos habia hecho lo mismo\" style=\"margin-top:30px\">«EE. UU. hizo lo mismo»</div></div>",
    "bg": "img/acusados.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/donitz.jpg",
-     "fy": 0.2,
+     "fy": 0.75,
+     "zoom": 1.5,
      "who": {
       "name": "Karl Dönitz",
       "role": "Almirante · sucesor de Hitler"
@@ -442,14 +446,14 @@
      },
      "cue": "chester nimitz"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Göring fue el acusado más combativo. Discutía con los fiscales, se burlaba de los testigos y durante días pareció dominar la sala. Pero el fiscal británico, David Maxwell Fyfe, lo arrinconó con documentos que demostraban que conocía los asesinatos.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el acusado mas combativo\">Göring, el más combativo</div><div class=\"h3 in\" data-cue=\"david maxwell fyfe\">El fiscal Maxwell Fyfe</div><div class=\"h2 red tw in\" data-cue=\"lo arrincono\" style=\"margin-top:30px\">Acorralado por sus documentos</div></div>",
    "bg": "img/acusados.jpg",
-   "side": "right",
    "imgs": [
     {
      "clip": "clips/k_goring.mp4",
@@ -469,14 +473,14 @@
      "cap": "Göring y Hess en el juicio (Nationaal Archief)",
      "cue": "que conocia"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Albert Speer eligió otra estrategia: reconoció una responsabilidad general por haber formado parte del régimen, pero negó conocer el Holocausto. Esa actitud le salvó la vida. Décadas después, los historiadores demostrarían que sabía mucho más de lo que admitió.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"albert speer\">Albert Speer</div><div class=\"h3 in\" data-cue=\"una responsabilidad general\">«Responsabilidad general»</div><div class=\"h3 red in\" data-cue=\"sabia mucho mas\" style=\"margin-top:30px\">Sabía mucho más</div></div>",
    "bg": "img/acusados.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/speer.jpg",
@@ -491,7 +495,8 @@
      "cap": "Últimas palabras de los acusados · últimas palabras de los acusados, agosto de 1946 (Ejército de EE. UU.)",
      "cue": "decadas despues"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Después de casi once meses, el 30 de septiembre y el 1 de octubre de 1946, el tribunal leyó la sentencia. Doce acusados fueron condenados a muerte, incluido Bormann en ausencia. Siete recibieron penas de cárcel. Y tres fueron absueltos.",
@@ -539,7 +544,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"hjalmar schacht\">Absueltos: Schacht · Papen · Fritzsche</div><div class=\"h2 tw in\" data-cue=\"voto en contra\" style=\"margin-top:30px\">El juez soviético, en contra</div></div>",
    "bg": "img/sala.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/schacht.jpg",
@@ -554,7 +558,8 @@
      "clipStart": 4,
      "cue": "el juez sovietico"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Keitel y Jodl pidieron que los fusilaran, como a soldados, en lugar de ahorcarlos. Göring pidió lo mismo. El tribunal se negó: la horca era la pena para los criminales comunes.",
@@ -580,11 +585,10 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"la noche anterior\">15 de octubre, noche</div><div class=\"h3 in\" data-cue=\"la celda de goring\">La celda de Göring</div><div class=\"h2 red tw in\" data-cue=\"una capsula de cianuro\" style=\"margin-top:30px\">Una cápsula de cianuro</div></div>",
    "bg": "img/sala.jpg",
-   "side": "right",
    "imgs": [
     {
-     "img": "img/palacio.jpg",
-     "zoom": 1.15
+     "clip": "clips/k_goring.mp4",
+     "clipStart": 6
     },
     {
      "img": "personas/goring.jpg",
@@ -595,7 +599,8 @@
      },
      "cue": "la celda de goring"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Nunca se ha sabido con certeza cómo consiguió el veneno. Pudo tenerlo escondido desde su captura. En 2005, un antiguo guardia estadounidense, Herbert Lee Stivers, contó que él le había pasado sin saberlo una pluma con algo dentro, a petición de una joven alemana.",
@@ -605,8 +610,13 @@
    "shade": true,
    "imgs": [
     {
+     "img": "img/goring_hess2.jpg",
+     "fx": 0.55,
+     "zoom": 1.3,
+     "cue": "nunca se ha sabido"
+    },
+    {
      "clip": "clips/g_goring.mp4",
-     "clipStart": 5,
      "cue": "en 2005"
     }
    ]
@@ -616,7 +626,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"a la una y once minutos\">16 de octubre · 1:11</div><div class=\"h3 in\" data-cue=\"ribbentrop\">El primero: Ribbentrop</div><div class=\"h2 tw in\" data-cue=\"john c. woods\" style=\"margin-top:30px\">El verdugo: John C. Woods</div></div>",
    "bg": "img/palacio.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/palacio.jpg",
@@ -631,13 +640,30 @@
      },
      "cue": "ribbentrop"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Las ejecuciones no fueron limpias. Por cómo se prepararon las cuerdas y las trampillas, algunos condenados tardaron varios minutos en morir. Julius Streicher, el editor del periódico antisemita «Der Stürmer», subió gritando «Heil Hitler».",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no fueron limpias\">No fueron limpias</div><div class=\"h3 red in\" data-cue=\"varios minutos\">Varios minutos de agonía</div><div class=\"h2 tw in\" data-cue=\"julius streicher\" style=\"margin-top:30px\">Streicher: «Heil Hitler»</div></div>",
-   "bg": "img/palacio.jpg"
+   "bg": "img/palacio.jpg",
+   "imgs": [
+    {
+     "clip": "clips/g_acusados3.mp4",
+     "clipStart": 3
+    },
+    {
+     "img": "img/streicher.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Julius Streicher",
+      "role": "Editor de «Der Stürmer»"
+     },
+     "cue": "julius streicher"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Hacia las tres menos cuarto todo había terminado. Los militares fotografiaron los cuerpos para que quedara constancia de las muertes, y también el de Göring. Esas fotos se publicaron. Aquí no las vamos a mostrar.",
@@ -715,8 +741,8 @@
      "cap": "Ostfriedhof de Múnich (foto actual)"
     },
     {
-     "img": "img/palacio.jpg",
-     "zoom": 1.2,
+     "clip": "clips/g_palacio.mp4",
+     "clipStart": 2,
      "cue": "las cuatro potencias"
     }
    ]
@@ -744,11 +770,11 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">Sin tumbas</div><div class=\"tl\"><div class=\"e in\" data-cue=\"himmler\"><div class=\"d\">1945</div><div class=\"t\">Himmler: fosa sin marcar</div></div><div class=\"e in\" data-cue=\"los aliados aplicaron\"><div class=\"d\">1946</div><div class=\"t\">Núremberg: cenizas al Isar</div></div><div class=\"e in\" data-cue=\"adolf eichmann\"><div class=\"d\">1962</div><div class=\"t\">Eichmann: cenizas al mar</div></div></div></div>",
    "bg": "img/sala.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/himmler.jpg",
-     "fy": 0.2,
+     "fy": 0.3,
+     "zoom": 1.5,
      "who": {
       "name": "Heinrich Himmler",
       "role": "Jefe de las SS"
@@ -756,21 +782,22 @@
     },
     {
      "img": "personas/eichmann.jpg",
-     "fy": 0.2,
+     "fy": 0.6,
+     "zoom": 1.6,
      "who": {
       "name": "Adolf Eichmann",
       "role": "Ahorcado en Israel en 1962"
      },
      "cue": "adolf eichmann"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Pero hubo una excepción, y demostró que el miedo estaba justificado. Rudolf Hess cumplió su cadena perpetua en la cárcel berlinesa de Spandau, adonde llegaron en 1947 los siete condenados a prisión. Los demás fueron saliendo. Desde 1966 fue su único preso. Murió allí en 1987, con 93 años: se ahorcó con un cable eléctrico.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"rudolf hess\">Rudolf Hess</div><div class=\"h3 in\" data-cue=\"su unico preso\">Único preso de Spandau desde 1966</div><div class=\"h3 dim in\" data-cue=\"murio alli en 1987\" style=\"margin-top:30px\">Muere en 1987, con 93 años</div></div>",
    "bg": "img/spandau.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/spandau.jpg",
@@ -785,7 +812,8 @@
      },
      "cue": "su unico preso"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Para que no se convirtiera en un santuario, la cárcel de Spandau fue demolida poco después. Pero Hess fue enterrado en la tumba familiar de un pueblo bávaro, Wunsiedel. Y durante años, miles de neonazis de toda Europa peregrinaron allí cada aniversario de su muerte.",
@@ -823,7 +851,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 dim in\" data-t=\"0\" style=\"margin-bottom:80px\">Martin Bormann</div><div class=\"tl\"><div class=\"e in\" data-cue=\"condenado a muerte\"><div class=\"d\">1946</div><div class=\"t\">Condenado en ausencia</div></div><div class=\"e in\" data-cue=\"en 1972\"><div class=\"d\">1972</div><div class=\"t\">Restos en Berlín</div></div><div class=\"e in\" data-cue=\"en 1998\"><div class=\"d\">1998</div><div class=\"t\">El ADN lo confirma</div></div></div></div>",
    "bg": "img/sala.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/bormann.jpg",
@@ -838,7 +865,8 @@
      "cap": "Berlín en ruinas, 1945 (Ejército de EE. UU.)",
      "cue": "en 1972"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Y se hizo con él lo mismo que con los demás. En 1999, sus restos fueron incinerados y las cenizas se esparcieron en el mar Báltico. Ninguno de los condenados de Núremberg tiene hoy una tumba.",
@@ -861,9 +889,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/palacio.jpg",
-     "fy": 0.6,
-     "zoom": 1.1
+     "clip": "clips/f_sala2.mp4",
+     "clipStart": 4
     }
    ]
   },
@@ -960,8 +987,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/memorium.jpg",
-     "zoom": 1.2
+     "clip": "clips/f_sala.mp4",
+     "clipStart": 3
     }
    ]
   },
@@ -974,7 +1001,12 @@
    "imgs": [
     {
      "clip": "clips/f_final.mp4",
-     "clipStart": 6
+     "clipStart": 2
+    },
+    {
+     "img": "img/memorium.jpg",
+     "zoom": 1.2,
+     "cue": "suscribete"
     }
    ]
   }
