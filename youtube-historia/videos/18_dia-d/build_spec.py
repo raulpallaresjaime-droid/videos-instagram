@@ -302,7 +302,7 @@ sc("En el próximo capítulo: qué pasó con las armas secretas de Hitler cuando
 
 spec = dict(title='Día D', brand='Sombras del 39', voice='hyKxCTlAqtnW188CgltM', model='eleven_v4',
             voice_settings=dict(stability=0.5, similarity_boost=0.75), tail=4, scenes=S,
-            thumb={'img': 'img/omaha.jpg', 'fy': 0.5, 'l1': '6:30', 'l2': '156.000 hombres'})
+            thumb={'img': 'img/omaha.jpg', 'fy': 0.5, 'l1': '6:30 · Omaha', 'l2': '2.400 bajas'})
 json.dump(spec, open(os.path.join(here, 'spec.json'), 'w'), ensure_ascii=False, indent=1)
 txt = ' '.join(s['say'] for s in S)
 print(len(S), 'escenas ·', len(txt), 'caracteres · ~%.1f min' % (len(txt) / 13.8 / 60))

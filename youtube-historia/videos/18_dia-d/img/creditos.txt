@@ -7,3 +7,6 @@ rommel.jpg	Bundesarchiv, Bild 146-1973-012-43 (Portr\u00e4t Generalfeldmarschall
 rommel_muro.jpg	Bundesarchiv, Bild 101I-295-1595-04 (Belgien.- Atlantikwall, Inspektion. Generalfeldmarschall Erwin Rommel (vorne l.))	SIN LICENCIA VERIFICADA (no está en Commons): NO USAR	
 juno.jpg	Wikimedia Commons, File:Canadian landings at Juno Beach.jpg	(ver licencia en Commons)	
 sword.jpg	Wikimedia Commons, File:Landing on Queen Red Beach, Sword Area.jpg	(ver licencia en Commons)	
+commandos.jpg	Wikimedia Commons, File:Sherman DD tanks of 'B' Squadron, 13th-18th Royal Hussars support men of No. 4 Army Commando advancing towards Ouistreham on D-Day, 6 June 1944. MH2011.jpg	(ver licencia en Commons)	
+muro.jpg	Bundesarchiv, Bild 101I-719-0240-05 ()	CC BY-SA 3.0 DE	
+rommel_inspeccion.jpg	Bundesarchiv, Bild 101I-719-0243-33 (Frankreich, Belgien.- Generalfeldmarschall Erwin Rommel mit Offizieren bei Besic)	CC BY-SA 3.0 DE	

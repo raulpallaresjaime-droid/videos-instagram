@@ -14,7 +14,7 @@
    "mood": "tension",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">6 de junio de 1944 · 6:30</div><div class=\"big in\" data-t=\"0.3\">Normandía</div><div class=\"h2 red tw in\" data-cue=\"cuando baje la rampa\" style=\"margin-top:20px\">Cuando baje la rampa…</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/lanchas.jpg",
    "imgs": [
     {
      "clip": "clips/u_mar.mp4",
@@ -82,6 +82,7 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"dwight eisenhower\">Dwight D. Eisenhower</div><div class=\"h3 in\" data-cue=\"poner de acuerdo\" style=\"margin-top:30px\">Comandante supremo aliado</div></div>",
    "bg": "img/playa.jpg",
+   "side": "right",
    "imgs": [
     {
      "img": "img/eisenhower.jpg",
@@ -92,19 +93,23 @@
      },
      "cue": "dwight eisenhower"
     }
-   ],
-   "side": "right"
+   ]
   },
   {
    "say": "Al otro lado esperaba el Muro del Atlántico: miles de búnkeres, cañones y nidos de ametralladoras desde Noruega hasta la frontera española. La propaganda nazi lo presentaba como una muralla imposible de atravesar.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"el muro del atlantico\">El Muro del Atlántico</div><div class=\"h3 in\" data-cue=\"desde noruega\">De Noruega a la frontera española</div><div class=\"h3 red in\" data-cue=\"imposible de atravesar\" style=\"margin-top:30px\">«Imposible de atravesar»</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/muro.jpg",
    "shade": true,
    "imgs": [
     {
      "clip": "clips/u_muro.mp4",
      "cap": "El Muro del Atlántico (imágenes alemanas) · United News, «D-Day» (1944)"
+    },
+    {
+     "img": "img/muro.jpg",
+     "cap": "Obstáculos antitanque del Muro del Atlántico, Paso de Calais",
+     "cue": "desde noruega"
     },
     {
      "clip": "clips/u_bunker.mp4",
@@ -118,6 +123,7 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"erwin rommel\">Erwin Rommel</div><div class=\"h3 in\" data-cue=\"erizos de acero\">Erizos · estacas · minas</div><div class=\"h3 amber in\" data-cue=\"los esparragos de rommel\" style=\"margin-top:30px\">«Los espárragos de Rommel»</div></div>",
    "bg": "img/playa.jpg",
+   "side": "right",
    "imgs": [
     {
      "img": "img/rommel.jpg",
@@ -138,19 +144,18 @@
      "cap": "Obstáculos en las playas · United News, «D-Day» (1944)",
      "cue": "esparragos de rommel"
     }
-   ],
-   "side": "right"
+   ]
   },
   {
    "say": "Rommel estaba convencido de una cosa: la batalla se decidiría en la playa. Si los aliados lograban quedarse en tierra el primer día, la guerra estaba perdida. Según contó su ayudante, lo resumió así: para los aliados y para Alemania, será el día más largo.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"en la playa\">Todo se decide en la playa</div><div class=\"q in\" data-cue=\"el dia mas largo\" style=\"margin-top:30px\">«Será el día más largo»</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/muro.jpg",
    "shade": true,
    "imgs": [
     {
-     "clip": "clips/u_obstaculos.mp4",
-     "clipStart": 6
+     "img": "img/rommel_inspeccion.jpg",
+     "cap": "Rommel con sus oficiales en el Muro del Atlántico"
     },
     {
      "clip": "clips/u_bunker.mp4",
@@ -268,6 +273,7 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"tomo la decision\">Eisenhower decide</div><div class=\"q in\" data-cue=\"de acuerdo, adelante\" style=\"margin-top:30px\">«De acuerdo. Adelante.»</div></div>",
    "bg": "img/playa.jpg",
+   "side": "right",
    "imgs": [
     {
      "img": "img/eisenhower.jpg",
@@ -282,8 +288,7 @@
      "clipStart": 8,
      "cue": "de acuerdo, adelante"
     }
-   ],
-   "side": "right"
+   ]
   },
   {
    "say": "Esa tarde visitó a los paracaidistas estadounidenses que iban a saltar esa misma noche. Los miró a la cara sabiendo que muchos no volverían. Y escribió una nota por si todo salía mal: si el desembarco fracasaba, la culpa sería solo suya.",
@@ -293,13 +298,9 @@
    "shade": true,
    "imgs": [
     {
-     "clip": "clips/u_briefing.mp4",
-     "cap": "Soldados estudian el plan · United News, «D-Day» (1944)"
-    },
-    {
      "clip": "clips/u_embarque.mp4",
      "cap": "Embarque · United News, «D-Day» (1944)",
-     "cue": "muchos no volverian"
+     "cue": "escribio una nota"
     }
    ]
   },
@@ -326,6 +327,7 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"nadie se atreveria\">«Con este tiempo, nadie cruzará»</div><div class=\"h2 tw in\" data-cue=\"rommel se fue a alemania\">Rommel, en casa</div><div class=\"h3 amber in\" data-cue=\"el cumpleanos de su mujer\" style=\"margin-top:30px\">Cumpleaños de su mujer</div></div>",
    "bg": "img/playa.jpg",
+   "side": "right",
    "imgs": [
     {
      "img": "img/rommel.jpg",
@@ -340,8 +342,7 @@
      "clipStart": 4,
      "cue": "varios jefes alemanes"
     }
-   ],
-   "side": "right"
+   ]
   },
   {
    "say": "Esa noche, la radio británica emitió unos versos del poeta Verlaine: «Los largos sollozos de los violines del otoño…». Era un mensaje en clave para la Resistencia francesa. Significaba que el desembarco empezaba en horas. Cientos de sabotajes cortaron vías de tren y líneas de teléfono.",
@@ -418,7 +419,7 @@
    "say": "Mientras tanto, en el mar, avanzaba la mayor flota de la historia: unos 7.000 barcos y embarcaciones de todos los tamaños, desde acorazados hasta lanchas de desembarco. Cuando amaneció, los soldados alemanes de la costa vieron el horizonte lleno de barcos.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"unos 7.000 barcos\">7.000</div><div class=\"h3 in\" data-cue=\"de todos los tamanos\">barcos y embarcaciones</div><div class=\"h3 red in\" data-cue=\"el horizonte lleno de barcos\" style=\"margin-top:30px\">El horizonte, lleno de barcos</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/flota.jpg",
    "shade": true,
    "imgs": [
     {
@@ -454,7 +455,7 @@
    "say": "En Omaha, todo salió mal. Las bombas cayeron demasiado lejos, tierra adentro, y no tocaron los búnkeres. La mayoría de los carros anfibios que tenían que apoyar a la infantería se hundieron en el mar antes de llegar a la playa.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 red tw in\" data-cue=\"en omaha\">Omaha</div><div class=\"h3 in\" data-cue=\"demasiado lejos\">Las bombas fallan</div><div class=\"h3 in\" data-cue=\"se hundieron en el mar\" style=\"margin-top:30px\">Los carros anfibios se hunden</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -472,7 +473,7 @@
    "say": "Las lanchas bajaban la rampa y las ametralladoras alemanas barrían la salida. Los soldados saltaban al agua con más de 30 kilos de equipo. Algunos se ahogaban antes de pisar la arena. Los que llegaban se refugiaban detrás de los obstáculos de acero, sin poder avanzar.",
    "mood": "tension",
    "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"las ametralladoras alemanas\">Ametralladoras sobre la rampa</div><div class=\"h3 dim in\" data-cue=\"mas de 30 kilos\">+30 kg de equipo</div><div class=\"h2 red tw in\" data-cue=\"sin poder avanzar\" style=\"margin-top:30px\">Atrapados en la arena</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -494,7 +495,7 @@
    "say": "Durante horas, el general Omar Bradley pensó en retirar a sus hombres de Omaha. Pero poco a poco, pequeños grupos de soldados, muchas veces sin oficiales, empezaron a subir por las laderas y a atacar los búnkeres uno por uno.",
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"omar bradley\">Bradley piensa en retirarse</div><div class=\"h2 amber tw in\" data-cue=\"pequenos grupos\" style=\"margin-top:30px\">Pequeños grupos suben las laderas</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -511,7 +512,7 @@
    "say": "Al final del día, los estadounidenses se habían quedado en Omaha. Pero solo en esa playa sufrieron unas 2.400 bajas entre muertos, heridos y desaparecidos. Los soldados la llamaron para siempre «Omaha la sangrienta».",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"big red in\" data-cue=\"unas 2.400\">2.400</div><div class=\"h3 in\" data-cue=\"muertos, heridos\">bajas en Omaha</div><div class=\"h2 tw in\" data-cue=\"omaha la sangrienta\" style=\"margin-top:30px\">«Bloody Omaha»</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/omaha.jpg",
    "shade": true,
    "imgs": [
     {
@@ -532,11 +533,6 @@
    "bg": "img/playa.jpg",
    "shade": true,
    "imgs": [
-    {
-     "clip": "clips/u_bunker.mp4",
-     "clipStart": 2,
-     "cue": "la pointe du hoc"
-    },
     {
      "clip": "clips/u_explosiones.mp4",
      "clipStart": 3,
@@ -583,13 +579,20 @@
    "say": "Con los británicos de Sword desembarcaron 177 comandos franceses del capitán Philippe Kieffer. Fueron los únicos franceses que pisaron las playas aquel día. Volvían a su país después de cuatro años.",
    "mood": "melancolia",
    "html": "<div class=\"ov center\"><div class=\"big amber in\" data-cue=\"177 comandos franceses\">177</div><div class=\"h3 in\" data-cue=\"philippe kieffer\">comandos franceses de Kieffer</div><div class=\"h3 dim in\" data-cue=\"volvian a su pais\" style=\"margin-top:30px\">Vuelven a Francia</div></div>",
-   "bg": "img/playa.jpg"
+   "bg": "img/sword.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/commandos.jpg",
+     "cap": "Comandos del n.º 4 (con los franceses de Kieffer) hacia Ouistreham (IWM)"
+    }
+   ]
   },
   {
    "say": "En Juno, los canadienses encontraron mar gruesa y defensas intactas. Sufrieron muchas bajas en la primera hora, pero al final del día fueron los que más avanzaron tierra adentro.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"en juno\">Juno</div><div class=\"h3 red in\" data-cue=\"muchas bajas\">Primera hora durísima</div><div class=\"h3 amber in\" data-cue=\"los que mas avanzaron\" style=\"margin-top:30px\">Los que más avanzaron</div></div>",
-   "bg": "img/playa.jpg",
+   "bg": "img/juno.jpg",
    "shade": true,
    "imgs": [
     {
@@ -681,7 +684,8 @@
    "imgs": [
     {
      "clip": "clips/u_vehiculos.mp4",
-     "clipStart": 5
+     "clipStart": 5,
+     "cue": "unos 850.000"
     },
     {
      "clip": "clips/u_material.mp4",
@@ -767,7 +771,7 @@
  "thumb": {
   "img": "img/omaha.jpg",
   "fy": 0.5,
-  "l1": "6:30",
-  "l2": "156.000 hombres"
+  "l1": "6:30 · Omaha",
+  "l2": "2.400 bajas"
  }
 }
