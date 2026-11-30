@@ -14,7 +14,7 @@
    "mood": "tension",
    "shade": true,
    "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">7 de febrero de 1979 · Brasil</div><div class=\"big in\" data-t=\"0.3\" style=\"font-size:150px\">«Wolfgang Gerhard»</div><div class=\"h2 red in tw\" data-cue=\"el criminal nazi mas buscado\" style=\"margin-top:20px\">El nazi más buscado del mundo</div></div>",
-   "bg": "img/rampa.jpg",
+   "bg": "img/playa.jpg",
    "imgs": [
     {
      "img": "img/playa.jpg",
@@ -56,7 +56,7 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1911\">1911 · Günzburg (Baviera)</div><div class=\"h3 in\" data-cue=\"una familia rica\">Familia rica · fábrica de maquinaria</div><div class=\"h3 in\" data-cue=\"ambicioso\" style=\"margin-top:20px\">Buen estudiante · ambicioso</div></div>",
    "shade": true,
-   "bg": "img/rampa.jpg",
+   "bg": "img/gunzburg.jpg",
    "imgs": [
     {
      "img": "img/gunzburg.jpg",
@@ -431,12 +431,17 @@
    "bg": "img/rampa.jpg",
    "imgs": [
     {
+     "img": "img/pow.jpg",
+     "cap": "Campo de prisioneros alemanes bajo control de EE. UU., 1945"
+    },
+    {
      "img": "personas/mengele.jpg",
      "fy": 0.3,
      "who": {
       "name": "Josef Mengele",
       "role": "Médico de las SS en Auschwitz"
-     }
+     },
+     "cue": "no sabian quien era"
     }
    ],
    "side": "right"
@@ -460,7 +465,7 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"entre 1946 y 1947\">1946-1947 · Núremberg</div><div class=\"h2 in tw\" data-cue=\"23 acusados\">El juicio de los médicos</div><div class=\"h3 in\" data-cue=\"experimentos con presos\" style=\"margin-top:20px\">Experimentos · eutanasia · esterilizaciones</div><div class=\"h3 red in\" data-cue=\"siete de ellos\">7 ahorcados</div></div>",
    "shade": true,
-   "bg": "img/rampa.jpg",
+   "bg": "img/juicio.jpg",
    "imgs": [
     {
      "img": "img/juicio.jpg",
@@ -477,7 +482,7 @@
    "say": "De aquel juicio salió el Código de Núremberg: diez principios que todavía hoy rigen la investigación con personas. El primero dice que el consentimiento voluntario del sujeto es absolutamente esencial. Nació de los crímenes de hombres como Mengele.",
    "mood": "inquietud",
    "html": "<div class=\"ov center\"><div class=\"h2 in tw\" data-cue=\"el codigo de nuremberg\">El Código de Núremberg</div><div class=\"h3 in\" data-cue=\"diez principios\" style=\"margin-top:20px\">10 principios</div><div class=\"q amber in\" data-cue=\"consentimiento voluntario\" style=\"margin-top:20px\">«El consentimiento voluntario es esencial»</div></div>",
-   "bg": "img/rampa.jpg",
+   "bg": "img/juicio.jpg",
    "shade": true,
    "imgs": [
     {
@@ -503,7 +508,7 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 in tw\" data-cue=\"la argentina de peron\">La Argentina de Perón</div><div class=\"h3 in\" data-cue=\"decenas de criminales nazis\">Decenas de criminales nazis</div><div class=\"h3 in\" data-cue=\"su familia le enviaba dinero\" style=\"margin-top:20px\">Dinero de la familia · negocios</div></div>",
    "shade": true,
-   "bg": "img/rampa.jpg",
+   "bg": "img/buenosaires.jpg",
    "imgs": [
     {
      "img": "img/peron.jpg",
@@ -525,9 +530,25 @@
   {
    "say": "Se sentía tan seguro que en 1956 recuperó su nombre verdadero. Viajó a Europa, se encontró con su hijo Rolf, al que presentaron como un «tío», y se casó con la viuda de su hermano. Nadie lo molestó.",
    "mood": "inquietud",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1956\">1956</div><div class=\"h2 in tw\" data-cue=\"su nombre verdadero\">Recupera su nombre</div><div class=\"h3 in\" data-cue=\"su hijo rolf\" style=\"margin-top:20px\">Ve a su hijo Rolf</div><div class=\"h3 red in\" data-cue=\"nadie lo molesto\">Nadie lo molesta</div></div>",
-   "bg": "img/rampa.jpg"
+   "bg": "img/rampa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/buenosaires.jpg",
+     "cap": "Buenos Aires, años cincuenta"
+    },
+    {
+     "img": "img/mengele_1956.jpg",
+     "fy": 0.35,
+     "who": {
+      "name": "Josef Mengele",
+      "role": "Foto de un documento argentino, 1956"
+     },
+     "cue": "recupero su nombre"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Todo cambió a finales de los años cincuenta. En Alemania, un fiscal se empeñó en buscarlo y en 1959 se dictó una orden de detención. Mengele huyó a Paraguay, gobernado por el dictador Alfredo Stroessner, de origen alemán, y consiguió la nacionalidad paraguaya.",
@@ -638,16 +659,30 @@
   {
    "say": "En 1977, su hijo Rolf viajó a Brasil para verlo y preguntarle por Auschwitz. Pasó unos días con él. Años después contó lo que encontró: un hombre que no se arrepentía de nada, que decía que no había hecho daño a nadie y que solo había cumplido su deber.",
    "mood": "melancolia",
-   "side": "right",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1977\">1977</div><div class=\"h2 in tw\" data-cue=\"su hijo rolf\">Su hijo Rolf</div><div class=\"h3 red in\" data-cue=\"no se arrepentia de nada\" style=\"margin-top:30px\">No se arrepentía de nada</div></div>",
-   "bg": "img/rampa.jpg"
+   "bg": "img/rampa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/mengele_1956.jpg",
+     "fy": 0.35,
+     "cue": "su hijo rolf"
+    },
+    {
+     "clip": "clips/a_sup_rayas.mp4",
+     "clipStart": 4,
+     "cap": "Supervivientes de Auschwitz · Película soviética de la liberación de Auschwitz (1945)",
+     "cue": "no habia hecho dano"
+    }
+   ],
+   "side": "right"
   },
   {
    "say": "Rolf no lo denunció. Más tarde dijo que no fue capaz de entregar a su propio padre. Pero se cambió el apellido, y condenó públicamente lo que había hecho. Dos años después de aquella visita, Mengele murió en la playa de Bertioga.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no lo denuncio\">No lo denunció</div><div class=\"h3 in\" data-cue=\"se cambio el apellido\">Se cambió el apellido</div><div class=\"date in\" data-cue=\"murio en la playa de bertioga\" style=\"margin-top:30px\">1979 · Bertioga</div></div>",
    "shade": true,
-   "bg": "img/rampa.jpg",
+   "bg": "img/playa.jpg",
    "imgs": [
     {
      "img": "img/playa.jpg",
@@ -832,7 +867,19 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"entre 1963 y 1965\">1963-1965 · Frankfurt</div><div class=\"h2 in tw\" data-cue=\"el gran juicio de auschwitz\">El juicio de Auschwitz</div><div class=\"h3 red in\" data-cue=\"su silla estuvo vacia\" style=\"margin-top:30px\">Su silla, vacía</div></div>",
    "shade": true,
-   "bg": "img/rampa.jpg"
+   "bg": "img/juicio.jpg",
+   "imgs": [
+    {
+     "img": "img/frankfurt.jpg",
+     "cap": "Saalbau Gallus (Frankfurt), sede del juicio de Auschwitz",
+     "cue": "en frankfurt"
+    },
+    {
+     "img": "img/gunzburg2.jpg",
+     "cap": "Günzburg, hoy",
+     "cue": "su familia"
+    }
+   ]
   },
   {
    "say": "Hoy, los huesos de Mengele no reposan en ninguna tumba. Nadie de su familia los reclamó. Durante años se guardaron en un instituto forense de São Paulo, donde se usan para enseñar a los estudiantes de medicina a identificar restos humanos.",
@@ -902,8 +949,8 @@
   "face": {
    "img": "personas/mengele.jpg",
    "fx": 0.5,
-   "fy": 0.25,
-   "zoom": 1.8,
+   "fy": 0.2,
+   "zoom": 1.45,
    "w": 40
   },
   "l1": "Murió",

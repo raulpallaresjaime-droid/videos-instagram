@@ -29,3 +29,6 @@ playa.jpg	Wikimedia Commons, File:Bertioga Praia.jpg	Marcia Maria de Jesus, CC B
 gunzburg.jpg	Wikimedia Commons, File:Günzburg - Frauenkirche.jpg	Jorge Franganillo, CC BY 4.0	
 gunzburg2.jpg	Wikimedia Commons, File:Günzburg Marktplatz 8 BW 2017-03-13 13-56-03.jpg	Berthold Werner, CC BY-SA 3.0	
 gemelas_liberacion.jpg	Wikimedia Commons, File:MozesTwinsLiberation.jpg	Dominio público (fotograma de la película soviética de la liberación de Auschwitz, 1945)	
+pow.jpg	Wikimedia Commons, File:Camp for German prisoners of war. Unidentified location in Germany - NARA - 292564.jpg	Dominio público (NARA)	
+frankfurt.jpg	Wikimedia Commons, File:Saalbau-ffm-haus-gallus-003.jpg	Dontworry, CC BY-SA 3.0	
+mengele_1956.jpg	Wikimedia Commons, File:WP Josef Mengele 1956.jpg	Dominio público (foto de documento argentino, 1956)	

@@ -319,7 +319,7 @@ mv('Hasta su muerte, Mengele siguió escribiendo', 'En Brasil vivió sus último
 
 spec = dict(title='Mengele', brand='Sombras del 39', voice='hyKxCTlAqtnW188CgltM', model='eleven_v4',
             voice_settings=dict(stability=0.5, similarity_boost=0.75), tail=4, scenes=S,
-            thumb={'img': 'img/rampa.jpg', 'fy': 0.5, 'face': {'img': 'personas/mengele.jpg', 'fx': 0.5, 'fy': 0.25, 'zoom': 1.8, 'w': 40}, 'l1': 'Murió', 'l2': 'libre'})
+            thumb={'img': 'img/rampa.jpg', 'fy': 0.5, 'face': {'img': 'personas/mengele.jpg', 'fx': 0.5, 'fy': 0.2, 'zoom': 1.45, 'w': 40}, 'l1': 'Murió', 'l2': 'libre'})
 json.dump(spec, open(os.path.join(here, 'spec.json'), 'w'), ensure_ascii=False, indent=1)
 txt = ' '.join(s['say'] for s in S)
 print(len(S), 'escenas ·', len(txt), 'caracteres · ~%.1f min' % (len(txt) / 13.8 / 60))
