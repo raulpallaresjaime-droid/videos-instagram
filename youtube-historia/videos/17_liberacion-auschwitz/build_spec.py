@@ -320,7 +320,7 @@ sc("En el próximo capítulo cambiamos de frente: el 6 de junio de 1944, las pla
 
 spec = dict(title='La liberación de Auschwitz', brand='Sombras del 39', voice='hyKxCTlAqtnW188CgltM', model='eleven_v4',
             voice_settings=dict(stability=0.5, similarity_boost=0.75), tail=4, scenes=S,
-            thumb={'img': 'img/ninos.jpg', 'fy': 0.5, 'l1': '27 de enero', 'l2': '7.000 vivos'})
+            thumb={'img': 'img/ninos.jpg', 'fy': 0.5, 'l1': 'Demasiado', 'l2': 'tarde'})
 json.dump(spec, open(os.path.join(here, 'spec.json'), 'w'), ensure_ascii=False, indent=1)
 txt = ' '.join(s['say'] for s in S)
 print(len(S), 'escenas ·', len(txt), 'caracteres · ~%.1f min' % (len(txt) / 13.8 / 60))
