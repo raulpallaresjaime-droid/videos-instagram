@@ -574,10 +574,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/radio.jpg",
-     "fx": 0.0,
-     "fy": 0.4,
-     "zoom": 2.0,
+     "img": "img/remer.jpg",
+     "fy": 0.2,
      "who": {
       "name": "Otto Ernst Remer",
       "role": "Comandante del batallón de guardia"
@@ -916,10 +914,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/radio.jpg",
-     "fx": 0.0,
-     "fy": 0.4,
-     "zoom": 2.0
+     "img": "img/remer.jpg",
+     "fy": 0.2
     },
     {
      "clip": "clips/w_celebracion.mp4",
