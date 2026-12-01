@@ -1,0 +1,61 @@
+{
+ "series": "bolsa",
+ "topic": "Warren <span class=\"c-teal\">Buffett</span>",
+ "title_post": "Las lecciones que deja Warren Buffett",
+ "coverScene": 1,
+ "scenes": [
+  {
+   "dark": true,
+   "say": "Ha muerto Warren Buffett, a los noventa y seis años. Y nos deja algo más valioso que su fortuna: una forma de pensar el dinero que cualquiera puede aplicar.",
+   "html": "<div class=\"q in\" data-t=\"0\" style=\"font-size:76px\">Warren <em class=\"c-teal\">Buffett</em></div><div class=\"note in\" data-t=\"0.3\" style=\"margin-top:20px;font-size:40px\">1930 – 2026</div><div class=\"q in\" data-cue=\"una forma de pensar\" style=\"margin-top:60px;font-size:46px\">Una forma de pensar el <em class=\"c-teal\">dinero</em></div>"
+  },
+  {
+   "dark": true,
+   "say": "Hoy, un pequeño homenaje: las lecciones que nos deja.",
+   "html": "<div class=\"kicker in\" data-t=\"0\">Finanzas desde cero</div><div class=\"hero sm in\" data-t=\"0.2\">Las lecciones de <em class=\"c-teal\">Warren Buffett</em></div>"
+  },
+  {
+   "title": "Empezó con <em class=\"c-navy\">once años</em>",
+   "say": "Compró su primera acción en 1942, con once años: tres acciones de una petrolera, a treinta y ocho dólares cada una. Las vendió en cuanto ganó un par de dólares… y luego vio cómo subían hasta casi doscientos. Fue su primera lección: la paciencia.",
+   "html": "<div class=\"row\" style=\"\"><span class=\"pill navy lg in\" data-cue=\"1942\">1942</span><span class=\"pill navy lg in\" data-cue=\"once años\">11 años</span></div><div class=\"bars\" style=\"margin-top:40px\"><div class=\"b in\" data-cue=\"treinta y ocho\"><span>Compra</span><i class=\"sand grow short\" style=\"--w:19%\">38 $</i></div><div class=\"b in\" data-cue=\"en cuanto ganó\"><span>Vende</span><i class=\"orange grow short\" style=\"--w:20%\">≈ 40 $</i></div><div class=\"b in\" data-cue=\"casi doscientos\"><span>Después</span><i class=\"teal grow\" style=\"--w:100%\">≈ 200 $</i></div></div><div class=\"note in\" data-cue=\"la paciencia\" style=\"margin-top:30px\">Primera lección: la paciencia</div>"
+  },
+  {
+   "title": "<em class=\"c-teal\">Berkshire</em> Hathaway",
+   "say": "En 1965 tomó el control de Berkshire Hathaway, una fábrica textil en apuros, y la convirtió en uno de los mayores conglomerados del mundo. Entre 1965 y 2024, sus acciones ganaron de media casi un veinte por ciento al año. El S&P 500, algo más de un diez.",
+   "html": "<div class=\"card sand in\" data-cue=\"fábrica textil\" style=\"width:100%\"><div class=\"lab\">1965</div><div class=\"txt\">Una textil en apuros</div></div><div class=\"bars\" style=\"margin-top:40px\"><div class=\"b in\" data-cue=\"casi un veinte\"><span>Berkshire</span><i class=\"teal grow\" style=\"--w:100%\">19,9 % al año</i></div><div class=\"b in\" data-cue=\"algo más de un diez\"><span>S&amp;P 500</span><i class=\"navy grow\" style=\"--w:52%\">10,4 % al año</i></div></div>",
+   "sub": "Rentabilidad anual compuesta 1965-2024 · carta de Berkshire 2024"
+  },
+  {
+   "title": "El secreto: el <em class=\"c-orange\">tiempo</em>",
+   "say": "Y hay un dato que lo resume todo. Según Morgan Housel, casi toda su fortuna llegó después de cumplir cincuenta años. No solo porque fuera muy bueno, sino porque estuvo más de ochenta años invirtiendo. El interés compuesto necesita tiempo. Y él se lo dio.",
+   "html": "<div class=\"big c-orange in\" data-cue=\"casi toda su fortuna\" style=\"text-align:center\">≈ 99 %</div><div class=\"note in\" data-cue=\"cincuenta años\" style=\"margin-top:30px\">de su fortuna llegó después de los 50</div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill teal lg in\" data-cue=\"ochenta años\">+80 años invirtiendo</span></div>",
+   "sub": "Morgan Housel, «La psicología del dinero» · dato aproximado"
+  },
+  {
+   "title": "Cómo <em class=\"c-navy\">invertía</em>",
+   "say": "Su forma de invertir era fácil de explicar y difícil de cumplir. Comprar buenas empresas, que entendiera, a un precio razonable. Y quedárselas mucho tiempo. Decía que su plazo favorito para tener una acción era para siempre.",
+   "html": "<div class=\"steps\" style=\"\"><div class=\"step teal in\" data-cue=\"buenas empresas\"><div class=\"n\">1</div><div><div class=\"t\">Buenas empresas</div><div class=\"d\">Con ventajas que duren</div></div></div><div class=\"step navy in\" data-cue=\"que entendiera\"><div class=\"n\">2</div><div><div class=\"t\">Que entienda</div></div></div><div class=\"step ink in\" data-cue=\"precio razonable\"><div class=\"n\">3</div><div><div class=\"t\">A un precio razonable</div></div></div><div class=\"step orange in\" data-cue=\"para siempre\"><div class=\"n\">∞</div><div><div class=\"t\">Y quedárselas</div><div class=\"d\">Su plazo favorito: para siempre</div></div></div></div>"
+  },
+  {
+   "title": "Miedo y <em class=\"c-orange\">codicia</em>",
+   "say": "Otra de sus reglas: ser prudente cuando los demás son codiciosos, y atreverse cuando los demás tienen miedo. En octubre de 2008, en plena crisis, cuando casi todos vendían, escribió en The New York Times que él estaba comprando acciones.",
+   "html": "<div class=\"row\" style=\"gap:30px\"><div class=\"card orange in\" data-cue=\"codiciosos\" style=\"min-width:420px\"><div class=\"lab\">Todos codiciosos</div><div class=\"txt\">Tú, prudente</div></div><div class=\"card teal in\" data-cue=\"tienen miedo\" style=\"min-width:420px\"><div class=\"lab\">Todos con miedo</div><div class=\"txt\">Tú, atrévete</div></div></div><div class=\"card navy in\" data-cue=\"new york times\" style=\"margin-top:40px;width:100%\"><div class=\"lab\">The New York Times · octubre de 2008</div><div class=\"txt\">«Buy American. I Am.»</div></div>"
+  },
+  {
+   "title": "Su consejo para <em class=\"c-teal\">todos</em>",
+   "say": "Y para la mayoría de la gente, su consejo era aún más simple: un fondo indexado barato. En 2008 apostó un millón de dólares a que un fondo del S&P 500 ganaría durante diez años a una selección de fondos de inversión alternativos. Ganó de calle: un siete por ciento al año, frente a un dos.",
+   "html": "<div class=\"card sand in\" data-cue=\"apostó un millón\" style=\"width:100%\"><div class=\"lab\">La apuesta · 2008-2017</div><div class=\"val\">1 millón de dólares</div></div><div class=\"bars\" style=\"margin-top:40px\"><div class=\"b in\" data-cue=\"un siete por ciento\"><span>Fondo indexado</span><i class=\"teal grow\" style=\"--w:100%\">≈ 7,1 % al año</i></div><div class=\"b in\" data-cue=\"frente a un dos\"><span>Fondos elegidos</span><i class=\"orange grow\" style=\"--w:31%\">≈ 2,2 % al año</i></div></div>",
+   "sub": "Datos aproximados"
+  },
+  {
+   "title": "Y no se lo <em class=\"c-navy\">quedó</em>",
+   "say": "Y su dinero no se lo quedó. En 2006 se comprometió a donar más del noventa y nueve por ciento de su fortuna. Y en 2010 creó con Bill y Melinda Gates el Giving Pledge, para animar a otros grandes millonarios a donar la mayor parte de la suya.",
+   "html": "<div class=\"big c-teal in\" data-cue=\"noventa y nueve\" style=\"text-align:center\">&gt; 99 %</div><div class=\"note in\" data-cue=\"de su fortuna\" style=\"margin-top:30px\">de su fortuna, a donaciones</div><div class=\"card navy in\" data-cue=\"giving pledge\" style=\"margin-top:40px;width:100%\"><div class=\"lab\">2010 · The Giving Pledge</div><div class=\"txt\">Con Bill y Melinda Gates</div></div>"
+  },
+  {
+   "dark": true,
+   "say": "Buffett nos enseñó que para hacerse rico no hace falta ser un genio. Hace falta paciencia… y tiempo. Gracias, Warren.",
+   "html": "<div class=\"final in\" data-t=\"0\">Para hacerse rico no hace falta ser un genio. Hace falta <em class=\"c-teal\">paciencia</em>… y <em class=\"c-orange\">tiempo</em>.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Fuentes: Berkshire Hathaway (comunicado 1-12-2026 y carta 2024), Morgan Housel y The Giving Pledge. Datos aproximados.<br>Contenido educativo, no es recomendación de inversión.</div>"
+  }
+ ]
+}
