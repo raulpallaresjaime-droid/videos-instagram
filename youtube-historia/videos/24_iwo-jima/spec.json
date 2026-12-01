@@ -114,7 +114,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"tadamichi kuribayashi\">Tadamichi Kuribayashi</div><div class=\"h3 in\" data-cue=\"en estados unidos\">Vivió en Estados Unidos</div><div class=\"h3 red in\" data-cue=\"no podia ganar\" style=\"margin-top:30px\">Sabía que no podía ganar</div></div>",
    "bg": "img/playa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/kuribayashi.jpg",
@@ -124,7 +123,8 @@
       "role": "General japonés, jefe de la defensa"
      }
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Así que su plan no era ganar, sino hacer que la victoria costara tanta sangre que Estados Unidos se lo pensara antes de invadir Japón. Para eso rompió con la costumbre japonesa: nada de defender las playas, y nada de cargas suicidas a la desesperada.",
@@ -190,7 +190,6 @@
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h2 red tw in\" data-cue=\"diez enemigos\">«Mata a diez antes de morir»</div><div class=\"h3 in\" data-cue=\"cartas a su mujer\">Cartas a su familia</div><div class=\"h3 dim in\" data-cue=\"no esperaran volver\" style=\"margin-top:30px\">«No esperéis volver a verme»</div></div>",
    "bg": "img/tunel.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/tunel.jpg",
@@ -205,7 +204,8 @@
      },
      "cue": "kuribayashi escribia"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Los estadounidenses bombardearon Iwo Jima desde el aire durante más de dos meses. Después, durante tres días, los cañones de la flota dispararon contra la isla. Muchos marines creían que, después de aquello, no quedaría nadie vivo. Algunos mandos calculaban que bastarían unos pocos días para tomar la isla.",
@@ -394,27 +394,45 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"una mas grande\">Una bandera más grande</div><div class=\"h2 tw in\" data-cue=\"james forrestal\">James Forrestal</div><div class=\"h3 dim in\" data-cue=\"como recuerdo\" style=\"margin-top:30px\">¿Un recuerdo?</div></div>",
    "bg": "img/bandera1.jpg",
-   "side": "right",
    "imgs": [
+    {
+     "img": "img/forrestal.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "James Forrestal",
+      "role": "Secretario de Marina de EE. UU."
+     },
+     "cue": "james forrestal"
+    },
     {
      "img": "img/suribachi2.jpg",
      "zoom": 1.15,
      "cue": "como recuerdo"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Seis hombres subieron con la segunda bandera y un tubo más largo. Con ellos iba un fotógrafo civil de la agencia Associated Press, Joe Rosenthal, de 33 años, que había llegado tarde a la primera.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"seis hombres\">Seis hombres</div><div class=\"h2 tw in\" data-cue=\"joe rosenthal\">Joe Rosenthal · Associated Press</div><div class=\"h3 dim in\" data-cue=\"llegado tarde\" style=\"margin-top:30px\">Llegó tarde a la primera</div></div>",
    "bg": "img/bandera.jpg",
-   "side": "right",
    "imgs": [
     {
      "clip": "clips/n_playa.mp4",
      "cap": "La playa vista desde el Suribachi · película en color de Bill Genaust, 23 de febrero de 1945 (NARA)"
+    },
+    {
+     "img": "img/rosenthal.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Joe Rosenthal",
+      "role": "Fotógrafo de Associated Press"
+     },
+     "cue": "joe rosenthal"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Rosenthal estaba amontonando piedras para subirse encima y ganar altura cuando los hombres empezaron a levantar el mástil. Se giró y disparó casi sin mirar por el visor. Una sola foto, en una fracción de segundo, con una cámara Speed Graphic, la de casi todos los reporteros de su época.",
@@ -460,6 +478,10 @@
    "shade": true,
    "imgs": [
     {
+     "img": "img/portada.jpg",
+     "cap": "La foto de Rosenthal en la prensa"
+    },
+    {
      "clip": "clips/n_bajada.mp4",
      "cap": "Marines en el Suribachi · película en color de Bill Genaust, 23 de febrero de 1945 (NARA)",
      "cue": "en las portadas"
@@ -489,7 +511,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 amber tw in\" data-cue=\"el premio pulitzer\">Premio Pulitzer 1945</div><div class=\"h3 in\" data-cue=\"roosevelt\">Roosevelt pide encontrarlos</div><div class=\"h3 in\" data-cue=\"bonos de guerra\" style=\"margin-top:30px\">Gira de bonos de guerra</div></div>",
    "bg": "img/playa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/roosevelt.jpg",
@@ -499,8 +520,15 @@
       "role": "Presidente de EE. UU."
      },
      "cue": "roosevelt"
+    },
+    {
+     "img": "img/portada.jpg",
+     "zoom": 1.2,
+     "cap": "La foto de Joe Rosenthal (Associated Press, 1945)",
+     "cue": "bonos de guerra"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Pero en Iwo Jima nadie tenía tiempo para fotos. Tomar el Suribachi solo era el principio. La mayor parte de la isla, al norte, seguía en manos japonesas. Y allí estaban las defensas más fuertes.",
@@ -625,6 +653,11 @@
      "clip": "clips/r2_aerodromo.mp4",
      "cap": "El aeródromo de Iwo Jima · «To the Shores of Iwo Jima» (1945)",
      "cue": "el primero de muchos"
+    },
+    {
+     "img": "img/b29_2.jpg",
+     "cap": "Un B-29 en Iwo Jima, 1945 (Cuerpo de Marines de EE. UU.)",
+     "cue": "mas de 2.000"
     }
    ]
   },
@@ -633,13 +666,40 @@
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 red in\" data-cue=\"michael strank\">Michael Strank · 1 de marzo</div><div class=\"h3 red in\" data-cue=\"harlon block\">Harlon Block · 1 de marzo</div><div class=\"h3 red in\" data-cue=\"franklin sousley\" style=\"margin-top:30px\">Franklin Sousley · 21 de marzo · 19 años</div></div>",
    "bg": "img/bandera.jpg",
-   "side": "right",
    "imgs": [
     {
      "clip": "clips/n_bandera.mp4",
      "clipStart": 3
+    },
+    {
+     "img": "img/strank.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Michael Strank",
+      "role": "Sargento · murió el 1 de marzo"
+     },
+     "cue": "michael strank"
+    },
+    {
+     "img": "img/block.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Harlon Block",
+      "role": "Cabo · murió el 1 de marzo"
+     },
+     "cue": "harlon block"
+    },
+    {
+     "img": "img/sousley.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Franklin Sousley",
+      "role": "Murió el 21 de marzo, con 19 años"
+     },
+     "cue": "franklin sousley"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "El 16 de marzo, los estadounidenses declararon la isla asegurada. Pero los combates siguieron. En la madrugada del 26 de marzo, unos 300 japoneses atacaron por sorpresa un campamento de pilotos y zapadores junto a un aeródromo. Fue el último gran combate.",
@@ -669,7 +729,6 @@
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"nunca fue identificado\">Kuribayashi: nunca identificado</div><div class=\"big in\" data-cue=\"unos 216\">216</div><div class=\"h3 red in\" data-cue=\"el resto murio\" style=\"margin-top:30px\">prisioneros de unos 21.000</div></div>",
    "bg": "img/kuribayashi.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/kuribayashi.jpg",
@@ -684,7 +743,8 @@
      "cap": "La costa norte de Iwo Jima · «To the Shores of Iwo Jima» (1945)",
      "cue": "solo unos 216"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Los estadounidenses sufrieron unas 26.000 bajas, entre ellas casi 7.000 muertos. Fue una de las pocas grandes batallas del Pacífico en que sus bajas totales superaron a las japonesas. Y el combate más sangriento de la historia del Cuerpo de Marines.",
@@ -709,7 +769,6 @@
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"big in\" data-cue=\"27 medallas\">27</div><div class=\"h3 in\" data-cue=\"medallas de honor\">Medallas de Honor</div><div class=\"q in\" data-cue=\"una virtud comun\" style=\"margin-top:30px\">«El valor fuera de lo común<br>fue una virtud común»</div></div>",
    "bg": "img/cementerio.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/nimitz.jpg",
@@ -719,7 +778,8 @@
       "role": "Almirante de EE. UU."
      }
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Los marines enterraron a sus muertos en tres cementerios provisionales al pie del Suribachi, con filas de cruces blancas. Años después, los restos se llevaron a Estados Unidos. En la isla solo quedó un pequeño monumento en lo alto del volcán.",
@@ -762,8 +822,11 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la gira de bonos\">La gira de bonos</div><div class=\"h3 in\" data-cue=\"gagnon, john bradley e ira hayes\">Gagnon · Bradley · Hayes</div><div class=\"h2 amber tw in\" data-cue=\"miles de millones\" style=\"margin-top:30px\">Miles de millones de dólares</div></div>",
    "bg": "img/playa.jpg",
-   "side": "right",
    "imgs": [
+    {
+     "img": "img/sello.jpg",
+     "cap": "El sello de 1945 con la foto (Correos de EE. UU.)"
+    },
     {
      "img": "img/hayes.jpg",
      "fy": 0.2,
@@ -773,14 +836,14 @@
      },
      "cue": "ira hayes"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Ira Hayes era un indio pima de Arizona. No soportaba que le llamaran héroe mientras sus compañeros estaban enterrados en la isla. Cayó en el alcohol. Murió en 1955, con 32 años, en una noche helada, cerca de su casa en la reserva.",
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"ira hayes\">Ira Hayes</div><div class=\"h3 in\" data-cue=\"un indio pima\">Indio pima de Arizona</div><div class=\"h3 red in\" data-cue=\"murio en 1955\" style=\"margin-top:30px\">Muere en 1955, con 32 años</div></div>",
    "bg": "img/playa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/hayes.jpg",
@@ -790,19 +853,29 @@
       "role": "Marine pima, uno de los seis de la foto"
      }
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Y aquí viene lo más sorprendente. Los nombres no eran del todo correctos. Ya en 1947 se corrigió el primero: uno de los muertos no era Hank Hansen, sino Harlon Block. La madre de Block lo había dicho desde el principio, mirando la foto.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 red tw in\" data-cue=\"no eran del todo correctos\">Los nombres estaban mal</div><div class=\"h3 in\" data-cue=\"harlon block\">1947: Harlon Block, no Hansen</div><div class=\"h3 dim in\" data-cue=\"la madre de block\" style=\"margin-top:30px\">Su madre lo supo al verla</div></div>",
    "bg": "img/bandera.jpg",
-   "side": "right",
    "imgs": [
     {
      "clip": "clips/n_cima.mp4"
+    },
+    {
+     "img": "img/block.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Harlon Block",
+      "role": "Identificado en 1947"
+     },
+     "cue": "harlon block"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "En 2016, tras una investigación de aficionados e historiadores, el Cuerpo de Marines reconoció que John Bradley no estaba en la foto. Era otro marine, Harold Schultz, que nunca había dicho nada. Y en 2019 se corrigió otro nombre: el de Rene Gagnon, sustituido por Harold Keller.",
@@ -827,8 +900,12 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"de los tres hombres\">De los tres de la gira…</div><div class=\"h2 red tw in\" data-cue=\"solo ira hayes\" style=\"margin-top:30px\">…solo Ira Hayes estaba en la foto</div></div>",
    "bg": "img/playa.jpg",
-   "side": "right",
    "imgs": [
+    {
+     "img": "img/portada.jpg",
+     "zoom": 1.4,
+     "fy": 0.6
+    },
     {
      "img": "img/hayes.jpg",
      "fy": 0.2,
@@ -838,7 +915,8 @@
      },
      "cue": "solo ira hayes"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "La foto se convirtió en sello de correos en 1945, en carteles, en películas. En 1954 se inauguró junto al cementerio de Arlington, cerca de Washington, una enorme estatua de bronce basada en ella: el monumento al Cuerpo de Marines.",
@@ -847,6 +925,10 @@
    "bg": "img/monumento.jpg",
    "shade": true,
    "imgs": [
+    {
+     "img": "img/sello.jpg",
+     "cap": "El sello de 1945"
+    },
     {
      "img": "img/monumento.jpg",
      "cap": "El monumento al Cuerpo de Marines, Arlington",
@@ -915,6 +997,10 @@
    "shade": true,
    "imgs": [
     {
+     "img": "img/hoy.jpg",
+     "cap": "Iwo To (Iwo Jima) hoy"
+    },
+    {
      "img": "img/suribachi.jpg",
      "zoom": 1.2,
      "cue": "desde 1985"
@@ -926,7 +1012,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 2006\">2006</div><div class=\"h3 in\" data-cue=\"banderas de nuestros padres\">«Banderas de nuestros padres»</div><div class=\"h3 in\" data-cue=\"cartas desde iwo jima\" style=\"margin-top:30px\">«Cartas desde Iwo Jima»</div></div>",
    "bg": "img/playa.jpg",
-   "side": "right",
    "imgs": [
     {
      "clip": "clips/r2_aerodromo.mp4",
@@ -941,7 +1026,8 @@
      },
      "cue": "las cartas de kuribayashi"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Una foto puede decir mucho, pero nunca lo dice todo. Detrás de aquella bandera hay tres hombres que no volvieron, nombres equivocados durante setenta años, un fotógrafo acusado de mentir y miles de soldados de los dos lados que nadie fotografió nunca.",

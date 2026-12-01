@@ -80,8 +80,7 @@
      "cap": "El Zwinger y la Sophienkirche hacia 1900 (Detroit Publishing Co.)"
     },
     {
-     "img": "img/frauenkirche_antes.jpg",
-     "fy": 0.3,
+     "img": "img/dresde_antes.jpg",
      "cue": "corria incluso el rumor"
     }
    ]
@@ -470,8 +469,7 @@
      "cap": "Aviones en vuelo · «Why We Fight» (1942-1943)"
     },
     {
-     "img": "img/ruinas2.jpg",
-     "zoom": 1.15,
+     "clip": "clips/sb_ciudad.mp4",
      "cue": "los historiadores"
     }
    ]
@@ -563,7 +561,6 @@
     },
     {
      "clip": "clips/h_tripulacion.mp4",
-     "clipStart": 2,
      "cue": "un antiguo matadero"
     }
    ],
@@ -638,8 +635,9 @@
    "imgs": [
     {
      "img": "personas/goebbels.jpg",
-     "fy": 0.0,
-     "zoom": 1.35,
+     "fy": 0.12,
+     "fx": 0.45,
+     "zoom": 2.0,
      "who": {
       "name": "Joseph Goebbels",
       "role": "Ministro de Propaganda nazi"
@@ -662,8 +660,9 @@
    "imgs": [
     {
      "img": "personas/goebbels.jpg",
-     "fy": 0.0,
-     "zoom": 1.35
+     "fy": 0.12,
+     "fx": 0.45,
+     "zoom": 2.0
     },
     {
      "clip": "clips/s_escombros.mp4",
@@ -681,8 +680,13 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/ruinas2.jpg",
-     "fy": 0.5
+     "clip": "clips/s_vuelo2.mp4",
+     "clipStart": 2
+    },
+    {
+     "img": "img/ruinas4.jpg",
+     "zoom": 1.2,
+     "cue": "un tribunal britanico"
     }
    ]
   },
@@ -752,7 +756,7 @@
      "clipStart": 4
     },
     {
-     "img": "img/hamburgo.jpg",
+     "img": "img/ruinas5.jpg",
      "zoom": 1.2,
      "cue": "castigo desproporcionado"
     }
@@ -808,9 +812,8 @@
      "clip": "clips/raf_despegue.mp4"
     },
     {
-     "img": "img/lancaster.jpg",
-     "zoom": 1.3,
-     "fy": 0.4,
+     "clip": "clips/h_formacion.mp4",
+     "clipStart": 2,
      "cue": "casi la mitad"
     }
    ]
