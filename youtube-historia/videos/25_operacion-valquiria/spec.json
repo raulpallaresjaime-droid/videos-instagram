@@ -17,13 +17,13 @@
    "bg": "img/stauffenberg.jpg",
    "imgs": [
     {
-     "img": "img/ruinas_barracon.jpg",
-     "cap": "El barracón tras la explosión, 20 de julio de 1944 (Bundesarchiv)"
+     "img": "img/barracon_escombros.jpg",
+     "cap": "Los restos del barracón, 20 de julio de 1944 (Bundesarchiv)"
     },
     {
-     "img": "img/stauffenberg.jpg",
-     "cap": "Stauffenberg (izquierda) junto a Hitler en la Guarida del Lobo, 15 de julio de 1944 (Bundesarchiv)",
-     "cue": "y sobrevive"
+     "img": "img/atentado1.jpg",
+     "cap": "El interior del barracón tras la explosión (Bundesarchiv)",
+     "cue": "explota una bomba"
     }
    ]
   },
@@ -575,8 +575,9 @@
    "imgs": [
     {
      "img": "img/radio.jpg",
-     "fx": 0.25,
-     "zoom": 1.4,
+     "fx": 0.0,
+     "fy": 0.4,
+     "zoom": 2.0,
      "who": {
       "name": "Otto Ernst Remer",
       "role": "Comandante del batallón de guardia"
@@ -916,8 +917,9 @@
    "imgs": [
     {
      "img": "img/radio.jpg",
-     "fx": 0.25,
-     "zoom": 1.4
+     "fx": 0.0,
+     "fy": 0.4,
+     "zoom": 2.0
     },
     {
      "clip": "clips/w_celebracion.mp4",
