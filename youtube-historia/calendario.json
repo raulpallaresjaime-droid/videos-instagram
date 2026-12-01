@@ -257,12 +257,114 @@
       "titulo": "Operación Valquiria: el día que casi matan a Hitler",
       "estado": "pendiente",
       "aprobado_por_raul": "2026-11-30"
+    },
+    {
+      "fecha": "2027-02-25",
+      "hora": "16:00",
+      "episodio": 26,
+      "carpeta": "26_ardenas",
+      "tema": "Batalla de las Ardenas y Bastogne",
+      "titulo": "Batalla de las Ardenas: la última apuesta de Hitler",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-12-01"
+    },
+    {
+      "fecha": "2027-03-02",
+      "hora": "16:00",
+      "episodio": 27,
+      "carpeta": "27_el-alamein",
+      "tema": "El Alamein (1942)",
+      "titulo": "El Alamein: el día que Rommel empezó a perder",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-12-01"
+    },
+    {
+      "fecha": "2027-03-04",
+      "hora": "16:00",
+      "episodio": 28,
+      "carpeta": "28_puente-de-remagen",
+      "tema": "Puente de Remagen (7-3-1945); comprobar cara de Timmermann",
+      "titulo": "El puente de Remagen: 10 días que acortaron la guerra",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-12-01"
+    },
+    {
+      "fecha": "2027-03-09",
+      "hora": "16:00",
+      "episodio": 29,
+      "carpeta": "29_anschluss",
+      "tema": "Anschluss (12-3-1938); símbolos solo con contexto",
+      "titulo": "Anschluss: el día que Austria desapareció",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-12-01"
+    },
+    {
+      "fecha": "2027-03-11",
+      "hora": "16:00",
+      "episodio": 30,
+      "carpeta": "30_dunkerque",
+      "tema": "Dunkerque (1940), a fondo",
+      "titulo": "Dunkerque: el milagro de los barcos pequeños",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-12-01"
+    },
+    {
+      "fecha": "2027-03-16",
+      "hora": "16:00",
+      "episodio": 31,
+      "carpeta": "31_bismarck",
+      "tema": "Hundimiento del Bismarck (1941)",
+      "titulo": "El hundimiento del Bismarck: la caza del acorazado más temido",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-12-01"
+    },
+    {
+      "fecha": "2027-03-18",
+      "hora": "16:00",
+      "episodio": 32,
+      "carpeta": "32_noche-cuchillos-largos",
+      "tema": "Noche de los cuchillos largos (1934), a fondo",
+      "titulo": "La Noche de los cuchillos largos: cuando Hitler mató a los suyos",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-12-01"
+    },
+    {
+      "fecha": "2027-03-23",
+      "hora": "16:00",
+      "episodio": 33,
+      "carpeta": "33_batalla-de-inglaterra",
+      "tema": "Batalla de Inglaterra (1940), a fondo",
+      "titulo": "Batalla de Inglaterra: «Nunca tantos debieron tanto a tan pocos»",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-12-01"
+    },
+    {
+      "fecha": "2027-03-25",
+      "hora": "16:00",
+      "episodio": 34,
+      "carpeta": "34_juicio-eichmann",
+      "tema": "Captura y juicio de Eichmann (1960-1962)",
+      "titulo": "El juicio de Eichmann: el hombre que organizó los trenes",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-12-01"
+    },
+    {
+      "fecha": "2027-03-30",
+      "hora": "16:00",
+      "episodio": 35,
+      "carpeta": "35_operacion-antropoide",
+      "tema": "Operación Antropoide y Lidice (1942)",
+      "titulo": "Operación Antropoide: el atentado contra Heydrich",
+      "estado": "pendiente",
+      "aprobado_por_raul": "2026-12-01"
     }
   ],
   "nota_presupuesto": "Episodios 3-8 de diciembre producidos antes del 3/12 con el saldo sobrante de noviembre de ElevenLabs.",
   "reservas": [
     {
-      "fecha_libre": "2027-02-25",
+      "tema": "Hiroshima y Nagasaki (mejor en agosto)"
+    },
+    {
       "tema": "Hitler y Stalin: de aliados a enemigos (cuidado: no repetir cap. 8)"
     }
   ]
