@@ -1,0 +1,1039 @@
+{
+ "title": "Operación Valquiria",
+ "brand": "Sombras del 39",
+ "voice": "hyKxCTlAqtnW188CgltM",
+ "model": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75
+ },
+ "tail": 4,
+ "scenes": [
+  {
+   "say": "20 de julio de 1944, las doce y cuarenta y dos del mediodía. En un barracón de madera del cuartel general de Hitler, en Prusia Oriental, explota una bomba escondida en un maletín. Hitler está a menos de dos metros. Y sobrevive.",
+   "mood": "tension",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">20 de julio de 1944 · 12:42</div><div class=\"big in\" data-t=\"0.3\">Valquiria</div><div class=\"h2 red tw in\" data-cue=\"y sobrevive\" style=\"margin-top:20px\">Y sobrevive</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "imgs": [
+    {
+     "img": "img/ruinas_barracon.jpg",
+     "cap": "El barracón tras la explosión, 20 de julio de 1944 (Bundesarchiv)"
+    },
+    {
+     "img": "img/stauffenberg.jpg",
+     "cap": "Stauffenberg (izquierda) junto a Hitler en la Guarida del Lobo, 15 de julio de 1944 (Bundesarchiv)",
+     "cue": "y sobrevive"
+    }
+   ]
+  },
+  {
+   "say": "Esta es la historia de la Operación Valquiria: el intento más serio de matar a Hitler y acabar con el régimen desde dentro. Quiénes lo planearon, por qué falló por tan poco, y el precio que pagaron.",
+   "mood": "melancolia",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 25</div><div class=\"h1 in\" data-cue=\"la operacion valquiria\">Operación Valquiria</div><div class=\"date in\" data-cue=\"el precio que pagaron\" style=\"margin-top:30px\">El atentado contra Hitler</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "imgs": [
+    {
+     "clip": "clips/c_color1.mp4",
+     "cap": "Berlín en ruinas, 1945"
+    },
+    {
+     "img": "img/stauffenberg_joven.jpg",
+     "cap": "Stauffenberg de joven oficial, 1926 (Bundesarchiv)",
+     "cue": "quienes lo planearon"
+    }
+   ]
+  },
+  {
+   "say": "En 1944, la mayoría de los alemanes obedecía o callaba. Pero desde hacía años existía una resistencia dentro del propio ejército: oficiales, diplomáticos y políticos conservadores que veían que Hitler llevaba a Alemania a la catástrofe y que conocían los crímenes en el este.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"obedecia o callaba\">La mayoría obedecía o callaba</div><div class=\"h2 tw in\" data-cue=\"dentro del propio ejercito\">Una resistencia en el ejército</div><div class=\"h3 red in\" data-cue=\"los crimenes en el este\" style=\"margin-top:30px\">Conocían los crímenes</div></div>",
+   "bg": "img/beck.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_oficiales.mp4",
+     "cap": "Alemania en guerra · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/c_generales.mp4",
+     "cap": "Generales alemanes · «Why We Fight» (1942-1945)",
+     "cue": "dentro del propio ejercito"
+    },
+    {
+     "clip": "clips/b_tierra_quemada.mp4",
+     "cap": "Aldeas incendiadas en el frente del este · «Why We Fight» (1942-1945)",
+     "cue": "los crimenes en el este"
+    }
+   ]
+  },
+  {
+   "say": "Uno de sus líderes era el general Ludwig Beck, que había dimitido como jefe del Estado Mayor en 1938 porque se oponía a los planes de guerra de Hitler. Otro, el político Carl Goerdeler, antiguo alcalde de Leipzig, que iba a ser canciller si el golpe triunfaba.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"ludwig beck\">Ludwig Beck</div><div class=\"h3 in\" data-cue=\"habia dimitido\">Dimitió en 1938</div><div class=\"h3 amber in\" data-cue=\"carl goerdeler\" style=\"margin-top:30px\">Carl Goerdeler, futuro canciller</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/beck.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Ludwig Beck",
+      "role": "General · jefe de la conspiración"
+     }
+    },
+    {
+     "clip": "clips/d_edificio.mp4",
+     "cap": "Berlín · «Why We Fight» (1942-1945)",
+     "cue": "carl goerdeler"
+    }
+   ]
+  },
+  {
+   "say": "El primero en intentarlo ni siquiera era militar. En noviembre de 1939, un carpintero, Georg Elser, escondió una bomba en una columna de la cervecería de Múnich donde Hitler daba un discurso cada año. Hitler acabó antes de lo previsto y se fue trece minutos antes de la explosión. Elser fue asesinado en Dachau en abril de 1945.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en noviembre de 1939\">Noviembre de 1939</div><div class=\"h2 tw in\" data-cue=\"georg elser\">Georg Elser, carpintero</div><div class=\"h3 red in\" data-cue=\"trece minutos antes\" style=\"margin-top:30px\">Hitler se fue 13 minutos antes</div></div>",
+   "bg": "img/elser.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/elser_cara.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Georg Elser",
+      "role": "Carpintero · atentado de 1939"
+     }
+    },
+    {
+     "img": "img/elser.jpg",
+     "cap": "La cervecería de Múnich tras la bomba de Elser, noviembre de 1939 (Bundesarchiv)",
+     "cue": "escondio una bomba"
+    },
+    {
+     "clip": "clips/hitler_discurso.mp4",
+     "cap": "Hitler en un discurso · «Why We Fight» (1942-1945)",
+     "cue": "trece minutos antes"
+    }
+   ]
+  },
+  {
+   "say": "Hubo intentos anteriores. En marzo de 1943, el coronel Henning von Tresckow consiguió meter una bomba disfrazada de botellas de licor en el avión de Hitler. El detonador falló, probablemente por el frío de la bodega. Nadie se enteró.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en marzo de 1943\">Marzo de 1943</div><div class=\"h2 tw in\" data-cue=\"henning von tresckow\">Henning von Tresckow</div><div class=\"h3 red in\" data-cue=\"el detonador fallo\" style=\"margin-top:30px\">El detonador falló</div></div>",
+   "bg": "img/tresckow.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/tresckow.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Henning von Tresckow",
+      "role": "General · cerebro de la conspiración"
+     }
+    },
+    {
+     "clip": "clips/stuka_vuelo.mp4",
+     "cap": "Un aeródromo alemán · «Why We Fight» (1942-1945)",
+     "cue": "el detonador fallo"
+    }
+   ]
+  },
+  {
+   "say": "Ocho días después, otro oficial, Rudolf von Gersdorff, se ofreció a morir con Hitler: llevaba dos bombas bajo el abrigo durante la visita a una exposición en Berlín. Hitler recorrió las salas en pocos minutos y se fue. Gersdorff tuvo que correr a un baño a desactivarlas.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"rudolf von gersdorff\">Rudolf von Gersdorff</div><div class=\"h3 in\" data-cue=\"bajo el abrigo\">Dos bombas bajo el abrigo</div><div class=\"h2 red tw in\" data-cue=\"en pocos minutos\" style=\"margin-top:30px\">Hitler se fue en minutos</div></div>",
+   "bg": "img/tresckow.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/hitler_francia.mp4",
+     "cap": "Hitler con sus generales · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/d_mesa.mp4",
+     "cap": "Hitler en un acto oficial · «Why We Fight» (1942-1945)",
+     "cue": "hitler recorrio"
+    }
+   ]
+  },
+  {
+   "say": "Hitler parecía protegido por la suerte. Cambiaba sus planes en el último momento, viajaba sin avisar y estaba rodeado de escoltas. Hacía falta alguien que pudiera llegar hasta él con una bomba.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"protegido por la suerte\">¿Protegido por la suerte?</div><div class=\"h2 tw in\" data-cue=\"llegar hasta el\" style=\"margin-top:30px\">Alguien que llegara hasta él</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_generales_mapa.mp4",
+     "cap": "Hitler y sus generales ante el mapa · «Why We Fight» (1942-1945)"
+    },
+    {
+     "img": "img/stauffenberg.jpg",
+     "zoom": 1.3,
+     "fy": 0.5,
+     "cue": "llegar hasta el"
+    }
+   ]
+  },
+  {
+   "say": "Ese hombre fue el coronel Claus Schenk von Stauffenberg. Nacido en 1907, de una familia noble católica de Suabia, era un oficial brillante. Estaba casado con Nina y tenía cuatro hijos. Al principio había simpatizado con algunas ideas del nazismo y con sus primeras victorias.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"claus schenk von stauffenberg\">Claus von Stauffenberg</div><div class=\"h3 in\" data-cue=\"nacido en 1907\">Nacido en 1907</div><div class=\"h3 dim in\" data-cue=\"al principio\" style=\"margin-top:30px\">Al principio, simpatizante</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/stauffenberg_joven.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Claus von Stauffenberg",
+      "role": "Coronel · autor del atentado"
+     }
+    },
+    {
+     "img": "img/stauffenberg.jpg",
+     "fx": 0.2,
+     "zoom": 1.6,
+     "fy": 0.4,
+     "cue": "al principio"
+    }
+   ]
+  },
+  {
+   "say": "Pero lo que vio en la guerra lo cambió: el trato a los prisioneros, el asesinato de judíos en el este y una estrategia que estaba destruyendo al ejército. Hacia 1942 ya pensaba que Hitler tenía que desaparecer.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"lo que vio en la guerra\">Lo que vio en la guerra</div><div class=\"h3 red in\" data-cue=\"el asesinato de judios\">El asesinato de judíos</div><div class=\"h2 tw in\" data-cue=\"tenia que desaparecer\" style=\"margin-top:30px\">Hitler tenía que desaparecer</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/prisioneros_columna.mp4",
+     "cap": "Prisioneros de guerra · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/b_tierra_quemada.mp4",
+     "clipStart": 4,
+     "cue": "el asesinato de judios"
+    },
+    {
+     "clip": "clips/stalingrado_soldados.mp4",
+     "cap": "El frente del este · «Why We Fight» (1942-1945)",
+     "cue": "tenia que desaparecer"
+    }
+   ]
+  },
+  {
+   "say": "En abril de 1943, en Túnez, un avión aliado ametralló su vehículo. Perdió el ojo izquierdo, la mano derecha y dos dedos de la mano izquierda. Pasó meses en el hospital. Cuando salió, estaba más decidido que nunca.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en abril de 1943\">Túnez, abril de 1943</div><div class=\"h3 red in\" data-cue=\"el ojo izquierdo\">Un ojo · la mano derecha · dos dedos</div><div class=\"h2 tw in\" data-cue=\"mas decidido que nunca\" style=\"margin-top:30px\">Más decidido que nunca</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/tropas_blanco.mp4",
+     "cap": "Vehículos en el frente · «Why We Fight» (1942-1945)"
+    },
+    {
+     "img": "img/stauffenberg_joven.jpg",
+     "fy": 0.3,
+     "zoom": 1.3,
+     "cue": "mas decidido que nunca"
+    }
+   ]
+  },
+  {
+   "say": "En 1944 lo nombraron jefe de Estado Mayor del Ejército de Reserva, en Berlín. Ese cargo tenía una ventaja enorme: le daba acceso a las reuniones militares con Hitler.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"ejercito de reserva\">Ejército de Reserva</div><div class=\"h2 amber tw in\" data-cue=\"acceso a las reuniones\" style=\"margin-top:30px\">Acceso a Hitler</div></div>",
+   "bg": "img/bendlerblock.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/bendlerblock.jpg",
+     "cap": "El Bendlerblock, sede del Ejército de Reserva, julio de 1944 (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/n_escritorio.mp4",
+     "cap": "Despachos del mando alemán · «Why We Fight» (1942-1945)",
+     "cue": "acceso a las reuniones"
+    }
+   ]
+  },
+  {
+   "say": "El plan tenía dos partes. La primera, matar a Hitler. La segunda, tomar el poder en Berlín usando un plan que el propio régimen había preparado: la Operación Valquiria.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"matar a hitler\">1. Matar a Hitler</div><div class=\"h3 in\" data-cue=\"tomar el poder\">2. Tomar el poder</div><div class=\"h2 amber tw in\" data-cue=\"la operacion valquiria\" style=\"margin-top:30px\">Operación Valquiria</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_generales_mapa.mp4",
+     "clipStart": 4
+    },
+    {
+     "img": "img/bendlerblock.jpg",
+     "zoom": 1.3,
+     "cue": "operacion valquiria"
+    }
+   ]
+  },
+  {
+   "say": "Valquiria era un plan oficial para movilizar al Ejército de Reserva si había una rebelión interna, por ejemplo de los millones de trabajadores forzados que había en Alemania. Los conspiradores lo reescribieron en secreto.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"un plan oficial\">Un plan oficial</div><div class=\"h3 in\" data-cue=\"una rebelion interna\">Contra una rebelión interna</div><div class=\"h2 tw in\" data-cue=\"lo reescribieron\" style=\"margin-top:30px\">Reescrito en secreto</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/columna_nieve.mp4",
+     "cap": "Civiles y trabajadores forzados · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/n_escritorio.mp4",
+     "clipStart": 4,
+     "cue": "lo reescribieron"
+    }
+   ]
+  },
+  {
+   "say": "La idea era esta: al morir Hitler, se diría que las SS y el partido habían intentado un golpe. El ejército ocuparía los ministerios, detendría a los jefes nazis y tomaría las emisoras de radio. Después, un nuevo gobierno pediría la paz.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"las ss y el partido\">«Golpe de las SS»</div><div class=\"h3 in\" data-cue=\"ocuparia los ministerios\">Ministerios · radio · detenciones</div><div class=\"h2 amber tw in\" data-cue=\"pediria la paz\" style=\"margin-top:30px\">Un gobierno que pediría la paz</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/w_goebbels.mp4",
+     "cap": "El Ministerio de Propaganda · «Why We Fight» (1942-1945)"
+    },
+    {
+     "clip": "clips/civiles_escuchan.mp4",
+     "cap": "Alemanes escuchando la radio · «Why We Fight» (1942-1945)",
+     "cue": "las emisoras de radio"
+    },
+    {
+     "clip": "clips/c_color2.mp4",
+     "cap": "Berlín, 1945",
+     "cue": "pediria la paz"
+    }
+   ]
+  },
+  {
+   "say": "Otros pensaban ya en el después. Un grupo reunido en la finca de Kreisau, en torno al conde Helmuth James von Moltke, preparaba en secreto una Alemania democrática y unida a Europa. Moltke fue detenido antes del atentado y ejecutado en enero de 1945.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"kreisau\">El Círculo de Kreisau</div><div class=\"h2 tw in\" data-cue=\"helmuth james von moltke\">Helmuth James von Moltke</div><div class=\"h3 dim in\" data-cue=\"ejecutado en enero de 1945\" style=\"margin-top:30px\">Ejecutado en enero de 1945</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/moltke.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Helmuth James von Moltke",
+      "role": "Círculo de Kreisau"
+     },
+     "cap": "Moltke ante el Tribunal del Pueblo, enero de 1945 (Bundesarchiv)"
+    }
+   ]
+  },
+  {
+   "say": "Tresckow lo resumió en una frase: el atentado había que intentarlo a toda costa, aunque fracasara, para demostrar al mundo y a la historia que la resistencia alemana se había atrevido.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"a toda costa\">«A toda costa»</div><div class=\"q in\" data-cue=\"se habia atrevido\" style=\"margin-top:30px\">«Demostrar que la resistencia<br>se atrevió»</div></div>",
+   "bg": "img/tresckow.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/tresckow.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Henning von Tresckow",
+      "role": "General · cerebro de la conspiración"
+     }
+    }
+   ]
+  },
+  {
+   "say": "En julio, Stauffenberg llevó la bomba dos veces a reuniones con Hitler, el 11 y el 15. Las dos veces faltaba Himmler, o algo cambió en el último momento, y no la activó.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el 11 y el 15\">11 y 15 de julio</div><div class=\"h2 red tw in\" data-cue=\"no la activo\" style=\"margin-top:30px\">No la activó</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/stauffenberg.jpg",
+     "cap": "15 de julio de 1944: Stauffenberg (izquierda) en la Guarida del Lobo (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/hitler_francia.mp4",
+     "clipStart": 4,
+     "cue": "no la activo"
+    }
+   ]
+  },
+  {
+   "say": "El 20 de julio voló a la Guarida del Lobo, el cuartel general de Hitler en Prusia Oriental, hoy Polonia: un recinto de búnkeres en medio de un bosque, rodeado de alambradas y minas. En su cartera llevaba dos paquetes de explosivo.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"la guarida del lobo\">La Guarida del Lobo</div><div class=\"h3 in\" data-cue=\"rodeado de alambradas\">Búnkeres · alambradas · minas</div><div class=\"h3 red in\" data-cue=\"dos paquetes de explosivo\" style=\"margin-top:30px\">Dos paquetes de explosivo</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/formacion_nubes.mp4",
+     "cap": "Un vuelo militar · «Why We Fight» (1942-1945)"
+    },
+    {
+     "img": "img/stauffenberg.jpg",
+     "zoom": 1.2,
+     "fy": 0.3,
+     "cue": "un recinto de bunkeres"
+    }
+   ]
+  },
+  {
+   "say": "Por el calor, la reunión no se hizo en un búnker de hormigón, sino en un barracón de madera con las ventanas abiertas. Eso fue decisivo: en un búnker cerrado, la onda expansiva habría sido mucho más mortal.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"por el calor\">Por el calor…</div><div class=\"h2 tw in\" data-cue=\"un barracon de madera\">Un barracón de madera</div><div class=\"h3 amber in\" data-cue=\"ventanas abiertas\" style=\"margin-top:30px\">Ventanas abiertas</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/mussolini.jpg",
+     "cap": "El barracón de la reunión, destrozado (Bundesarchiv)"
+    },
+    {
+     "img": "img/ruinas_barracon.jpg",
+     "zoom": 1.2,
+     "cue": "decisivo"
+    }
+   ]
+  },
+  {
+   "say": "Antes de entrar, Stauffenberg pidió un sitio para cambiarse la camisa. Allí, con tres dedos y unas pinzas, empezó a activar los detonadores. Un ayudante lo interrumpió para meterle prisa. Solo le dio tiempo a preparar uno de los dos paquetes.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"con tres dedos\">Con tres dedos y unas pinzas</div><div class=\"h3 in\" data-cue=\"lo interrumpio\">Lo interrumpen</div><div class=\"h2 red tw in\" data-cue=\"uno de los dos\" style=\"margin-top:30px\">Solo un paquete activado</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/stauffenberg_joven.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Claus von Stauffenberg",
+      "role": "Coronel · autor del atentado"
+     }
+    },
+    {
+     "clip": "clips/n_escritorio.mp4",
+     "clipStart": 6,
+     "cue": "lo interrumpio"
+    }
+   ]
+  },
+  {
+   "say": "En el barracón había unas veinticuatro personas alrededor de una gran mesa de roble. Stauffenberg dejó el maletín debajo, cerca de Hitler. A los pocos minutos dijo que esperaba una llamada urgente y salió.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"unas veinticuatro personas\">Unas 24 personas</div><div class=\"h3 in\" data-cue=\"una gran mesa de roble\">Una gran mesa de roble</div><div class=\"h2 tw in\" data-cue=\"una llamada urgente\" style=\"margin-top:30px\">«Una llamada urgente»</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_generales_mapa.mp4",
+     "cap": "Reunión militar alrededor de una mesa · «Why We Fight» (1942-1945)"
+    },
+    {
+     "img": "img/stauffenberg.jpg",
+     "zoom": 1.4,
+     "fx": 0.2,
+     "cue": "una llamada urgente"
+    }
+   ]
+  },
+  {
+   "say": "Entonces ocurrió algo que cambió la historia. Un oficial, el coronel Heinz Brandt, tropezó con el maletín y lo movió al otro lado de una de las gruesas patas de la mesa. La madera quedó entre la bomba y Hitler.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"heinz brandt\">Heinz Brandt</div><div class=\"h3 in\" data-cue=\"lo movio\">Movió el maletín</div><div class=\"h2 red tw in\" data-cue=\"entre la bomba y hitler\" style=\"margin-top:30px\">La pata de la mesa, en medio</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_mesa.mp4",
+     "clipStart": 4
+    },
+    {
+     "img": "img/ruinas_barracon.jpg",
+     "zoom": 1.4,
+     "fy": 0.6,
+     "cue": "la madera quedo"
+    }
+   ]
+  },
+  {
+   "say": "A las 12:42, la bomba explotó. El barracón quedó destrozado. Murieron cuatro personas, entre ellas Brandt y un taquígrafo. Hitler salió con los pantalones hechos jirones, los tímpanos dañados y quemaduras leves. Estaba vivo.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"a las 12:42\">12:42</div><div class=\"h3 red in\" data-cue=\"murieron cuatro personas\">4 muertos</div><div class=\"h2 tw in\" data-cue=\"estaba vivo\" style=\"margin-top:30px\">Hitler, vivo</div></div>",
+   "bg": "img/ruinas_barracon.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/ruinas_barracon.jpg",
+     "cap": "El barracón tras la explosión (Bundesarchiv)"
+    },
+    {
+     "img": "img/mussolini.jpg",
+     "zoom": 1.2,
+     "cue": "estaba vivo"
+    }
+   ]
+  },
+  {
+   "say": "Stauffenberg vio la explosión desde lejos, convencido de que nadie podía haber sobrevivido. Consiguió salir del recinto con una mezcla de sangre fría y suerte, y voló hacia Berlín. Tardaría unas dos horas en llegar, y durante el vuelo no podía saber qué estaba pasando en Berlín.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"convencido\">Convencido de que Hitler había muerto</div><div class=\"h2 tw in\" data-cue=\"volo hacia berlin\" style=\"margin-top:30px\">Vuelo a Berlín</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/formacion_nubes.mp4",
+     "clipStart": 4
+    },
+    {
+     "clip": "clips/stuka_vuelo.mp4",
+     "cue": "volo hacia berlin"
+    }
+   ]
+  },
+  {
+   "say": "Y aquí falló la segunda parte del plan. En Berlín, los conspiradores recibieron noticias confusas: Hitler estaba herido, no muerto. El general Friedrich Olbricht dudó. Durante horas, no se dio la orden de Valquiria.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"noticias confusas\">Noticias confusas</div><div class=\"h2 tw in\" data-cue=\"friedrich olbricht\">El general Olbricht duda</div><div class=\"h3 red in\" data-cue=\"durante horas\" style=\"margin-top:30px\">Horas perdidas</div></div>",
+   "bg": "img/bendlerblock.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/olbricht.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Friedrich Olbricht",
+      "role": "General · conspirador"
+     }
+    },
+    {
+     "clip": "clips/d_edificio.mp4",
+     "clipStart": 3,
+     "cue": "durante horas"
+    }
+   ]
+  },
+  {
+   "say": "Cuando Stauffenberg llegó al Ministerio de la Guerra, el Bendlerblock, hacia las cuatro y media de la tarde, insistió en que Hitler estaba muerto y puso en marcha la operación. Pero se había perdido un tiempo precioso. Las emisoras de radio seguían en manos del régimen.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"el bendlerblock\">El Bendlerblock</div><div class=\"h3 in\" data-cue=\"puso en marcha\">Valquiria, en marcha</div><div class=\"h3 red in\" data-cue=\"las emisoras de radio\" style=\"margin-top:30px\">La radio, en manos del régimen</div></div>",
+   "bg": "img/bendlerblock.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/bendlerblock.jpg",
+     "zoom": 1.15
+    },
+    {
+     "clip": "clips/civiles_escuchan.mp4",
+     "clipStart": 4,
+     "cue": "las emisoras de radio"
+    }
+   ]
+  },
+  {
+   "say": "Su jefe, el general Friedrich Fromm, conocía la conspiración, pero se negó a unirse al saber que Hitler seguía vivo. Los conspiradores lo encerraron en su despacho.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"friedrich fromm\">General Friedrich Fromm</div><div class=\"h3 in\" data-cue=\"se nego a unirse\">Se negó</div><div class=\"h3 dim in\" data-cue=\"lo encerraron\" style=\"margin-top:30px\">Encerrado en su despacho</div></div>",
+   "bg": "img/bendlerblock.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/fromm.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Friedrich Fromm",
+      "role": "Jefe del Ejército de Reserva"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Mientras tanto, un comandante del batallón de guardia de Berlín, Otto Remer, recibió la orden de detener a Goebbels. Goebbels lo recibió, cogió el teléfono y llamó a la Guarida del Lobo. Le pasó a Hitler. Remer reconoció su voz.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"otto remer\">El comandante Otto Remer</div><div class=\"h3 in\" data-cue=\"detener a goebbels\">Orden: detener a Goebbels</div><div class=\"h2 red tw in\" data-cue=\"reconocio su voz\" style=\"margin-top:30px\">Al teléfono: Hitler</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/radio.jpg",
+     "fx": 0.25,
+     "zoom": 1.4,
+     "who": {
+      "name": "Otto Ernst Remer",
+      "role": "Comandante del batallón de guardia"
+     },
+     "cap": "Remer entrevistado por la radio tras el 20 de julio (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/w_goebbels.mp4",
+     "clipStart": 3,
+     "cue": "detener a goebbels"
+    }
+   ]
+  },
+  {
+   "say": "Hitler le ordenó aplastar el golpe y lo ascendió en ese mismo momento a coronel. Desde entonces, las tropas de Remer trabajaron para el régimen. Por la tarde, la radio anunció que Hitler había sobrevivido a un atentado.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"aplastar el golpe\">«Aplasta el golpe»</div><div class=\"h3 in\" data-cue=\"a coronel\">Ascendido a coronel</div><div class=\"h2 tw in\" data-cue=\"la radio anuncio\" style=\"margin-top:30px\">La radio: Hitler vive</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/civiles_escuchan.mp4",
+     "clipStart": 2
+    },
+    {
+     "clip": "clips/d_oficiales.mp4",
+     "clipStart": 4,
+     "cue": "la radio anuncio"
+    }
+   ]
+  },
+  {
+   "say": "Solo en un lugar el golpe salió como estaba previsto: en París. Allí, el gobernador militar, el general Carl-Heinrich von Stülpnagel, mandó detener a unos 1.200 miembros de las SS y de la policía de seguridad sin disparar un tiro. Cuando se supo que Hitler estaba vivo, tuvo que soltarlos esa misma noche. Stülpnagel intentó suicidarse, quedó ciego y fue ahorcado semanas después.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en paris\">París, 20 de julio</div><div class=\"h2 tw in\" data-cue=\"carl-heinrich von stulpnagel\">General von Stülpnagel</div><div class=\"h3 amber in\" data-cue=\"unos 1.200\">1.200 SS detenidos…</div><div class=\"h3 red in\" data-cue=\"tuvo que soltarlos\" style=\"margin-top:30px\">…y liberados esa noche</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/paris_arco.mp4",
+     "cap": "París ocupado · «Why We Fight» (1942-1945)"
+    }
+   ]
+  },
+  {
+   "say": "Esa misma tarde, Hitler recibió en la Guarida del Lobo a Mussolini, que tenía una visita prevista. Le enseñó el barracón destrozado y su uniforme roto. Le dijo que la providencia lo había salvado para cumplir su misión.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"a mussolini\">Visita de Mussolini</div><div class=\"h3 in\" data-cue=\"el barracon destrozado\">El barracón destrozado</div><div class=\"h2 red tw in\" data-cue=\"la providencia\" style=\"margin-top:30px\">«La providencia me salvó»</div></div>",
+   "bg": "img/mussolini.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/mussolini.jpg",
+     "cap": "Hitler enseña a Mussolini el barracón destrozado, 20 de julio de 1944 (Bundesarchiv)"
+    }
+   ]
+  },
+  {
+   "say": "Al caer la noche, oficiales leales a Hitler se rebelaron dentro del Bendlerblock. Hubo disparos. Stauffenberg fue herido en el brazo. Fromm, liberado, quiso borrar las pruebas de que conocía el complot.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"oficiales leales\">Contragolpe en el Bendlerblock</div><div class=\"h3 red in\" data-cue=\"herido en el brazo\">Stauffenberg, herido</div><div class=\"h2 tw in\" data-cue=\"borrar las pruebas\" style=\"margin-top:30px\">Fromm borra las pruebas</div></div>",
+   "bg": "img/bendlerblock.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/bendlerblock.jpg",
+     "fy": 0.6,
+     "zoom": 1.3
+    },
+    {
+     "clip": "clips/k_generales.mp4",
+     "cap": "Oficiales alemanes · «Why We Fight» (1942-1945)",
+     "cue": "borrar las pruebas"
+    }
+   ]
+  },
+  {
+   "say": "Organizó un consejo de guerra improvisado. El general Beck, de 64 años, pidió una pistola para quitarse la vida; tras dos intentos fallidos, un sargento lo remató. Stauffenberg, Olbricht, su ayudante Werner von Haeften y el coronel Mertz von Quirnheim fueron condenados a muerte.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"un consejo de guerra\">Consejo de guerra improvisado</div><div class=\"h3 dim in\" data-cue=\"el general beck\">Beck: suicidio</div><div class=\"h2 red tw in\" data-cue=\"condenados a muerte\" style=\"margin-top:30px\">Cuatro condenados</div></div>",
+   "bg": "img/bendlerblock.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/beck.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Ludwig Beck",
+      "role": "64 años"
+     }
+    },
+    {
+     "img": "img/haeften.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Werner von Haeften",
+      "role": "Ayudante de Stauffenberg"
+     },
+     "cue": "werner von haeften"
+    }
+   ]
+  },
+  {
+   "say": "Poco después de medianoche, los fusilaron en el patio del Bendlerblock, a la luz de los faros de un camión. Según varios testigos, Stauffenberg gritó antes de morir: «¡Viva la sagrada Alemania!». Haeften se puso delante de él en el último momento.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"poco despues de medianoche\">Poco después de medianoche</div><div class=\"q in\" data-cue=\"viva la sagrada alemania\" style=\"margin-top:30px\">«¡Viva la sagrada Alemania!»</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/stauffenberg_joven.jpg",
+     "fy": 0.3,
+     "zoom": 1.2
+    }
+   ]
+  },
+  {
+   "say": "A la una de la madrugada, Hitler habló por radio a todos los alemanes. Dijo que una camarilla muy pequeña de oficiales ambiciosos y criminales había intentado matarlo, y prometió ajustar cuentas. Lo cumplió.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"a la una de la madrugada\">21 de julio · 1:00</div><div class=\"h3 in\" data-cue=\"una camarilla muy pequena\">«Una camarilla muy pequeña»</div><div class=\"h2 red tw in\" data-cue=\"lo cumplio\" style=\"margin-top:30px\">Ajustó cuentas</div></div>",
+   "bg": "img/radio.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/civiles_escuchan.mp4",
+     "clipStart": 5
+    },
+    {
+     "clip": "clips/hitler_discurso.mp4",
+     "clipStart": 3,
+     "cue": "una camarilla"
+    }
+   ]
+  },
+  {
+   "say": "Al día siguiente, Tresckow, en el frente del este, se alejó de sus hombres y se suicidó con una granada para no delatar a nadie bajo tortura. La Gestapo creó una comisión especial para investigar el complot. Miles de personas fueron detenidas.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"tresckow\">Tresckow se quita la vida</div><div class=\"h3 in\" data-cue=\"una comision especial\">Comisión especial de la Gestapo</div><div class=\"h2 red tw in\" data-cue=\"miles de personas\" style=\"margin-top:30px\">Miles de detenidos</div></div>",
+   "bg": "img/tresckow.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/tresckow.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Henning von Tresckow",
+      "role": "General · cerebro de la conspiración"
+     }
+    },
+    {
+     "clip": "clips/prisioneros_columna.mp4",
+     "clipStart": 4,
+     "cue": "miles de personas"
+    }
+   ]
+  },
+  {
+   "say": "Los acusados fueron juzgados ante el Tribunal del Pueblo, presidido por Roland Freisler, un juez fanático que gritaba e insultaba a los acusados. Les quitaron los cinturones para que tuvieran que sujetarse los pantalones. Los juicios se filmaron para humillarlos.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"roland freisler\">Roland Freisler</div><div class=\"h3 in\" data-cue=\"gritaba e insultaba\">Gritaba e insultaba</div><div class=\"h3 red in\" data-cue=\"para humillarlos\" style=\"margin-top:30px\">Filmados para humillarlos</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/moltke.jpg",
+     "cap": "Un juicio del Tribunal del Pueblo, 1945 (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/d_mesa.mp4",
+     "clipStart": 6,
+     "cue": "para humillarlos"
+    }
+   ]
+  },
+  {
+   "say": "Algunos acusados le plantaron cara. Uno de ellos, el conde Ulrich-Wilhelm Schwerin von Schwanenfeld, dijo ante el tribunal que había pensado en los muchos asesinatos cometidos dentro y fuera de Alemania. Freisler no le dejó terminar.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"le plantaron cara\">Algunos plantaron cara</div><div class=\"q in\" data-cue=\"los muchos asesinatos\" style=\"margin-top:30px\">«Los muchos asesinatos…»</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/moltke.jpg",
+     "zoom": 1.3,
+     "fy": 0.4
+    },
+    {
+     "clip": "clips/k_jovenes.mp4",
+     "cap": "Jóvenes alemanes · «Why We Fight» (1942-1945)",
+     "cue": "freisler no le dejo"
+    }
+   ]
+  },
+  {
+   "say": "Las condenas a muerte se ejecutaron sobre todo en la prisión berlinesa de Plötzensee. Se calcula que unas doscientas personas relacionadas con el 20 de julio fueron ejecutadas, y muchas más murieron en prisión o en los campos.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"plotzensee\">Plötzensee</div><div class=\"big in\" data-cue=\"unas doscientas\">≈ 200</div><div class=\"h3 dim in\" data-cue=\"murieron en prision\" style=\"margin-top:30px\">ejecutados, y muchos más en prisión</div></div>",
+   "bg": "img/plotzensee.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/plotzensee.jpg",
+     "cap": "La prisión de Plötzensee, Berlín (Bundesarchiv)"
+    }
+   ]
+  },
+  {
+   "say": "El régimen castigó también a las familias: lo llamaron «responsabilidad de sangre». Detuvieron a la mujer de Stauffenberg, Nina, embarazada, y a parientes de muchos conspiradores. Sus hijos fueron separados de sus madres y llevados a un hogar infantil en Bad Sachsa, con otros apellidos.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"responsabilidad de sangre\">«Responsabilidad de sangre»</div><div class=\"h3 in\" data-cue=\"embarazada\">Nina von Stauffenberg, embarazada</div><div class=\"h2 red tw in\" data-cue=\"con otros apellidos\" style=\"margin-top:30px\">Los niños, con otros apellidos</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/columna_nieve.mp4",
+     "clipStart": 4
+    },
+    {
+     "img": "img/stauffenberg_joven.jpg",
+     "zoom": 1.2,
+     "cue": "nina"
+    }
+   ]
+  },
+  {
+   "say": "Nina von Stauffenberg sobrevivió a la guerra. Su quinta hija nació en prisión, en enero de 1945. Los niños recuperaron su apellido al terminar la guerra, y el mayor, Berthold, llegó a ser general del nuevo ejército alemán democrático.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"sobrevivio a la guerra\">Nina sobrevivió</div><div class=\"h3 in\" data-cue=\"en enero de 1945\">Una hija nacida en prisión</div><div class=\"h2 amber tw in\" data-cue=\"berthold\" style=\"margin-top:30px\">Berthold, general de la Bundeswehr</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/w_celebracion.mp4",
+     "cap": "El fin de la guerra, mayo de 1945 («The War Ends in Europe»)"
+    },
+    {
+     "clip": "clips/s_escombros.mp4",
+     "cap": "Alemania tras la guerra · Berlín, 1945 (Ejército de EE. UU.)",
+     "cue": "berthold"
+    }
+   ]
+  },
+  {
+   "say": "La venganza alcanzó incluso al mariscal Erwin Rommel, el héroe del Afrika Korps, que conocía los planes de la conspiración. En octubre de 1944 le dieron a elegir: un juicio, o veneno y un funeral de Estado. Eligió el veneno.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"erwin rommel\">Erwin Rommel</div><div class=\"h3 in\" data-cue=\"le dieron a elegir\">Juicio… o veneno</div><div class=\"h3 red in\" data-cue=\"eligio el veneno\" style=\"margin-top:30px\">Eligió el veneno</div></div>",
+   "bg": "img/rommel.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/rommel.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Erwin Rommel",
+      "role": "Mariscal de campo"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Fromm, que había fusilado a Stauffenberg para salvarse, tampoco se salvó: fue condenado por cobardía y fusilado en marzo de 1945. Y Freisler murió en febrero de 1945, cuando una bomba estadounidense cayó sobre su tribunal durante un juicio.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"fusilado en marzo de 1945\">Fromm, fusilado en 1945</div><div class=\"h2 tw in\" data-cue=\"freisler murio\" style=\"margin-top:30px\">Freisler muere en un bombardeo</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/fromm.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Friedrich Fromm",
+      "role": "Fusilado en marzo de 1945"
+     }
+    },
+    {
+     "clip": "clips/c_color2.mp4",
+     "clipStart": 4,
+     "cue": "freisler murio"
+    }
+   ]
+  },
+  {
+   "say": "¿Por qué falló Valquiria? Por una suma de casualidades y errores: el barracón de madera en lugar del búnker, el segundo paquete de explosivo que no se activó, el maletín movido detrás de la pata de la mesa. Y en Berlín, horas de dudas.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el barracon de madera\">El barracón de madera</div><div class=\"h3 in\" data-cue=\"el segundo paquete\">El segundo paquete</div><div class=\"h3 in\" data-cue=\"el maletin movido\">El maletín movido</div><div class=\"h2 red tw in\" data-cue=\"horas de dudas\" style=\"margin-top:30px\">Horas de dudas</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/ruinas_barracon.jpg",
+     "zoom": 1.3,
+     "fx": 0.6
+    },
+    {
+     "clip": "clips/d_edificio.mp4",
+     "clipStart": 5,
+     "cue": "horas de dudas"
+    }
+   ]
+  },
+  {
+   "say": "Y el precio de ese fracaso fue enorme. Según muchos historiadores, en los diez meses siguientes, hasta el final de la guerra, murieron más soldados y civiles alemanes que en los casi cinco años anteriores. Los campos siguieron funcionando hasta el último momento.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"los diez meses siguientes\">Los diez meses siguientes</div><div class=\"h2 red tw in\" data-cue=\"murieron mas soldados\" style=\"margin-top:30px\">Más muertos que en cinco años</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/c_color1.mp4",
+     "clipStart": 5
+    },
+    {
+     "clip": "clips/s_escombros.mp4",
+     "clipStart": 5,
+     "cue": "los campos siguieron"
+    }
+   ]
+  },
+  {
+   "say": "Durante años, muchos alemanes vieron a los conspiradores como traidores que habían roto su juramento en plena guerra. En 1952, el antiguo comandante Remer, convertido en político de extrema derecha, los llamó traidores en público.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"como traidores\">¿Traidores?</div><div class=\"date in\" data-cue=\"en 1952\">1952</div><div class=\"h2 tw in\" data-cue=\"remer\" style=\"margin-top:30px\">Remer los insulta en público</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/radio.jpg",
+     "fx": 0.25,
+     "zoom": 1.4
+    },
+    {
+     "clip": "clips/w_celebracion.mp4",
+     "clipStart": 4,
+     "cue": "en 1952"
+    }
+   ]
+  },
+  {
+   "say": "El fiscal Fritz Bauer lo llevó a juicio. El tribunal de Brunswick declaró que el régimen nazi era un Estado criminal y que resistirse a él había sido legítimo. Remer fue condenado a tres meses de prisión. Fue un momento clave para la nueva Alemania.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"fritz bauer\">Fritz Bauer</div><div class=\"h3 in\" data-cue=\"un estado criminal\">«Un Estado criminal»</div><div class=\"h3 amber in\" data-cue=\"legitimo\" style=\"margin-top:30px\">Resistir fue legítimo</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/bendlerblock.jpg",
+     "zoom": 1.2,
+     "fy": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Hoy, en el patio del Bendlerblock donde fusilaron a Stauffenberg hay un monumento y un museo, el Memorial de la Resistencia Alemana. Muchos años, cada 20 de julio, allí juran bandera nuevos soldados del ejército alemán.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"un monumento y un museo\">Memorial de la Resistencia Alemana</div><div class=\"h2 amber tw in\" data-cue=\"cada 20 de julio\" style=\"margin-top:30px\">Cada 20 de julio, la jura de bandera</div></div>",
+   "bg": "img/memorial.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/memorial.jpg",
+     "cap": "El Memorial de la Resistencia Alemana en el Bendlerblock (foto actual)"
+    },
+    {
+     "img": "img/memorial2.jpg",
+     "cap": "Placa en memoria de los fusilados, Bendlerblock (foto actual)",
+     "cue": "cada 20 de julio"
+    }
+   ]
+  },
+  {
+   "say": "De la Guarida del Lobo quedan ruinas de hormigón en un bosque de Polonia, que se pueden visitar: los propios alemanes volaron los búnkeres en enero de 1945, al retirarse ante el Ejército Rojo. Del barracón del atentado solo queda una placa.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"ruinas de hormigon\">Ruinas de hormigón</div><div class=\"h3 dim in\" data-cue=\"solo queda una placa\" style=\"margin-top:30px\">Del barracón, solo una placa</div></div>",
+   "bg": "img/wolfsschanze_hoy.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/wolfsschanze_hoy.jpg",
+     "cap": "Ruinas de la Guarida del Lobo, Polonia (foto actual)"
+    },
+    {
+     "img": "img/wolfsschanze_hoy.jpg",
+     "zoom": 1.3,
+     "fy": 0.6,
+     "cue": "solo queda una placa"
+    }
+   ]
+  },
+  {
+   "say": "Los historiadores siguen discutiendo sobre los conspiradores. Muchos tenían ideas conservadoras y algunos habían servido al régimen durante años. Pero al final arriesgaron su vida, y la de sus familias, para detener a Hitler.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"siguen discutiendo\">Un debate abierto</div><div class=\"h3 dim in\" data-cue=\"ideas conservadoras\">Conservadores · algunos, antes leales al régimen</div><div class=\"h2 amber tw in\" data-cue=\"arriesgaron su vida\" style=\"margin-top:30px\">Arriesgaron su vida</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/beck.jpg",
+     "zoom": 1.2,
+     "fy": 0.2
+    },
+    {
+     "img": "img/tresckow.jpg",
+     "fy": 0.2,
+     "cue": "arriesgaron su vida"
+    }
+   ]
+  },
+  {
+   "say": "Valquiria fracasó por unos centímetros de madera y unas horas de duda. Pero demostró que, incluso dentro del ejército de Hitler, hubo alemanes que dijeron basta.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"unos centimetros de madera\">Unos centímetros de madera…</div><div class=\"h2 amber tw in\" data-cue=\"dijeron basta\" style=\"margin-top:30px\">Hubo quien dijo basta</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/ruinas_barracon.jpg",
+     "zoom": 1.2,
+     "fy": 0.7
+    },
+    {
+     "img": "img/stauffenberg_joven.jpg",
+     "fy": 0.3,
+     "cue": "dijeron basta"
+    }
+   ]
+  },
+  {
+   "say": "Porque la historia no la escriben solo los que ganan. También la escriben los que se atreven a intentarlo, aunque sepan que pueden perderlo todo.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"porque la historia\">La historia también la escriben<br>los que se atreven a intentarlo.</div></div>",
+   "bg": "img/memorial.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/memorial.jpg",
+     "zoom": 1.1
+    }
+   ]
+  },
+  {
+   "say": "En el próximo capítulo seguiremos con otra de las grandes historias de la Segunda Guerra Mundial. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿qué crees que habría pasado si la bomba hubiera matado a Hitler?",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">Muy pronto</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: Gedenkstätte Deutscher Widerstand, Bundesarchiv, Deutsches Historisches Museum (LeMO), United States Holocaust Memorial Museum, Encyclopaedia Britannica, Bundeszentrale für politische Bildung (proceso Remer, 1952). Imágenes: Bundesarchiv y Wikimedia Commons (créditos en la descripción). Cifras de detenidos y ejecutados aproximadas.</div></div>",
+   "bg": "img/stauffenberg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/c_color2.mp4",
+     "clipStart": 2
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "img": "img/barracon_escombros.jpg",
+  "fy": 0.5,
+  "face": {
+   "img": "img/stauffenberg_cara.jpg",
+   "fy": 0.25,
+   "w": 40
+  },
+  "l1": "12:42",
+  "l2": "Y sobrevivió"
+ }
+}
