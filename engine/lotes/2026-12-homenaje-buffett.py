@@ -5,7 +5,7 @@ sys.path.insert(0, "engine")
 from nuevo import *
 
 HB = "#finanzaspersonales #bolsa #educacionfinanciera #inversion"
-CARPETA = "2026-12_bolsa_homenaje-buffett"
+CARPETA = "2026-12-04_bolsa_homenaje-buffett"
 
 guardar(CARPETA, "bolsa", 'Warren <span class="c-teal">Buffett</span>', "Las lecciones que deja Warren Buffett", [
  hook("Ha muerto Warren Buffett, a los noventa y seis años. Y nos deja algo más valioso que su fortuna: una forma de pensar el dinero que cualquiera puede aplicar.",

@@ -55,6 +55,16 @@
    "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6090829901047315873"
   },
   {
+   "fecha": "2026-12-04",
+   "serie": "bolsa",
+   "slug": "homenaje-buffett",
+   "tema": "Ha muerto Warren Buffett: las lecciones que deja",
+   "estado": "pendiente",
+   "carpeta": "videos/2026-12-04_bolsa_homenaje-buffett",
+   "extra": true,
+   "aviso": "Publicación extra (viernes) por la muerte de Buffett el 1-12-2026; no desplaza a ningún otro reel. Voz el 3-12."
+  },
+  {
    "fecha": "2026-12-06",
    "serie": "bolsa",
    "slug": "bolsa-23-horas",
