@@ -91,7 +91,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1940\">Como en 1940</div><div class=\"h2 red tw in\" data-cue=\"una paz por separado\" style=\"margin-top:30px\">¿Una paz por separado?</div></div>",
    "bg": "img/mapa.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "personas/hitler.jpg",
@@ -107,7 +106,8 @@
      "fx": 0.4,
      "cue": "una paz por separado"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Sus generales sabían que no tenían fuerzas para llegar tan lejos. El mariscal Gerd von Rundstedt diría después que el plan no tenía ninguna posibilidad. Pero nadie se atrevió a decirle que no a Hitler, menos aún después del atentado de julio.",
@@ -257,7 +257,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"eisenhower\">Eisenhower reacciona</div><div class=\"h3 in\" data-cue=\"sus unicas reservas\">Sus únicas reservas</div><div class=\"h3 amber in\" data-cue=\"la 82 y la 101\" style=\"margin-top:30px\">82.ª y 101.ª Aerotransportadas</div></div>",
    "bg": "img/eisenhower.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/eisenhower.jpg",
@@ -272,7 +271,8 @@
      "clipStart": 1,
      "cue": "en camiones abiertos"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "En el norte, el pueblo de Saint-Vith resistió casi una semana gracias a una mezcla de unidades, entre ellas la 7.ª División Acorazada. Aquellos días perdidos destrozaron el calendario alemán, que contaba con cruzar el río Mosa en solo cuatro días.",
@@ -297,7 +297,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"otto skorzeny\">Otto Skorzeny</div><div class=\"h3 in\" data-cue=\"hablaban ingles\">Alemanes que hablaban inglés</div><div class=\"h3 red in\" data-cue=\"uniformes\" style=\"margin-top:30px\">Con uniformes estadounidenses</div></div>",
    "bg": "img/skorzeny.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/skorzeny.jpg",
@@ -308,7 +307,8 @@
      },
      "cap": "Skorzeny después de la guerra (Nationaal Archief)"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Fueron pocos, pero el miedo que provocaron fue enorme. En los controles, los soldados estadounidenses hacían preguntas que solo un americano sabría contestar: sobre béisbol, estrellas de cine o la capital de cada estado. Hasta generales fueron retenidos por equivocarse.",
@@ -500,7 +500,6 @@
    "mood": "tension",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"anthony mcauliffe\">Anthony McAuliffe</div><div class=\"big in\" data-cue=\"nuts\">«NUTS!»</div><div class=\"h3 amber in\" data-cue=\"al comandante aleman\" style=\"margin-top:30px\">«Al comandante alemán…»</div></div>",
    "bg": "img/mcauliffe.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/mcauliffe.jpg",
@@ -510,14 +509,14 @@
       "role": "General de la 101.ª Aerotransportada"
      }
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "Los alemanes no entendieron la palabra, que era una expresión de argot. Un oficial estadounidense se la tradujo a su manera: «Significa que os vayáis al infierno». Desde entonces, «Nuts» es una de las respuestas más famosas de la historia militar.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no entendieron\">Los alemanes no lo entendieron</div><div class=\"q in\" data-cue=\"al infierno\" style=\"margin-top:30px\">«Que os vayáis al infierno»</div></div>",
    "bg": "img/mcauliffe.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/mcauliffe.jpg",
@@ -529,7 +528,8 @@
      "clipStart": 4,
      "cue": "una de las respuestas"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "En Bastogne, dos enfermeras belgas trabajaron día y noche con los heridos: Renée Lemaire y Augusta Chiwy, hija de un belga y de una mujer congoleña, nacida en África. En Nochebuena, una bomba alemana cayó sobre el puesto de socorro. Renée Lemaire murió bajo los escombros.",
@@ -554,7 +554,6 @@
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"esa misma navidad\">Navidad de 1944</div><div class=\"q in\" data-cue=\"que tiene de feliz\" style=\"margin-top:30px\">«¿Qué tiene de feliz todo esto?»</div></div>",
    "bg": "img/mcauliffe.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/mcauliffe.jpg",
@@ -564,14 +563,14 @@
       "role": "General de la 101.ª Aerotransportada"
      }
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "El 19 de diciembre, en una reunión de urgencia, Eisenhower preguntó a sus generales quién podía ayudar a Bastogne. El general George Patton dijo que podía atacar con tres divisiones en cuarenta y ocho horas. Los demás pensaron que exageraba.",
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 19 de diciembre\">19 de diciembre</div><div class=\"h2 tw in\" data-cue=\"george patton\">George Patton</div><div class=\"h3 amber in\" data-cue=\"cuarenta y ocho horas\" style=\"margin-top:30px\">«En 48 horas»</div></div>",
    "bg": "img/patton.jpg",
-   "side": "right",
    "imgs": [
     {
      "clip": "clips/g_eisenhower.mp4",
@@ -586,7 +585,8 @@
      },
      "cue": "george patton"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "No exageraba. Su estado mayor ya había preparado el plan. El Tercer Ejército dio un giro de noventa grados en plena nieve y avanzó hacia el norte: decenas de miles de hombres y vehículos por carreteras heladas en pocos días.",
@@ -670,7 +670,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"kurt vonnegut\">Kurt Vonnegut, prisionero</div><div class=\"h3 in\" data-cue=\"mas de 20.000\">Más de 20.000 prisioneros</div><div class=\"h2 tw in\" data-cue=\"a dresde\" style=\"margin-top:30px\">Destino: Dresde</div></div>",
    "bg": "img/prisioneros.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/vonnegut.jpg",
@@ -680,7 +679,8 @@
       "role": "Soldado de la 106.ª División"
      }
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "La columna de Peiper, la que había cometido la matanza de Malmedy, acabó atrapada en el pueblo de La Gleize, sin gasolina. El 24 de diciembre abandonó sus vehículos y regresó a pie, de noche, por los bosques. Solo una pequeña parte de sus hombres volvió a las líneas alemanas.",
@@ -772,7 +772,6 @@
    "mood": "inquietud",
    "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"montgomery\">Montgomery</div><div class=\"h3 red in\" data-cue=\"atribuirse la victoria\">¿Se atribuyó la victoria?</div><div class=\"h3 amber in\" data-cue=\"sobre todo los estadounidenses\" style=\"margin-top:30px\">Churchill: «una batalla americana»</div></div>",
    "bg": "img/montgomery.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/montgomery.jpg",
@@ -791,7 +790,8 @@
      },
      "cue": "churchill"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "La batalla terminó el 25 de enero de 1945, cuando el frente volvió a estar donde estaba en diciembre. Participaron en ella más de medio millón de soldados estadounidenses. Fue la mayor batalla del ejército de Estados Unidos en toda la guerra.",
@@ -865,7 +865,6 @@
    "mood": "melancolia",
    "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"cementerio estadounidense de luxemburgo\">Cementerio estadounidense de Luxemburgo</div><div class=\"h2 tw in\" data-cue=\"el propio patton\" style=\"margin-top:30px\">Patton, entre sus hombres</div></div>",
    "bg": "img/cementerio.jpg",
-   "side": "right",
    "imgs": [
     {
      "img": "img/cementerio.jpg",
@@ -880,7 +879,8 @@
      },
      "cue": "el propio patton"
     }
-   ]
+   ],
+   "side": "right"
   },
   {
    "say": "La batalla de las Ardenas fue la última apuesta de un dictador que ya había perdido. Le costó a Alemania sus últimas reservas, y a miles de familias de los dos bandos, a sus hijos.",
@@ -894,7 +894,7 @@
      "clipStart": 2
     },
     {
-     "img": "img/bosque.jpg",
+     "img": "img/bosque2.jpg",
      "zoom": 1.2,
      "cue": "a sus hijos"
     }
@@ -922,7 +922,8 @@
    "shade": true,
    "imgs": [
     {
-     "clip": "clips/g_columna_nieve.mp4"
+     "clip": "clips/g_bosque2.mp4",
+     "clipStart": 4
     }
    ]
   }

@@ -75,9 +75,9 @@ M = {
  44: ([L(C+'g_mapa2.mp4', clipStart=8), L(C+'g_columna_nieve.mp4', 'a unos 70 kilometros', clipStart=2)], {'shade': True}),
  45: ([L(I+'mardasson.jpg', cap='El Mardasson, Bastogne (foto actual)')], {'shade': True}),
  46: ([L(I+'cementerio.jpg', zoom=1.2), L(I+'patton.jpg', 'el propio patton', fy=0.2, who=PATTON)], {'side': 'right'}),
- 47: ([L(C+'g_nieve_avance.mp4', clipStart=2), L(I+'bosque.jpg', 'a sus hijos', zoom=1.2)], {'shade': True}),
+ 47: ([L(C+'g_nieve_avance.mp4', clipStart=2), L(I+'bosque2.jpg', 'a sus hijos', zoom=1.2)], {'shade': True}),
  48: ([L(I+'mcauliffe.jpg', zoom=1.2, fy=0.3)], {'shade': True}),
- 49: ([L(C+'g_columna_nieve.mp4')], {'shade': True}),
+ 49: ([L(C+'g_bosque2.mp4', clipStart=4)], {'shade': True}),
 }
 falta = set()
 for i, (layers, opts) in M.items():

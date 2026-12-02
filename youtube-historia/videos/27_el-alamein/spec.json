@@ -1,0 +1,311 @@
+{
+ "title": "El Alamein",
+ "brand": "Sombras del 39",
+ "voice": "hyKxCTlAqtnW188CgltM",
+ "model": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75
+ },
+ "tail": 4,
+ "scenes": [
+  {
+   "say": "23 de octubre de 1942, las nueve y cuarenta de la noche, en el desierto de Egipto. De repente, casi novecientos cañones británicos disparan a la vez. El cielo se ilumina de horizonte a horizonte. Empieza la batalla que cambiará la guerra en África.",
+   "mood": "tension",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">23 de octubre de 1942 · 21:40</div><div class=\"big in\" data-t=\"0.3\">El Alamein</div><div class=\"h2 red tw in\" data-cue=\"a la vez\" style=\"margin-top:20px\">Casi 900 cañones a la vez</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Esta es la historia de El Alamein: el duelo entre Rommel, el Zorro del Desierto, y Montgomery. La batalla de la que Churchill diría: antes de El Alamein nunca tuvimos una victoria; después, nunca tuvimos una derrota.",
+   "mood": "melancolia",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 27</div><div class=\"h1 in\" data-cue=\"el alamein\">El Alamein</div><div class=\"date in\" data-cue=\"nunca tuvimos una derrota\" style=\"margin-top:30px\">Rommel contra Montgomery</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "¿Qué hacían alemanes, italianos y británicos combatiendo en el desierto? Todo empezó con Italia. Mussolini quería un imperio en el Mediterráneo, y en 1940 atacó desde Libia, entonces colonia italiana, a Egipto, que estaba bajo control británico.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"todo empezo con italia\">Todo empezó con Italia</div><div class=\"h3 in\" data-cue=\"desde libia\">Desde Libia…</div><div class=\"h2 tw in\" data-cue=\"a egipto\" style=\"margin-top:30px\">…contra Egipto</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Egipto era vital para Gran Bretaña: allí estaba el canal de Suez, el camino más corto hacia la India y hacia el petróleo de Oriente Próximo. Perder Egipto podía significar perder la guerra en todo el Mediterráneo.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 amber tw in\" data-cue=\"el canal de suez\">El canal de Suez</div><div class=\"h3 in\" data-cue=\"el petroleo\">La India y el petróleo</div><div class=\"h3 red in\" data-cue=\"perder la guerra\" style=\"margin-top:30px\">Todo en juego</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Los británicos derrotaron a los italianos en el invierno de 1940 y capturaron a más de cien mil prisioneros. Hitler tuvo que enviar ayuda a su aliado. En febrero de 1941 llegó a Libia un general alemán con una pequeña fuerza: Erwin Rommel.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"mas de cien mil prisioneros\">Más de 100.000 italianos prisioneros</div><div class=\"h3 in\" data-cue=\"hitler tuvo que enviar\">Hitler envía ayuda</div><div class=\"h2 tw in\" data-cue=\"erwin rommel\" style=\"margin-top:30px\">Llega Erwin Rommel</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Rommel era rápido, audaz e imprevisible. Mandaba desde la primera línea, a menudo desde un avión ligero o un vehículo blindado. Con el Afrika Korps y las divisiones italianas, hizo retroceder a los británicos una y otra vez. Hasta la propaganda británica lo llamaba el Zorro del Desierto.",
+   "mood": "inquietud",
+   "side": "right",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"rapido, audaz\">Rápido · audaz · imprevisible</div><div class=\"h3 in\" data-cue=\"el afrika korps\">El Afrika Korps</div><div class=\"h3 amber in\" data-cue=\"el zorro del desierto\" style=\"margin-top:30px\">«El Zorro del Desierto»</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "En 1941, Rommel cercó el puerto libio de Tobruk. Durante ocho meses, una guarnición sobre todo australiana resistió bajo las bombas, viviendo en cuevas y trincheras. La propaganda alemana los llamó ratas. Ellos adoptaron el insulto con orgullo: «las ratas de Tobruk».",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1941\">1941</div><div class=\"h3 in\" data-cue=\"durante ocho meses\">Ocho meses de cerco</div><div class=\"h2 amber tw in\" data-cue=\"las ratas de tobruk\" style=\"margin-top:30px\">«Las ratas de Tobruk»</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Pero el desierto era un enemigo para todos. De día, el calor superaba los cuarenta grados; de noche hacía frío. Faltaba agua, las moscas lo invadían todo y las tormentas de arena paraban los motores y la vista. Los soldados vivían semanas sin poder lavarse.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"los cuarenta grados\">Más de 40 grados de día</div><div class=\"h3 in\" data-cue=\"faltaba agua\">Sin agua · moscas · arena</div><div class=\"h2 red tw in\" data-cue=\"sin poder lavarse\" style=\"margin-top:30px\">Semanas sin lavarse</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Había algo que compartían los dos bandos: una canción. «Lili Marleen», una melodía alemana sobre un soldado que recuerda a su novia junto a una farola, sonaba cada noche en una radio militar alemana. Los soldados británicos también la escuchaban, y acabaron cantándola en inglés.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"lili marleen\">«Lili Marleen»</div><div class=\"h3 in\" data-cue=\"cada noche\">Cada noche en la radio</div><div class=\"h3 amber in\" data-cue=\"cantandola en ingles\" style=\"margin-top:30px\">Cantada por los dos bandos</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Se ha hablado mucho de una «guerra sin odio» en el desierto, porque había pocos civiles y los dos bandos respetaron a menudo a los prisioneros. Pero no fue una guerra limpia para todos: en Libia, las autoridades italianas encerraron a miles de judíos libios en el campo de Giado, donde murieron cientos por el hambre y el tifus.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"guerra sin odio\">¿Una «guerra sin odio»?</div><div class=\"h2 red tw in\" data-cue=\"el campo de giado\">El campo de Giado</div><div class=\"h3 dim in\" data-cue=\"murieron cientos\" style=\"margin-top:30px\">Cientos de judíos libios muertos</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Y en el desierto, la guerra dependía de los suministros. Cada litro de gasolina, cada proyectil y cada lata de comida tenían que llegar por mar y recorrer cientos de kilómetros de carretera. Quien tuviera las líneas de suministro más cortas tenía ventaja.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"los suministros\">Todo depende de los suministros</div><div class=\"h3 in\" data-cue=\"cientos de kilometros\">Cientos de kilómetros</div><div class=\"h2 amber tw in\" data-cue=\"mas cortas\" style=\"margin-top:30px\">Ganan las líneas más cortas</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "En junio de 1942, Rommel logró su mayor victoria: tomó el puerto de Tobruk y capturó a unos 33.000 soldados aliados. Churchill, que estaba reunido con Roosevelt en Washington, recibió la noticia como una humillación. Hitler ascendió a Rommel a mariscal de campo.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en junio de 1942\">Junio de 1942</div><div class=\"h2 red tw in\" data-cue=\"tomo el puerto de tobruk\">Cae Tobruk</div><div class=\"h3 in\" data-cue=\"unos 33.000\">33.000 prisioneros</div><div class=\"h3 amber in\" data-cue=\"mariscal de campo\" style=\"margin-top:30px\">Rommel, mariscal de campo</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Rommel persiguió a los británicos hasta Egipto. Se detuvo junto a una pequeña estación de tren en la costa, a unos cien kilómetros de Alejandría: El Alamein. En El Cairo, los británicos empezaron a quemar documentos por si tenían que huir.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"una pequena estacion de tren\">Una pequeña estación de tren</div><div class=\"h3 in\" data-cue=\"a unos cien kilometros\">A 100 km de Alejandría</div><div class=\"h3 red in\" data-cue=\"quemar documentos\" style=\"margin-top:30px\">El Cairo quema documentos</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "El Alamein tenía algo especial: era el único punto donde el desierto no se podía rodear. Al norte estaba el mar, y unos sesenta kilómetros al sur, la depresión de Qattara, un mar de arena blanda y salinas imposible de cruzar con tanques. Había que atacar de frente.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no se podia rodear\">Imposible de rodear</div><div class=\"h3 in\" data-cue=\"la depresion de qattara\">El mar · la depresión de Qattara</div><div class=\"h2 red tw in\" data-cue=\"de frente\" style=\"margin-top:30px\">Solo de frente</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "En julio de 1942, en la primera batalla de El Alamein, el general británico Claude Auchinleck consiguió frenar a Rommel. Pero Churchill quería una victoria clara, y cambió a los mandos. El nuevo jefe del Octavo Ejército iba a ser el general William Gott, pero su avión fue derribado antes de tomar posesión.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en julio de 1942\">Julio de 1942</div><div class=\"h3 in\" data-cue=\"claude auchinleck\">Auchinleck frena a Rommel</div><div class=\"h3 red in\" data-cue=\"su avion fue derribado\" style=\"margin-top:30px\">Gott muere derribado</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "El elegido fue entonces el general Bernard Montgomery. Era delgado, vanidoso, no bebía ni fumaba, y tenía una confianza absoluta en sí mismo. Muchos lo consideraban insoportable. Pero sabía algo esencial: cómo devolver la moral a un ejército derrotado.",
+   "mood": "inquietud",
+   "side": "right",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"bernard montgomery\">Bernard Montgomery</div><div class=\"h3 in\" data-cue=\"no bebia ni fumaba\">Vanidoso · austero · seguro de sí</div><div class=\"h3 amber in\" data-cue=\"devolver la moral\" style=\"margin-top:30px\">Devolver la moral</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Visitó a las tropas en primera línea, con su famosa boina negra llena de insignias. Prohibió hablar de retiradas: «Si no podemos quedarnos aquí vivos, nos quedaremos aquí muertos». Y se negó a atacar hasta tener todo lo que necesitaba: hombres, tanques, cañones y gasolina.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"boina negra\">La boina negra</div><div class=\"q in\" data-cue=\"nos quedaremos aqui muertos\">«Si no podemos quedarnos vivos,<br>nos quedaremos muertos»</div><div class=\"h2 tw in\" data-cue=\"todo lo que necesitaba\" style=\"margin-top:30px\">No atacar sin estar listo</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "A finales de agosto, Rommel intentó un último ataque en Alam el Halfa. Montgomery lo esperaba: conocía sus planes gracias a los mensajes alemanes descifrados por los británicos. Rommel tuvo que retirarse. Por primera vez, el Zorro del Desierto había fallado.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"alam el halfa\">Alam el Halfa</div><div class=\"h3 in\" data-cue=\"mensajes alemanes descifrados\">Mensajes alemanes descifrados</div><div class=\"h2 red tw in\" data-cue=\"habia fallado\" style=\"margin-top:30px\">Rommel falla</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Mientras tanto, Rommel tenía un problema cada vez más grave. Sus barcos de suministros cruzaban el Mediterráneo desde Italia, y los aviones y submarinos británicos, muchos desde la isla de Malta, hundían una gran parte. Gracias a los descifrados, a menudo sabían qué barco llevaba la gasolina.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"desde italia\">Suministros desde Italia</div><div class=\"h2 tw in\" data-cue=\"malta\">Malta</div><div class=\"h3 red in\" data-cue=\"que barco llevaba la gasolina\" style=\"margin-top:30px\">Sabían qué barco llevaba gasolina</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "En otoño de 1942, el Octavo Ejército tenía unos 195.000 hombres y más de mil carros de combate, entre ellos centenares de modernos Sherman y Grant llegados de Estados Unidos. Rommel tenía algo más de 100.000 hombres, la mitad italianos, y unos 500 carros, muchos de ellos anticuados.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"big in\" data-cue=\"unos 195.000\">195.000</div><div class=\"h3 in\" data-cue=\"mas de mil carros\">hombres · más de 1.000 carros</div><div class=\"h3 red in\" data-cue=\"algo mas de 100.000\" style=\"margin-top:30px\">Rommel: algo más de 100.000 · unos 500 carros</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Montgomery preparó también un gran engaño, la Operación Bertram. En el sur del frente se construyeron carros de combate falsos, depósitos de cartón y hasta una tubería de agua de mentira, que avanzaba tan despacio que hacía pensar que el ataque tardaría semanas.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"operacion bertram\">Operación Bertram</div><div class=\"h3 in\" data-cue=\"carros de combate falsos\">Tanques y depósitos falsos</div><div class=\"h3 amber in\" data-cue=\"una tuberia de agua de mentira\" style=\"margin-top:30px\">Una tubería de mentira</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "En el norte, donde iba a ser el ataque de verdad, los carros de combate auténticos se disfrazaron de camiones con armazones de madera y lona. Los alemanes no supieron ni dónde ni cuándo iba a llegar el golpe.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"se disfrazaron de camiones\">Tanques disfrazados de camiones</div><div class=\"h2 red tw in\" data-cue=\"ni donde ni cuando\" style=\"margin-top:30px\">Ni dónde ni cuándo</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Al otro lado esperaban los «jardines del diablo»: enormes campos de minas, con cientos de miles de minas antitanque y antipersona, con trampas y alambradas. Rommel los había preparado para obligar a los británicos a atacar por pasillos estrechos.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 red tw in\" data-cue=\"jardines del diablo\">«Los jardines del diablo»</div><div class=\"h3 in\" data-cue=\"cientos de miles de minas\">Cientos de miles de minas</div><div class=\"h3 dim in\" data-cue=\"pasillos estrechos\" style=\"margin-top:30px\">Pasillos estrechos</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Y Rommel ni siquiera estaba allí. Enfermo, se había ido a descansar a Austria. Le sustituía el general Georg Stumme.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"ni siquiera estaba alli\">Rommel no estaba</div><div class=\"h2 tw in\" data-cue=\"georg stumme\" style=\"margin-top:30px\">Le sustituye Georg Stumme</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Tras el bombardeo de la noche del 23 de octubre, la infantería avanzó a la luz de la luna llena. Delante iban los zapadores, abriendo pasillos en los campos de minas, a menudo tanteando la arena con bayonetas. Detrás debían pasar los carros de combate.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la luz de la luna\">A la luz de la luna</div><div class=\"h2 tw in\" data-cue=\"los zapadores\">Los zapadores abren pasillos</div><div class=\"h3 red in\" data-cue=\"con bayonetas\" style=\"margin-top:30px\">Tanteando con bayonetas</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Al día siguiente, el general Stumme salió a ver el frente, su vehículo fue atacado y murió de un ataque al corazón. Hitler llamó a Rommel, que volvió a toda prisa a África. Cuando llegó, la batalla ya estaba en marcha.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"murio de un ataque al corazon\">Stumme muere</div><div class=\"h2 tw in\" data-cue=\"volvio a toda prisa\" style=\"margin-top:30px\">Rommel vuelve a toda prisa</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "No fue una victoria rápida. Durante días, los dos ejércitos se desgastaron en combates brutales. Los pasillos en las minas se atascaron de vehículos y los carros británicos sufrieron enormes pérdidas. Montgomery cambió el plan sobre la marcha, pero nunca dejó de atacar.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no fue una victoria rapida\">No fue rápido</div><div class=\"h3 red in\" data-cue=\"enormes perdidas\">Enormes pérdidas</div><div class=\"h2 tw in\" data-cue=\"nunca dejo de atacar\" style=\"margin-top:30px\">Nunca dejó de atacar</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "En la noche del 26 al 27 de octubre, un batallón británico de cañones antitanque se quedó aislado en una posición llamada Snipe. Durante un día entero rechazó ataque tras ataque y dejó fuera de combate decenas de carros alemanes e italianos. Fue uno de los episodios más famosos de la batalla.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"del 26 al 27 de octubre\">26-27 de octubre</div><div class=\"h2 tw in\" data-cue=\"snipe\">La posición Snipe</div><div class=\"h3 amber in\" data-cue=\"decenas de carros\" style=\"margin-top:30px\">Decenas de carros detenidos</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Arriba, la aviación aliada dominaba el cielo. Los bombarderos atacaban sin descanso las columnas, los depósitos y los aeródromos del Eje. Los soldados alemanes e italianos pasaban los días bajo las bombas, sin poder moverse.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"dominaba el cielo\">Dominio del cielo</div><div class=\"h2 red tw in\" data-cue=\"sin descanso\" style=\"margin-top:30px\">Bombardeos sin descanso</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Fue también una batalla de muchos pueblos. Junto a los británicos lucharon australianos, neozelandeses, sudafricanos, indios, franceses libres y griegos. Los australianos, en el norte, atrajeron sobre sí buena parte de los contraataques alemanes.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"muchos pueblos\">Muchos pueblos</div><div class=\"h3 in\" data-cue=\"australianos, neozelandeses\">Australia · Nueva Zelanda · Sudáfrica · India</div><div class=\"h2 amber tw in\" data-cue=\"franceses libres y griegos\" style=\"margin-top:30px\">Franceses libres · griegos</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Al otro lado, los paracaidistas italianos de la división Folgore resistieron en el sur con muy pocos medios, casi sin carros ni cañones modernos. Incluso los británicos reconocieron su valor.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"la division folgore\">La división Folgore</div><div class=\"h3 in\" data-cue=\"con muy pocos medios\">Con muy pocos medios</div><div class=\"h3 amber in\" data-cue=\"reconocieron su valor\" style=\"margin-top:30px\">Su valor, reconocido</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "El 2 de noviembre, Montgomery lanzó la Operación Supercharge, el golpe final. Las defensas del Eje empezaron a romperse. A Rommel apenas le quedaban unas decenas de carros de combate en condiciones y casi nada de gasolina.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 2 de noviembre\">2 de noviembre</div><div class=\"h2 tw in\" data-cue=\"operacion supercharge\">Operación Supercharge</div><div class=\"h3 red in\" data-cue=\"casi nada de gasolina\" style=\"margin-top:30px\">Rommel, sin carros ni gasolina</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Rommel pidió permiso para retirarse. Hitler respondió con una orden: no dar un paso atrás. «A sus tropas no puede mostrarles otro camino que el de la victoria o la muerte». Rommel obedeció un día. Después empezó la retirada por su cuenta.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"pidio permiso\">Rommel pide retirarse</div><div class=\"q in\" data-cue=\"la victoria o la muerte\">«La victoria o la muerte»</div><div class=\"h2 red tw in\" data-cue=\"por su cuenta\" style=\"margin-top:30px\">Se retira por su cuenta</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "En la retirada, la división acorazada italiana Ariete se quedó para cubrir a las demás tropas. Sus carros, mucho más débiles que los británicos, lucharon hasta ser destruidos. Su último mensaje decía que seguían combatiendo, rodeados.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"ariete\">La división Ariete</div><div class=\"h3 in\" data-cue=\"lucharon hasta ser destruidos\">Hasta ser destruida</div><div class=\"h3 dim in\" data-cue=\"rodeados\" style=\"margin-top:30px\">«Seguimos combatiendo, rodeados»</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "El 4 de noviembre, la batalla estaba ganada. El Octavo Ejército había sufrido unas 13.500 bajas. Del lado del Eje, unos 30.000 soldados, muchos de ellos italianos que no tenían vehículos para huir, acabaron prisioneros.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 4 de noviembre\">4 de noviembre de 1942</div><div class=\"h3 in\" data-cue=\"unas 13.500 bajas\">13.500 bajas británicas y aliadas</div><div class=\"big in\" data-cue=\"unos 30.000\">30.000</div><div class=\"h3 red in\" data-cue=\"acabaron prisioneros\" style=\"margin-top:30px\">prisioneros del Eje</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Rommel huyó hacia el oeste con lo que quedaba de su ejército, más de dos mil kilómetros hasta Túnez. Montgomery lo siguió con prudencia, sin arriesgarse; muchos le criticaron que no aprovechara para destruirlo del todo.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"hacia el oeste\">Retirada hacia el oeste</div><div class=\"h2 tw in\" data-cue=\"mas de dos mil kilometros\">Más de 2.000 km hasta Túnez</div><div class=\"h3 dim in\" data-cue=\"con prudencia\" style=\"margin-top:30px\">Montgomery, prudente</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Cuatro días después, el 8 de noviembre, tropas estadounidenses y británicas desembarcaron en Marruecos y Argelia: la Operación Antorcha. El Eje quedó atrapado entre dos ejércitos en el norte de África.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 8 de noviembre\">8 de noviembre de 1942</div><div class=\"h2 tw in\" data-cue=\"la operacion antorcha\">Operación Antorcha</div><div class=\"h3 red in\" data-cue=\"atrapado entre dos ejercitos\" style=\"margin-top:30px\">El Eje, atrapado</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "El 10 de noviembre, Churchill pronunció en Londres una de sus frases más famosas: «Esto no es el final. Ni siquiera es el principio del final. Pero quizá sea el final del principio».",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 10 de noviembre\">10 de noviembre de 1942</div><div class=\"q in\" data-cue=\"el final del principio\" style=\"margin-top:30px\">«Quizá sea el final del principio»</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Y el domingo 15 de noviembre, por orden del gobierno, las campanas de las iglesias de Gran Bretaña volvieron a sonar. Llevaban más de dos años en silencio: estaban reservadas para avisar de una invasión alemana.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el domingo 15 de noviembre\">15 de noviembre de 1942</div><div class=\"h2 amber tw in\" data-cue=\"las campanas\">Vuelven a sonar las campanas</div><div class=\"h3 dim in\" data-cue=\"reservadas para avisar\" style=\"margin-top:30px\">Reservadas para avisar de una invasión</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "En mayo de 1943, las últimas tropas del Eje se rindieron en Túnez. Unos 250.000 soldados alemanes e italianos fueron hechos prisioneros, más que en Stalingrado. África quedaba libre para los aliados, y desde allí saltarían a Sicilia e Italia.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en mayo de 1943\">Mayo de 1943</div><div class=\"big in\" data-cue=\"unos 250.000\">250.000</div><div class=\"h3 in\" data-cue=\"mas que en stalingrado\" style=\"margin-top:30px\">prisioneros, más que en Stalingrado</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Montgomery se convirtió en un héroe nacional. Los británicos lo llamaban «Monty». Fue nombrado caballero y ascendido a general, y dirigiría después a las tropas británicas en Normandía, como contamos en el capítulo del Día D.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"monty\">«Monty»</div><div class=\"h3 in\" data-cue=\"un heroe nacional\">Héroe nacional</div><div class=\"h3 amber in\" data-cue=\"en normandia\" style=\"margin-top:30px\">Después, Normandía</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Rommel ya no estaba allí. Había vuelto a Alemania en marzo, enfermo. Después dirigiría la defensa de Normandía, y terminaría obligado a envenenarse en 1944, acusado de saber del complot contra Hitler, como contamos en el capítulo de la Operación Valquiria.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"habia vuelto a alemania\">Rommel deja África</div><div class=\"h3 in\" data-cue=\"la defensa de normandia\">Normandía</div><div class=\"h2 red tw in\" data-cue=\"obligado a envenenarse\" style=\"margin-top:30px\">1944: obligado a envenenarse</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Después de la guerra nació el mito de Rommel: el general caballeroso que solo hacía la guerra limpia. Los historiadores lo matizan hoy. Fue un militar brillante, pero sirvió con entusiasmo a Hitler durante años, y su ejército buscaba también abrir el camino hacia Oriente Próximo.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el mito de rommel\">El mito de Rommel</div><div class=\"h3 in\" data-cue=\"lo matizan\">Los historiadores lo matizan</div><div class=\"h2 red tw in\" data-cue=\"sirvio con entusiasmo\" style=\"margin-top:30px\">Sirvió con entusiasmo a Hitler</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "La batalla también se libró en los cines. Los cámaras del ejército británico filmaron la ofensiva, y con aquellas imágenes se montó el documental «Victoria en el desierto». En 1944 ganó el Óscar al mejor documental. Muchas de las imágenes que estás viendo vienen de esa película.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"los camaras\">Los cámaras del ejército</div><div class=\"h2 tw in\" data-cue=\"victoria en el desierto\">«Desert Victory»</div><div class=\"h3 amber in\" data-cue=\"el oscar\" style=\"margin-top:30px\">Óscar al mejor documental</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Hoy, en El Alamein hay tres grandes cementerios y memoriales: el de la Commonwealth, con más de siete mil tumbas, el alemán y el italiano. Y el desierto guarda todavía una herencia peligrosa: según Egipto, millones de minas de la guerra siguen enterradas en la arena.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"tres grandes cementerios\">Tres cementerios</div><div class=\"h3 in\" data-cue=\"mas de siete mil tumbas\">Más de 7.000 tumbas de la Commonwealth</div><div class=\"h2 red tw in\" data-cue=\"millones de minas\" style=\"margin-top:30px\">Millones de minas todavía</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "El Alamein no fue la batalla más grande de la guerra. Pero fue el momento en que Gran Bretaña, después de tres años de derrotas, supo que podía ganar.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"no fue la batalla mas grande\">No fue la más grande…</div><div class=\"h2 amber tw in\" data-cue=\"podia ganar\" style=\"margin-top:30px\">…pero supieron que podían ganar</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "Porque a veces, para ganar una guerra, primero hay que volver a creer que se puede ganar.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"porque a veces\">A veces, para ganar una guerra,<br>primero hay que volver a creer que se puede.</div></div>",
+   "bg": "img/desierto.jpg"
+  },
+  {
+   "say": "En el próximo capítulo volvemos a Europa, a marzo de 1945: el puente de Remagen, los diez días que acortaron la guerra. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿Rommel o Montgomery?",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">El puente de Remagen</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: Imperial War Museums, National Army Museum, Encyclopaedia Britannica, despacho oficial del general Alexander (London Gazette, 1948), Commonwealth War Graves Commission. Película: «Desert Victory» (1943, Ministerio de Información británico, dominio público). Cifras aproximadas.</div></div>",
+   "bg": "img/desierto.jpg"
+  }
+ ],
+ "thumb": {
+  "img": "img/montgomery.jpg",
+  "fy": 0.2,
+  "l1": "Rommel vs",
+  "l2": "Montgomery"
+ }
+}
