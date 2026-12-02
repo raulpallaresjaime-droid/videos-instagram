@@ -21,9 +21,9 @@
    "sub": "La psicología del dinero, Morgan Housel"
   },
   {
-   "title": "No es solo <em class=\"c-orange\">talento</em>",
-   "say": "Buffett es un inversor buenísimo, eso nadie lo duda. Pero lo que de verdad explica su fortuna es otra cosa: lleva más de setenta y cinco años invirtiendo. Como dice Housel, su habilidad es invertir, pero su secreto es el tiempo.",
-   "html": "<div class=\"card  in\" data-cue=\"su secreto\" style=\"width:100%\"><div class=\"lab\">Morgan Housel</div><div class=\"txt\">Su habilidad es invertir. Su secreto es <em style=\"color:#7CC4BF\">el tiempo</em>.</div></div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill teal lg in\" data-cue=\"setenta y cinco años\">+75 años invirtiendo</span></div>"
+   "title": "No fue solo <em class=\"c-orange\">talento</em>",
+   "say": "Buffett fue un inversor buenísimo, eso nadie lo duda. Pero lo que de verdad explica su fortuna es otra cosa: estuvo más de ochenta años invirtiendo, desde 1942 hasta 2026. Como dice Housel, su habilidad era invertir, pero su secreto fue el tiempo.",
+   "html": "<div class=\"card  in\" data-cue=\"su secreto\" style=\"width:100%\"><div class=\"lab\">Morgan Housel</div><div class=\"txt\">Su habilidad era invertir. Su secreto fue <em style=\"color:#7CC4BF\">el tiempo</em>.</div></div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill teal lg in\" data-cue=\"ochenta años\">+80 años invirtiendo</span></div>"
   },
   {
    "title": "Hagamos la <em class=\"c-teal\">cuenta</em>",
@@ -36,15 +36,32 @@
    "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"primeros diez\"><span>Primeros 10 años</span><i class=\"sand grow short\" style=\"--w:13%\">+9.672 €</i></div><div class=\"b in\" data-cue=\"últimos diez\"><span>Últimos 10 años</span><i class=\"teal grow\" style=\"--w:100%\">+73.622 €</i></div></div><div class=\"note in\" data-cue=\"llega al final\" style=\"margin-top:40px\">Lo grande llega al final</div>"
   },
   {
+   "title": "Lo que pones tú y lo que pone el <em class=\"c-teal\">tiempo</em>",
+   "say": "Y fíjate en de dónde sale ese dinero. Tú pusiste diez mil euros. El resto, casi ciento cuarenta mil, lo puso el tiempo. Más del noventa por ciento de lo que tienes a los sesenta y cinco no lo aportaste tú.",
+   "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"pusiste diez mil\"><span>Lo que pusiste</span><i class=\"sand grow short\" style=\"--w:7%\">10.000 €</i></div><div class=\"b in\" data-cue=\"lo puso el tiempo\"><span>Lo que puso el tiempo</span><i class=\"teal grow\" style=\"--w:100%\">139.745 €</i></div></div><div class=\"big c-teal in\" data-cue=\"noventa por ciento\" style=\"text-align:center;margin-top:40px\">&gt; 90 %</div><div class=\"note in\" data-cue=\"no lo aportaste\" style=\"margin-top:30px\">no lo aportaste tú</div>",
+   "sub": "10.000 € al 7 % de los 25 a los 65 · ejemplo ilustrativo"
+  },
+  {
+   "title": "Empezar diez años <em class=\"c-orange\">antes</em>",
+   "say": "Ahora, la misma cuenta empezando a los treinta y cinco en vez de a los veinticinco. Mismo dinero, mismo siete por ciento. A los sesenta y cinco tendrías unos setenta y seis mil euros. Esos diez años de retraso te cuestan casi la mitad.",
+   "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"veinticinco\"><span>Desde los 25</span><i class=\"teal grow\" style=\"--w:100%\">149.745 €</i></div><div class=\"b in\" data-cue=\"setenta y seis mil\"><span>Desde los 35</span><i class=\"orange grow\" style=\"--w:51%\">76.123 €</i></div></div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill orange lg in\" data-cue=\"casi la mitad\">10 años de retraso ≈ la mitad</span></div>",
+   "sub": "10.000 € al 7 % hasta los 65 · ejemplo ilustrativo"
+  },
+  {
    "title": "¿Y si hubiera <em class=\"c-navy\">empezado tarde</em>?",
-   "say": "Housel hace otra cuenta. Si Buffett hubiera empezado a invertir a los treinta y lo hubiera dejado a los sesenta, con la misma rentabilidad, tendría unos doce millones de dólares. Un buen patrimonio, sí. Pero miles de veces menos que su fortuna real.",
+   "say": "Housel hizo otra cuenta. Si Buffett hubiera empezado a invertir a los treinta y lo hubiera dejado a los sesenta, con la misma rentabilidad, habría tenido unos doce millones de dólares. Un buen patrimonio, sí. Pero miles de veces menos que su fortuna real.",
    "html": "<div class=\"row\" style=\"gap:30px\"><div class=\"card navy in\" data-cue=\"a los treinta\" style=\"min-width:420px\"><div class=\"lab\">De los 30 a los 60</div><div class=\"val\">≈ 12 M$</div></div><div class=\"card teal in\" data-cue=\"un buen patrimonio\" style=\"min-width:420px\"><div class=\"lab\">Fortuna real</div><div class=\"val\">≈ 84.500 M$</div></div></div>",
    "sub": "Cálculo de Morgan Housel · datos aproximados"
   },
   {
+   "title": "¿Y tú qué puedes <em class=\"c-teal\">hacer</em>?",
+   "say": "¿Y tú qué puedes hacer? No necesitas ser Buffett. Empieza cuanto antes, aunque sea con poco. Aporta algo cada mes. Y, sobre todo, no lo interrumpas: cada vez que sacas el dinero, el reloj vuelve a cero.",
+   "html": "<div class=\"steps\" style=\"\"><div class=\"step teal in\" data-cue=\"cuanto antes\"><div class=\"n\">1</div><div><div class=\"t\">Empieza cuanto antes</div><div class=\"d\">Aunque sea con poco</div></div></div><div class=\"step navy in\" data-cue=\"cada mes\"><div class=\"n\">2</div><div><div class=\"t\">Aporta cada mes</div></div></div><div class=\"step orange in\" data-cue=\"no lo interrumpas\"><div class=\"n\">3</div><div><div class=\"t\">No lo interrumpas</div><div class=\"d\">Si sacas el dinero, el reloj vuelve a cero</div></div></div></div>"
+  },
+  {
    "dark": true,
    "say": "El interés compuesto no premia al más listo. Premia al que más aguanta.",
-   "html": "<div class=\"final in\" data-t=\"0\">El interés compuesto no premia al más listo. Premia al que <em class=\"c-teal\">más aguanta</em>.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Datos aproximados: Morgan Housel, La psicología del dinero (2020).<br>Contenido educativo, no es recomendación de inversión.</div>"
+   "html": "<div class=\"final in\" data-t=\"0\">El interés compuesto no premia al más listo. Premia al que <em class=\"c-teal\">más aguanta</em>.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Datos aproximados: Morgan Housel, La psicología del dinero (2020). Ejemplos ilustrativos al 7 % anual.<br>Contenido educativo, no es recomendación de inversión.</div>"
   }
  ]
 }

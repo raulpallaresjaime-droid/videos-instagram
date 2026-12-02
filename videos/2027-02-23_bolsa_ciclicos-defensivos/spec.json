@@ -25,6 +25,12 @@
    "html": "<div class=\"row\" style=\"\"><span class=\"pill teal lg in\" data-cue=\"pase lo que pase\">Comida</span><span class=\"pill teal lg in\" data-cue=\"pase lo que pase\" data-d=\"0.3\">Higiene</span><span class=\"pill teal lg in\" data-cue=\"pase lo que pase\" data-d=\"0.6\">Salud</span><span class=\"pill teal lg in\" data-cue=\"pase lo que pase\" data-d=\"0.9\">Luz</span></div><div class=\"note in\" data-cue=\"casi no dependen\" style=\"margin-top:30px\">Venden casi lo mismo con crisis o sin ella</div>"
   },
   {
+   "title": "Cómo <em class=\"c-teal\">reconocerlas</em>",
+   "say": "¿Y cómo las reconoces? Fíjate en el sector. Suelen ser cíclicos los bancos, los coches, la construcción, las materias primas, el turismo o las aerolíneas. Y defensivos, la alimentación, las eléctricas, la salud o las telecos. En el IBEX, por ejemplo, IAG o ArcelorMittal se mueven mucho más con la economía que Iberdrola.",
+   "html": "<div class=\"row\" style=\"\"><span class=\"pill orange in\" data-cue=\"los bancos\">Bancos</span><span class=\"pill orange in\" data-cue=\"los coches\">Coches</span><span class=\"pill orange in\" data-cue=\"la construcción\">Construcción</span><span class=\"pill orange in\" data-cue=\"materias primas\">Materias primas</span><span class=\"pill orange in\" data-cue=\"el turismo\">Turismo</span></div><div class=\"row\" style=\"margin-top:24px\"><span class=\"pill teal in\" data-cue=\"la alimentación\">Alimentación</span><span class=\"pill teal in\" data-cue=\"las eléctricas\">Eléctricas</span><span class=\"pill teal in\" data-cue=\"la salud\">Salud</span><span class=\"pill teal in\" data-cue=\"las telecos\">Telecos</span></div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill orange lg in\" data-cue=\"iag\">IAG · ArcelorMittal</span><span class=\"pill teal lg in\" data-cue=\"que iberdrola\">Iberdrola</span></div>",
+   "sub": "Ejemplos ilustrativos"
+  },
+  {
    "title": "Qué pasó en <em class=\"c-orange\">2008</em>",
    "say": "Mira lo que pasó en 2008. El S&P 500 cayó un treinta y ocho por ciento. Las empresas de consumo básico, como las de alimentación, cayeron alrededor de un dieciocho. El consumo no básico, como coches o tiendas, más de un treinta y cinco. Y los bancos, más de la mitad.",
    "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"treinta y ocho\"><span>S&amp;P 500</span><i class=\"navy grow\" style=\"--w:67%\">−38 %</i></div><div class=\"b in\" data-cue=\"dieciocho\"><span>Consumo básico</span><i class=\"teal grow\" style=\"--w:32%\">≈ −18 %</i></div><div class=\"b in\" data-cue=\"treinta y cinco\"><span>Consumo no básico</span><i class=\"orange grow\" style=\"--w:63%\">≈ −36 %</i></div><div class=\"b in\" data-cue=\"la mitad\"><span>Bancos</span><i class=\"orange grow\" style=\"--w:100%\">≈ −55 %</i></div></div>",
@@ -34,6 +40,12 @@
    "title": "Pero luego <em class=\"c-teal\">rebotan</em>",
    "say": "Pero la historia no acaba ahí. En 2009, cuando la bolsa se recuperó, el consumo no básico subió cerca de un cuarenta por ciento. El básico, en torno a un quince. Las cíclicas caen más… pero también rebotan más.",
    "html": "<div class=\"cols\" style=\"height:480px;\"><div class=\"c in\" data-cue=\"se recuperó\" style=\"width:260px\"><b>≈ +40 %</b><i class=\"orange grow\" style=\"--h:100%\"></i><span>No básico</span></div><div class=\"c in\" data-cue=\"el básico\" style=\"width:260px\"><b>≈ +15 %</b><i class=\"teal grow\" style=\"--h:38%\"></i><span>Básico</span></div></div><div class=\"note in\" data-cue=\"rebotan más\" style=\"margin-top:70px\">Rebote de 2009 · datos aproximados</div>"
+  },
+  {
+   "title": "Un número: la <em class=\"c-navy\">beta</em>",
+   "say": "Hay un número que lo resume: la beta. Mide cuánto se mueve una acción cuando se mueve la bolsa. Una beta de uno se mueve igual que el mercado. Una cíclica suele tener una beta mayor de uno: si la bolsa cae un diez por ciento, ella puede caer un quince. Una defensiva suele estar por debajo de uno.",
+   "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"la bolsa cae\"><span>Bolsa</span><i class=\"navy grow\" style=\"--w:67%\">−10 %</i></div><div class=\"b in\" data-cue=\"caer un quince\"><span>Beta 1,5 (cíclica)</span><i class=\"orange grow\" style=\"--w:100%\">−15 %</i></div><div class=\"b in\" data-cue=\"por debajo de uno\"><span>Beta 0,5 (defensiva)</span><i class=\"teal grow\" style=\"--w:33%\">−5 %</i></div></div>",
+   "sub": "Ejemplo ilustrativo"
   },
   {
    "title": "La <em class=\"c-orange\">trampa</em> de las cíclicas",

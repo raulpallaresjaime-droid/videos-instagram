@@ -31,9 +31,19 @@
    "sub": "Ejemplo ilustrativo"
   },
   {
+   "title": "Otras <em class=\"c-navy\">pistas</em>",
+   "say": "Además del PER, hay otras pistas. Las value suelen cotizar cerca de lo que vale su patrimonio en libros y suelen pagar dividendos altos. Las growth reinvierten casi todo lo que ganan para seguir creciendo, así que muchas apenas reparten dividendos.",
+   "html": "<div class=\"row\" style=\"gap:30px\"><div class=\"card navy in\" data-cue=\"las value\" style=\"min-width:420px\"><div class=\"lab\">Value</div><div class=\"txt\">Precio cerca del valor en libros · dividendos altos</div></div><div class=\"card teal in\" data-cue=\"las growth\" style=\"min-width:420px\"><div class=\"lab\">Growth</div><div class=\"txt\">Reinvierten casi todo · pocos dividendos</div></div></div>"
+  },
+  {
    "title": "¿Quién <em class=\"c-orange\">gana</em>?",
    "say": "Durante buena parte del siglo veinte, las acciones baratas lo hicieron mejor que las caras: lo documentaron Eugene Fama y Kenneth French en los años noventa. Pero en la década de 2010, el growth arrasó, empujado por las grandes tecnológicas. Y en 2022, con la subida de los tipos de interés, el value volvió a ganar.",
    "html": "<div class=\"steps\" style=\"\"><div class=\"step navy in\" data-cue=\"siglo veinte\"><div class=\"n\">XX</div><div><div class=\"t\">Siglo XX: gana el value</div><div class=\"d\">Fama y French</div></div></div><div class=\"step teal in\" data-cue=\"década de 2010\"><div class=\"n\">10s</div><div><div class=\"t\">Años 2010: gana el growth</div><div class=\"d\">Grandes tecnológicas</div></div></div><div class=\"step navy in\" data-cue=\"en 2022\"><div class=\"n\">22</div><div><div class=\"t\">2022: vuelve el value</div><div class=\"d\">Subida de tipos</div></div></div></div>"
+  },
+  {
+   "title": "Cómo <em class=\"c-teal\">invertir</em> en cada estilo",
+   "say": "Si quieres apostar por un estilo, no hace falta elegir acciones una a una. Hay fondos y ETF indexados que siguen índices value o growth, como el MSCI World Value o el MSCI World Growth. Pero ojo: con uno solo, tu cartera depende de que a ese estilo le toque su década.",
+   "html": "<div class=\"row\" style=\"\"><span class=\"pill navy lg in\" data-cue=\"msci world value\">MSCI World Value</span><span class=\"pill teal lg in\" data-cue=\"msci world growth\">MSCI World Growth</span></div><div class=\"note in\" data-cue=\"su década\" style=\"margin-top:40px\">Con uno solo, dependes de que le toque su década</div>"
   },
   {
    "title": "La trampa de cada <em class=\"c-orange\">estilo</em>",

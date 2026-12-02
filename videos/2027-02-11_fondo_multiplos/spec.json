@@ -41,6 +41,12 @@
    "sub": "Ejemplo ilustrativo · EV/EBITDA"
   },
   {
+   "title": "Del múltiplo al <em class=\"c-teal\">precio</em>",
+   "say": "Veámoslo de principio a fin. Tu empresa tiene un EBITDA de cien millones, y los comparables cotizan, de mediana, a unas diez veces. Su valor como negocio, el EV, son unos mil millones. Le restas la deuda neta, doscientos millones, y quedan ochocientos para los accionistas. Con cien millones de acciones, unos ocho euros por acción.",
+   "html": "<div class=\"steps\" style=\"\"><div class=\"step navy in\" data-cue=\"unos mil millones\"><div class=\"n\">1</div><div><div class=\"t\">EBITDA 100 M × 10</div><div class=\"d\">EV ≈ 1.000 M</div></div></div><div class=\"step orange in\" data-cue=\"deuda neta\"><div class=\"n\">2</div><div><div class=\"t\">− Deuda neta 200 M</div><div class=\"d\">Equity ≈ 800 M</div></div></div><div class=\"step teal in\" data-cue=\"ocho euros\"><div class=\"n\">3</div><div><div class=\"t\">÷ 100 M acciones</div><div class=\"d\">≈ 8 € por acción</div></div></div></div>",
+   "sub": "Ejemplo ilustrativo"
+  },
+  {
    "title": "4 · Un rango, no un <em class=\"c-navy\">número</em>",
    "say": "Y la cuarta: da un rango, no un número exacto. Los múltiplos te dicen cuánto paga hoy el mercado por negocios parecidos, no cuánto vale de verdad la empresa. Por eso los profesionales los combinan con un DCF.",
    "html": "<div class=\"row\" style=\"gap:30px\"><div class=\"card navy in\" data-cue=\"los múltiplos te dicen\" style=\"min-width:420px\"><div class=\"lab\">Múltiplos</div><div class=\"txt\">Lo que paga el mercado hoy</div></div><div class=\"card teal in\" data-cue=\"un dcf\" style=\"min-width:420px\"><div class=\"lab\">DCF</div><div class=\"txt\">Lo que vale el negocio</div></div></div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill  lg in\" data-cue=\"un rango\">Un rango, no un número</span></div>"

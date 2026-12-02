@@ -32,6 +32,12 @@
    "html": "<div class=\"row\" style=\"gap:30px\"><div class=\"card navy in\" data-cue=\"es seguro\" style=\"min-width:420px\"><div class=\"lab\">Amortizar</div><div class=\"txt\">Seguro y sin impuestos</div></div><div class=\"card orange in\" data-cue=\"sí paga\" style=\"min-width:420px\"><div class=\"lab\">Invertir</div><div class=\"txt\">Paga impuestos y puede caer</div></div></div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill orange lg in\" data-cue=\"treinta por ciento\">−30 % justo cuando lo necesitas</span></div>"
   },
   {
+   "title": "Los <em class=\"c-orange\">impuestos</em> cambian la cuenta",
+   "say": "Hagamos la cuenta con impuestos. Lo que ganas invirtiendo tributa en el IRPF como ahorro: un diecinueve por ciento hasta seis mil euros de ganancia, y un veintiuno a partir de ahí. Así que, para igualar ese tres por ciento seguro y libre de impuestos, tu inversión tiene que dar alrededor de un tres coma siete o un tres coma ocho por ciento. Y sin sustos.",
+   "html": "<div class=\"card teal in\" data-cue=\"libre de impuestos\" style=\"width:100%\"><div class=\"lab\">Amortizar al 3 %</div><div class=\"txt\">3 % seguro · sin impuestos</div></div><div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"diecinueve por ciento\"><span>Si tributas al 19 %</span><i class=\"navy grow\" style=\"--w:97%\">≈ 3,7 %</i></div><div class=\"b in\" data-cue=\"veintiuno\"><span>Si tributas al 21 %</span><i class=\"navy grow\" style=\"--w:100%\">≈ 3,8 %</i></div></div><div class=\"note in\" data-cue=\"tres coma siete\" style=\"margin-top:30px\">Lo que tiene que dar tu inversión para empatar</div>",
+   "sub": "IRPF, base del ahorro · ejemplo ilustrativo"
+  },
+  {
    "title": "Cuándo suele tener sentido <em class=\"c-navy\">amortizar</em>",
    "say": "Amortizar suele tener más sentido si tu hipoteca tiene un tipo alto, si es variable y te quita el sueño, o si vivir sin deudas vale mucho para ti. Y siempre después de pagar otras deudas más caras, como tarjetas o préstamos personales.",
    "html": "<div class=\"steps\" style=\"\"><div class=\"step navy in\" data-cue=\"tipo alto\"><div class=\"n\">1</div><div><div class=\"t\">Tipo de interés alto</div></div></div><div class=\"step navy in\" data-cue=\"te quita el sueño\"><div class=\"n\">2</div><div><div class=\"t\">Variable y te quita el sueño</div></div></div><div class=\"step navy in\" data-cue=\"sin deudas\"><div class=\"n\">3</div><div><div class=\"t\">Vivir sin deudas vale mucho para ti</div></div></div><div class=\"step orange in\" data-cue=\"más caras\"><div class=\"n\">!</div><div><div class=\"t\">Antes: deudas más caras</div><div class=\"d\">Tarjetas, préstamos personales</div></div></div></div>"
@@ -42,6 +48,12 @@
    "html": "<div class=\"steps\" style=\"\"><div class=\"step teal in\" data-cue=\"tipo bajo\"><div class=\"n\">1</div><div><div class=\"t\">Tipo de interés bajo</div></div></div><div class=\"step teal in\" data-cue=\"muchos años\"><div class=\"n\">2</div><div><div class=\"t\">Muchos años por delante</div></div></div><div class=\"step teal in\" data-cue=\"en rojo\"><div class=\"n\">3</div><div><div class=\"t\">Aguantas ver números rojos</div></div></div><div class=\"step ink in\" data-cue=\"colchón\"><div class=\"n\">✓</div><div><div class=\"t\">Con un colchón de emergencia aparte</div></div></div></div>"
   },
   {
+   "title": "Ojo a la <em class=\"c-orange\">comisión</em>",
+   "say": "Y antes de amortizar, mira tu contrato: el banco puede cobrarte una comisión. Desde la ley hipotecaria de 2019, en las hipotecas variables el máximo es un cero coma quince por ciento en los cinco primeros años, o un cero coma veinticinco en los tres primeros. En las fijas, hasta un dos por ciento los diez primeros años, y un uno y medio después.",
+   "html": "<div class=\"card navy in\" data-cue=\"hipotecas variables\" style=\"width:100%\"><div class=\"lab\">Hipoteca variable</div><div class=\"txt\">0,15 % (5 primeros años) o 0,25 % (3 primeros)</div></div><div class=\"card orange in\" data-cue=\"en las fijas\" style=\"margin-top:30px;width:100%\"><div class=\"lab\">Hipoteca fija</div><div class=\"txt\">2 % (10 primeros años) · 1,5 % después</div></div>",
+   "sub": "Ley 5/2019 · comisiones máximas"
+  },
+  {
    "title": "Y no es todo o <em class=\"c-orange\">nada</em>",
    "say": "Y no tiene por qué ser todo o nada. Mucha gente hace las dos cosas: una parte a amortizar y otra a invertir. Y si amortizas, pregunta si te conviene reducir la cuota o el plazo: reducir el plazo suele ahorrar más intereses.",
    "html": "<div class=\"row\" style=\"\"><span class=\"pill navy lg in\" data-cue=\"una parte\">Una parte → amortizar</span><span class=\"pill teal lg in\" data-cue=\"otra a invertir\">Otra → invertir</span></div><div class=\"card  in\" data-cue=\"reducir el plazo\" style=\"margin-top:40px;width:100%\"><div class=\"lab\">Si amortizas</div><div class=\"txt\">Reducir plazo suele ahorrar más intereses</div></div>"
@@ -49,7 +61,7 @@
   {
    "dark": true,
    "say": "Porque no es solo una cuenta. Es cuánto riesgo puedes soportar.",
-   "html": "<div class=\"final in\" data-t=\"0\">No es solo una cuenta: es cuánto <em class=\"c-orange\">riesgo</em> puedes soportar.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Ejemplo ilustrativo; rentabilidades no garantizadas.<br>Contenido educativo, no es recomendación de inversión.</div>"
+   "html": "<div class=\"final in\" data-t=\"0\">No es solo una cuenta: es cuánto <em class=\"c-orange\">riesgo</em> puedes soportar.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">IRPF (base del ahorro) y Ley 5/2019. Ejemplo ilustrativo; rentabilidades no garantizadas.<br>Contenido educativo, no es recomendación de inversión.</div>"
   }
  ]
 }

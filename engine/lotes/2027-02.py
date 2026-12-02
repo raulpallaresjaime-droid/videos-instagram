@@ -1,4 +1,5 @@
 # Lote de febrero 2027 · ejecutar desde la raíz del repo: python3 engine/lotes/2027-02.py
+# OJO: 9 de estos reels se alargaron después con engine/lotes/2027-02-v2.py (ejecutarlo después de este si se regenera).
 import sys
 sys.path.insert(0, "engine")
 from nuevo import *

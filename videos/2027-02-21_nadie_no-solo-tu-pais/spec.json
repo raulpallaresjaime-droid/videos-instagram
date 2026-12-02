@@ -21,18 +21,29 @@
   },
   {
    "title": "España, <em class=\"c-orange\">2007</em>",
-   "say": "Y no hace falta irse tan lejos. El IBEX 35 marcó su máximo en noviembre de 2007, cerca de los dieciséis mil puntos. No lo superó hasta octubre de 2025: dieciocho años después. Eso sí, hablamos del índice sin dividendos. Con ellos, la espera habría sido bastante más corta.",
-   "html": "<div class=\"row\" style=\"\"><span class=\"pill navy lg in\" data-cue=\"noviembre de 2007\">Nov 2007: 15.946</span><span class=\"pill teal lg in\" data-cue=\"octubre de 2025\">Oct 2025: 16.000</span></div><div class=\"big c-orange in\" data-cue=\"dieciocho años\" style=\"text-align:center;margin-top:30px\">18 años</div><div class=\"note in\" data-cue=\"sin dividendos\" style=\"margin-top:30px\">Índice sin dividendos</div>"
+   "say": "Y no hace falta irse tan lejos. El IBEX 35 marcó su máximo en noviembre de 2007, cerca de los dieciséis mil puntos. No lo superó hasta octubre de 2025: dieciocho años después. Eso sí, hablamos del índice sin dividendos. Con ellos, la espera se acortó mucho: según el cálculo, entre siete y diez años.",
+   "html": "<div class=\"row\" style=\"\"><span class=\"pill navy lg in\" data-cue=\"noviembre de 2007\">Nov 2007: 15.946</span><span class=\"pill teal lg in\" data-cue=\"octubre de 2025\">Oct 2025: 16.000</span></div><div class=\"big c-orange in\" data-cue=\"dieciocho años\" style=\"text-align:center;margin-top:30px\">18 años</div><div class=\"note in\" data-cue=\"sin dividendos\" style=\"margin-top:30px\">Sin dividendos · con ellos, entre 7 y 10 años</div>"
   },
   {
    "title": "El sesgo <em class=\"c-navy\">local</em>",
-   "say": "Aun así, casi todo el mundo invierte sobre todo en su propio país. Se llama sesgo local: nos fiamos más de las empresas que conocemos. Pero España pesa menos del uno por ciento de la bolsa mundial.",
-   "html": "<div class=\"card navy in\" data-cue=\"sesgo local\" style=\"width:100%\"><div class=\"lab\">Sesgo local · home bias</div><div class=\"txt\">Invertimos en lo que conocemos</div></div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill orange lg in\" data-cue=\"menos del uno por ciento\">España: < 1 % de la bolsa mundial</span></div>"
+   "say": "Aun así, casi todo el mundo invierte sobre todo en su propio país. Se llama sesgo local: nos fiamos más de las empresas que conocemos. Pero España pesa menos del uno por ciento de la bolsa mundial: en torno a un cero coma ocho.",
+   "html": "<div class=\"card navy in\" data-cue=\"sesgo local\" style=\"width:100%\"><div class=\"lab\">Sesgo local · home bias</div><div class=\"txt\">Invertimos en lo que conocemos</div></div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill orange lg in\" data-cue=\"menos del uno por ciento\">España: ≈ 0,8 % de la bolsa mundial</span></div>",
+   "sub": "MSCI ACWI, finales de 2025 · dato aproximado"
   },
   {
    "title": "Comprar el <em class=\"c-teal\">mundo</em>",
    "say": "Por eso, en vez de apostarlo todo a un país, muchos inversores compran el mundo entero con un fondo indexado global. Si a un país le va mal durante una década, otros lo compensan. Así, tu dinero no depende de lo que haga una sola economía, una sola moneda o un solo gobierno.",
    "html": "<div class=\"card teal in\" data-cue=\"el mundo entero\" style=\"width:100%\"><div class=\"lab\">Fondo indexado global</div><div class=\"txt\">Miles de empresas, decenas de países</div></div><div class=\"note in\" data-cue=\"otros lo compensan\" style=\"margin-top:30px\">Si a un país le va mal, otros lo compensan</div>"
+  },
+  {
+   "title": "Qué hay <em class=\"c-teal\">dentro</em>",
+   "say": "Un solo fondo global te da miles de empresas de decenas de países: Apple, Nestlé, Toyota o Samsung… y también Iberdrola o el Santander, cada una en su justa medida.",
+   "html": "<div class=\"row\" style=\"\"><span class=\"pill sand lg in\" data-cue=\"apple\">Apple</span><span class=\"pill sand lg in\" data-cue=\"nestlé\">Nestlé</span><span class=\"pill sand lg in\" data-cue=\"toyota\">Toyota</span><span class=\"pill sand lg in\" data-cue=\"samsung\">Samsung</span></div><div class=\"row\" style=\"margin-top:24px\"><span class=\"pill teal lg in\" data-cue=\"iberdrola\">Iberdrola</span><span class=\"pill teal lg in\" data-cue=\"santander\">Santander</span></div><div class=\"note in\" data-cue=\"justa medida\" style=\"margin-top:30px\">Cada una en su justa medida</div>"
+  },
+  {
+   "title": "El riesgo <em class=\"c-orange\">divisa</em>",
+   "say": "Eso sí, al comprar el mundo compras también otras monedas. Si el dólar baja frente al euro, tus acciones americanas valen menos en euros, aunque en dólares no se hayan movido. Es un riesgo más, y conviene conocerlo antes de empezar.",
+   "html": "<div class=\"card navy in\" data-cue=\"dólar baja\" style=\"width:100%\"><div class=\"lab\">Si el dólar baja frente al euro</div><div class=\"txt\">Tus acciones americanas valen <em style=\"color:#E8915A\">menos en euros</em></div></div><div class=\"note in\" data-cue=\"no se hayan movido\" style=\"margin-top:30px\">Aunque en dólares no se hayan movido</div><div class=\"row\" style=\"margin-top:30px\"><span class=\"pill orange lg in\" data-cue=\"conviene conocerlo\">Un riesgo más: conócelo</span></div>"
   },
   {
    "title": "Pero <em class=\"c-orange\">ojo</em>",
@@ -43,7 +54,7 @@
   {
    "dark": true,
    "say": "Tu país puede tener una década perdida. Que la tenga el mundo entero es mucho menos probable.",
-   "html": "<div class=\"final in\" data-t=\"0\">Tu país puede tener una década perdida. El mundo entero, es <em class=\"c-teal\">mucho menos probable</em>.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Datos: Nikkei 225 e IBEX 35, índices de precios; pesos aproximados.<br>Contenido educativo, no es recomendación de inversión.</div>"
+   "html": "<div class=\"final in\" data-t=\"0\">Tu país puede tener una década perdida. El mundo entero, es <em class=\"c-teal\">mucho menos probable</em>.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Datos: Nikkei 225 e IBEX 35 (índices de precios) y MSCI ACWI. Datos aproximados.<br>Contenido educativo, no es recomendación de inversión.</div>"
   }
  ]
 }

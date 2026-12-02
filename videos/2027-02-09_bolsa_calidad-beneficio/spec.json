@@ -26,6 +26,12 @@
    "sub": "Ejemplo ilustrativo · millones"
   },
   {
+   "title": "Un ratio <em class=\"c-teal\">sencillo</em>",
+   "say": "Hay un ratio muy sencillo para comprobarlo: divide el flujo de caja de las operaciones entre el beneficio neto. Si sale cerca de uno, o por encima, buena señal. Si sale muy por debajo de uno varios años seguidos, como en nuestro ejemplo, cero coma dos, investiga antes de comprar.",
+   "html": "<div class=\"card sand in\" data-cue=\"divide el flujo\" style=\"width:100%\"><div class=\"lab\">Calidad del beneficio</div><div class=\"txt\">Flujo de caja operativo ÷ beneficio neto</div></div><div class=\"bars\" style=\"margin-top:40px\"><div class=\"b in\" data-cue=\"buena señal\"><span>Sano</span><i class=\"teal grow\" style=\"--w:100%\">≈ 1 o más</i></div><div class=\"b in\" data-cue=\"cero coma dos\"><span>Nuestro ejemplo</span><i class=\"orange grow short\" style=\"--w:20%\">0,2</i></div></div>",
+   "sub": "Ejemplo ilustrativo"
+  },
+  {
    "title": "2 · Lo que no se <em class=\"c-navy\">repite</em>",
    "say": "La segunda: quita lo extraordinario. Vender un edificio, cobrar una indemnización o un cambio contable pueden inflar un año concreto. Lo que importa es lo que el negocio gana de forma recurrente: lo que se va a repetir el año que viene.",
    "html": "<div class=\"row\" style=\"\"><span class=\"pill sand in\" data-cue=\"vender un edificio\">Venta de un edificio</span><span class=\"pill sand in\" data-cue=\"indemnización\">Indemnización</span><span class=\"pill sand in\" data-cue=\"cambio contable\">Cambio contable</span></div><div class=\"card teal in\" data-cue=\"recurrente\" style=\"margin-top:40px;width:100%\"><div class=\"lab\">Lo que importa</div><div class=\"txt\">El beneficio recurrente</div></div>"
@@ -51,6 +57,5 @@
    "say": "No preguntes solo cuánto gana una empresa. Pregunta cuánto de eso es real.",
    "html": "<div class=\"final in\" data-t=\"0\">No preguntes solo cuánto gana una empresa. Pregunta cuánto de eso es <em class=\"c-teal\">real</em>.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Caso Wirecard: prensa internacional, junio de 2020. Resto, ejemplos ilustrativos.<br>Contenido educativo, no es recomendación de inversión.</div>"
   }
- ],
- "coverMs": 97140
+ ]
 }

@@ -35,6 +35,11 @@
    "html": "<div class=\"card orange in\" data-cue=\"datos de estados unidos\" style=\"width:100%\"><div class=\"lab\">Hecha con datos de</div><div class=\"txt\">EE. UU.: de los que mejor han ido</div></div><div class=\"row\" style=\"margin-top:30px\"><span class=\"pill sand in\" data-cue=\"otros países\">Otros países: solo en una minoría</span></div><div class=\"row\" style=\"margin-top:24px\"><span class=\"pill navy lg in\" data-cue=\"tres coma tres\">Morningstar: ≈ 3,3 %</span></div>"
   },
   {
+   "title": "El peor <em class=\"c-orange\">momento</em>",
+   "say": "Y hay un riesgo que casi nadie te cuenta: el orden en que llegan los años. Si la bolsa cae un treinta por ciento justo el año que te jubilas, y tú sigues sacando lo mismo, vendes barato al principio y tu cartera puede no recuperarse nunca. La misma caída diez años después hace mucho menos daño. Se llama riesgo de secuencia.",
+   "html": "<div class=\"row\" style=\"gap:30px\"><div class=\"card orange in\" data-cue=\"justo el año\" style=\"min-width:420px\"><div class=\"lab\">Caída al jubilarte</div><div class=\"txt\">Vendes barato justo al principio</div></div><div class=\"card teal in\" data-cue=\"diez años después\" style=\"min-width:420px\"><div class=\"lab\">Caída 10 años después</div><div class=\"txt\">Hace mucho menos daño</div></div></div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill orange lg in\" data-cue=\"riesgo de secuencia\">Riesgo de secuencia</span></div>"
+  },
+  {
    "title": "Y lo que no <em class=\"c-navy\">cuenta</em>",
    "say": "Además, la regla no cuenta ni impuestos ni comisiones. Si pagas un uno y medio por ciento al año en comisiones, te comes buena parte de ese cuatro. Y treinta años se quedan cortos si te retiras a los cincuenta.",
    "html": "<div class=\"row\" style=\"\"><span class=\"pill grey lg in\" data-cue=\"impuestos\">Impuestos ✗</span><span class=\"pill grey lg in\" data-cue=\"comisiones\">Comisiones ✗</span></div><div class=\"bars\" style=\"margin-top:40px\"><div class=\"b in\" data-cue=\"te comes\"><span>Retiras</span><i class=\"teal grow\" style=\"--w:100%\">4 %</i></div><div class=\"b in\" data-cue=\"uno y medio\"><span>Comisiones</span><i class=\"orange grow\" style=\"--w:38%\">1,5 %</i></div></div><div class=\"note in\" data-cue=\"a los cincuenta\" style=\"margin-top:30px\">Si te retiras a los 50, 30 años se quedan cortos</div>"
@@ -43,6 +48,12 @@
    "title": "Entonces, ¿<em class=\"c-teal\">sirve</em>?",
    "say": "¿Entonces no sirve? Sí, pero como punto de partida, no como garantía. Es una forma muy rápida de ponerle número a tu objetivo. Y a partir de ahí, ser prudente: retirar algo menos, o gastar menos en los años malos.",
    "html": "<div class=\"row\" style=\"gap:30px\"><div class=\"card teal in\" data-cue=\"punto de partida\" style=\"min-width:420px\"><div class=\"lab\">Sirve como</div><div class=\"txt\">Punto de partida</div></div><div class=\"card orange in\" data-cue=\"no como garantía\" style=\"min-width:420px\"><div class=\"lab\">No es</div><div class=\"txt\">Una garantía</div></div></div><div class=\"note in\" data-cue=\"ser prudente\" style=\"margin-top:30px\">Retira algo menos y ajusta en los años malos</div>"
+  },
+  {
+   "title": "Una regla <em class=\"c-teal\">flexible</em>",
+   "say": "¿Y cómo se hace eso? Muchos planifican con una regla flexible: en los años malos retiran algo menos, por ejemplo un diez por ciento menos, y en los buenos lo recuperan. Con ese pequeño ajuste, la cartera suele aguantar mucho mejor las crisis. Y si además guardas uno o dos años de gastos en liquidez, no tendrás que vender en plena caída.",
+   "html": "<div class=\"steps\" style=\"\"><div class=\"step orange in\" data-cue=\"años malos\"><div class=\"n\">↓</div><div><div class=\"t\">Años malos</div><div class=\"d\">Retira algo menos (−10 %)</div></div></div><div class=\"step teal in\" data-cue=\"los buenos\"><div class=\"n\">↑</div><div><div class=\"t\">Años buenos</div><div class=\"d\">Lo recuperas</div></div></div><div class=\"step navy in\" data-cue=\"en liquidez\"><div class=\"n\">€</div><div><div class=\"t\">1-2 años de gastos en liquidez</div><div class=\"d\">Para no vender en plena caída</div></div></div></div>",
+   "sub": "Ejemplo ilustrativo"
   },
   {
    "dark": true,
