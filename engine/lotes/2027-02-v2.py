@@ -102,10 +102,10 @@ guarda(f, s)
 # ───────────── ¿Amortizar la hipoteca o invertir? (16-2-2027)
 f, s = cargar("hipoteca-o-invertir")
 tras(s, "Lo que no sale",
-     esc('Los <em class="c-orange">impuestos</em> cambian la cuenta', "Hagamos la cuenta con impuestos. Lo que ganas invirtiendo tributa en el IRPF como ahorro: un diecinueve por ciento hasta seis mil euros de ganancia, y un veintiuno a partir de ahí. Así que, para igualar ese tres por ciento seguro y libre de impuestos, tu inversión tiene que dar alrededor de un tres coma siete o un tres coma ocho por ciento. Y sin sustos.",
+     esc('Los <em class="c-orange">impuestos</em> cambian la cuenta', "Hagamos la cuenta con impuestos. Lo que ganas invirtiendo tributa en el IRPF como ahorro: un diecinueve por ciento hasta seis mil euros de ganancia, y un veintiuno entre seis mil y cincuenta mil. Por encima, más. Así que, para igualar ese tres por ciento seguro y libre de impuestos, tu inversión tiene que dar alrededor de un tres coma siete o un tres coma ocho por ciento. Y sin sustos.",
          card("Amortizar al 3 %", "3 % seguro · sin impuestos", "teal", c="libre de impuestos") +
          bars(("Si tributas al 19 %", "navy", 97, "≈ 3,7 %", "diecinueve por ciento"), ("Si tributas al 21 %", "navy", 100, "≈ 3,8 %", "veintiuno")) +
-         note("Lo que tiene que dar tu inversión para empatar", c="tres coma siete"), sub="IRPF, base del ahorro · ejemplo ilustrativo"))
+         note("Lo que tiene que dar tu inversión para empatar", c="tres coma siete"), sub="IRPF, base del ahorro (19 % y 21 % hasta 50.000 €) · ejemplo ilustrativo"))
 antes(s, "todo o nada",
      esc('Ojo a la <em class="c-orange">comisión</em>', "Y antes de amortizar, mira tu contrato: el banco puede cobrarte una comisión. Desde la ley hipotecaria de 2019, en las hipotecas variables el máximo es un cero coma quince por ciento en los cinco primeros años, o un cero coma veinticinco en los tres primeros. En las fijas, hasta un dos por ciento los diez primeros años, y un uno y medio después.",
          card("Hipoteca variable", "0,15 % (5 primeros años) o 0,25 % (3 primeros)", "navy", c="hipotecas variables") +
