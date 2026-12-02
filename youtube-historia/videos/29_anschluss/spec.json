@@ -1,0 +1,1218 @@
+{
+ "title": "Anschluss",
+ "brand": "Sombras del 39",
+ "voice": "hyKxCTlAqtnW188CgltM",
+ "model": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75
+ },
+ "tail": 4,
+ "scenes": [
+  {
+   "say": "15 de marzo de 1938, Viena. Desde un balcón del palacio imperial, un hombre que de joven había malvivido en esta misma ciudad anuncia que su patria ya no existe. Abajo, una multitud enorme lo aclama. Tres días antes, Austria era un país independiente.",
+   "mood": "tension",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">15 de marzo de 1938</div><div class=\"big in\" data-t=\"0.3\">Viena</div><div class=\"h2 red tw in\" data-cue=\"tres dias antes\" style=\"margin-top:20px\">Tres días antes, Austria era un país</div></div>",
+   "bg": "img/multitud.jpg",
+   "imgs": [
+    {
+     "img": "img/multitud.jpg",
+     "cap": "Viena, plaza de los Héroes, 15 de marzo de 1938 (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/a_entrada.mp4",
+     "cap": "Tropas alemanas en Austria, marzo de 1938 · «Why We Fight: The Nazis Strike» (1943)",
+     "cue": "una multitud enorme"
+    },
+    {
+     "img": "img/frontera.jpg",
+     "cap": "Paso fronterizo austriaco, marzo de 1938 (Bundesarchiv)",
+     "cue": "tres dias antes"
+    }
+   ]
+  },
+  {
+   "say": "Esta es la historia del Anschluss, la anexión de Austria por la Alemania nazi: cómo un país entero desapareció del mapa en un fin de semana, sin un solo disparo, y lo que vino después, cuando se apagaron los aplausos.",
+   "mood": "melancolia",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.3\">Capítulo 29</div><div class=\"h1 in tw\" data-t=\"0.6\">Anschluss</div><div class=\"rule in\" data-t=\"0.9\"></div><div class=\"h3 dim in\" data-cue=\"sin un solo disparo\">Sin un solo disparo</div></div>",
+   "bg": "img/jubilo.jpg",
+   "imgs": [
+    {
+     "img": "img/jubilo.jpg",
+     "cap": "Viena, 12 de marzo de 1938 (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/a_calle.mp4",
+     "cue": "sin un solo disparo"
+    },
+    {
+     "clip": "clips/m_jude.mp4",
+     "cap": "Comercio judío marcado con la palabra «Jude» · Viena, 1938 (Monson Collection, Prelinger Archives)",
+     "cue": "cuando se apagaron"
+    }
+   ]
+  },
+  {
+   "say": "Para entenderlo hay que volver a 1918. El Imperio austrohúngaro, con más de 50 millones de habitantes, se hundió con la derrota en la Primera Guerra Mundial. De él quedó una pequeña república de habla alemana, de casi siete millones de personas, con una capital enorme, Viena, para un país diminuto.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"a 1918\">1918</div><div class=\"h3 in\" data-cue=\"mas de 50 millones\">Un imperio de más de 50 millones…</div><div class=\"h2 amber tw in\" data-cue=\"una pequena republica\" style=\"margin-top:30px\">…queda una pequeña república</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/viena_1928.jpg",
+     "cap": "Desfile ante el Parlamento de Viena, 1928 (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/a_mapa.mp4",
+     "cap": "Austria en el mapa · «Why We Fight: The Nazis Strike» (1943)",
+     "cue": "una pequena republica"
+    }
+   ]
+  },
+  {
+   "say": "Muchos austriacos no creían que aquel país pudiera sobrevivir solo. Querían unirse a Alemania, y la propia república se llamó al principio «Austria alemana». Pero los vencedores lo prohibieron: el tratado de Saint-Germain, en 1919, vetó expresamente la unión.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"sobrevivir solo\">¿Podía sobrevivir solo?</div><div class=\"h3 in\" data-cue=\"austria alemana\">«Austria alemana»</div><div class=\"h2 red tw in\" data-cue=\"saint-germain\" style=\"margin-top:30px\">Saint-Germain, 1919: unión prohibida</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/viena_1930.jpg",
+     "cap": "El Parlamento austriaco, 1930 (Bundesarchiv)"
+    },
+    {
+     "img": "img/viena_1928.jpg",
+     "zoom": 1.4,
+     "fx": 0.3,
+     "fy": 0.6,
+     "cue": "saint-germain"
+    }
+   ]
+  },
+  {
+   "say": "Esa palabra, Anschluss, que significa unión o conexión, se convirtió en un sueño para unos y en una amenaza para otros. Y uno de los que más la soñaba había nacido justo en la frontera.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h1 tw in\" data-cue=\"anschluss\">Anschluss</div><div class=\"h3 dim in\" data-cue=\"union o conexion\" style=\"margin-top:30px\">Unión · conexión</div></div>",
+   "bg": "img/frontera.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/frontera.jpg",
+     "zoom": 1.2
+    },
+    {
+     "clip": "clips/h_marcha.mp4",
+     "cap": "Marcha nazi en Alemania · «Why We Fight: Prelude to War» (1942)",
+     "cue": "una amenaza para otros"
+    }
+   ]
+  },
+  {
+   "say": "Adolf Hitler nació en 1889 en Braunau am Inn, un pueblo austriaco a orillas del río que separa Austria de Alemania. Creció en Linz, y en Viena intentó dos veces entrar en la Academia de Bellas Artes. Las dos veces lo rechazaron.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1889\">1889</div><div class=\"h2 tw in\" data-cue=\"braunau am inn\">Braunau am Inn</div><div class=\"h3 in\" data-cue=\"las dos veces\" style=\"margin-top:30px\">Rechazado dos veces en Viena</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/hitler.jpg",
+     "fy": 0.15,
+     "who": {
+      "name": "Adolf Hitler",
+      "role": "Nacido en Braunau am Inn, 1889"
+     }
+    }
+   ]
+  },
+  {
+   "say": "En la primera página de «Mi lucha» ya lo dejó escrito: la Austria alemana debía volver a la gran patria alemana. Para Hitler no era una conquista: era volver a casa.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"primera pagina\">Primera página de «Mi lucha»</div><div class=\"q in\" data-cue=\"debia volver\" style=\"margin-top:30px\">«La Austria alemana debe volver a la gran patria alemana»</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/h_multitud.mp4",
+     "cap": "Mitin nazi · «Why We Fight: Prelude to War» (1942)"
+    },
+    {
+     "clip": "clips/h_balcon.mp4",
+     "cap": "Hitler saluda desde un balcón · «Why We Fight: Prelude to War» (1942)",
+     "cue": "volver a casa"
+    }
+   ]
+  },
+  {
+   "say": "Entre 1908 y 1913 vivió en Viena casi en la miseria: dormía en un albergue para hombres sin hogar y malvendía postales pintadas a mano. Allí respiró el antisemitismo de la ciudad, cuyo alcalde, Karl Lueger, lo usaba como arma política.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"entre 1908 y 1913\">1908-1913 · Viena</div><div class=\"h3 in\" data-cue=\"un albergue\">Un albergue para hombres sin hogar</div><div class=\"h2 red tw in\" data-cue=\"el antisemitismo\" style=\"margin-top:30px\">El antisemitismo de Viena</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/hitler.jpg",
+     "fy": 0.15,
+     "zoom": 1.5
+    },
+    {
+     "img": "img/lueger.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Karl Lueger",
+      "role": "Alcalde de Viena, 1897-1910"
+     },
+     "cue": "karl lueger"
+    }
+   ]
+  },
+  {
+   "say": "En Austria, mientras tanto, la democracia se rompió. En 1933, el canciller Engelbert Dollfuss cerró el Parlamento y gobernó como un dictador. Prohibió a los socialistas, a los comunistas y también al partido nazi austriaco, que recibía dinero y órdenes de Berlín.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1933\">1933</div><div class=\"h2 tw in\" data-cue=\"cerro el parlamento\">Dollfuss cierra el Parlamento</div><div class=\"h3 in\" data-cue=\"tambien al partido nazi\" style=\"margin-top:30px\">Prohíbe también a los nazis</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/dollfuss.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Engelbert Dollfuss",
+      "role": "Canciller de Austria, 1932-1934"
+     }
+    },
+    {
+     "img": "img/viena_1930.jpg",
+     "zoom": 1.3,
+     "cue": "cerro el parlamento"
+    }
+   ]
+  },
+  {
+   "say": "El 25 de julio de 1934, un grupo de nazis austriacos disfrazados asaltó la Cancillería de Viena. Dollfuss recibió dos disparos y murió desangrándose en su despacho, sin que le dejaran ver a un médico ni a un sacerdote.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 25 de julio de 1934\">25 de julio de 1934</div><div class=\"h2 red tw in\" data-cue=\"asalto la cancilleria\">Asalto a la Cancillería</div><div class=\"h3 in\" data-cue=\"murio desangrandose\" style=\"margin-top:30px\">Dollfuss muere en su despacho</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/dollfuss.jpg",
+     "fy": 0.25,
+     "zoom": 1.3
+    },
+    {
+     "img": "img/dollfuss.jpg",
+     "fy": 0.15,
+     "zoom": 1.7,
+     "cue": "murio desangrandose"
+    }
+   ]
+  },
+  {
+   "say": "El golpe fracasó. Y hubo un hombre que lo frenó en seco: Benito Mussolini, que entonces protegía a Austria. Envió tropas al paso del Brennero, en la frontera. Hitler tuvo que dar marcha atrás. Todavía no era lo bastante fuerte.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el golpe fracaso\">El golpe fracasa</div><div class=\"h2 tw in\" data-cue=\"paso del brennero\">Mussolini, al Brennero</div><div class=\"h3 amber in\" data-cue=\"marcha atras\" style=\"margin-top:30px\">Hitler da marcha atrás</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/mussolini_cara.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Benito Mussolini",
+      "role": "Dictador de Italia"
+     }
+    },
+    {
+     "clip": "clips/i_mussolini.mp4",
+     "cap": "Benito Mussolini · «Why We Fight: Prelude to War» (1942)",
+     "cue": "paso del brennero"
+    },
+    {
+     "clip": "clips/i_mussolini_habla.mp4",
+     "cue": "marcha atras"
+    }
+   ]
+  },
+  {
+   "say": "El sucesor de Dollfuss fue Kurt Schuschnigg, un abogado católico, serio y reservado. Durante cuatro años intentó algo casi imposible: mantener Austria independiente frente a un vecino cada vez más poderoso.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"kurt schuschnigg\">Kurt Schuschnigg</div><div class=\"h2 amber tw in\" data-cue=\"casi imposible\" style=\"margin-top:30px\">Una misión casi imposible</div></div>",
+   "bg": "img/schuschnigg.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/schuschnigg.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Kurt Schuschnigg",
+      "role": "Canciller de Austria, 1934-1938"
+     }
+    },
+    {
+     "img": "img/schuschnigg_1934.jpg",
+     "fy": 0.3,
+     "cue": "casi imposible"
+    }
+   ]
+  },
+  {
+   "say": "Pero el mundo cambió a su alrededor. Mussolini, aislado por su guerra en Etiopía, se fue acercando a Hitler. En 1936 nació el Eje Roma-Berlín. Austria se había quedado sin protector.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1936\">1936</div><div class=\"h2 tw in\" data-cue=\"el eje roma-berlin\">Eje Roma-Berlín</div><div class=\"h3 red in\" data-cue=\"sin protector\" style=\"margin-top:30px\">Austria, sin protector</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/i_barco.mp4",
+     "cap": "Tropas italianas hacia Etiopía, 1935 · «Why We Fight: Prelude to War» (1942)"
+    },
+    {
+     "clip": "clips/i_tanques.mp4",
+     "cap": "La invasión italiana de Etiopía · «Why We Fight: Prelude to War» (1942)",
+     "cue": "se fue acercando"
+    },
+    {
+     "img": "img/schuschnigg_mussolini.jpg",
+     "cap": "Mussolini y Schuschnigg en Venecia (Rijksmuseum)",
+     "cue": "sin protector"
+    }
+   ]
+  },
+  {
+   "say": "El 12 de febrero de 1938, Hitler citó a Schuschnigg en su residencia de montaña, en Berchtesgaden. Al llegar, el canciller austriaco vio que lo esperaban varios generales alemanes. No estaban allí por casualidad.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 12 de febrero de 1938\">12 de febrero de 1938</div><div class=\"h2 tw in\" data-cue=\"berchtesgaden\">Berchtesgaden</div><div class=\"h3 in\" data-cue=\"varios generales\" style=\"margin-top:30px\">Generales alemanes esperando</div></div>",
+   "bg": "img/berghof.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/berghof.jpg",
+     "cap": "El gran salón del Berghof, la residencia de Hitler, 1936 (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/a_mandos.mp4",
+     "cap": "Hitler y sus mandos · «Why We Fight: The Nazis Strike» (1943)",
+     "cue": "varios generales"
+    }
+   ]
+  },
+  {
+   "say": "Durante horas, en su despacho, Hitler le gritó, lo acusó de traicionar al pueblo alemán y lo amenazó con invadir Austria. Schuschnigg, que era un fumador empedernido, ni siquiera pudo encender un cigarrillo delante de él.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"durante horas\">Horas de gritos</div><div class=\"h2 red tw in\" data-cue=\"invadir austria\" style=\"margin-top:30px\">Amenaza de invasión</div></div>",
+   "bg": "img/berghof.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/hitler.jpg",
+     "fy": 0.15,
+     "zoom": 1.2
+    },
+    {
+     "img": "img/berghof.jpg",
+     "zoom": 1.4,
+     "fx": 0.6,
+     "cue": "invadir austria"
+    }
+   ]
+  },
+  {
+   "say": "Al final firmó. Tenía que liberar a los nazis presos y nombrar ministro del Interior, con el control de la policía, a Arthur Seyss-Inquart, un abogado austriaco cercano a los nazis. Y todo en menos de una semana. El lobo entraba en casa.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"al final firmo\">Schuschnigg firma</div><div class=\"h3 in\" data-cue=\"liberar a los nazis\">Amnistía para los nazis</div><div class=\"h2 amber tw in\" data-cue=\"arthur seyss-inquart\" style=\"margin-top:30px\">Seyss-Inquart, ministro del Interior</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/seyss_cara.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Arthur Seyss-Inquart",
+      "role": "Abogado nazi austriaco"
+     }
+    },
+    {
+     "img": "img/schuschnigg.jpg",
+     "fy": 0.25,
+     "zoom": 1.2,
+     "cue": "el lobo entraba"
+    }
+   ]
+  },
+  {
+   "say": "En las semanas siguientes, los nazis austriacos salieron a la calle sin miedo. Había marchas, banderas y enfrentamientos. Schuschnigg comprendió que, si no hacía algo, Austria se le escaparía de las manos.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"sin miedo\">Los nazis, en la calle</div><div class=\"h2 tw in\" data-cue=\"se le escaparia\" style=\"margin-top:30px\">Austria se le escapa</div></div>",
+   "bg": "img/jubilo.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/n_multitud.mp4",
+     "cap": "Concentración nazi · «Why We Fight: The Nazis Strike» (1943)"
+    },
+    {
+     "clip": "clips/h_marcha.mp4",
+     "clipStart": 4,
+     "cue": "enfrentamientos"
+    }
+   ]
+  },
+  {
+   "say": "El 9 de marzo jugó su última carta. Anunció por sorpresa un plebiscito para el domingo 13: los austriacos votarían a favor o en contra de una Austria libre, alemana, independiente, social, cristiana y unida.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 9 de marzo\">9 de marzo de 1938</div><div class=\"h2 tw in\" data-cue=\"un plebiscito\">Un plebiscito por sorpresa</div><div class=\"h3 amber in\" data-cue=\"el domingo 13\" style=\"margin-top:30px\">Domingo 13 de marzo</div></div>",
+   "bg": "img/schuschnigg.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/schuschnigg_1934.jpg",
+     "fy": 0.3,
+     "who": {
+      "name": "Kurt Schuschnigg",
+      "role": "Canciller de Austria, 1934-1938"
+     }
+    },
+    {
+     "img": "img/schuschnigg.jpg",
+     "fy": 0.2,
+     "zoom": 1.15,
+     "cue": "el domingo 13"
+    }
+   ]
+  },
+  {
+   "say": "Y lo preparó para ganarlo: solo podrían votar los mayores de 24 años, porque los nazis eran sobre todo jóvenes. Si Austria votaba que sí a la independencia, Hitler ya no podría decir que los austriacos querían unirse a Alemania.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"mayores de 24\">Solo mayores de 24 años</div><div class=\"h2 red tw in\" data-cue=\"ya no podria decir\" style=\"margin-top:30px\">Hitler se quedaría sin excusa</div></div>",
+   "bg": "img/schuschnigg.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/schuschnigg_1934.jpg",
+     "fy": 0.3,
+     "zoom": 1.3
+    },
+    {
+     "clip": "clips/p_jovenes.mp4",
+     "cap": "Jóvenes nazis · «Why We Fight: Prelude to War» (1942)",
+     "cue": "sobre todo jovenes"
+    }
+   ]
+  },
+  {
+   "say": "Hitler montó en cólera. No podía permitir aquella votación. Ordenó preparar a toda prisa la invasión. Faltaban tres días.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 red tw in\" data-cue=\"monto en colera\">Hitler monta en cólera</div><div class=\"h3 in\" data-cue=\"faltaban tres dias\" style=\"margin-top:30px\">Faltan tres días</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/hitler.jpg",
+     "fy": 0.15,
+     "zoom": 1.35
+    },
+    {
+     "clip": "clips/a_mandos.mp4",
+     "clipStart": 1,
+     "cue": "preparar a toda prisa"
+    }
+   ]
+  },
+  {
+   "say": "El viernes 11 de marzo llegó el primer ultimátum desde Berlín: había que suspender el plebiscito. Schuschnigg cedió. Pero no fue suficiente. Llegó otro: él debía dimitir y Seyss-Inquart, ocupar su puesto.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el viernes 11 de marzo\">11 de marzo de 1938</div><div class=\"h3 in\" data-cue=\"suspender el plebiscito\">Ultimátum 1: suspender el plebiscito</div><div class=\"h2 red tw in\" data-cue=\"debia dimitir\" style=\"margin-top:30px\">Ultimátum 2: dimitir</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/seyss_cara.jpg",
+     "fy": 0.25,
+     "zoom": 1.2
+    },
+    {
+     "clip": "clips/a_mapa.mp4",
+     "clipStart": 1,
+     "cue": "debia dimitir"
+    }
+   ]
+  },
+  {
+   "say": "Detrás de todo estaba Hermann Göring. Aquel día hizo decenas de llamadas desde Berlín, presionando, amenazando, dando órdenes por teléfono. Las conversaciones se grabaron, y años después se leyeron en el juicio de Núremberg.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"hermann goring\">Hermann Göring</div><div class=\"h2 tw in\" data-cue=\"decenas de llamadas\">Decenas de llamadas</div><div class=\"h3 amber in\" data-cue=\"juicio de nuremberg\" style=\"margin-top:30px\">Leídas en Núremberg</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/goring.jpg",
+     "fy": 0.15,
+     "who": {
+      "name": "Hermann Göring",
+      "role": "Número dos del régimen nazi"
+     }
+    },
+    {
+     "clip": "clips/d_goring.mp4",
+     "cap": "Hermann Göring · «Why We Fight: Divide and Conquer» (1943)",
+     "cue": "decenas de llamadas"
+    },
+    {
+     "clip": "clips/g_goring.mp4",
+     "cap": "Göring en el juicio de Núremberg, 1946",
+     "cue": "juicio de nuremberg"
+    }
+   ]
+  },
+  {
+   "say": "Esa noche, Schuschnigg habló por radio a todo el país. Dijo que cedía ante la fuerza para no derramar sangre alemana, y se despidió con una frase que muchos austriacos recordarían siempre: Dios proteja a Austria.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"hablo por radio\">Por radio, a todo el país</div><div class=\"q in\" data-cue=\"dios proteja\" style=\"margin-top:30px\">«Dios proteja a Austria»</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/schuschnigg.jpg",
+     "fy": 0.2,
+     "zoom": 1.3
+    },
+    {
+     "img": "img/schuschnigg_1934.jpg",
+     "fy": 0.3,
+     "zoom": 1.2,
+     "cue": "dios proteja"
+    }
+   ]
+  },
+  {
+   "say": "Pero el presidente, Wilhelm Miklas, se negó durante horas a nombrar canciller a Seyss-Inquart. Solo cedió pasada la medianoche. Göring no esperó tanto. Dictó por teléfono un telegrama en el que Austria pedía ayuda a las tropas alemanas.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"wilhelm miklas\">El presidente Miklas se niega</div><div class=\"h2 red tw in\" data-cue=\"dicto por telefono\" style=\"margin-top:30px\">Göring dicta el telegrama</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/miklas.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Wilhelm Miklas",
+      "role": "Presidente de Austria"
+     }
+    },
+    {
+     "img": "personas/goring.jpg",
+     "fy": 0.15,
+     "zoom": 1.2,
+     "cue": "dicto por telefono"
+    }
+   ]
+  },
+  {
+   "say": "Ni siquiera hacía falta enviarlo. Según se leyó en Núremberg, Göring dijo que bastaba con que Seyss-Inquart contestara: de acuerdo. La invasión ya tenía su excusa.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"ni siquiera hacia falta\">Ni siquiera hacía falta enviarlo</div><div class=\"q in\" data-cue=\"de acuerdo\" style=\"margin-top:30px\">«De acuerdo»</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/d_goring.mp4",
+     "clipStart": 4
+    },
+    {
+     "img": "img/seyss_nuremberg.jpg",
+     "cap": "Seyss-Inquart en el banquillo de Núremberg (Rijksmuseum)",
+     "cue": "segun se leyo"
+    }
+   ]
+  },
+  {
+   "say": "Quedaba una duda: Mussolini. Esa noche llegó la respuesta desde Roma: Italia no movería un dedo. Hitler, aliviado, pidió por teléfono que le dijeran a Mussolini que nunca, nunca, se lo olvidaría.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"quedaba una duda\">Queda una duda: Italia</div><div class=\"h2 tw in\" data-cue=\"no moveria un dedo\">Mussolini no mueve un dedo</div><div class=\"q in\" data-cue=\"se lo olvidaria\" style=\"margin-top:30px\">«Nunca se lo olvidaré»</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/mussolini_cara.jpg",
+     "fy": 0.2,
+     "zoom": 1.15
+    },
+    {
+     "clip": "clips/i_mussolini_habla.mp4",
+     "clipStart": 3,
+     "cue": "no moveria un dedo"
+    },
+    {
+     "clip": "clips/h_balcon.mp4",
+     "cue": "se lo olvidaria"
+    }
+   ]
+  },
+  {
+   "say": "Al amanecer del sábado 12 de marzo, las tropas alemanas cruzaron la frontera. Los guardias levantaron las barreras. No hubo combates: el ejército austriaco había recibido la orden de no resistir.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el sabado 12 de marzo\">12 de marzo de 1938</div><div class=\"h2 tw in\" data-cue=\"las barreras\">Se levantan las barreras</div><div class=\"h3 in\" data-cue=\"no resistir\" style=\"margin-top:30px\">Orden de no resistir</div></div>",
+   "bg": "img/frontera.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/frontera.jpg",
+     "cap": "Un blindado alemán cruza la frontera austriaca, marzo de 1938 (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/a_frontera.mp4",
+     "cap": "12 de marzo de 1938: se levanta la barrera · «Why We Fight: The Nazis Strike» (1943)",
+     "cue": "los guardias"
+    },
+    {
+     "clip": "clips/a_entrada.mp4",
+     "cue": "no hubo combates"
+    }
+   ]
+  },
+  {
+   "say": "En muchos pueblos, la gente salió a recibirlos con flores y banderas. Los soldados alemanes, que esperaban una guerra, se encontraron con una fiesta.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"flores y banderas\">Flores y banderas</div><div class=\"h2 amber tw in\" data-cue=\"una fiesta\" style=\"margin-top:30px\">Esperaban una guerra… y fue una fiesta</div></div>",
+   "bg": "img/jubilo.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/jubilo.jpg",
+     "zoom": 1.2
+    },
+    {
+     "clip": "clips/a_calle.mp4",
+     "cap": "Calle austriaca, marzo de 1938 · «Why We Fight: The Nazis Strike» (1943)",
+     "cue": "una fiesta"
+    }
+   ]
+  },
+  {
+   "say": "No todo fue perfecto. Muchos carros de combate y camiones alemanes se averiaron por el camino, y la carretera hacia Viena se llenó de vehículos parados. Una invasión de verdad habría sido muy distinta.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"se averiaron\">Averías por el camino</div><div class=\"h2 tw in\" data-cue=\"vehiculos parados\" style=\"margin-top:30px\">Atasco hacia Viena</div></div>",
+   "bg": "img/frontera.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_desfile.mp4",
+     "cap": "Columnas alemanas · «Why We Fight: The Nazis Strike» (1943)"
+    },
+    {
+     "clip": "clips/a_coches.mp4",
+     "cue": "vehiculos parados"
+    }
+   ]
+  },
+  {
+   "say": "Esa tarde, Hitler cruzó la frontera por Braunau, su pueblo natal. Por la noche llegó a Linz, la ciudad de su infancia, y habló ante una multitud desde el balcón del ayuntamiento. Estaba emocionado. Al día siguiente visitó la tumba de sus padres, en Leonding.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"su pueblo natal\">Braunau, su pueblo natal</div><div class=\"h2 tw in\" data-cue=\"llego a linz\" style=\"margin-top:30px\">Linz, la ciudad de su infancia</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_hitler_coche.mp4",
+     "cap": "Hitler entra en Austria, 12 de marzo de 1938 · «Why We Fight: The Nazis Strike» (1943)"
+    },
+    {
+     "img": "img/barrera.jpg",
+     "cap": "La comitiva de Hitler entre la multitud, marzo de 1938 (Bundesarchiv)",
+     "cue": "llego a linz"
+    }
+   ]
+  },
+  {
+   "say": "Hasta entonces, el plan era dejar en Austria un gobierno títere. Pero aquella acogida lo cambió todo. Al día siguiente, el 13 de marzo, se aprobó una ley: Austria pasaba a ser una parte más del Reich alemán.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"gobierno titere\">Plan inicial: un gobierno títere</div><div class=\"date in\" data-cue=\"el 13 de marzo\">13 de marzo</div><div class=\"h2 red tw in\" data-cue=\"una parte mas\" style=\"margin-top:30px\">Austria, parte del Reich</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/barrera.jpg",
+     "zoom": 1.3,
+     "fx": 0.6
+    },
+    {
+     "img": "img/viena_anschluss.jpg",
+     "cap": "Viena, marzo de 1938 (Bundesarchiv)",
+     "cue": "una ley"
+    }
+   ]
+  },
+  {
+   "say": "El 15 de marzo, en la plaza de los Héroes de Viena, Hitler anunció ante la historia la entrada de su patria en el Reich alemán. Según la mayoría de los cálculos, lo escuchaban cientos de miles de personas.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 15 de marzo\">15 de marzo · Heldenplatz</div><div class=\"q in\" data-cue=\"ante la historia\">«Anuncio ante la historia la entrada de mi patria en el Reich»</div><div class=\"h3 amber in\" data-cue=\"cientos de miles\" style=\"margin-top:30px\">Cientos de miles de personas</div></div>",
+   "bg": "img/heldenplatz.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/heldenplatz.jpg",
+     "cap": "Hitler habla en la plaza de los Héroes, 15 de marzo de 1938 (Bundesarchiv)"
+    },
+    {
+     "img": "img/heldenplatz3.jpg",
+     "cap": "La plaza de los Héroes, 15 de marzo de 1938 (NARA)",
+     "cue": "cientos de miles"
+    }
+   ]
+  },
+  {
+   "say": "Hasta la Iglesia se sumó. Los obispos austriacos recomendaron votar que sí en el nuevo plebiscito, y el cardenal de Viena, Theodor Innitzer, firmó su carta con un «Heil Hitler». Meses después, las Juventudes Hitlerianas asaltarían su palacio.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"hasta la iglesia\">Hasta la Iglesia se suma</div><div class=\"h2 tw in\" data-cue=\"theodor innitzer\">El cardenal Innitzer</div><div class=\"h3 red in\" data-cue=\"asaltarian su palacio\" style=\"margin-top:30px\">Meses después, asaltan su palacio</div></div>",
+   "bg": "img/heldenplatz2.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/innitzer.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Theodor Innitzer",
+      "role": "Cardenal arzobispo de Viena"
+     }
+    },
+    {
+     "img": "img/innitzer_carta.jpg",
+     "cap": "La declaración de los obispos, con la firma de Innitzer",
+     "cue": "heil hitler"
+    },
+    {
+     "clip": "clips/p_jovenes.mp4",
+     "cap": "Juventudes Hitlerianas · «Why We Fight: Prelude to War» (1942)",
+     "cue": "juventudes hitlerianas"
+    }
+   ]
+  },
+  {
+   "say": "Pero mientras unos celebraban, para otros empezaba una pesadilla. En Austria vivían unos 190.000 judíos, casi todos en Viena. Desde la primera noche, la violencia se desató en la calle.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"una pesadilla\">La otra cara</div><div class=\"h2 amber tw in\" data-cue=\"unos 190.000 judios\">Unos 190.000 judíos en Austria</div><div class=\"h3 red in\" data-cue=\"la primera noche\" style=\"margin-top:30px\">Violencia desde la primera noche</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/m_cartel.mp4",
+     "cap": "Cartel antisemita de «Der Stürmer» en Viena · Viena, 1938 (Monson Collection, Prelinger Archives)"
+    },
+    {
+     "img": "img/viena_anschluss.jpg",
+     "zoom": 1.3,
+     "fy": 0.6,
+     "cue": "la primera noche"
+    }
+   ]
+  },
+  {
+   "say": "Grupos de nazis sacaban de sus casas a hombres y mujeres judíos y los obligaban a arrodillarse y fregar las aceras con cepillos, para borrar las pintadas del plebiscito de Schuschnigg. A su alrededor, los vecinos miraban, y muchos se reían.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"fregar las aceras\">Obligados a fregar las aceras</div><div class=\"h2 red tw in\" data-cue=\"muchos se reian\" style=\"margin-top:30px\">Y muchos se reían</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/viena_fregar.jpg",
+     "cap": "Judíos obligados a fregar una acera de Viena, 1938 (USHMM)"
+    },
+    {
+     "img": "img/viena_fregar.jpg",
+     "zoom": 1.4,
+     "fx": 0.3,
+     "fy": 0.3,
+     "cue": "muchos se reian"
+    }
+   ]
+  },
+  {
+   "say": "Los comercios judíos aparecieron marcados con pintura: «Judío», y en algunos, «A Dachau». Hubo saqueos en tiendas y viviendas, a plena luz del día. Nadie los detuvo.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"marcados con pintura\">Comercios marcados</div><div class=\"h3 red in\" data-cue=\"a dachau\">«A Dachau»</div><div class=\"h3 in\" data-cue=\"nadie los detuvo\" style=\"margin-top:30px\">Saqueos a plena luz del día</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/m_jude.mp4",
+     "cap": "«Jude»: comercios judíos marcados · Viena, 1938 (Monson Collection, Prelinger Archives)"
+    },
+    {
+     "clip": "clips/m_dachau.mp4",
+     "cap": "«Nach Dachau», «A Dachau» · Viena, 1938 (Monson Collection, Prelinger Archives)",
+     "cue": "a dachau"
+    },
+    {
+     "img": "img/tienda_aria.jpg",
+     "cap": "«Firma aria»: una perfumería de Viena rechaza a los clientes judíos (USHMM)",
+     "cue": "nadie los detuvo"
+    }
+   ]
+  },
+  {
+   "say": "La SS registró la sede de la comunidad judía de Viena y se llevó sus archivos. En las primeras semanas, decenas de miles de personas fueron detenidas: judíos, socialistas, comunistas, monárquicos y fieles de Schuschnigg.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la comunidad judia\">Registro de la comunidad judía</div><div class=\"h2 red tw in\" data-cue=\"decenas de miles\" style=\"margin-top:30px\">Decenas de miles de detenidos</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/viena_templo2.jpg",
+     "cap": "La SS en la sede de la comunidad judía de Viena, marzo de 1938 (Bundesarchiv)"
+    },
+    {
+     "img": "img/viena_templo.jpg",
+     "cap": "Registro de la SS en Viena, marzo de 1938 (Bundesarchiv)",
+     "cue": "decenas de miles"
+    }
+   ]
+  },
+  {
+   "say": "El 1 de abril salió de Viena el primer tren hacia el campo de concentración de Dachau, con unos 150 presos. En él iban políticos austriacos como Leopold Figl, que después de la guerra sería canciller de Austria.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 1 de abril\">1 de abril de 1938</div><div class=\"h2 tw in\" data-cue=\"unos 150 presos\">Primer tren a Dachau: unos 150 presos</div><div class=\"h3 in\" data-cue=\"leopold figl\" style=\"margin-top:30px\">Entre ellos, Leopold Figl</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/dachau1.jpg",
+     "cap": "Presos en el campo de Dachau, 1938 (Bundesarchiv)"
+    },
+    {
+     "img": "img/figl.jpg",
+     "fx": 0.3,
+     "who": {
+      "name": "Leopold Figl",
+      "role": "Preso en Dachau, canciller tras la guerra"
+     },
+     "cue": "leopold figl"
+    }
+   ]
+  },
+  {
+   "say": "Muchos no soportaron lo que estaba pasando. En las semanas siguientes, cientos de judíos vieneses se quitaron la vida. Uno de ellos fue el escritor Egon Friedell, que saltó por una ventana cuando dos hombres de las SA llamaron a su puerta.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no soportaron\">Muchos no lo soportaron</div><div class=\"h2 tw in\" data-cue=\"egon friedell\">Egon Friedell, escritor</div><div class=\"h3 dim in\" data-cue=\"llamaron a su puerta\" style=\"margin-top:30px\">16 de marzo de 1938</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/m_escaparate.mp4",
+     "cap": "Escaparate pintarrajeado · Viena, 1938 (Monson Collection, Prelinger Archives)"
+    },
+    {
+     "img": "img/friedell_casa.jpg",
+     "cap": "Placa en la casa de Egon Friedell: «Aquí saltó a la muerte el 16-3-1938, por miedo a ser detenido por las SA»",
+     "cue": "egon friedell"
+    }
+   ]
+  },
+  {
+   "say": "El médico más famoso de Viena, Sigmund Freud, tenía 81 años. La Gestapo registró su casa e interrogó a su hija Anna. En junio consiguió salir hacia Londres. Sus cuatro hermanas no pudieron irse: las cuatro murieron asesinadas. Hoy, su casa de Viena es un museo.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"sigmund freud\">Sigmund Freud</div><div class=\"h3 in\" data-cue=\"hacia londres\">Junio de 1938: exilio en Londres</div><div class=\"h2 red tw in\" data-cue=\"sus cuatro hermanas\" style=\"margin-top:30px\">Sus cuatro hermanas, asesinadas</div></div>",
+   "bg": "img/freud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/freud.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Sigmund Freud",
+      "role": "Padre del psicoanálisis"
+     }
+    },
+    {
+     "img": "img/freud.jpg",
+     "fy": 0.25,
+     "zoom": 1.3,
+     "cue": "sus cuatro hermanas"
+    }
+   ]
+  },
+  {
+   "say": "Hubo un caso extraño. Eduard Bloch, el médico judío de Linz que había atendido a la madre de Hitler hasta su muerte, recibió una protección especial. Hitler lo llamaba un médico noble. Pudo emigrar a Estados Unidos.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"eduard bloch\">Eduard Bloch, médico de Linz</div><div class=\"h2 amber tw in\" data-cue=\"proteccion especial\">Una protección especial</div><div class=\"h3 in\" data-cue=\"estados unidos\" style=\"margin-top:30px\">Emigra a Estados Unidos</div></div>",
+   "bg": "img/bloch.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/bloch.jpg",
+     "cap": "Eduard Bloch en su consulta de Linz (Bundesarchiv)",
+     "who": {
+      "name": "Eduard Bloch",
+      "role": "Médico de la madre de Hitler"
+     }
+    },
+    {
+     "img": "img/bloch.jpg",
+     "zoom": 1.4,
+     "fx": 0.3,
+     "fy": 0.5,
+     "cue": "estados unidos"
+    }
+   ]
+  },
+  {
+   "say": "Para el resto no hubo excepciones. En agosto, Adolf Eichmann, un oficial de las SS criado en Linz, abrió en Viena una oficina para expulsar a los judíos. Para salir, había que dejar casi todo lo que se tenía.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en agosto\">Agosto de 1938</div><div class=\"h2 tw in\" data-cue=\"adolf eichmann\">Adolf Eichmann en Viena</div><div class=\"h3 red in\" data-cue=\"dejar casi todo\" style=\"margin-top:30px\">Salir costaba casi todo</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/eichmann.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Adolf Eichmann",
+      "role": "Oficial de las SS"
+     }
+    },
+    {
+     "img": "img/cola_visados.jpg",
+     "cap": "Judíos de Viena hacen cola para pedir visados, 1938 (USHMM)",
+     "cue": "una oficina"
+    },
+    {
+     "clip": "clips/n_maletas.mp4",
+     "cap": "Equipajes · «Why We Fight: The Nazis Strike» (1943)",
+     "cue": "dejar casi todo"
+    }
+   ]
+  },
+  {
+   "say": "El 10 de abril se celebró, por fin, un plebiscito. Pero no el de Schuschnigg. Era el de Hitler, y la pregunta era si se aprobaba la unión ya hecha.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 10 de abril\">10 de abril de 1938</div><div class=\"h2 tw in\" data-cue=\"el de hitler\">El plebiscito de Hitler</div><div class=\"h3 in\" data-cue=\"ya hecha\" style=\"margin-top:30px\">¿Aprueba la unión… ya hecha?</div></div>",
+   "bg": "img/votacion.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/votacion.jpg",
+     "cap": "Cola para votar en Viena, 10 de abril de 1938 (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/h_multitud.mp4",
+     "clipStart": 2,
+     "cue": "el de hitler"
+    }
+   ]
+  },
+  {
+   "say": "En la papeleta, el círculo del sí era enorme y el del no, pequeño. Muchos votaron a la vista de todos. Los judíos y cientos de miles de opositores no pudieron votar. El resultado oficial: un 99,7 % a favor.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el circulo del si\">Un sí enorme, un no pequeño</div><div class=\"h3 in\" data-cue=\"no pudieron votar\">Cientos de miles excluidos</div><div class=\"big in\" data-cue=\"el resultado oficial\" style=\"margin-top:20px\">99,7 %</div></div>",
+   "bg": "img/votacion.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/papeleta.jpg",
+     "cap": "La papeleta del 10 de abril de 1938"
+    },
+    {
+     "img": "img/votacion.jpg",
+     "zoom": 1.3,
+     "fx": 0.6,
+     "cue": "no pudieron votar"
+    }
+   ]
+  },
+  {
+   "say": "Austria dejó de existir hasta en el nombre. Primero se llamó Ostmark, la Marca del Este. Después, ni eso: solo un grupo de provincias alpinas y del Danubio dentro del Reich.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"hasta en el nombre\">Desaparece hasta el nombre</div><div class=\"h2 tw in\" data-cue=\"ostmark\">Ostmark</div><div class=\"h3 dim in\" data-cue=\"provincias alpinas\" style=\"margin-top:30px\">Después, ni eso</div></div>",
+   "bg": "img/heldenplatz2.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/heldenplatz2.jpg",
+     "cap": "Viena, 16 de marzo de 1938 (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/a_mapa.mp4",
+     "clipStart": 2,
+     "cue": "provincias alpinas"
+    }
+   ]
+  },
+  {
+   "say": "En agosto de 1938 llegaron los primeros presos a una cantera de granito junto al Danubio, cerca de Linz. Allí nació el campo de concentración de Mauthausen. Su escalera de 186 peldaños, por la que los presos subían bloques de piedra, se llamó la escalera de la muerte.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en agosto de 1938\">Agosto de 1938</div><div class=\"h2 tw in\" data-cue=\"mauthausen\">Mauthausen</div><div class=\"h3 red in\" data-cue=\"la escalera de la muerte\" style=\"margin-top:30px\">186 peldaños: la escalera de la muerte</div></div>",
+   "bg": "img/mauthausen.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/mauthausen.jpg",
+     "cap": "Presos en la escalera de la cantera de Mauthausen (Bundesarchiv)"
+    },
+    {
+     "img": "img/mauthausen_hoy.jpg",
+     "cap": "La cantera de Mauthausen hoy",
+     "cue": "la escalera de la muerte"
+    }
+   ]
+  },
+  {
+   "say": "Hasta 1945 pasaron por Mauthausen y sus campos unas 190.000 personas de toda Europa, entre ellas miles de republicanos españoles. Al menos 90.000 murieron allí.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"unas 190.000\">Unas 190.000 personas</div><div class=\"h3 in\" data-cue=\"republicanos espanoles\">Miles de republicanos españoles</div><div class=\"h2 red tw in\" data-cue=\"al menos 90.000\" style=\"margin-top:30px\">Al menos 90.000 muertos</div></div>",
+   "bg": "img/mauthausen.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/boix_estrado.mp4",
+     "cap": "Francisco Boix, preso español de Mauthausen, declara en Núremberg, 1946"
+    },
+    {
+     "img": "img/mauthausen.jpg",
+     "zoom": 1.3,
+     "fy": 0.4,
+     "cue": "al menos 90.000"
+    }
+   ]
+  },
+  {
+   "say": "En noviembre de 1938, durante la Noche de los Cristales Rotos, casi todas las sinagogas de Viena fueron incendiadas o destrozadas, y más de 6.000 judíos fueron detenidos en una sola noche.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en noviembre de 1938\">Noviembre de 1938</div><div class=\"h2 red tw in\" data-cue=\"casi todas las sinagogas\">Las sinagogas de Viena, destruidas</div><div class=\"h3 in\" data-cue=\"mas de 6.000\" style=\"margin-top:30px\">Más de 6.000 detenidos</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/sinagoga_quemada.jpg",
+     "cap": "Una sinagoga alemana en llamas, noviembre de 1938 (Bundesarchiv)"
+    },
+    {
+     "img": "img/dachau2.jpg",
+     "cap": "Presos trabajando en Dachau (Bundesarchiv)",
+     "cue": "mas de 6.000"
+    }
+   ]
+  },
+  {
+   "say": "Unos 130.000 judíos austriacos lograron huir, muchos a países que Alemania invadiría poco después. De los que no pudieron, la mayoría fueron deportados. Unos 65.000 judíos austriacos murieron en el Holocausto.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"lograron huir\">Unos 130.000 lograron huir</div><div class=\"h2 red tw in\" data-cue=\"unos 65.000\" style=\"margin-top:30px\">Unos 65.000 asesinados</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/kindertransport.jpg",
+     "cap": "Niños judíos refugiados llegan a Inglaterra, 1938 (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/d_refugiados.mp4",
+     "cap": "Refugiados · «Why We Fight: Divide and Conquer» (1943)",
+     "cue": "poco despues"
+    },
+    {
+     "clip": "clips/n_maletas.mp4",
+     "clipStart": 3,
+     "cue": "deportados"
+    }
+   ]
+  },
+  {
+   "say": "¿Qué fue de los protagonistas? Schuschnigg pasó siete años preso, los últimos en los campos de Sachsenhausen y Dachau. Sobrevivió, fue liberado en 1945 y acabó dando clases en una universidad de Estados Unidos.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"siete anos preso\">Schuschnigg: siete años preso</div><div class=\"h2 tw in\" data-cue=\"sobrevivio\">Sobrevive</div><div class=\"h3 dim in\" data-cue=\"estados unidos\" style=\"margin-top:30px\">Profesor en Estados Unidos</div></div>",
+   "bg": "img/schuschnigg.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/schuschnigg.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Kurt Schuschnigg",
+      "role": "Siete años preso"
+     }
+    },
+    {
+     "img": "img/schuschnigg_1934.jpg",
+     "fy": 0.3,
+     "cue": "sobrevivio"
+    }
+   ]
+  },
+  {
+   "say": "Seyss-Inquart gobernó después los Países Bajos ocupados, donde fue responsable de la deportación de miles de judíos. Fue condenado a muerte en Núremberg y ahorcado en octubre de 1946.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"paises bajos\">Gobernador de los Países Bajos</div><div class=\"h2 red tw in\" data-cue=\"ahorcado\" style=\"margin-top:30px\">Ahorcado en 1946</div></div>",
+   "bg": "img/multitud.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/seyss_nuremberg.jpg",
+     "cap": "Seyss-Inquart en el banquillo de Núremberg (Rijksmuseum)"
+    },
+    {
+     "clip": "clips/g_acusados.mp4",
+     "cap": "Los acusados de Núremberg, 1946",
+     "cue": "condenado a muerte"
+    }
+   ]
+  },
+  {
+   "say": "Y Austria no fue solo escenario. Más de un millón de austriacos lucharon en el ejército alemán, y muchos ocuparon puestos clave en la maquinaria del terror, desde los despachos de Berlín hasta los campos de exterminio.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"solo escenario\">No solo escenario</div><div class=\"h2 tw in\" data-cue=\"mas de un millon\">Más de un millón en el ejército alemán</div><div class=\"h3 red in\" data-cue=\"la maquinaria del terror\" style=\"margin-top:30px\">Y en la maquinaria del terror</div></div>",
+   "bg": "img/jubilo.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/a_saludo.mp4",
+     "cap": "Soldados alemanes · «Why We Fight: The Nazis Strike» (1943)"
+    },
+    {
+     "clip": "clips/h_marcha.mp4",
+     "clipStart": 6,
+     "cue": "la maquinaria del terror"
+    }
+   ]
+  },
+  {
+   "say": "Después de la guerra, Austria se presentó al mundo como la primera víctima de Hitler. Se apoyaba en una declaración de los aliados de 1943, aunque esa misma declaración también recordaba la responsabilidad de Austria por haber luchado junto a Alemania.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 amber tw in\" data-cue=\"la primera victima\">¿La primera víctima?</div><div class=\"h3 in\" data-cue=\"de 1943\">Declaración de Moscú, 1943</div><div class=\"h3 in\" data-cue=\"tambien recordaba\" style=\"margin-top:30px\">También hablaba de responsabilidad</div></div>",
+   "bg": "img/heldenplatz2.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/heldenplatz3.jpg",
+     "zoom": 1.3,
+     "fy": 0.7
+    },
+    {
+     "clip": "clips/a_calle.mp4",
+     "cue": "tambien recordaba"
+    }
+   ]
+  },
+  {
+   "say": "Ese mito duró décadas. Se empezó a romper en 1986, cuando se supo que el candidato a presidente Kurt Waldheim había ocultado parte de su pasado en el ejército alemán. Aun así, ganó las elecciones.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"ese mito\">Un mito que duró décadas</div><div class=\"date in\" data-cue=\"en 1986\">1986</div><div class=\"h2 tw in\" data-cue=\"kurt waldheim\" style=\"margin-top:30px\">El caso Waldheim</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/waldheim.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Kurt Waldheim",
+      "role": "Presidente de Austria, 1986-1992"
+     }
+    }
+   ]
+  },
+  {
+   "say": "En 1991, el canciller Franz Vranitzky reconoció por fin ante el Parlamento que muchos austriacos habían participado en los crímenes del nazismo, y pidió perdón en nombre de los supervivientes y de los muertos.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1991\">1991</div><div class=\"h2 tw in\" data-cue=\"franz vranitzky\">Franz Vranitzky</div><div class=\"h3 amber in\" data-cue=\"pidio perdon\" style=\"margin-top:30px\">Reconoce y pide perdón</div></div>",
+   "bg": "img/multitud.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/vranitzky.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Franz Vranitzky",
+      "role": "Canciller de Austria, 1986-1997"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Hoy, la plaza de los Héroes, donde la multitud aclamó a Hitler, acoge cada 8 de mayo una fiesta para celebrar el fin de la guerra y la liberación de los campos.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la plaza de los heroes\">Heldenplatz, hoy</div><div class=\"h2 amber tw in\" data-cue=\"cada 8 de mayo\" style=\"margin-top:30px\">Cada 8 de mayo, una fiesta</div></div>",
+   "bg": "img/heldenplatz_hoy.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/heldenplatz_hoy.jpg",
+     "cap": "Fiesta de la Alegría en la plaza de los Héroes, 8 de mayo de 2022"
+    },
+    {
+     "img": "img/fiesta_2013.jpg",
+     "cap": "La primera Fiesta de la Alegría, 8 de mayo de 2013",
+     "cue": "una fiesta"
+    }
+   ]
+  },
+  {
+   "say": "Un país que desapareció en un fin de semana. Sin batallas, sin un solo disparo. Bastaron unas llamadas de teléfono, un telegrama que nadie llegó a enviar y una multitud dispuesta a aplaudir. Y detrás de los aplausos, los cepillos en las aceras, los trenes a Dachau y la escalera de Mauthausen.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"un fin de semana\">Un país desaparece en un fin de semana</div><div class=\"h3 in\" data-cue=\"unas llamadas\">Unas llamadas. Un telegrama. Aplausos.</div><div class=\"h2 red tw in\" data-cue=\"detras de los aplausos\" style=\"margin-top:30px\">Y detrás de los aplausos…</div></div>",
+   "bg": "img/heldenplatz.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/heldenplatz.jpg",
+     "zoom": 1.2
+    },
+    {
+     "clip": "clips/m_dachau.mp4",
+     "clipStart": 3,
+     "cue": "detras de los aplausos"
+    },
+    {
+     "img": "img/mauthausen.jpg",
+     "zoom": 1.2,
+     "cue": "la escalera de mauthausen"
+    }
+   ]
+  },
+  {
+   "say": "Porque las dictaduras no siempre llegan con tanques: a veces llegan entre flores, y cuando se marchan las flores, se quedan los tanques.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"porque las dictaduras\">Las dictaduras no siempre llegan con tanques:<br>a veces llegan entre flores.</div></div>",
+   "bg": "img/jubilo.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/jubilo.jpg",
+     "zoom": 1.3,
+     "fx": 0.4
+    },
+    {
+     "clip": "clips/a_frontera.mp4",
+     "cue": "se quedan los tanques"
+    }
+   ]
+  },
+  {
+   "say": "En el próximo capítulo viajamos a 1940: Dunkerque, la playa donde casi se perdió la guerra, y los barcos de pescadores que salvaron a un ejército entero. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿crees que Austria fue víctima o cómplice?",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">Dunkerque</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: USHMM, DÖW, Memorial de Mauthausen, Casa de la Historia de Austria, Encyclopaedia Britannica, actas del juicio de Núremberg, Departamento de Estado de EE. UU. (FRUS, 1938). Imágenes: Bundesarchiv, Wikimedia Commons, «The Nazis Strike» (1943). Cifras aproximadas.</div></div>",
+   "bg": "img/heldenplatz.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/dunkerque_mar.mp4",
+     "cap": "Dunkerque, 1940"
+    },
+    {
+     "clip": "clips/dunkerque_soldados.mp4",
+     "cue": "suscribete"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "img": "img/multitud.jpg",
+  "fy": 0.6,
+  "face": {
+   "img": "img/schuschnigg.jpg",
+   "fy": 0.2,
+   "w": 40
+  },
+  "l1": "Sin un solo",
+  "l2": "disparo"
+ }
+}
