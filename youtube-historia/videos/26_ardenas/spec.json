@@ -1,0 +1,936 @@
+{
+ "title": "Batalla de las Ardenas",
+ "brand": "Sombras del 39",
+ "voice": "hyKxCTlAqtnW188CgltM",
+ "model": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75
+ },
+ "tail": 4,
+ "scenes": [
+  {
+   "say": "22 de diciembre de 1944. En una ciudad belga rodeada por la nieve y por el ejército alemán, un general estadounidense recibe una carta que le exige rendirse. Su respuesta cabe en una sola palabra. Y pasará a la historia.",
+   "mood": "tension",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">22 de diciembre de 1944</div><div class=\"big in\" data-t=\"0.3\">Bastogne</div><div class=\"h2 red tw in\" data-cue=\"una sola palabra\" style=\"margin-top:20px\">Una sola palabra</div></div>",
+   "bg": "img/bastogne.jpg",
+   "imgs": [
+    {
+     "clip": "clips/g_nieve_patrulla.mp4",
+     "cap": "Soldados estadounidenses en la nieve de las Ardenas · «The True Glory» (1945)"
+    },
+    {
+     "img": "img/bastogne.jpg",
+     "cap": "Bastogne, 1944 (US Army Signal Corps)",
+     "cue": "una ciudad belga"
+    },
+    {
+     "clip": "clips/g_caras.mp4",
+     "cap": "Soldados estadounidenses · «The True Glory» (1945)",
+     "cue": "una sola palabra"
+    }
+   ]
+  },
+  {
+   "say": "Esta es la historia de la batalla de las Ardenas: la última gran ofensiva de Hitler en el oeste, la mayor batalla del ejército estadounidense en la Segunda Guerra Mundial, y el invierno en que casi todo salió mal.",
+   "mood": "melancolia",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 26</div><div class=\"h1 in\" data-cue=\"la batalla de las ardenas\">Las Ardenas</div><div class=\"date in\" data-cue=\"el invierno\" style=\"margin-top:30px\">La última apuesta de Hitler</div></div>",
+   "bg": "img/nieve.jpg",
+   "imgs": [
+    {
+     "clip": "clips/g_columna_nieve.mp4",
+     "cap": "Las Ardenas, invierno de 1944 · «The True Glory» (1945)"
+    },
+    {
+     "clip": "clips/g_carros.mp4",
+     "cap": "Carros de combate estadounidenses · «The True Glory» (1945)",
+     "cue": "la mayor batalla"
+    }
+   ]
+  },
+  {
+   "say": "En otoño de 1944, Alemania estaba perdiendo la guerra en todos los frentes. Los aliados habían liberado Francia y Bélgica, y los soviéticos avanzaban por el este. Muchos generales alemanes pensaban que solo quedaba resistir.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en otono de 1944\">Otoño de 1944</div><div class=\"h3 in\" data-cue=\"perdiendo la guerra\">Perdiendo en todos los frentes</div><div class=\"h2 tw in\" data-cue=\"solo quedaba resistir\" style=\"margin-top:30px\">«Solo queda resistir»</div></div>",
+   "bg": "img/mapa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_mapa2.mp4",
+     "cap": "El avance aliado, otoño de 1944 · «The True Glory» (1945)"
+    },
+    {
+     "clip": "clips/g_convoy.mp4",
+     "cap": "Convoyes aliados · «The True Glory» (1945)",
+     "cue": "muchos generales"
+    }
+   ]
+  },
+  {
+   "say": "Hitler pensaba otra cosa. Quería lanzar un ataque por sorpresa a través de las Ardenas, una zona de bosques y colinas entre Bélgica y Luxemburgo, llegar hasta el puerto de Amberes y partir en dos a los ejércitos británico y estadounidense.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"un ataque por sorpresa\">Un ataque por sorpresa</div><div class=\"h2 tw in\" data-cue=\"las ardenas\">Las Ardenas</div><div class=\"h3 amber in\" data-cue=\"el puerto de amberes\" style=\"margin-top:30px\">Objetivo: Amberes</div></div>",
+   "bg": "img/mapa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/mapa.jpg",
+     "cap": "El plan alemán: de las Ardenas a Amberes (US Army Center of Military History)"
+    },
+    {
+     "clip": "clips/g_mapa.mp4",
+     "cap": "Mapa de la ofensiva · «The True Glory» (1945)",
+     "cue": "el puerto de amberes"
+    }
+   ]
+  },
+  {
+   "say": "Era el mismo camino por el que los tanques alemanes habían sorprendido a Francia en 1940. Hitler soñaba con repetirlo: si los aliados se dividían, quizá aceptarían una paz por separado y él podría volcarse contra los soviéticos.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1940\">Como en 1940</div><div class=\"h2 red tw in\" data-cue=\"una paz por separado\" style=\"margin-top:30px\">¿Una paz por separado?</div></div>",
+   "bg": "img/mapa.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/hitler.jpg",
+     "fy": 0.15,
+     "who": {
+      "name": "Adolf Hitler",
+      "role": "Führer de Alemania"
+     }
+    },
+    {
+     "img": "img/mapa.jpg",
+     "zoom": 1.3,
+     "fx": 0.4,
+     "cue": "una paz por separado"
+    }
+   ]
+  },
+  {
+   "say": "Sus generales sabían que no tenían fuerzas para llegar tan lejos. El mariscal Gerd von Rundstedt diría después que el plan no tenía ninguna posibilidad. Pero nadie se atrevió a decirle que no a Hitler, menos aún después del atentado de julio.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"gerd von rundstedt\">Gerd von Rundstedt</div><div class=\"h3 red in\" data-cue=\"ninguna posibilidad\">«Ninguna posibilidad»</div><div class=\"h3 dim in\" data-cue=\"despues del atentado\" style=\"margin-top:30px\">Nadie se atrevía a decir que no</div></div>",
+   "bg": "img/rundstedt.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/rundstedt.jpg",
+     "cap": "Los generales Model, Rundstedt y Krebs ante un mapa, noviembre de 1944 (Bundesarchiv)"
+    }
+   ]
+  },
+  {
+   "say": "Hitler dirigió la ofensiva desde un cuartel general escondido en Alemania, cerca de la frontera, el Nido del Águila. Muchas de las tropas que reunió eran divisiones nuevas de granaderos del pueblo, con chicos muy jóvenes y hombres mayores, mezclados con veteranos y con unidades de élite de las SS.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el nido del aguila\">Cuartel general: el Nido del Águila</div><div class=\"h3 in\" data-cue=\"granaderos del pueblo\">Granaderos del pueblo</div><div class=\"h2 red tw in\" data-cue=\"chicos muy jovenes\" style=\"margin-top:30px\">Chicos jóvenes y hombres mayores</div></div>",
+   "bg": "img/soldados_alemanes.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/soldados_alemanes.jpg",
+     "cap": "Soldados alemanes muy jóvenes en la ofensiva de las Ardenas (Bundesarchiv)"
+    },
+    {
+     "img": "img/ardenas2.jpg",
+     "cap": "Mandos alemanes en las Ardenas, diciembre de 1944 (Bundesarchiv)",
+     "cue": "veteranos"
+    }
+   ]
+  },
+  {
+   "say": "El plan se preparó en el máximo secreto. Su nombre en clave era Guardia en el Rin, para que pareciera un plan defensivo. Durante semanas, los alemanes reunieron en silencio más de 200.000 soldados y cientos de carros de combate en los bosques.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"guardia en el rin\">«Guardia en el Rin»</div><div class=\"h3 in\" data-cue=\"en silencio\">Preparado en silencio</div><div class=\"h2 red tw in\" data-cue=\"mas de 200.000\" style=\"margin-top:30px\">Más de 200.000 soldados</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/bosque.jpg",
+     "cap": "Soldados alemanes en un bosque nevado, diciembre de 1944 (Bundesarchiv)"
+    },
+    {
+     "img": "img/ardenas4.jpg",
+     "cap": "Avance alemán por el bosque (Bundesarchiv)",
+     "cue": "en los bosques"
+    }
+   ]
+  },
+  {
+   "say": "Al otro lado, el frente de las Ardenas era el sector más tranquilo de todo el oeste. Los estadounidenses lo usaban para descansar a divisiones agotadas y para foguear a soldados recién llegados. Había muy pocos hombres para un frente muy largo.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el sector mas tranquilo\">El sector más tranquilo</div><div class=\"h3 in\" data-cue=\"recien llegados\">Divisiones agotadas o novatas</div><div class=\"h2 red tw in\" data-cue=\"muy pocos hombres\" style=\"margin-top:30px\">Pocos hombres, mucho frente</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_soldados.mp4",
+     "cap": "Soldados estadounidenses · «The True Glory» (1945)"
+    },
+    {
+     "clip": "clips/g_camion.mp4",
+     "cap": "Un sector tranquilo · «The True Glory» (1945)",
+     "cue": "muy pocos hombres"
+    }
+   ]
+  },
+  {
+   "say": "Los mandos aliados no creían que Alemania pudiera atacar. Algunos informes advertían de movimientos de tropas, pero se ignoraron. Y el tiempo jugaba a favor de Hitler: niebla, nubes bajas y nieve. Los aviones aliados, su gran ventaja, no podían despegar.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no creian\">Nadie esperaba un ataque</div><div class=\"h3 in\" data-cue=\"se ignoraron\">Avisos ignorados</div><div class=\"h2 tw in\" data-cue=\"niebla, nubes bajas\" style=\"margin-top:30px\">Niebla · nubes · nieve</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_mapa_reunion.mp4",
+     "cap": "Mandos aliados ante el mapa · «The True Glory» (1945)"
+    },
+    {
+     "clip": "clips/g_bosque.mp4",
+     "cap": "Niebla en las Ardenas · «The True Glory» (1945)",
+     "cue": "niebla, nubes bajas"
+    }
+   ]
+  },
+  {
+   "say": "El 16 de diciembre de 1944, a las cinco y media de la mañana, miles de cañones alemanes abrieron fuego a lo largo de unos 130 kilómetros de frente. Después, entre la niebla, avanzaron los carros de combate y la infantería.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 16 de diciembre de 1944\">16 de diciembre · 5:30</div><div class=\"h3 in\" data-cue=\"miles de canones\">Miles de cañones</div><div class=\"h2 red tw in\" data-cue=\"entre la niebla\" style=\"margin-top:30px\">Ataque entre la niebla</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_humo.mp4",
+     "cap": "Artillería en las Ardenas · «The True Glory» (1945)"
+    },
+    {
+     "img": "img/bosque2.jpg",
+     "cap": "Infantería alemana en el bosque, diciembre de 1944 (Bundesarchiv)",
+     "cue": "entre la niebla"
+    }
+   ]
+  },
+  {
+   "say": "La sorpresa fue total. Unidades estadounidenses enteras quedaron rodeadas. En el Schnee Eifel, dos regimientos de una división recién llegada, la 106, quedaron cercados. Unos 7.000 hombres se rindieron: fue una de las peores derrotas del ejército de Estados Unidos en Europa.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 red tw in\" data-cue=\"la sorpresa fue total\">Sorpresa total</div><div class=\"h3 in\" data-cue=\"la 106\">La 106.ª División</div><div class=\"big in\" data-cue=\"unos 7.000\">7.000</div><div class=\"h3 dim in\" data-cue=\"se rindieron\" style=\"margin-top:30px\">prisioneros</div></div>",
+   "bg": "img/prisioneros.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/prisioneros.jpg",
+     "cap": "Soldados estadounidenses capturados en las Ardenas (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/g_tanque.mp4",
+     "cap": "Un carro de combate entre los árboles · «The True Glory» (1945)",
+     "cue": "la 106"
+    }
+   ]
+  },
+  {
+   "say": "Pero en muchos sitios, pequeños grupos de soldados aguantaron. Cocineros, conductores y oficinistas cogieron un fusil. En cruces de carreteras y pueblos, retrasaron a los alemanes horas o días. Y en esa ofensiva, cada hora contaba.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"pequenos grupos\">Pequeños grupos aguantan</div><div class=\"h3 in\" data-cue=\"cocineros, conductores\">Cocineros · conductores · oficinistas</div><div class=\"h2 amber tw in\" data-cue=\"cada hora contaba\" style=\"margin-top:30px\">Cada hora contaba</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_tirador.mp4",
+     "cap": "Defensa en la nieve · «The True Glory» (1945)"
+    },
+    {
+     "clip": "clips/g_trinchera.mp4",
+     "cap": "Soldados estadounidenses · «The True Glory» (1945)",
+     "cue": "cocineros, conductores"
+    },
+    {
+     "clip": "clips/g_soldado_cara.mp4",
+     "cue": "cada hora contaba"
+    }
+   ]
+  },
+  {
+   "say": "Esa misma noche, Eisenhower comprendió que no era un ataque local y envió sus únicas reservas: dos divisiones de paracaidistas, la 82 y la 101, que descansaban en Francia. Salieron en camiones abiertos, de noche, bajo el frío.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"eisenhower\">Eisenhower reacciona</div><div class=\"h3 in\" data-cue=\"sus unicas reservas\">Sus únicas reservas</div><div class=\"h3 amber in\" data-cue=\"la 82 y la 101\" style=\"margin-top:30px\">82.ª y 101.ª Aerotransportadas</div></div>",
+   "bg": "img/eisenhower.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/eisenhower.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Dwight D. Eisenhower",
+      "role": "Comandante supremo aliado"
+     }
+    },
+    {
+     "clip": "clips/g_convoy.mp4",
+     "clipStart": 1,
+     "cue": "en camiones abiertos"
+    }
+   ]
+  },
+  {
+   "say": "En el norte, el pueblo de Saint-Vith resistió casi una semana gracias a una mezcla de unidades, entre ellas la 7.ª División Acorazada. Aquellos días perdidos destrozaron el calendario alemán, que contaba con cruzar el río Mosa en solo cuatro días.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"saint-vith\">Saint-Vith</div><div class=\"h3 in\" data-cue=\"casi una semana\">Casi una semana de resistencia</div><div class=\"h3 red in\" data-cue=\"en solo cuatro dias\" style=\"margin-top:30px\">Plan alemán: el Mosa en 4 días</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/saint_vith.jpg",
+     "cap": "Saint-Vith desde el aire, 1945 (US Army Signal Corps)"
+    },
+    {
+     "clip": "clips/g_artilleria.mp4",
+     "cap": "Artillería estadounidense · «The True Glory» (1945)",
+     "cue": "en solo cuatro dias"
+    }
+   ]
+  },
+  {
+   "say": "Hitler tenía otra sorpresa preparada. El oficial de las SS Otto Skorzeny había formado una unidad de soldados alemanes que hablaban inglés, con uniformes y vehículos estadounidenses. Debían infiltrarse tras las líneas, cambiar señales y sembrar el caos.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"otto skorzeny\">Otto Skorzeny</div><div class=\"h3 in\" data-cue=\"hablaban ingles\">Alemanes que hablaban inglés</div><div class=\"h3 red in\" data-cue=\"uniformes\" style=\"margin-top:30px\">Con uniformes estadounidenses</div></div>",
+   "bg": "img/skorzeny.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/skorzeny.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Otto Skorzeny",
+      "role": "Oficial de las SS"
+     },
+     "cap": "Skorzeny después de la guerra (Nationaal Archief)"
+    }
+   ]
+  },
+  {
+   "say": "Fueron pocos, pero el miedo que provocaron fue enorme. En los controles, los soldados estadounidenses hacían preguntas que solo un americano sabría contestar: sobre béisbol, estrellas de cine o la capital de cada estado. Hasta generales fueron retenidos por equivocarse.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el miedo\">El miedo se extiende</div><div class=\"h2 amber tw in\" data-cue=\"sobre beisbol\">Preguntas sobre béisbol</div><div class=\"h3 dim in\" data-cue=\"hasta generales\" style=\"margin-top:30px\">Hasta generales retenidos</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_calle.mp4",
+     "cap": "Controles en las carreteras · «The True Glory» (1945)"
+    },
+    {
+     "clip": "clips/g_sargento.mp4",
+     "cap": "Un sargento estadounidense · «The True Glory» (1945)",
+     "cue": "hasta generales"
+    }
+   ]
+  },
+  {
+   "say": "El 17 de diciembre, cerca de la ciudad belga de Malmedy, una columna de las SS mandada por Joachim Peiper capturó a un grupo de soldados estadounidenses. Los reunieron en un campo junto a un cruce de carreteras. Y abrieron fuego contra ellos.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 17 de diciembre\">17 de diciembre</div><div class=\"h2 tw in\" data-cue=\"joachim peiper\">Joachim Peiper</div><div class=\"h3 red in\" data-cue=\"abrieron fuego\" style=\"margin-top:30px\">Disparan contra los prisioneros</div></div>",
+   "bg": "img/peiper.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_nieve_avance.mp4",
+     "cap": "Las Ardenas nevadas · «The True Glory» (1945)"
+    },
+    {
+     "img": "img/peiper.jpg",
+     "fx": 0.45,
+     "who": {
+      "name": "Joachim Peiper",
+      "role": "Coronel de las SS"
+     },
+     "cap": "Peiper (de pie) ante el tribunal estadounidense, 1946 (US Army Signal Corps)",
+     "cue": "joachim peiper"
+    }
+   ]
+  },
+  {
+   "say": "Murieron más de ochenta prisioneros. Algunos sobrevivieron haciéndose los muertos en la nieve y escaparon. La noticia corrió por todo el frente, y muchos soldados juraron no rendirse jamás ante las SS. En los días siguientes, la misma unidad mató también a civiles belgas en varios pueblos.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h2 red tw in\" data-cue=\"mas de ochenta\">Más de 80 prisioneros asesinados</div><div class=\"h3 in\" data-cue=\"haciendose los muertos\">Algunos se salvaron fingiendo estar muertos</div><div class=\"h3 dim in\" data-cue=\"civiles belgas\" style=\"margin-top:30px\">También civiles belgas</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_bosque2.mp4",
+     "cap": "El bosque de las Ardenas · «The True Glory» (1945)"
+    },
+    {
+     "img": "img/ardenas4.jpg",
+     "zoom": 1.2,
+     "cue": "civiles belgas"
+    }
+   ]
+  },
+  {
+   "say": "Ese mismo día, en el pueblo belga de Wereth, once soldados estadounidenses negros de una unidad de artillería se refugiaron en la casa de una familia. Fueron capturados por las SS y asesinados. Durante décadas casi nadie los recordó. Hoy tienen allí un monumento.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"wereth\">Wereth</div><div class=\"h3 red in\" data-cue=\"once soldados\">Once soldados negros asesinados</div><div class=\"h3 dim in\" data-cue=\"un monumento\" style=\"margin-top:30px\">Hoy, un monumento</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/prisioneros2.jpg",
+     "cap": "Soldados estadounidenses negros capturados en las Ardenas, 1944 (foto alemana, Bundesarchiv)"
+    },
+    {
+     "img": "img/wereth.jpg",
+     "cap": "El monumento de Wereth (Ejército de EE. UU.)",
+     "cue": "un monumento"
+    }
+   ]
+  },
+  {
+   "say": "Peiper fue juzgado después de la guerra y condenado a muerte, pero la pena se conmutó y salió de prisión en 1956. Murió en 1976 en Francia, en el incendio de su casa. Nunca se aclaró quién lo provocó.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"condenado a muerte\">Condenado a muerte…</div><div class=\"h3 in\" data-cue=\"salio de prision en 1956\">…libre en 1956</div><div class=\"h2 tw in\" data-cue=\"murio en 1976\" style=\"margin-top:30px\">1976: muere en un incendio</div></div>",
+   "bg": "img/peiper.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/peiper.jpg",
+     "fx": 0.45,
+     "zoom": 1.3,
+     "who": {
+      "name": "Joachim Peiper",
+      "role": "Coronel de las SS"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Mientras tanto, todo el mundo miraba a una pequeña ciudad belga: Bastogne. Allí se cruzaban siete carreteras. Quien la tuviera podía mover sus tropas por toda la región. Los alemanes la necesitaban para seguir avanzando.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"bastogne\">Bastogne</div><div class=\"h3 in\" data-cue=\"siete carreteras\">Un cruce de siete carreteras</div><div class=\"h3 amber in\" data-cue=\"la necesitaban\" style=\"margin-top:30px\">Los alemanes la necesitan</div></div>",
+   "bg": "img/bastogne.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/mapa_bastogne.jpg",
+     "cap": "Bastogne, cruce de carreteras, diciembre de 1944 (US Army)"
+    },
+    {
+     "img": "img/bastogne.jpg",
+     "zoom": 1.2,
+     "cue": "siete carreteras"
+    }
+   ]
+  },
+  {
+   "say": "Los estadounidenses enviaron a toda prisa a la 101.ª División Aerotransportada, los paracaidistas. Llegaron en camiones, muchos sin ropa de invierno, con poca munición. El 20 de diciembre, la ciudad quedó completamente rodeada.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"division aerotransportada\">101.ª Aerotransportada</div><div class=\"h3 in\" data-cue=\"sin ropa de invierno\">Sin ropa de invierno, poca munición</div><div class=\"h3 red in\" data-cue=\"completamente rodeada\" style=\"margin-top:30px\">20 de diciembre: rodeados</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/bastogne2.jpg",
+     "cap": "Tropas estadounidenses en Bastogne, 19 de diciembre de 1944 (US Army Signal Corps)"
+    },
+    {
+     "clip": "clips/g_columna_nieve.mp4",
+     "clipStart": 1,
+     "cue": "completamente rodeada"
+    }
+   ]
+  },
+  {
+   "say": "Hacía uno de los inviernos más fríos que se recordaban. Los soldados dormían en agujeros cavados en la tierra helada. Muchos sufrieron congelaciones en los pies. Los heridos se amontonaban en sótanos y en una iglesia, con pocos médicos y casi sin medicinas.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"los inviernos mas frios\">Un invierno helador</div><div class=\"h3 in\" data-cue=\"agujeros cavados\">Dormir en agujeros</div><div class=\"h2 red tw in\" data-cue=\"congelaciones\" style=\"margin-top:30px\">Pies congelados</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_trinchera.mp4",
+     "clipStart": 1
+    },
+    {
+     "img": "img/heridos.jpg",
+     "cap": "Heridos en un puesto de socorro improvisado en Bastogne (US Army Signal Corps)",
+     "cue": "los heridos"
+    }
+   ]
+  },
+  {
+   "say": "Los estadounidenses improvisaban como podían. Faltaba ropa blanca para camuflarse en la nieve, así que muchos usaron sábanas y manteles de las casas belgas. Los vecinos de Bastogne compartieron sus sótanos, su comida y su miedo con los soldados.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"improvisaban\">Improvisar</div><div class=\"h3 in\" data-cue=\"sabanas y manteles\">Camuflaje con sábanas y manteles</div><div class=\"h2 amber tw in\" data-cue=\"compartieron sus sotanos\" style=\"margin-top:30px\">Los vecinos compartieron sus sótanos</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_nieve_patrulla.mp4",
+     "clipStart": 2
+    },
+    {
+     "clip": "clips/g_soldado2.mp4",
+     "cap": "Soldados estadounidenses · «The True Glory» (1945)",
+     "cue": "compartieron sus sotanos"
+    }
+   ]
+  },
+  {
+   "say": "El 22 de diciembre, cuatro alemanes con una bandera blanca se acercaron a las líneas estadounidenses. Llevaban un ultimátum: si la ciudad no se rendía en dos horas, la artillería la arrasaría.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 22 de diciembre\">22 de diciembre</div><div class=\"h3 in\" data-cue=\"una bandera blanca\">Bajo bandera blanca</div><div class=\"h2 red tw in\" data-cue=\"en dos horas\" style=\"margin-top:30px\">«Rendíos en dos horas»</div></div>",
+   "bg": "img/bastogne.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/navidad.jpg",
+     "cap": "Paracaidistas de la 101.ª en Bastogne, Navidad de 1944 (US Army Signal Corps)"
+    },
+    {
+     "clip": "clips/g_ruinas.mp4",
+     "cap": "Calles en ruinas · «The True Glory» (1945)",
+     "cue": "en dos horas"
+    }
+   ]
+  },
+  {
+   "say": "El general Anthony McAuliffe, que mandaba la defensa, leyó el papel y dijo: «Nuts», algo así como «¡Narices!». Sus oficiales le sugirieron que esa fuera la respuesta oficial. Y así se envió, por escrito: «Al comandante alemán: ¡Narices!».",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"anthony mcauliffe\">Anthony McAuliffe</div><div class=\"big in\" data-cue=\"nuts\">«NUTS!»</div><div class=\"h3 amber in\" data-cue=\"al comandante aleman\" style=\"margin-top:30px\">«Al comandante alemán…»</div></div>",
+   "bg": "img/mcauliffe.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/mcauliffe.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Anthony McAuliffe",
+      "role": "General de la 101.ª Aerotransportada"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Los alemanes no entendieron la palabra, que era una expresión de argot. Un oficial estadounidense se la tradujo a su manera: «Significa que os vayáis al infierno». Desde entonces, «Nuts» es una de las respuestas más famosas de la historia militar.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no entendieron\">Los alemanes no lo entendieron</div><div class=\"q in\" data-cue=\"al infierno\" style=\"margin-top:30px\">«Que os vayáis al infierno»</div></div>",
+   "bg": "img/mcauliffe.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/mcauliffe.jpg",
+     "fy": 0.3,
+     "zoom": 1.2
+    },
+    {
+     "clip": "clips/g_caras.mp4",
+     "clipStart": 4,
+     "cue": "una de las respuestas"
+    }
+   ]
+  },
+  {
+   "say": "En Bastogne, dos enfermeras belgas trabajaron día y noche con los heridos: Renée Lemaire y Augusta Chiwy, hija de un belga y de una mujer congoleña, nacida en África. En Nochebuena, una bomba alemana cayó sobre el puesto de socorro. Renée Lemaire murió bajo los escombros.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"renee lemaire\">Renée Lemaire</div><div class=\"h3 in\" data-cue=\"augusta chiwy\">Augusta Chiwy</div><div class=\"h2 red tw in\" data-cue=\"en nochebuena\" style=\"margin-top:30px\">Nochebuena: una bomba sobre los heridos</div></div>",
+   "bg": "img/bastogne.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/heridos.jpg",
+     "zoom": 1.2
+    },
+    {
+     "img": "img/navidad.jpg",
+     "zoom": 1.3,
+     "cue": "en nochebuena"
+    }
+   ]
+  },
+  {
+   "say": "Esa misma Navidad, McAuliffe envió a sus soldados un mensaje. «¿Qué tiene de feliz todo esto?, os preguntaréis», escribía. Hacía frío, estaban lejos de casa. Pero les recordaba lo que habían conseguido: resistir rodeados y decirle al enemigo lo que pensaban de él.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"esa misma navidad\">Navidad de 1944</div><div class=\"q in\" data-cue=\"que tiene de feliz\" style=\"margin-top:30px\">«¿Qué tiene de feliz todo esto?»</div></div>",
+   "bg": "img/mcauliffe.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/mcauliffe.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Anthony McAuliffe",
+      "role": "General de la 101.ª Aerotransportada"
+     }
+    }
+   ]
+  },
+  {
+   "say": "El 19 de diciembre, en una reunión de urgencia, Eisenhower preguntó a sus generales quién podía ayudar a Bastogne. El general George Patton dijo que podía atacar con tres divisiones en cuarenta y ocho horas. Los demás pensaron que exageraba.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 19 de diciembre\">19 de diciembre</div><div class=\"h2 tw in\" data-cue=\"george patton\">George Patton</div><div class=\"h3 amber in\" data-cue=\"cuarenta y ocho horas\" style=\"margin-top:30px\">«En 48 horas»</div></div>",
+   "bg": "img/patton.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "clip": "clips/g_eisenhower.mp4",
+     "cap": "Eisenhower · «The True Glory» (1945)"
+    },
+    {
+     "img": "img/patton.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "George S. Patton",
+      "role": "General del Tercer Ejército"
+     },
+     "cue": "george patton"
+    }
+   ]
+  },
+  {
+   "say": "No exageraba. Su estado mayor ya había preparado el plan. El Tercer Ejército dio un giro de noventa grados en plena nieve y avanzó hacia el norte: decenas de miles de hombres y vehículos por carreteras heladas en pocos días.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no exageraba\">No exageraba</div><div class=\"h2 tw in\" data-cue=\"noventa grados\">Un giro de 90 grados</div><div class=\"h3 in\" data-cue=\"carreteras heladas\" style=\"margin-top:30px\">Por carreteras heladas</div></div>",
+   "bg": "img/patton.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_carros.mp4",
+     "clipStart": 4
+    },
+    {
+     "clip": "clips/g_convoy.mp4",
+     "clipStart": 2,
+     "cue": "carreteras heladas"
+    }
+   ]
+  },
+  {
+   "say": "Y el 23 de diciembre ocurrió algo que los soldados de Bastogne nunca olvidaron: el cielo se despejó. Cientos de aviones aliados volvieron a volar. Unos lanzaron paracaídas con munición, comida y medicinas sobre la ciudad. Otros atacaron las columnas alemanas.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 23 de diciembre\">23 de diciembre</div><div class=\"h2 amber tw in\" data-cue=\"el cielo se despejo\">El cielo se despeja</div><div class=\"h3 in\" data-cue=\"paracaidas con municion\" style=\"margin-top:30px\">Munición y medicinas en paracaídas</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_aviones.mp4",
+     "cap": "Aviones aliados sobre las Ardenas · «The True Glory» (1945)"
+    },
+    {
+     "img": "img/paracaidas.jpg",
+     "cap": "Suministros lanzados en paracaídas sobre Bastogne (US Army Signal Corps)",
+     "cue": "paracaidas con municion"
+    },
+    {
+     "clip": "clips/g_aviones2.mp4",
+     "cue": "otros atacaron"
+    }
+   ]
+  },
+  {
+   "say": "El 26 de diciembre, los primeros carros de combate de Patton rompieron el cerco y llegaron a Bastogne. La ciudad había resistido. Aquellos paracaidistas se pusieron a sí mismos un apodo que se hizo famoso: «los maltrechos bastardos de Bastogne».",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 26 de diciembre\">26 de diciembre</div><div class=\"h2 tw in\" data-cue=\"rompieron el cerco\">Se rompe el cerco</div><div class=\"h3 amber in\" data-cue=\"los maltrechos bastardos\" style=\"margin-top:30px\">«Los maltrechos bastardos de Bastogne»</div></div>",
+   "bg": "img/bastogne.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_ciudad.mp4",
+     "cap": "Carros estadounidenses en una ciudad · «The True Glory» (1945)"
+    },
+    {
+     "img": "img/navidad.jpg",
+     "zoom": 1.2,
+     "fy": 0.6,
+     "cue": "un apodo"
+    }
+   ]
+  },
+  {
+   "say": "Mientras tanto, la punta del ataque alemán se había quedado sin fuerzas a pocos kilómetros del río Mosa. Nunca llegó a cruzarlo. Uno de sus grandes problemas era la gasolina: los alemanes contaban con capturar los depósitos de combustible aliados, y no lo consiguieron.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"el rio mosa\">A las puertas del Mosa</div><div class=\"h2 red tw in\" data-cue=\"la gasolina\">Sin gasolina</div><div class=\"h3 dim in\" data-cue=\"capturar los depositos\" style=\"margin-top:30px\">No capturaron los depósitos</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/shermans.jpg",
+     "cap": "Carros de combate en la nieve (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/g_tanque.mp4",
+     "clipStart": 2,
+     "cue": "la gasolina"
+    }
+   ]
+  },
+  {
+   "say": "Entre los capturados de los primeros días había un joven soldado de la 106.ª División: Kurt Vonnegut. Los prisioneros estadounidenses, más de 20.000 en toda la batalla, caminaron durante días por la nieve hacia campos en Alemania. A Vonnegut lo llevaron a Dresde, donde sobrevivió al bombardeo que contamos en el capítulo 22.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"kurt vonnegut\">Kurt Vonnegut, prisionero</div><div class=\"h3 in\" data-cue=\"mas de 20.000\">Más de 20.000 prisioneros</div><div class=\"h2 tw in\" data-cue=\"a dresde\" style=\"margin-top:30px\">Destino: Dresde</div></div>",
+   "bg": "img/prisioneros.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/vonnegut.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Kurt Vonnegut",
+      "role": "Soldado de la 106.ª División"
+     }
+    }
+   ]
+  },
+  {
+   "say": "La columna de Peiper, la que había cometido la matanza de Malmedy, acabó atrapada en el pueblo de La Gleize, sin gasolina. El 24 de diciembre abandonó sus vehículos y regresó a pie, de noche, por los bosques. Solo una pequeña parte de sus hombres volvió a las líneas alemanas.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la gleize\">La Gleize</div><div class=\"h3 red in\" data-cue=\"sin gasolina\">Sin gasolina</div><div class=\"h2 tw in\" data-cue=\"regreso a pie\" style=\"margin-top:30px\">Peiper huye a pie</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/tiger.jpg",
+     "cap": "Un carro Tiger II abandonado, hoy en La Gleize (foto actual)"
+    }
+   ]
+  },
+  {
+   "say": "Muchos carros de combate alemanes fueron abandonados en las carreteras con los depósitos vacíos. Las tripulaciones los volaban o los dejaban atrás y seguían a pie. Ya no había forma de llegar a Amberes.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"fueron abandonados\">Tanques abandonados</div><div class=\"h3 in\" data-cue=\"con los depositos vacios\">Depósitos vacíos</div><div class=\"h2 red tw in\" data-cue=\"ya no habia forma\" style=\"margin-top:30px\">Amberes, imposible</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/shermans.jpg",
+     "zoom": 1.2
+    },
+    {
+     "clip": "clips/g_carros.mp4",
+     "clipStart": 6,
+     "cue": "ya no habia forma"
+    }
+   ]
+  },
+  {
+   "say": "El 1 de enero de 1945, la Luftwaffe lanzó su último gran ataque: cientos de aviones contra los aeródromos aliados en Bélgica y Holanda. Destruyó muchos aparatos en tierra, pero perdió unos 300 aviones y muchos pilotos que ya no podía sustituir. Algunos fueron derribados por error por sus propios cañones antiaéreos.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 1 de enero de 1945\">1 de enero de 1945</div><div class=\"h3 in\" data-cue=\"su ultimo gran ataque\">El último gran ataque de la Luftwaffe</div><div class=\"h2 red tw in\" data-cue=\"unos 300 aviones\" style=\"margin-top:30px\">Unos 300 aviones perdidos</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_aviones2.mp4",
+     "clipStart": 2
+    },
+    {
+     "clip": "clips/g_humo.mp4",
+     "clipStart": 4,
+     "cue": "unos 300 aviones"
+    }
+   ]
+  },
+  {
+   "say": "El nombre de la batalla en inglés, «Battle of the Bulge», la batalla de la protuberancia, viene de la forma que tomó el frente en los mapas: un enorme saliente que se metía en las líneas aliadas. Durante enero, los aliados lo fueron aplastando por los dos lados.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"battle of the bulge\">«Battle of the Bulge»</div><div class=\"h3 in\" data-cue=\"un enorme saliente\">Un saliente en el mapa</div><div class=\"h3 amber in\" data-cue=\"por los dos lados\" style=\"margin-top:30px\">Aplastado por los dos lados</div></div>",
+   "bg": "img/mapa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_mapa.mp4",
+     "clipStart": 4
+    },
+    {
+     "img": "img/mapa.jpg",
+     "zoom": 1.2,
+     "cue": "por los dos lados"
+    }
+   ]
+  },
+  {
+   "say": "Hitler aún lanzó otro ataque, más pequeño, la Operación Viento del Norte, en Alsacia, la noche de fin de año. Tampoco consiguió nada decisivo. El 8 de enero empezó a ordenar la retirada de algunas de sus tropas de las Ardenas.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"viento del norte\">Operación Viento del Norte</div><div class=\"h3 dim in\" data-cue=\"nada decisivo\">Nada decisivo</div><div class=\"h2 tw in\" data-cue=\"el 8 de enero\" style=\"margin-top:30px\">8 de enero: retirada</div></div>",
+   "bg": "img/mapa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_mapa2.mp4",
+     "clipStart": 4
+    },
+    {
+     "clip": "clips/g_soldados.mp4",
+     "clipStart": 4,
+     "cue": "el 8 de enero"
+    }
+   ]
+  },
+  {
+   "say": "Hubo también tensiones entre los aliados. El 20 de diciembre, Eisenhower había puesto al mariscal británico Montgomery al frente de las tropas del norte, incluidos dos ejércitos estadounidenses. Montgomery dio después una rueda de prensa en la que pareció atribuirse la victoria. Los generales estadounidenses se indignaron, y Churchill tuvo que reconocer ante el Parlamento que la batalla la habían librado sobre todo los estadounidenses.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"montgomery\">Montgomery</div><div class=\"h3 red in\" data-cue=\"atribuirse la victoria\">¿Se atribuyó la victoria?</div><div class=\"h3 amber in\" data-cue=\"sobre todo los estadounidenses\" style=\"margin-top:30px\">Churchill: «una batalla americana»</div></div>",
+   "bg": "img/montgomery.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/montgomery.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Bernard Montgomery",
+      "role": "Mariscal británico"
+     }
+    },
+    {
+     "img": "personas/churchill.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Winston Churchill",
+      "role": "Primer ministro británico"
+     },
+     "cue": "churchill"
+    }
+   ]
+  },
+  {
+   "say": "La batalla terminó el 25 de enero de 1945, cuando el frente volvió a estar donde estaba en diciembre. Participaron en ella más de medio millón de soldados estadounidenses. Fue la mayor batalla del ejército de Estados Unidos en toda la guerra.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 25 de enero de 1945\">25 de enero de 1945</div><div class=\"h3 in\" data-cue=\"mas de medio millon\">Más de medio millón de soldados</div><div class=\"h2 tw in\" data-cue=\"la mayor batalla\" style=\"margin-top:30px\">La mayor batalla del ejército de EE. UU.</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_soldados.mp4",
+     "clipStart": 6
+    },
+    {
+     "clip": "clips/g_caras.mp4",
+     "clipStart": 8,
+     "cue": "la mayor batalla"
+    }
+   ]
+  },
+  {
+   "say": "Según el ejército de Estados Unidos, sus fuerzas sufrieron unas 75.000 bajas, entre ellas unos 19.000 muertos. Los alemanes perdieron todavía más hombres, y cientos de carros de combate y aviones que ya no podían reponer. Miles de civiles belgas y luxemburgueses murieron también.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"big in\" data-cue=\"unos 19.000\">19.000</div><div class=\"h3 in\" data-cue=\"unas 75.000 bajas\">muertos · 75.000 bajas</div><div class=\"h3 red in\" data-cue=\"miles de civiles\" style=\"margin-top:30px\">Miles de civiles</div></div>",
+   "bg": "img/cementerio.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/prisioneros_alemanes.jpg",
+     "cap": "Prisioneros alemanes cerca de Bastogne (Bundesarchiv)"
+    },
+    {
+     "img": "img/cementerio.jpg",
+     "cap": "Cementerio estadounidense de Luxemburgo (ABMC)",
+     "cue": "miles de civiles"
+    }
+   ]
+  },
+  {
+   "say": "Y hubo una consecuencia que Hitler no había calculado. Para la ofensiva había usado sus últimas reservas. Cuando los soviéticos lanzaron su gran ataque en el este, en enero de 1945, Alemania ya no tenía con qué frenarlos. En pocas semanas llegaron al río Óder, a unos 70 kilómetros de Berlín.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"sus ultimas reservas\">Sus últimas reservas</div><div class=\"h3 in\" data-cue=\"en enero de 1945\">Ofensiva soviética, enero de 1945</div><div class=\"h2 red tw in\" data-cue=\"a unos 70 kilometros de berlin\" style=\"margin-top:30px\">A 70 km de Berlín</div></div>",
+   "bg": "img/mapa.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_mapa2.mp4",
+     "clipStart": 8
+    },
+    {
+     "clip": "clips/g_columna_nieve.mp4",
+     "clipStart": 2,
+     "cue": "a unos 70 kilometros"
+    }
+   ]
+  },
+  {
+   "say": "Hoy, en Bastogne hay un gran monumento en forma de estrella, el Mardasson, con los nombres de los estados de Estados Unidos. Cada diciembre, la ciudad celebra el aniversario con una fiesta que lleva el nombre de la respuesta de McAuliffe: el «Nuts Weekend».",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"el mardasson\">El Mardasson</div><div class=\"h3 in\" data-cue=\"cada diciembre\">Cada diciembre, aniversario</div><div class=\"h3 amber in\" data-cue=\"nuts weekend\" style=\"margin-top:30px\">«Nuts Weekend»</div></div>",
+   "bg": "img/mardasson.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/mardasson.jpg",
+     "cap": "El Mardasson, Bastogne (foto actual)"
+    }
+   ]
+  },
+  {
+   "say": "En el cementerio estadounidense de Luxemburgo descansan miles de soldados que murieron en la batalla. Entre ellos está el propio Patton, que murió tras un accidente de coche en diciembre de 1945 y, como era su deseo, fue enterrado junto a sus hombres.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"cementerio estadounidense de luxemburgo\">Cementerio estadounidense de Luxemburgo</div><div class=\"h2 tw in\" data-cue=\"el propio patton\" style=\"margin-top:30px\">Patton, entre sus hombres</div></div>",
+   "bg": "img/cementerio.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/cementerio.jpg",
+     "zoom": 1.2
+    },
+    {
+     "img": "img/patton.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "George S. Patton",
+      "role": "General del Tercer Ejército"
+     },
+     "cue": "el propio patton"
+    }
+   ]
+  },
+  {
+   "say": "La batalla de las Ardenas fue la última apuesta de un dictador que ya había perdido. Le costó a Alemania sus últimas reservas, y a miles de familias de los dos bandos, a sus hijos.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"la ultima apuesta\">La última apuesta…</div><div class=\"h2 red tw in\" data-cue=\"a sus hijos\" style=\"margin-top:30px\">…pagada por miles de familias</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_nieve_avance.mp4",
+     "clipStart": 2
+    },
+    {
+     "img": "img/bosque.jpg",
+     "zoom": 1.2,
+     "cue": "a sus hijos"
+    }
+   ]
+  },
+  {
+   "say": "Porque a veces una batalla no se gana con más tanques, sino con un grupo de hombres helados que se niegan a rendirse, y una sola palabra escrita en un papel.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"porque a veces\">A veces una batalla no se gana con más tanques,<br>sino con hombres que se niegan a rendirse.</div></div>",
+   "bg": "img/bastogne.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/mcauliffe.jpg",
+     "zoom": 1.2,
+     "fy": 0.3
+    }
+   ]
+  },
+  {
+   "say": "En el próximo capítulo viajamos al desierto: El Alamein, la batalla en la que Rommel empezó a perder. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿qué habrías respondido tú al ultimátum de Bastogne?",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">El Alamein</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: US Army Center of Military History, National WWII Museum, NARA (Prologue Magazine), United States Holocaust Memorial Museum, Encyclopaedia Britannica. Imágenes y película: US Army Signal Corps, NARA, Bundesarchiv e IWM (créditos en la descripción). Cifras de bajas aproximadas.</div></div>",
+   "bg": "img/nieve.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/g_columna_nieve.mp4"
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "img": "img/mcauliffe.jpg",
+  "fy": 0.08,
+  "l1": "Su respuesta:",
+  "l2": "«NUTS!»"
+ }
+}

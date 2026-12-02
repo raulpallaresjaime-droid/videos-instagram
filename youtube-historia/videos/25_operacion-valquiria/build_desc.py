@@ -22,7 +22,7 @@ for x in _l:
     elif x.endswith(' (dominio público)'): _pd.append(x[2:-len(' (dominio público)')])
     else: _resto.append(x)
 CRED = '\n'.join([_resto[0], '- Películas (dominio público en EE. UU.): ' + '; '.join(_pel), '- Fotos de dominio público: ' + '; '.join(_pd)] + _resto[1:])
-titulo = 'Operación Valquiria: el atentado que casi mata a Hitler'
+titulo = 'Operación Valquiria: el día que casi matan a Hitler'
 desc = f"""20 de julio de 1944, 12:42: una bomba escondida en un maletín explota a menos de dos metros de Hitler en la Guarida del Lobo. Hitler sobrevive. En este documental: la resistencia dentro del ejército alemán, Georg Elser y los intentos anteriores, el coronel Claus von Stauffenberg, el plan Valquiria para tomar Berlín, las casualidades que salvaron a Hitler, la noche del Bendlerblock, la venganza del régimen (Freisler, Plötzensee, la «responsabilidad de sangre») y cómo la Alemania de posguerra pasó de llamarlos traidores a honrarlos.
 
 📌 Capítulo 25 de la serie sobre el nazismo y la Segunda Guerra Mundial. Anterior: Iwo Jima.
