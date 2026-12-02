@@ -181,7 +181,7 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 **Pantalla:** esquema didáctico: «Objeto del veredicto → votación → motivación → sentencia del magistrado».
 
 ## 23 · El veredicto
-**VOZ:** El 23 de marzo de 2020, después de seis días de deliberación, el jurado declaró culpables de asesinato a los dos: ocho votos contra uno en el caso de Rosa Peral, y siete contra dos en el de Albert López. Ninguno de los dos estaba en la sala: las restricciones de la pandemia lo impidieron. Para condenar no necesitaba saber quién había dado el golpe final: le bastaba con que los dos hubieran actuado juntos.
+**VOZ:** El 23 de marzo de 2020, después de varios días de deliberación, el jurado declaró culpables de asesinato a los dos: ocho votos contra uno en el caso de Rosa Peral, y siete contra dos en el de Albert López. Ninguno de los dos estaba en la sala: las restricciones de la pandemia lo impidieron. Para condenar no necesitaba saber quién había dado el golpe final: le bastaba con que los dos hubieran actuado juntos.
 **Pantalla:** rótulo grande «CULPABLES» con la fecha. Fundido.
 
 
