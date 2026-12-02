@@ -1,0 +1,994 @@
+{
+ "title": "El puente de Remagen",
+ "brand": "Sombras del 39",
+ "voice": "hyKxCTlAqtnW188CgltM",
+ "model": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75
+ },
+ "tail": 4,
+ "scenes": [
+  {
+   "say": "7 de marzo de 1945. Desde lo alto de una colina, unos soldados estadounidenses miran el río Rin y no se creen lo que ven. Todos los puentes han sido volados por los alemanes. Todos menos uno. Y sigue en pie.",
+   "mood": "tension",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">7 de marzo de 1945</div><div class=\"big in\" data-t=\"0.3\">Remagen</div><div class=\"h2 red tw in\" data-cue=\"y sigue en pie\" style=\"margin-top:20px\">Y sigue en pie</div></div>",
+   "bg": "img/puente2.jpg",
+   "imgs": [
+    {
+     "clip": "clips/re_puente.mp4",
+     "cap": "El puente de Remagen · «The True Glory» (1945)"
+    },
+    {
+     "img": "img/puente2.jpg",
+     "cap": "El puente Ludendorff visto desde la Erpeler Ley, 1945 (US Army)",
+     "cue": "todos los puentes"
+    },
+    {
+     "clip": "clips/re_niebla.mp4",
+     "cue": "y sigue en pie"
+    }
+   ]
+  },
+  {
+   "say": "Esta es la historia del puente de Remagen: cómo un teniente con una compañía de infantería cruzó el Rin bajo el fuego, y por qué aquel puente, que solo aguantó diez días, acortó la guerra.",
+   "mood": "melancolia",
+   "shade": true,
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.4\">Capítulo 28</div><div class=\"h1 in\" data-cue=\"el puente de remagen\">El puente de Remagen</div><div class=\"date in\" data-cue=\"solo aguanto diez dias\" style=\"margin-top:30px\">10 días que acortaron la guerra</div></div>",
+   "bg": "img/puente.jpg",
+   "imgs": [
+    {
+     "clip": "clips/re_cruce.mp4",
+     "cap": "Vehículos cruzando el puente · «The True Glory» (1945)"
+    },
+    {
+     "img": "img/timmermann.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Karl Timmermann",
+      "role": "Teniente · compañía A, 27.º Batallón"
+     },
+     "cue": "un teniente"
+    }
+   ]
+  },
+  {
+   "say": "En marzo de 1945, el último gran obstáculo entre los aliados y el corazón de Alemania era el Rin: un río ancho, profundo y con una corriente fuerte. Durante siglos había sido la frontera natural de Alemania por el oeste.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en marzo de 1945\">Marzo de 1945</div><div class=\"h2 tw in\" data-cue=\"el rin\">El Rin</div><div class=\"h3 in\" data-cue=\"ancho, profundo\" style=\"margin-top:30px\">Ancho · profundo · rápido</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/re_aerea.mp4",
+     "cap": "El Rin desde el aire · «The True Glory» (1945)"
+    },
+    {
+     "clip": "clips/re_vista.mp4",
+     "cap": "El valle del Rin · «The True Glory» (1945)",
+     "cue": "la frontera natural"
+    }
+   ]
+  },
+  {
+   "say": "Cruzar un río así bajo el fuego enemigo exigía semanas de preparación, miles de barcas y puentes de pontones, y podía costar muchísimas vidas. Los aliados lo estaban preparando para finales de marzo.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"semanas de preparacion\">Semanas de preparación</div><div class=\"h3 in\" data-cue=\"puentes de pontones\">Barcas y pontones</div><div class=\"h2 red tw in\" data-cue=\"muchisimas vidas\" style=\"margin-top:30px\">Muchas vidas en juego</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/re_lanchas.mp4",
+     "cap": "Preparativos para cruzar el Rin · «The True Glory» (1945)"
+    },
+    {
+     "clip": "clips/re_anfibio.mp4",
+     "cap": "Vehículos anfibios · «The True Glory» (1945)",
+     "cue": "muchisimas vidas"
+    }
+   ]
+  },
+  {
+   "say": "A principios de marzo, los aliados llegaron por fin a la orilla oeste del Rin en muchos puntos. El 6 de marzo cayó Colonia, con su catedral en pie en medio de una ciudad en ruinas. Uno tras otro, los alemanes volaban los puentes al retirarse.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 6 de marzo\">6 de marzo de 1945</div><div class=\"h2 tw in\" data-cue=\"cayo colonia\">Cae Colonia</div><div class=\"h3 red in\" data-cue=\"volaban los puentes\" style=\"margin-top:30px\">Los puentes saltan uno tras otro</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/re_colonia.mp4",
+     "cap": "Colonia, marzo de 1945 · «The True Glory» (1945)"
+    },
+    {
+     "clip": "clips/c_colonia.mp4",
+     "cap": "Combates en Colonia, marzo de 1945 · «The True Glory» (1945)",
+     "cue": "volaban los puentes"
+    }
+   ]
+  },
+  {
+   "say": "Hitler había dado una orden clara: todos los puentes del Rin debían volarse antes de que llegara el enemigo. Pero no demasiado pronto, para no dejar atrapadas a sus propias tropas. Y el oficial que dejara caer un puente intacto en manos aliadas sería ejecutado.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"todos los puentes\">Volar todos los puentes…</div><div class=\"h3 in\" data-cue=\"no demasiado pronto\">…pero no demasiado pronto</div><div class=\"h2 red tw in\" data-cue=\"seria ejecutado\" style=\"margin-top:30px\">Si cae intacto: ejecución</div></div>",
+   "bg": "img/puente.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/hitler.jpg",
+     "fy": 0.15,
+     "who": {
+      "name": "Adolf Hitler",
+      "role": "Führer de Alemania"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Aquella orden puso a los oficiales alemanes en una trampa: si volaban un puente demasiado pronto, los podían castigar; si lo volaban demasiado tarde, también. Muchos esperaban hasta el último segundo.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"una trampa\">Una trampa</div><div class=\"h2 tw in\" data-cue=\"hasta el ultimo segundo\" style=\"margin-top:30px\">Esperar al último segundo</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/puente.jpg",
+     "cap": "El puente Ludendorff, marzo de 1945 (US Army)"
+    },
+    {
+     "clip": "clips/re_niebla.mp4",
+     "clipStart": 2,
+     "cue": "hasta el ultimo segundo"
+    }
+   ]
+  },
+  {
+   "say": "En el pequeño pueblo de Remagen, al sur de Bonn, había un puente de ferrocarril de acero construido durante la Primera Guerra Mundial para llevar tropas al frente. Se llamaba puente Ludendorff, por el general alemán de aquella guerra.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"remagen\">Remagen, al sur de Bonn</div><div class=\"h2 tw in\" data-cue=\"puente ludendorff\">El puente Ludendorff</div><div class=\"h3 dim in\" data-cue=\"la primera guerra mundial\" style=\"margin-top:30px\">Construido en la Primera Guerra Mundial</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/puente.jpg",
+     "zoom": 1.2,
+     "fx": 0.6
+    },
+    {
+     "clip": "clips/re_puente.mp4",
+     "clipStart": 4,
+     "cue": "puente ludendorff"
+    }
+   ]
+  },
+  {
+   "say": "Tenía unos 325 metros de largo, dos vías de tren y dos torres de piedra en cada orilla, como un castillo, con troneras para disparar. En la orilla este, justo detrás, se alzaba una colina de roca, la Erpeler Ley, con un túnel de ferrocarril que la atravesaba.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"unos 325 metros\">Unos 325 metros</div><div class=\"h3 in\" data-cue=\"dos torres de piedra\">Torres de piedra en cada orilla</div><div class=\"h2 tw in\" data-cue=\"la erpeler ley\" style=\"margin-top:30px\">La colina de la Erpeler Ley</div></div>",
+   "bg": "img/puente2.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/torres_hoy.jpg",
+     "cap": "Las torres del puente (foto actual)"
+    },
+    {
+     "img": "img/puente2.jpg",
+     "zoom": 1.2,
+     "cue": "la erpeler ley"
+    }
+   ]
+  },
+  {
+   "say": "Los alemanes lo tenían preparado para volarlo: había cargas de explosivos en los pilares, y también una carga para abrir un gran cráter en el acceso por la orilla oeste, para que no pudieran pasar vehículos.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"cargas de explosivos\">Cargas en los pilares</div><div class=\"h2 red tw in\" data-cue=\"un gran crater\" style=\"margin-top:30px\">Un cráter en el acceso</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/re_cruce.mp4",
+     "clipStart": 4
+    },
+    {
+     "img": "img/puente_antes.jpg",
+     "cap": "El tablero del puente, marzo de 1945 (NARA)",
+     "cue": "un gran crater"
+    }
+   ]
+  },
+  {
+   "say": "Pero había problemas. La guarnición era muy pequeña y estaba mal armada: unos pocos cientos de hombres, muchos de ellos heridos convalecientes, milicianos del Volkssturm y chicos muy jóvenes. Y faltaban explosivos de buena calidad.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"muy pequena\">Una guarnición muy pequeña</div><div class=\"h3 in\" data-cue=\"del volkssturm\">Heridos · milicianos · chicos</div><div class=\"h2 red tw in\" data-cue=\"faltaban explosivos\" style=\"margin-top:30px\">Faltaban buenos explosivos</div></div>",
+   "bg": "img/soldados_alemanes.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/soldados_alemanes.jpg",
+     "cap": "Soldados alemanes muy jóvenes, 1944 (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/re_prisioneros.mp4",
+     "cap": "Soldados alemanes · «The True Glory» (1945)",
+     "cue": "faltaban explosivos"
+    }
+   ]
+  },
+  {
+   "say": "Y había otra presión: miles de soldados alemanes en retirada seguían llegando desde el oeste y necesitaban cruzar. Los defensores tenían que mantener el puente abierto para ellos hasta el último momento. En el túnel de la colina, además, se habían refugiado cientos de civiles de los pueblos cercanos, con mujeres y niños.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"en retirada\">Tropas alemanas en retirada</div><div class=\"h3 in\" data-cue=\"mantener el puente abierto\">Mantener el puente abierto</div><div class=\"h2 amber tw in\" data-cue=\"cientos de civiles\" style=\"margin-top:30px\">Cientos de civiles en el túnel</div></div>",
+   "bg": "img/puente2.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/re_avance.mp4",
+     "clipStart": 4
+    },
+    {
+     "img": "img/puente2.jpg",
+     "zoom": 1.3,
+     "fx": 0.7,
+     "cue": "cientos de civiles"
+    }
+   ]
+  },
+  {
+   "say": "El jefe de la defensa era el capitán Willi Bratge. El encargado de los explosivos, el capitán Karl Friesenhahn. Y el mismo 7 de marzo por la mañana llegó un nuevo comandante, el mayor Hans Scheller, que no conocía el lugar.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"willi bratge\">Capitán Willi Bratge</div><div class=\"h3 in\" data-cue=\"karl friesenhahn\">Capitán Karl Friesenhahn</div><div class=\"h2 tw in\" data-cue=\"hans scheller\" style=\"margin-top:30px\">Mayor Hans Scheller, recién llegado</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/puente.jpg",
+     "fy": 0.4,
+     "zoom": 1.3
+    },
+    {
+     "clip": "clips/re_soldado.mp4",
+     "cap": "El puente en marzo de 1945 · «The True Glory» (1945)",
+     "cue": "hans scheller"
+    }
+   ]
+  },
+  {
+   "say": "Ese mismo día avanzaba hacia el Rin la 9.ª División Acorazada estadounidense. Hacia la una de la tarde, sus primeros vehículos llegaron a las colinas sobre Remagen. Abajo, sobre el río, el puente seguía allí, todavía intacto.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"division acorazada\">9.ª División Acorazada</div><div class=\"h3 in\" data-cue=\"hacia la una\">Hacia la una de la tarde</div><div class=\"h2 tw in\" data-cue=\"el puente seguia alli\" style=\"margin-top:30px\">El puente sigue allí</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r_camiones.mp4",
+     "cap": "Columnas estadounidenses hacia el Rin · 291.º Batallón de Ingenieros, marzo de 1945 (US Army)"
+    },
+    {
+     "clip": "clips/c_campo.mp4",
+     "cap": "Infantería y tanques estadounidenses hacia el Rin · «The True Glory» (1945)",
+     "cue": "el puente seguia alli"
+    }
+   ]
+  },
+  {
+   "say": "Los mandos dudaron. Podía ser una trampa: los alemanes podían volarlo justo cuando los estadounidenses estuvieran encima. Pero el general William Hoge dio la orden: había que intentarlo.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"podia ser una trampa\">¿Una trampa?</div><div class=\"h2 tw in\" data-cue=\"william hoge\">El general Hoge</div><div class=\"h3 amber in\" data-cue=\"habia que intentarlo\" style=\"margin-top:30px\">«Hay que intentarlo»</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/c_prismaticos.mp4",
+     "cap": "Un oficial estadounidense observa · «The True Glory» (1945)"
+    },
+    {
+     "clip": "clips/re_soldados.mp4",
+     "cap": "Soldados estadounidenses · «The True Glory» (1945)",
+     "cue": "habia que intentarlo"
+    }
+   ]
+  },
+  {
+   "say": "La misión le tocó a la compañía A del 27.º Batallón de Infantería Acorazada. Su jefe, el teniente Karl Timmermann, tenía 22 años y llevaba al mando de la compañía solo un día.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la compania a\">Compañía A</div><div class=\"h2 tw in\" data-cue=\"karl timmermann\">Teniente Karl Timmermann</div><div class=\"h3 amber in\" data-cue=\"solo un dia\" style=\"margin-top:30px\">22 años · al mando desde hacía un día</div></div>",
+   "bg": "img/puente.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/timmermann.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Karl Timmermann",
+      "role": "Teniente · compañía A, 27.º Batallón"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Y su historia tenía algo curioso: Timmermann había nacido en Fráncfort, en Alemania. Su padre había sido soldado estadounidense en la ocupación de la Primera Guerra Mundial, y la familia emigró después a Nebraska. Ahora volvía al país donde nació, para cruzar su río más famoso.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"nacido en francfort\">Nacido en Fráncfort</div><div class=\"h3 in\" data-cue=\"a nebraska\">Criado en Nebraska</div><div class=\"h2 amber tw in\" data-cue=\"pais donde nacio\" style=\"margin-top:30px\">De vuelta al país donde nació</div></div>",
+   "bg": "img/puente.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/timmermann.jpg",
+     "fy": 0.25,
+     "zoom": 1.2
+    },
+    {
+     "clip": "clips/re_caras.mp4",
+     "cap": "Soldados estadounidenses en el Rin · «The True Glory» (1945)",
+     "cue": "pais donde nacio"
+    }
+   ]
+  },
+  {
+   "say": "Hacia las cuatro de la tarde, mientras sus hombres bajaban hacia el puente, los alemanes hicieron estallar la carga del acceso oeste. Una gran explosión abrió un cráter en la entrada. Ningún vehículo podía pasar. Pero a pie, sí.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"hacia las cuatro\">Hacia las 16:00</div><div class=\"h3 red in\" data-cue=\"un crater\">Un cráter en la entrada</div><div class=\"h2 tw in\" data-cue=\"a pie, si\" style=\"margin-top:30px\">A pie, sí se podía</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/re_soldados.mp4",
+     "clipStart": 2
+    },
+    {
+     "clip": "clips/c_humo.mp4",
+     "cue": "una gran explosion"
+    }
+   ]
+  },
+  {
+   "say": "Al otro lado, el capitán Friesenhahn intentó activar la carga principal por el circuito eléctrico. No funcionó: un disparo había cortado el cable. Un soldado alemán salió corriendo bajo el fuego para encender la mecha a mano.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la carga principal\">La carga principal…</div><div class=\"h2 red tw in\" data-cue=\"no funciono\">…no funcionó</div><div class=\"h3 in\" data-cue=\"encender la mecha a mano\" style=\"margin-top:30px\">Una mecha encendida a mano</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/puente_antes.jpg",
+     "zoom": 1.2
+    },
+    {
+     "clip": "clips/re_niebla.mp4",
+     "clipStart": 1,
+     "cue": "encender la mecha"
+    }
+   ]
+  },
+  {
+   "say": "La carga explotó. El puente se levantó entre el humo y el polvo, y todos pensaron que se había derrumbado. Pero cuando el humo se disipó, el puente seguía en pie. Dañado, con agujeros en el suelo, pero en pie.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la carga exploto\">La carga explota</div><div class=\"h2 amber tw in\" data-cue=\"seguia en pie\">Y el puente sigue en pie</div><div class=\"h3 dim in\" data-cue=\"danado\" style=\"margin-top:30px\">Dañado, pero en pie</div></div>",
+   "bg": "img/puente_antes.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/re_puente.mp4",
+     "clipStart": 2
+    },
+    {
+     "img": "img/puente_antes.jpg",
+     "cap": "El puente dañado, marzo de 1945 (NARA)",
+     "cue": "danado"
+    }
+   ]
+  },
+  {
+   "say": "Por qué no cayó sigue siendo objeto de debate: quizá la carga era demasiado débil, quizá una parte de los explosivos no prendió. En cualquier caso, Timmermann no esperó. Ordenó a sus hombres cruzar corriendo.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"objeto de debate\">¿Por qué no cayó?</div><div class=\"h3 dim in\" data-cue=\"demasiado debil\">¿Una carga demasiado débil?</div><div class=\"h2 tw in\" data-cue=\"cruzar corriendo\" style=\"margin-top:30px\">A la carrera</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/puente.jpg",
+     "zoom": 1.4,
+     "fx": 0.3
+    },
+    {
+     "clip": "clips/re_cruce.mp4",
+     "clipStart": 2,
+     "cue": "cruzar corriendo"
+    }
+   ]
+  },
+  {
+   "say": "Corrieron por las vigas y las traviesas, bajo las balas que llegaban desde las torres y desde la colina. Detrás, unos ingenieros iban cortando a toda prisa los cables de las cargas que quedaban.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"por las vigas\">Por las vigas, bajo las balas</div><div class=\"h2 red tw in\" data-cue=\"cortando a toda prisa\" style=\"margin-top:30px\">Cortando los cables</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/re_soldado.mp4",
+     "clipStart": 1
+    },
+    {
+     "clip": "clips/re_cruce.mp4",
+     "clipStart": 6,
+     "cue": "cortando a toda prisa"
+    }
+   ]
+  },
+  {
+   "say": "El primer soldado estadounidense que llegó a la otra orilla del Rin fue el sargento Alexander Drabik, un carnicero de Ohio. Detrás llegaron los demás. Subieron a las torres y entraron en el túnel, donde se habían refugiado soldados y civiles alemanes. Muchos se rindieron.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"alexander drabik\">Sargento Alexander Drabik</div><div class=\"h3 in\" data-cue=\"un carnicero de ohio\">Carnicero de Ohio</div><div class=\"h3 amber in\" data-cue=\"muchos se rindieron\" style=\"margin-top:30px\">Muchos se rinden en el túnel</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/re_caras.mp4",
+     "clipStart": 3
+    },
+    {
+     "img": "img/torres_hoy.jpg",
+     "zoom": 1.3,
+     "cue": "subieron a las torres"
+    }
+   ]
+  },
+  {
+   "say": "Esa noche, los primeros carros de combate cruzaron con cuidado sobre los tablones reparados. Al amanecer, Estados Unidos tenía una cabeza de puente al otro lado del Rin.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"esa noche\">Esa noche…</div><div class=\"h3 in\" data-cue=\"los primeros carros\">…los primeros carros</div><div class=\"h2 amber tw in\" data-cue=\"una cabeza de puente\" style=\"margin-top:30px\">Una cabeza de puente al otro lado</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/re_cruce.mp4",
+     "cap": "Vehículos cruzando el puente de Remagen · «The True Glory» (1945)"
+    }
+   ]
+  },
+  {
+   "say": "Al día siguiente, en la torre de la orilla oeste apareció un cartel pintado por los soldados: «Cruce el Rin sin mojarse los pies, cortesía de la 9.ª División Acorazada». Se convirtió en una de las imágenes más famosas del final de la guerra.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"un cartel\">Un cartel en la torre</div><div class=\"q in\" data-cue=\"sin mojarse los pies\" style=\"margin-top:30px\">«Cruce el Rin sin mojarse los pies»</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/re_cartel.mp4",
+     "cap": "El cartel de la torre: «Cruce el Rin sin mojarse los pies» · «The True Glory» (1945)"
+    }
+   ]
+  },
+  {
+   "say": "Cuando la noticia llegó al general Omar Bradley, reaccionó con entusiasmo: aquello podía partir en dos la defensa alemana. Eisenhower ordenó enviar más tropas de inmediato. Según el ejército de Estados Unidos, en las primeras veinticuatro horas cruzaron unos 8.000 soldados, y en los días siguientes, cinco divisiones.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"omar bradley\">Omar Bradley</div><div class=\"h3 in\" data-cue=\"eisenhower ordeno\">Eisenhower: más tropas</div><div class=\"h2 amber tw in\" data-cue=\"cinco divisiones\" style=\"margin-top:30px\">Cinco divisiones</div></div>",
+   "bg": "img/bradley.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/bradley.jpg",
+     "fy": 0.2,
+     "cap": "El general Omar Bradley (US Army)"
+    },
+    {
+     "img": "img/eisenhower.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Dwight D. Eisenhower",
+      "role": "Comandante supremo aliado"
+     },
+     "cue": "eisenhower ordeno"
+    }
+   ]
+  },
+  {
+   "say": "No todos estaban contentos. El plan aliado preveía que el gran cruce del Rin lo hiciera Montgomery, en el norte, y algunos mandos no querían desviar tropas hacia un punto que no estaba previsto. Pero la oportunidad era demasiado buena para dejarla pasar.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"no todos estaban contentos\">No todos estaban contentos</div><div class=\"h3 in\" data-cue=\"en el norte\">El plan: cruzar por el norte</div><div class=\"h2 amber tw in\" data-cue=\"demasiado buena\" style=\"margin-top:30px\">Una oportunidad demasiado buena</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/cartel.jpg",
+     "cap": "«La cabeza de puente de Remagen», cartel del ejército de EE. UU."
+    },
+    {
+     "clip": "clips/re_avance.mp4",
+     "clipStart": 6,
+     "cue": "demasiado buena"
+    }
+   ]
+  },
+  {
+   "say": "Según contaría después, Eisenhower dijo que aquel puente valía su peso en oro. Se dijo entonces que era la primera vez desde Napoleón que un ejército invasor cruzaba el Rin.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"q in\" data-cue=\"su peso en oro\">«Vale su peso en oro»</div><div class=\"h3 amber in\" data-cue=\"desde napoleon\" style=\"margin-top:30px\">Por primera vez desde Napoleón</div></div>",
+   "bg": "img/eisenhower.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/eisenhower.jpg",
+     "fy": 0.2,
+     "zoom": 1.2
+    },
+    {
+     "clip": "clips/re_cruce.mp4",
+     "clipStart": 8,
+     "cue": "desde napoleon"
+    }
+   ]
+  },
+  {
+   "say": "El capitán Friesenhahn, el hombre que había intentado volar el puente, fue capturado ese mismo día en la orilla este. Sobrevivió a la guerra, y durante años tuvo que explicar por qué aquella carga no derribó el puente.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"el capitan friesenhahn\">Capitán Friesenhahn</div><div class=\"h3 in\" data-cue=\"fue capturado\">Capturado ese mismo día</div><div class=\"h3 dim in\" data-cue=\"tuvo que explicar\" style=\"margin-top:30px\">Años explicando qué falló</div></div>",
+   "bg": "img/puente_antes.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/prisioneros_alemanes.jpg",
+     "cap": "Prisioneros alemanes en las Ardenas, 1944-1945 (Bundesarchiv)"
+    },
+    {
+     "clip": "clips/p_grupo.mp4",
+     "cap": "Prisioneros alemanes · «The True Glory» (1945)",
+     "cue": "tuvo que explicar"
+    }
+   ]
+  },
+  {
+   "say": "Hitler estalló de ira. Ordenó un tribunal militar volante, presidido por un general nazi fanático, Rudolf Hübner, para juzgar a los responsables. En pocas horas condenó a muerte a cinco oficiales. Según la mayoría de las fuentes, cuatro de ellos, entre ellos el mayor Scheller, fueron fusilados.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"estallo de ira\">Hitler estalla</div><div class=\"h3 in\" data-cue=\"un tribunal militar volante\">Un tribunal militar volante</div><div class=\"h2 red tw in\" data-cue=\"fueron fusilados\" style=\"margin-top:30px\">Cuatro fusilados</div></div>",
+   "bg": "img/puente.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/hitler.jpg",
+     "fy": 0.15,
+     "zoom": 1.2
+    },
+    {
+     "clip": "clips/re_prisioneros.mp4",
+     "clipStart": 3,
+     "cue": "cuatro de ellos"
+    }
+   ]
+  },
+  {
+   "say": "El mayor Scheller había salido del puente aquella tarde para intentar avisar a sus superiores y pedir refuerzos. No sirvió de nada: días después fue detenido, juzgado en minutos y fusilado. Para Hitler, alguien tenía que pagar, y la culpa nunca era suya.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"pedir refuerzos\">Scheller sale a pedir refuerzos</div><div class=\"h3 red in\" data-cue=\"juzgado en minutos\">Juzgado en minutos</div><div class=\"h2 tw in\" data-cue=\"la culpa nunca era suya\" style=\"margin-top:30px\">La culpa nunca era de Hitler</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/c_ruinas.mp4",
+     "cap": "Ruinas en Renania, marzo de 1945 · «The True Glory» (1945)"
+    },
+    {
+     "img": "img/puente.jpg",
+     "fy": 0.6,
+     "cue": "la culpa nunca era suya"
+    }
+   ]
+  },
+  {
+   "say": "El capitán Bratge fue condenado a muerte en ausencia: ya estaba prisionero de los estadounidenses, y eso le salvó la vida. Hitler destituyó además a su comandante en el oeste, el mariscal Gerd von Rundstedt, y lo sustituyó por Albert Kesselring. Kesselring se presentó a sus oficiales con una broma amarga: «Señores, yo soy la nueva V-3».",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"en ausencia\">Bratge, condenado en ausencia</div><div class=\"h3 in\" data-cue=\"gerd von rundstedt\">Rundstedt destituido</div><div class=\"h2 tw in\" data-cue=\"albert kesselring\" style=\"margin-top:30px\">Llega Kesselring</div></div>",
+   "bg": "img/kesselring.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/kesselring.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Albert Kesselring",
+      "role": "Nuevo jefe alemán en el oeste"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Durante diez días, los alemanes intentaron destruir el puente con todo lo que tenían. La artillería lo bombardeó sin descanso. La aviación lanzó ataques casi suicidas, incluidos los nuevos bombarderos a reacción Arado.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"durante diez dias\">Diez días de ataques</div><div class=\"h3 in\" data-cue=\"la artilleria\">Artillería sin descanso</div><div class=\"h2 red tw in\" data-cue=\"bombarderos a reaccion\" style=\"margin-top:30px\">Bombarderos a reacción</div></div>",
+   "bg": "img/bombas.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/bombas.jpg",
+     "cap": "Bombas alemanas junto al puente (US Army)"
+    },
+    {
+     "clip": "clips/r_explosion.mp4",
+     "cap": "Un camión alcanzado en Remagen · 291.º Batallón de Ingenieros, marzo de 1945 (US Army)",
+     "cue": "la artilleria"
+    }
+   ]
+  },
+  {
+   "say": "Al otro lado, la cabeza de puente se fue ampliando pueblo a pueblo, colina a colina, contra los contraataques alemanes. Los combates fueron duros en los bosques y en las laderas sobre el río, y muchos pueblos de la orilla quedaron destrozados por la artillería de los dos bandos.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"pueblo a pueblo\">Pueblo a pueblo</div><div class=\"h3 in\" data-cue=\"los contraataques alemanes\">Contraataques alemanes</div><div class=\"h2 red tw in\" data-cue=\"quedaron destrozados\" style=\"margin-top:30px\">Pueblos destrozados</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/c_bandera.mp4",
+     "cap": "Banderas blancas en un pueblo alemán, 1945 · «The True Glory» (1945)"
+    },
+    {
+     "clip": "clips/c_tanque.mp4",
+     "cue": "quedaron destrozados"
+    }
+   ]
+  },
+  {
+   "say": "Los estadounidenses reunieron alrededor del puente cientos de cañones antiaéreos. Según los informes de la época, derribaron decenas de aviones alemanes en pocos días.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"canones antiaereos\">Cientos de cañones antiaéreos</div><div class=\"h2 tw in\" data-cue=\"decenas de aviones\" style=\"margin-top:30px\">Decenas de aviones derribados</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r_ametralladora.mp4",
+     "clipStart": 2
+    },
+    {
+     "img": "img/ceremonia.jpg",
+     "cap": "Ceremonia de condecoraciones en la cabeza de puente, 24 de marzo de 1945 (US Army)",
+     "cue": "decenas de aviones"
+    }
+   ]
+  },
+  {
+   "say": "Hitler llegó a enviar contra el puente a un grupo de hombres rana de la unidad de Otto Skorzeny, que debían bajar por el río con explosivos. Era la noche del 16 al 17 de marzo. Los estadounidenses los descubrieron con focos y los capturaron en el agua.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"hombres rana\">Hombres rana</div><div class=\"h2 tw in\" data-cue=\"otto skorzeny\">Comando de Skorzeny</div><div class=\"h3 amber in\" data-cue=\"los capturaron\" style=\"margin-top:30px\">Capturados en el agua</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/re_lanchas.mp4",
+     "clipStart": 4
+    },
+    {
+     "clip": "clips/re_vista.mp4",
+     "clipStart": 2,
+     "cue": "los capturaron"
+    }
+   ]
+  },
+  {
+   "say": "Y por primera vez en la historia, se usaron misiles balísticos contra un objetivo militar concreto: los alemanes dispararon contra el puente once cohetes V-2. Ninguno lo alcanzó. El más cercano cayó a unos 270 metros.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"misiles balisticos\">Misiles contra un puente</div><div class=\"big in\" data-cue=\"once cohetes v-2\">11</div><div class=\"h3 dim in\" data-cue=\"ninguno lo alcanzo\" style=\"margin-top:30px\">cohetes V-2 · ninguno acertó</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/v_despegue.mp4",
+     "cap": "Lanzamiento de un cohete V-2 (película de EE. UU., 1947)"
+    },
+    {
+     "clip": "clips/v_estela.mp4",
+     "cap": "Un V-2 en vuelo",
+     "cue": "ninguno lo alcanzo"
+    }
+   ]
+  },
+  {
+   "say": "Mientras tanto, los ingenieros estadounidenses trabajaban día y noche. Reparaban el puente bajo las bombas y, al mismo tiempo, tendían puentes de pontones junto a él, por si acababa cayendo.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"dia y noche\">Trabajo día y noche</div><div class=\"h2 tw in\" data-cue=\"puentes de pontones\">Puentes de pontones</div><div class=\"h3 amber in\" data-cue=\"por si acababa cayendo\" style=\"margin-top:30px\">Por si caía</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r_pontones.mp4",
+     "cap": "Ingenieros tendiendo un puente de pontones · 291.º Batallón de Ingenieros, marzo de 1945 (US Army)"
+    },
+    {
+     "clip": "clips/r_trabajo.mp4",
+     "cap": "Puente de pontones sobre el Rin · 291.º Batallón de Ingenieros, marzo de 1945 (US Army)",
+     "cue": "por si acababa cayendo"
+    },
+    {
+     "clip": "clips/r_martillo.mp4",
+     "cue": "cayendo"
+    }
+   ]
+  },
+  {
+   "say": "El 17 de marzo, a primera hora de la tarde, unos doscientos ingenieros trabajaban sobre el puente cuando se oyó un crujido. En pocos segundos, la parte central se partió y cayó al Rin.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 17 de marzo\">17 de marzo de 1945</div><div class=\"h3 in\" data-cue=\"un crujido\">Un crujido…</div><div class=\"h2 red tw in\" data-cue=\"cayo al rin\" style=\"margin-top:30px\">El puente cae al Rin</div></div>",
+   "bg": "img/hundido.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/hundido.jpg",
+     "cap": "El puente de Remagen tras derrumbarse, 17 de marzo de 1945 (US Army)"
+    }
+   ]
+  },
+  {
+   "say": "Murieron 28 ingenieros estadounidenses, y más de sesenta resultaron heridos. El puente, debilitado por las explosiones, los bombardeos y el peso de miles de vehículos, no aguantó más.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"big in\" data-cue=\"murieron 28\">28</div><div class=\"h3 in\" data-cue=\"mas de sesenta\">ingenieros muertos · más de 60 heridos</div><div class=\"h3 dim in\" data-cue=\"no aguanto mas\" style=\"margin-top:30px\">Debilitado, no aguantó más</div></div>",
+   "bg": "img/hundido.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/hundido.jpg",
+     "zoom": 1.3,
+     "fx": 0.6
+    },
+    {
+     "clip": "clips/re_vista.mp4",
+     "cue": "no aguanto mas"
+    }
+   ]
+  },
+  {
+   "say": "Pero ya daba igual. Para entonces, los puentes de pontones estaban listos, y al otro lado del Rin había una cabeza de puente con decenas de miles de soldados aliados que ya no podían ser expulsados.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 amber tw in\" data-cue=\"ya daba igual\">Ya daba igual</div><div class=\"h3 in\" data-cue=\"los puentes de pontones\">Los pontones, listos</div><div class=\"h3 in\" data-cue=\"decenas de miles\" style=\"margin-top:30px\">Decenas de miles de soldados al otro lado</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/r_trabajo.mp4",
+     "clipStart": 4
+    },
+    {
+     "clip": "clips/re_pontones.mp4",
+     "cap": "Un puente de pontones sobre el Rin · «The True Glory» (1945)",
+     "cue": "decenas de miles"
+    }
+   ]
+  },
+  {
+   "say": "En los días siguientes, el Rin cayó por todas partes. Patton lo cruzó por sorpresa en Oppenheim la noche del 22 de marzo. Y Montgomery lanzó en el norte una gran operación con barcas y miles de paracaidistas.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"oppenheim\">Patton cruza en Oppenheim</div><div class=\"h3 in\" data-cue=\"montgomery lanzo\">Montgomery cruza en el norte</div><div class=\"h2 tw in\" data-cue=\"miles de paracaidistas\" style=\"margin-top:30px\">Barcas y paracaidistas</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/t_tanques.mp4",
+     "cap": "Tanques aliados al este del Rin · «The True Glory» (1945)"
+    },
+    {
+     "clip": "clips/re_lanchas.mp4",
+     "clipStart": 6,
+     "cue": "miles de paracaidistas"
+    }
+   ]
+  },
+  {
+   "say": "El 19 de marzo, dos días después de que cayera el puente, Hitler firmó la llamada orden Nerón: había que destruir en Alemania todo lo que pudiera servir al enemigo, puentes, fábricas, centrales eléctricas, depósitos. Según contó después Speer, Hitler le dijo que si la guerra se perdía, el pueblo alemán también estaba perdido.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 19 de marzo\">19 de marzo de 1945</div><div class=\"h2 red tw in\" data-cue=\"la llamada orden neron\">La orden Nerón</div><div class=\"h3 in\" data-cue=\"puentes, fabricas\">Destruirlo todo</div><div class=\"h3 dim in\" data-cue=\"tambien estaba perdido\" style=\"margin-top:30px\">«El pueblo también estará perdido»</div></div>",
+   "bg": "img/puente.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/hitler.jpg",
+     "fy": 0.15,
+     "who": {
+      "name": "Adolf Hitler",
+      "role": "19 de marzo: la orden Nerón"
+     }
+    },
+    {
+     "clip": "clips/re_colonia.mp4",
+     "clipStart": 3,
+     "cue": "puentes, fabricas"
+    }
+   ]
+  },
+  {
+   "say": "Su ministro de Armamento, Albert Speer, se dedicó en secreto a desobedecerla: viajó por todo el país convenciendo a gobernadores y generales para que no volaran lo que la población necesitaría después de la guerra. Gracias a eso, muchas fábricas y puentes se salvaron.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h2 tw in\" data-cue=\"albert speer\">Albert Speer</div><div class=\"h3 in\" data-cue=\"desobedecerla\">Desobedece en secreto</div><div class=\"h3 amber in\" data-cue=\"se salvaron\" style=\"margin-top:30px\">Muchas fábricas y puentes se salvan</div></div>",
+   "bg": "img/puente.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "personas/speer.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Albert Speer",
+      "role": "Ministro de Armamento"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Desde la cabeza de puente de Remagen, las tropas estadounidenses avanzaron hacia el este y, junto con otras que venían del norte, rodearon la región industrial del Ruhr. A mediados de abril, más de 300.000 soldados alemanes se rindieron allí.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"rodearon la region industrial\">Cerco del Ruhr</div><div class=\"big in\" data-cue=\"mas de 300.000\">300.000</div><div class=\"h3 red in\" data-cue=\"se rindieron\" style=\"margin-top:30px\">soldados alemanes se rinden</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/p_masa.mp4",
+     "cap": "Soldados alemanes se rinden en masa, 1945 · «The True Glory» (1945)"
+    },
+    {
+     "clip": "clips/p_columna.mp4",
+     "cue": "mas de 300.000"
+    }
+   ]
+  },
+  {
+   "say": "El 25 de abril, soldados estadounidenses llegados desde el Rin se encontraron con los soviéticos en el río Elba, en Torgau. Alemania quedaba partida en dos. Dos semanas después, la guerra en Europa había terminado.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 25 de abril\">25 de abril de 1945</div><div class=\"h2 tw in\" data-cue=\"torgau\">Encuentro en Torgau</div><div class=\"h3 amber in\" data-cue=\"dos semanas despues\" style=\"margin-top:30px\">Dos semanas después: el fin</div></div>",
+   "bg": "img/torgau.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/w_torgau.mp4",
+     "cap": "Encuentro en Torgau, 25 de abril de 1945 («The War Ends in Europe»)"
+    },
+    {
+     "img": "img/torgau.jpg",
+     "cap": "Soldados estadounidenses y soviéticos en Torgau (NARA)",
+     "cue": "alemania quedaba partida"
+    }
+   ]
+  },
+  {
+   "say": "¿Acortó Remagen la guerra? Muchos historiadores creen que sí, aunque no está claro cuánto: quizá semanas. Obligó a Alemania a mandar sus últimas reservas a un solo punto y desequilibró toda su defensa del Rin.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"acorto remagen la guerra\">¿Acortó la guerra?</div><div class=\"h3 dim in\" data-cue=\"quiza semanas\">Quizá semanas</div><div class=\"h2 tw in\" data-cue=\"desequilibro\" style=\"margin-top:30px\">Desequilibró la defensa alemana</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/t_columna.mp4",
+     "cap": "Columna de tanques aliados, primavera de 1945 · «The True Glory» (1945)"
+    },
+    {
+     "clip": "clips/re_pontones.mp4",
+     "clipStart": 4,
+     "cue": "desequilibro"
+    }
+   ]
+  },
+  {
+   "say": "Timmermann recibió la Cruz por Servicio Distinguido, la segunda condecoración más alta del ejército estadounidense. Volvió a Nebraska, sirvió después en la guerra de Corea y murió de cáncer en 1951, con solo 29 años.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"cruz por servicio distinguido\">Cruz por Servicio Distinguido</div><div class=\"h3 in\" data-cue=\"la guerra de corea\">Después, Corea</div><div class=\"h2 red tw in\" data-cue=\"con solo 29 anos\" style=\"margin-top:30px\">Muere en 1951, con 29 años</div></div>",
+   "bg": "img/timmermann.jpg",
+   "side": "right",
+   "imgs": [
+    {
+     "img": "img/timmermann.jpg",
+     "fy": 0.2,
+     "who": {
+      "name": "Karl Timmermann",
+      "role": "Muere en 1951, con 29 años"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Junto a Remagen hubo también otra historia, menos conocida. En la primavera de 1945, los aliados levantaron en las praderas del Rin enormes campos al aire libre para cientos de miles de prisioneros alemanes. En el de Remagen y Sinzig, más de un millar murieron por el frío, el hambre y las enfermedades. El museo de Remagen también los recuerda.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"las praderas del rin\">Campos en las praderas del Rin</div><div class=\"h3 in\" data-cue=\"al aire libre\">Prisioneros al aire libre</div><div class=\"h2 red tw in\" data-cue=\"mas de un millar\" style=\"margin-top:30px\">Más de un millar de muertos</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/p_alambrada.mp4",
+     "cap": "Prisioneros alemanes tras una alambrada, 1945 · «The True Glory» (1945)"
+    }
+   ]
+  },
+  {
+   "say": "El puente nunca se reconstruyó. Hoy solo quedan las torres de piedra de las dos orillas, frente a frente, separadas por el río.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"nunca se reconstruyo\">Nunca se reconstruyó</div><div class=\"h2 tw in\" data-cue=\"las torres de piedra\" style=\"margin-top:30px\">Solo quedan las torres</div></div>",
+   "bg": "img/torres_hoy.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/torres_hoy.jpg",
+     "cap": "Las torres del puente Ludendorff (foto actual)"
+    }
+   ]
+  },
+  {
+   "say": "En 1980, el alcalde de Remagen convirtió las torres de la orilla oeste en un Museo de la Paz. Para financiarlo, vendió pequeños trozos de piedra del viejo puente, cada uno con un certificado.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1980\">1980</div><div class=\"h2 amber tw in\" data-cue=\"un museo de la paz\">Museo de la Paz</div><div class=\"h3 in\" data-cue=\"trozos de piedra\" style=\"margin-top:30px\">Financiado con trozos del puente</div></div>",
+   "bg": "img/museo.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/museo.jpg",
+     "cap": "El Museo de la Paz de Remagen (foto actual)"
+    }
+   ]
+  },
+  {
+   "say": "Y Hollywood hizo su propia versión en 1969, «El puente de Remagen». Se rodó en Checoslovaquia, y el rodaje tuvo que interrumpirse de golpe en agosto de 1968: los tanques soviéticos estaban invadiendo el país de verdad.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en 1969\">1969</div><div class=\"h2 tw in\" data-cue=\"el puente de remagen\">«El puente de Remagen»</div><div class=\"h3 red in\" data-cue=\"los tanques sovieticos\" style=\"margin-top:30px\">Rodaje interrumpido por tanques de verdad</div></div>",
+   "bg": "img/puente2.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/puente2.jpg",
+     "zoom": 1.3,
+     "fy": 0.4
+    },
+    {
+     "clip": "clips/re_cruce.mp4",
+     "clipStart": 3,
+     "cue": "los tanques sovieticos"
+    }
+   ]
+  },
+  {
+   "say": "Un puente viejo, una carga que no estalló como debía y un teniente de 22 años que decidió no esperar. A veces, la historia se decide en un minuto, sobre unas vigas de acero. Y aquel minuto ayudó a que la guerra en Europa terminara un poco antes.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"un puente viejo\">Un puente viejo…</div><div class=\"h3 in\" data-cue=\"un teniente de 22 anos\">…un teniente de 22 años…</div><div class=\"h2 amber tw in\" data-cue=\"en un minuto\" style=\"margin-top:30px\">…y un minuto decisivo</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/re_soldado.mp4"
+    },
+    {
+     "img": "img/timmermann.jpg",
+     "fy": 0.2,
+     "cue": "un teniente de 22 anos"
+    }
+   ]
+  },
+  {
+   "say": "Porque en la guerra, como en la vida, las oportunidades no esperan: o se cruzan corriendo, o desaparecen.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"porque en la guerra\">Las oportunidades no esperan:<br>o se cruzan corriendo, o desaparecen.</div></div>",
+   "bg": "img/torres_hoy.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "img": "img/torres_hoy.jpg",
+     "zoom": 1.2
+    }
+   ]
+  },
+  {
+   "say": "En el próximo capítulo viajamos a 1938: el Anschluss, el día que Austria desapareció del mapa. Si no quieres perdértelo, suscríbete. Y cuéntame en los comentarios: ¿tú habrías cruzado aquel puente?",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Próximo capítulo</div><div class=\"h2 in tw\" data-t=\"0.4\">Anschluss</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"suscribete\">Suscríbete para no perdértelo</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1.5\" style=\"font-size:24px;margin-top:80px\">Fuentes: US Army Center of Military History, National WWII Museum, National Park Service, Bundesarchiv, Bundeszentrale für politische Bildung (APuZ, 1955), Stars and Stripes. Imágenes y película: US Army Signal Corps, NARA y «The True Glory» (1945). Cifras aproximadas.</div></div>",
+   "bg": "img/puente.jpg",
+   "shade": true,
+   "imgs": [
+    {
+     "clip": "clips/re_puente.mp4",
+     "clipStart": 6
+    }
+   ]
+  }
+ ],
+ "thumb": {
+  "img": "img/puente.jpg",
+  "fy": 0.5,
+  "face": {
+   "img": "img/timmermann.jpg",
+   "fy": 0.25,
+   "w": 40
+  },
+  "l1": "El último puente",
+  "l2": "del Rin"
+ }
+}
