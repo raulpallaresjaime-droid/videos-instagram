@@ -1,6 +1,6 @@
 # Piloto · El crimen de la Guardia Urbana (2017)
 
-**Propuesta de título:** «Crimen de la Guardia Urbana: dos policías, un coche en llamas y una verdad a medias»
+**Propuesta de título:** «Crimen de la Guardia Urbana: dos policías, un coche en llamas y dos versiones»
 (alternativa: «Crimen de la Guardia Urbana: lo que dicen las sentencias»)
 
 **Fuentes (solo estas):** sentencia de la Audiencia Provincial de Barcelona (jurado, 15-4-2020); sentencia del TSJC (1-12-2020);
@@ -34,7 +34,6 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 **VOZ:** Su pareja era Rosa Peral, también agente de la Guardia Urbana. Y había un tercer nombre: Albert López, otro agente del mismo cuerpo, con quien Rosa mantenía también una relación. Tres policías del mismo cuerpo. El jurado admitió como probada una relación sentimental que unía a los tres.
 **Pantalla:** tres tarjetas de texto, sin fotos: «Pedro Rodríguez · víctima», «Rosa Peral · agente», «Albert López · agente». Líneas que las unen.
 
-
 ## 3b · Compañeros
 **VOZ:** La Guardia Urbana es la policía municipal de Barcelona: patrulla las calles, regula el tráfico, atiende emergencias. Sus agentes comparten turnos, coches y vestuarios. Por eso este caso golpeó tan fuerte dentro del cuerpo: la víctima y los dos condenados eran compañeros. Rosa Peral, incluso, había recibido en 2013 una medalla de honor del Ayuntamiento.
 **Pantalla:** foto CC de un coche patrulla de la Guardia Urbana (sin personas reconocibles). Rótulo «Policía municipal de Barcelona».
@@ -50,7 +49,6 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 ## 6 · Lo que dio por probado el jurado
 **VOZ:** El jurado consideró probado que Rosa Peral y Albert López actuaron de común acuerdo para acabar con la vida de Pedro. Que aprovecharon que estaba dormido o descansando, sin posibilidad de defenderse, y que antes lo drogaron o medicaron. Por eso fue asesinato con alevosía.
 **Pantalla:** rótulo-documento: «Hechos probados (resumen): actuaron de común acuerdo · víctima dormida o descansando · "drogado o medicado" · alevosía».
-
 
 ## 6b · Qué es la alevosía
 **VOZ:** La alevosía es un término jurídico. Significa matar asegurándose de que la víctima no pueda defenderse. Es lo que convierte un homicidio en asesinato, y lo que eleva la pena: en España, el asesinato se castiga con entre 15 y 25 años de prisión.
@@ -84,7 +82,6 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 **VOZ:** Al principio, los dos negaron los hechos. Con el tiempo, cada uno acabó señalando al otro. Y ninguno admitió haber matado a Pedro. Esa acusación cruzada iba a durar años.
 **Pantalla:** dos flechas que se apuntan entre las tarjetas «Rosa» y «Albert».
 
-
 ## 13b · La reconstrucción
 **VOZ:** Durante la investigación se hizo una reconstrucción de los hechos en la casa, con cada acusado por separado. Según la televisión pública catalana, que tuvo acceso a ella, cada uno volvió a culpar al otro, con dos relatos imposibles de encajar.
 **Pantalla:** plano de la casa RECREACIÓN (genérico, no el real) con dos recorridos de colores distintos que se contradicen.
@@ -98,8 +95,8 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 **Pantalla:** rótulo fijo arriba: «VERSIÓN DE ALBERT LÓPEZ (EN EL JUICIO)».
 
 ## 16 · Dos versiones, un muerto
-**VOZ:** Dos versiones incompatibles. Las dos coinciden en algo: que Pedro murió en aquella casa y que su cuerpo acabó en el coche junto al pantano. Lo que no coinciden es en quién lo hizo. Y ahí entró el jurado.
-**Pantalla:** dos columnas que se unen en el centro: «Pedro murió en la casa» · «El coche, en Foix».
+**VOZ:** Dos versiones incompatibles. Las dos coinciden en algo: que Pedro murió en aquella casa. En lo que no coinciden es en quién lo mató. Y ahí entró el jurado.
+**Pantalla:** dos columnas que se unen en el centro: «Pedro murió en la casa».
 
 ## 17 · La instrucción
 **VOZ:** La investigación duró más de dos años. Hubo informes de los Mossos, pruebas forenses, análisis de los teléfonos y decenas de testigos. El caso saltó a todas las televisiones: dos policías, un triángulo amoroso y un coche en llamas.
@@ -117,7 +114,6 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 **VOZ:** Hubo momentos tensos. En la segunda sesión, el magistrado dejó fuera un testimonio que la acusación consideraba importante, porque quien lo contaba no había presenciado los hechos: lo había oído de otra persona. En un juicio, lo que se oye contar no vale lo mismo que lo que se ve.
 **Pantalla:** rótulo «Testimonio de referencia: no admitido». Sin nombres ni detalles de menores.
 
-
 ## 20b · Una testigo de prisión
 **VOZ:** Otra declaración fue muy comentada. Una interna que había coincidido con Rosa Peral en prisión aseguró ante el jurado que ella le había contado que había drogado a Pedro antes del crimen. Rosa Peral, por su parte, ha mantenido siempre su inocencia.
 **Pantalla:** rótulo «Testimonio de una interna» · «Rosa Peral: inocente, según su versión».
@@ -129,7 +125,6 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 ## 22 · Las defensas
 **VOZ:** Las defensas pidieron la absolución. Cada una sostuvo que el culpable era el otro acusado. Para el jurado, eso suponía un reto: dos personas que se acusan mutuamente, y ninguna admite haber matado.
 **Pantalla:** balanza RECREACIÓN con las dos tarjetas.
-
 
 ## 22b · Indicios
 **VOZ:** No había ningún testigo de lo que ocurrió dentro de la casa. El jurado, nueve ciudadanos elegidos por sorteo, tenía que decidir con indicios: datos que, por sí solos, no prueban nada, pero que sumados apuntan en una dirección. En España, para declarar culpable a alguien hacen falta al menos siete de los nueve votos.
@@ -146,7 +141,6 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 ## 25 · Recursos
 **VOZ:** Los dos recurrieron. El 1 de diciembre de 2020, el Tribunal Superior de Justicia de Cataluña rechazó todos sus recursos y confirmó la sentencia.
 **Pantalla:** foto CC del edificio del TSJC. Rótulo «TSJC · 1-12-2020 · confirmada».
-
 
 ## 25b · Coautoría
 **VOZ:** Las defensas insistieron en que nunca se había probado quién mató a Pedro. Los tribunales respondieron que no hacía falta: cuando dos personas ejecutan juntas un plan para matar, la ley las castiga a las dos como autoras, aunque no se sepa exactamente qué hizo cada una.
@@ -172,7 +166,6 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 **VOZ:** Su abogado matizó enseguida que no había confesado el asesinato, solo su participación en lo que pasó después. Pero para la defensa de Rosa Peral fue la prueba que esperaba: si él reconocía ahora haber participado, decían, quizá ella no había matado a nadie.
 **Pantalla:** dos rótulos enfrentados: «Abogado de López: no es una confesión del asesinato» · «Defensa de Peral: es un hecho nuevo».
 
-
 ## 30b · La respuesta
 **VOZ:** La abogada de Rosa Peral fue tajante: López, dijo, había mentido en todo lo que había declarado hasta entonces. Y si ahora reconocía haber participado, sus acusaciones contra ella quedaban, según la defensa, en entredicho.
 **Pantalla:** rótulo «Defensa de Peral: "ha mentido en todo"».
@@ -188,7 +181,6 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 ## 33 · Hoy
 **VOZ:** Hoy, Rosa Peral cumple su condena en la prisión de Mas d'Enric, en Tarragona. Albert López, que en 2025 completó un programa de tratamiento para delitos violentos, ya ha disfrutado de algún permiso penitenciario. El Ayuntamiento de Barcelona inició en 2025 el proceso para retirar a Rosa Peral la medalla que le había concedido como agente.
 **Pantalla:** foto CC del exterior de Mas d'Enric. Rótulos con fechas.
-
 
 ## 33b · Los permisos
 **VOZ:** En septiembre de 2025, la abogada de Rosa Peral se quejó públicamente de que su clienta no había obtenido ningún permiso, pese a haberlo pedido varias veces, mientras que López sí había salido. Las dos condenas siguen su curso.
@@ -211,7 +203,7 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 **Pantalla:** rótulo sobrio, fundido lento.
 
 ## 38 · Cierre
-**VOZ:** Porque en este caso, el mayor enigma no fue quién mintió, sino que todos en aquella historia vestían el mismo uniforme: el de las personas que tenían que protegernos.
+**VOZ:** Porque lo más inquietante de este caso no es la pregunta que queda abierta. Es que todos sus protagonistas llevaban el mismo uniforme: el de quienes tenían que protegernos.
 **Pantalla:** gorra o escudo genérico de policía (ilustración, no el de la Guardia Urbana), fundido a negro.
 
 ## 39 · Despedida
