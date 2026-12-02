@@ -152,7 +152,7 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 
 
 ## 20c · La declaración de Rosa
-**VOZ:** El 11 de marzo de 2020 llegó uno de los momentos más esperados: la declaración de Rosa Peral. Según la crónica publicada ese mismo día, dijo que aquella noche oyó golpes y vio a Albert con sangre en la cara. También se desvinculó de él: admitió que habían tenido una relación, pero renegó de ella ante el jurado.
+**VOZ:** El 11 de marzo de 2020 llegó uno de los momentos más esperados: la declaración de Rosa Peral. Según la crónica publicada ese mismo día, dijo que aquella noche oyó golpes. También se desvinculó de él: admitió que habían tenido una relación, pero renegó de ella ante el jurado.
 **Pantalla:** rótulo «11 de marzo de 2020 · declara Rosa Peral» + «VERSIÓN DE ROSA PERAL». Fuente: Metrópoli Abierta (11-3-2020).
 
 ## 21 · La acusación
