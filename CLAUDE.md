@@ -145,6 +145,11 @@ carrusel con la explicación completa 👆») → «Guárdalo y compártelo con 
 - Metricool descarga el vídeo de GitHub y lo copia a sus servidores al crear la publicación, así
   que el push tiene que estar hecho antes.
 - Comprobar antes con `getScheduledPosts` que esa fecha no tiene ya una publicación (no duplicar).
+- **TikTok (desde el 2-12-2026, decisión de Raúl):** cada reel se publica también en TikTok (`raulpallaresj`, misma marca)
+  el mismo día y a la misma hora, con el mismo vídeo y el mismo texto. Se crea como publicación **aparte** (no se toca la de
+  Instagram), `providers: [{"network":"tiktok"}]`, `tiktokData: {privacyOption:"PUBLIC_TO_EVERYONE", autoAddMusic:false}`,
+  y con el **mismo estado** que su gemela de Instagram (si Raúl ya programó la de IG, la de TikTok va programada; si la de IG
+  es borrador, la de TikTok también). Si se cambia el vídeo o la fecha de un reel, cambiar también su gemela de TikTok.
 
 ## Drive
 
