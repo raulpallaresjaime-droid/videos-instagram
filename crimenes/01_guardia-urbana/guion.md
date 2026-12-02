@@ -7,6 +7,17 @@
 STS 658/2021 de 3-9-2021; auto del Tribunal Supremo de 17-7-2025 (rechaza la revisión) y notas de prensa del CGPJ;
 prensa seria: Ara, 3Cat (TV3), eldiario.es/EFE, VilaWeb, Diari de Tarragona, Confilegal, El Español/Metrópoli Abierta, Crónica Global.
 
+**Fuentes concretas de los datos más delicados:**
+- «Drogaron o medicaron» y «conjuntamente, o al menos uno de ellos»: sentencia de la Audiencia (15-4-2020), citada por Crónica Global (15-4-2020) y es.wikipedia (que cita la sentencia).
+- Votos del jurado (8 y 7) y 26 sesiones: Crónica Global (23-3-2020) y es.wikipedia.
+- Testimonio de la interna: Diari de Tarragona, 7-2-2020 («Una presa diu que Rosa Peral drogà la víctima abans del crim»).
+- Testimonio de referencia excluido: 3Cat, «el jutge invalida una prova clau contra Rosa Peral».
+- Abril de 2024 (Quatre Camins, junta de tratamiento) y matiz del abogado: VilaWeb, 3Cat, The Objective (16-4-2024).
+- Revisión denegada (17-7-2025): nota del CGPJ, VilaWeb, Diari de Tarragona.
+- Medalla de Honor al Mérito (2013) y su retirada: Ara (17-9-2025, inicio; y la revocación posterior del pleno), NacióDigital, Diari de Tarragona.
+- Absolución del padre (18-11-2025): Ara y Última Hora (18-11-2025).
+- Permisos de López (junio de 2025) y queja de la abogada de Peral (septiembre de 2025): VilaWeb, Diari de Tarragona.
+
 **Normas aplicadas:** ninguna foto de personas; a Pedro Rodríguez se le nombra con respeto; nada sobre el estado del cuerpo;
 la versión de cada condenado se presenta siempre como «su versión»; los hechos, como «el jurado consideró probado» o «según la sentencia»;
 las fechas discutidas, con fórmulas prudentes. Las recreaciones llevan el rótulo «RECREACIÓN» visible en pantalla.
@@ -31,11 +42,11 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 **Pantalla:** silueta neutra con el nombre «Pedro Rodríguez · 38 años · agente de la Guardia Urbana». Mapa del Garraf.
 
 ## 3 · Rosa y Albert
-**VOZ:** Su pareja era Rosa Peral, también agente de la Guardia Urbana. Y había un tercer nombre: Albert López, otro agente del mismo cuerpo, con quien Rosa mantenía también una relación. Tres policías del mismo cuerpo. El jurado admitió como probada una relación sentimental que unía a los tres.
+**VOZ:** Su pareja era Rosa Peral, también agente de la Guardia Urbana. Y había un tercer nombre: Albert López, otro agente del mismo cuerpo, Rosa mantenía una relación con los dos. Tres policías del mismo cuerpo, y un triángulo sentimental que el jurado dio por probado.
 **Pantalla:** tres tarjetas de texto, sin fotos: «Pedro Rodríguez · víctima», «Rosa Peral · agente», «Albert López · agente». Líneas que las unen.
 
 ## 3b · Compañeros
-**VOZ:** La Guardia Urbana es la policía municipal de Barcelona: patrulla las calles, regula el tráfico, atiende emergencias. Sus agentes comparten turnos, coches y vestuarios. Por eso este caso golpeó tan fuerte dentro del cuerpo: la víctima y los dos condenados eran compañeros. Rosa Peral, incluso, había recibido en 2013 una medalla de honor del Ayuntamiento.
+**VOZ:** La Guardia Urbana es la policía municipal de Barcelona: patrulla las calles, regula el tráfico, atiende emergencias. Sus agentes comparten turnos, coches y vestuarios. Por eso este caso golpeó tan fuerte dentro del cuerpo: la víctima y los dos condenados eran compañeros. Rosa Peral, incluso, había recibido en 2013 la Medalla de Honor al Mérito del Ayuntamiento de Barcelona.
 **Pantalla:** foto CC de un coche patrulla de la Guardia Urbana (sin personas reconocibles). Rótulo «Policía municipal de Barcelona».
 
 ## 4 · Sin fotos
@@ -47,8 +58,8 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 **Pantalla:** línea de tiempo: «Noche del 1 al 2 de mayo de 2017». Fachada genérica RECREACIÓN en sombra.
 
 ## 6 · Lo que dio por probado el jurado
-**VOZ:** El jurado consideró probado que Rosa Peral y Albert López actuaron de común acuerdo para acabar con la vida de Pedro. Que aprovecharon que estaba dormido o descansando, sin posibilidad de defenderse, y que antes lo drogaron o medicaron. Por eso fue asesinato con alevosía.
-**Pantalla:** rótulo-documento: «Hechos probados (resumen): actuaron de común acuerdo · víctima dormida o descansando · "drogado o medicado" · alevosía».
+**VOZ:** El jurado consideró probado que Rosa Peral y Albert López actuaron de común acuerdo para acabar con la vida de Pedro. Que aprovecharon que estaba dormido o descansando, sin posibilidad de defenderse. Según recogió la prensa a partir de la sentencia, el tribunal señala además que lo drogaron o medicaron. Por eso fue asesinato con alevosía.
+**Pantalla:** rótulo-documento: «Hechos probados (resumen): actuaron de común acuerdo · víctima dormida o descansando · alevosía». Debajo, en pequeño: «La sentencia, según la prensa: "drogaron o medicaron" (Crónica Global, 15-4-2020)».
 
 ## 6b · Qué es la alevosía
 **VOZ:** La alevosía es un término jurídico. Significa matar asegurándose de que la víctima no pueda defenderse. Es lo que convierte un homicidio en asesinato, y lo que eleva la pena: en España, el asesinato se castiga con entre 15 y 25 años de prisión.
@@ -115,8 +126,8 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 **Pantalla:** rótulo «Testimonio de referencia: no admitido». Sin nombres ni detalles de menores.
 
 ## 20b · Una testigo de prisión
-**VOZ:** Otra declaración fue muy comentada. Una interna que había coincidido con Rosa Peral en prisión aseguró ante el jurado que ella le había contado que había drogado a Pedro antes del crimen. Rosa Peral, por su parte, ha mantenido siempre su inocencia.
-**Pantalla:** rótulo «Testimonio de una interna» · «Rosa Peral: inocente, según su versión».
+**VOZ:** Otra declaración fue muy comentada. Según publicó la prensa que cubrió el juicio, una interna que había coincidido con Rosa Peral en prisión aseguró que ella le había contado que había drogado a Pedro antes del crimen. Era un testimonio más: el jurado no tenía por qué darlo por bueno. Rosa Peral, por su parte, ha mantenido siempre su inocencia.
+**Pantalla:** rótulo «Testimonio de una interna (según la prensa, Diari de Tarragona, 7-2-2020)» · «Rosa Peral: inocente, según su versión».
 
 ## 21 · La acusación
 **VOZ:** La Fiscalía y la acusación de la familia de Pedro sostuvieron que no fue un arrebato. Que hubo un plan entre los dos, y que la noche del crimen fue el final de ese plan.
@@ -179,7 +190,7 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 **Pantalla:** cita: «la participación conjunta de ambos». Rótulo «17-7-2025 · revisión denegada».
 
 ## 33 · Hoy
-**VOZ:** Hoy, Rosa Peral cumple su condena en la prisión de Mas d'Enric, en Tarragona. Albert López, que en 2025 completó un programa de tratamiento para delitos violentos, ya ha disfrutado de algún permiso penitenciario. El Ayuntamiento de Barcelona inició en 2025 el proceso para retirar a Rosa Peral la medalla que le había concedido como agente.
+**VOZ:** Hoy, Rosa Peral cumple su condena en la prisión de Mas d'Enric, en Tarragona. Albert López, que en 2025 completó un programa de tratamiento para delitos violentos, ya ha disfrutado de algún permiso penitenciario. Y en septiembre de 2025, el Ayuntamiento de Barcelona inició la retirada de la medalla que le había concedido como agente; después, el pleno municipal la revocó.
 **Pantalla:** foto CC del exterior de Mas d'Enric. Rótulos con fechas.
 
 ## 33b · Los permisos
@@ -187,7 +198,7 @@ Voz: ~13,8 car/s. Música: tensión baja, sin golpes efectistas.
 **Pantalla:** rótulo «Septiembre de 2025».
 
 ## 34 · Otros procesos
-**VOZ:** El caso ha seguido dejando causas en los juzgados. El padre de Rosa Peral fue juzgado por falso testimonio y absuelto en noviembre de 2025: el juez consideró que lo que se le atribuía no encajaba en ese delito.
+**VOZ:** El caso ha seguido dejando causas en los juzgados. El padre de Rosa Peral fue juzgado por falso testimonio y absuelto el 18 de noviembre de 2025: el juez consideró que lo que se le atribuía no encajaba en ese delito.
 **Pantalla:** rótulo «Noviembre de 2025 · absuelto».
 
 ## 35 · La pregunta abierta
