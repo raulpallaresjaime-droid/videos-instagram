@@ -70,7 +70,7 @@ M = {
  40: ([L(C+'d_bandera.mp4', cap='La bandera británica'+DV)], {'shade': True}),
  41: ([L(C+'d_desfile.mp4', cap='Desfile aliado en Trípoli, 1943'+DV), L(C+'d_churchill.mp4', 'sicilia e italia', cap='Tropas británicas'+DV)], {'shade': True}),
  42: ([L(I+'montgomery.jpg', fy=0.3, who=who('Bernard Montgomery', '«Monty»'))], {'side': 'right'}),
- 43: ([L(I+'rommel_campo.jpg', zoom=1.2), L(I+'rommel.jpg', 'operacion valquiria', fy=0.2)], {'shade': True}),
+ 43: ([L(C+'d_generales.mp4', clipStart=2), L(I+'rommel.jpg', 'operacion valquiria', fy=0.2)], {'shade': True}),
  44: ([L(I+'rommel.jpg', fy=0.2, zoom=1.2, who=ROMMEL)], {'side': 'right'}),
  45: ([L(C+'d_rommel_aleman.mp4', clipStart=4), L(C+'d_infanteria.mp4', 'el oscar', clipStart=4)], {'shade': True}),
  46: ([L(I+'cementerio_1942.jpg', cap='Tumbas en El Alamein, hacia 1942 (dominio público)'), L(I+'cementerio.jpg', 'millones de minas', cap='Cementerio de la Commonwealth en El Alamein (foto actual)')], {'shade': True}),

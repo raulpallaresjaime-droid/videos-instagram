@@ -833,8 +833,8 @@
    "shade": true,
    "imgs": [
     {
-     "img": "img/rommel_campo.jpg",
-     "zoom": 1.2
+     "clip": "clips/d_generales.mp4",
+     "clipStart": 2
     },
     {
      "img": "img/rommel.jpg",
