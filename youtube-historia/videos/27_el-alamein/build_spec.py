@@ -71,12 +71,12 @@ sc("En 1941, Rommel cercó el puerto libio de Tobruk. Durante ocho meses, una gu
    html=H('left', ('date', 'en 1941', '1941'), ('h3', 'durante ocho meses', 'Ocho meses de cerco'),
           ('h2 amber tw', 'las ratas de tobruk', '«Las ratas de Tobruk»', G)))
 sc("Pero el desierto era un enemigo para todos. De día, el calor superaba los cuarenta grados; de noche hacía frío. Faltaba agua, las moscas lo invadían todo "
-   "y las tormentas de arena paraban los motores y la vista. Los soldados vivían semanas sin poder lavarse.", M,
+   "y las tormentas de arena paraban los motores y la vista. Los soldados vivían semanas sin poder lavarse, y enfermedades como la disentería eran constantes.", M,
    bg='desierto',
    html=H('left', ('h3', 'los cuarenta grados', 'Más de 40 grados de día'), ('h3', 'faltaba agua', 'Sin agua · moscas · arena'),
           ('h2 red tw', 'sin poder lavarse', 'Semanas sin lavarse', G)))
 sc("Había algo que compartían los dos bandos: una canción. «Lili Marleen», una melodía alemana sobre un soldado que recuerda a su novia junto a una farola, "
-   "sonaba cada noche en una radio militar alemana. Los soldados británicos también la escuchaban, y acabaron cantándola en inglés.", M,
+   "sonaba cada noche en una radio militar alemana, en la voz de la cantante Lale Andersen. Los soldados británicos también la escuchaban, y acabaron cantándola en inglés.", M,
    bg='desierto',
    html=H('left', ('h2 tw', 'lili marleen', '«Lili Marleen»'), ('h3', 'cada noche', 'Cada noche en la radio'),
           ('h3 amber', 'cantandola en ingles', 'Cantada por los dos bandos', G)))
@@ -107,14 +107,14 @@ sc("El Alamein tenía algo especial: era el único punto donde el desierto no se
    bg='mapa',
    html=H('left', ('h3', 'no se podia rodear', 'Imposible de rodear'), ('h3', 'la depresion de qattara', 'El mar · la depresión de Qattara'),
           ('h2 red tw', 'de frente', 'Solo de frente', G)))
-sc("En julio de 1942, en la primera batalla de El Alamein, el general británico Claude Auchinleck consiguió frenar a Rommel. Pero Churchill quería una victoria clara, y cambió a los mandos. "
+sc("En julio de 1942, en la primera batalla de El Alamein, el general británico Claude Auchinleck consiguió frenar a Rommel. Pero Churchill quería una victoria clara y un general que atacara pronto, y cambió a los mandos. "
    "El nuevo jefe del Octavo Ejército iba a ser el general William Gott, pero su avión fue derribado antes de tomar posesión.", I,
    bg='desierto',
    html=H('left', ('date', 'en julio de 1942', 'Julio de 1942'), ('h3', 'claude auchinleck', 'Auchinleck frena a Rommel'),
           ('h3 red', 'su avion fue derribado', 'Gott muere derribado', G)))
 
 # ======================= MONTGOMERY =======================
-sc("El elegido fue entonces el general Bernard Montgomery. Era delgado, vanidoso, no bebía ni fumaba, y tenía una confianza absoluta en sí mismo. "
+sc("El elegido fue entonces el general Bernard Montgomery. Era delgado, vanidoso, no bebía ni fumaba, y tenía una confianza absoluta en sí mismo. En la Primera Guerra Mundial había estado a punto de morir de un disparo en el pulmón. "
    "Muchos lo consideraban insoportable. Pero sabía algo esencial: cómo devolver la moral a un ejército derrotado.", I,
    side='right',
    html=H('left', ('h2 tw', 'bernard montgomery', 'Bernard Montgomery'), ('h3', 'no bebia ni fumaba', 'Vanidoso · austero · seguro de sí'),
@@ -131,11 +131,16 @@ sc("A finales de agosto, Rommel intentó un último ataque en Alam el Halfa. Mon
           ('h2 red tw', 'habia fallado', 'Rommel falla', G)))
 
 # ======================= LOS SUMINISTROS =======================
-sc("Mientras tanto, Rommel tenía un problema cada vez más grave. Sus barcos de suministros cruzaban el Mediterráneo desde Italia, y los aviones y submarinos británicos, muchos desde la isla de Malta, "
+sc("Mientras tanto, Rommel tenía un problema cada vez más grave y sin solución a la vista. Sus barcos de suministros cruzaban el Mediterráneo desde Italia, y los aviones y submarinos británicos, muchos desde la isla de Malta, "
    "hundían una gran parte. Gracias a los descifrados, a menudo sabían qué barco llevaba la gasolina.", T,
    bg='barco',
    html=H('left', ('h3', 'desde italia', 'Suministros desde Italia'), ('h2 tw', 'malta', 'Malta'),
           ('h3 red', 'que barco llevaba la gasolina', 'Sabían qué barco llevaba gasolina', G)))
+sc("Malta pagó un precio enorme por ello. En 1942 fue uno de los lugares más bombardeados del mundo: la aviación del Eje la atacaba casi a diario, y su población pasó hambre. "
+   "El rey Jorge VI concedió a toda la isla la Cruz de Jorge, la máxima condecoración civil británica.", M,
+   bg='malta',
+   html=H('left', ('h2 tw', 'malta pago un precio', 'Malta'), ('h3', 'casi a diario', 'Bombardeada casi a diario'),
+          ('h3 amber', 'la cruz de jorge', 'La Cruz de Jorge para toda la isla', G)))
 sc("En otoño de 1942, el Octavo Ejército tenía unos 195.000 hombres y más de mil carros de combate, entre ellos centenares de modernos Sherman y Grant llegados de Estados Unidos. "
    "Rommel tenía algo más de 100.000 hombres, la mitad italianos, y unos 500 carros, muchos de ellos anticuados.", I,
    bg='tanques',
@@ -172,12 +177,12 @@ sc("Al día siguiente, el general Stumme salió a ver el frente, su vehículo fu
    bg='rommel',
    html=H('left', ('h3', 'murio de un ataque al corazon', 'Stumme muere'), ('h2 tw', 'volvio a toda prisa', 'Rommel vuelve a toda prisa', G)))
 sc("No fue una victoria rápida. Durante días, los dos ejércitos se desgastaron en combates brutales. Los pasillos en las minas se atascaron de vehículos y los carros británicos sufrieron enormes pérdidas. "
-   "Montgomery cambió el plan sobre la marcha, pero nunca dejó de atacar.", T,
+   "Montgomery cambió el plan sobre la marcha, retiró unidades agotadas y preparó un nuevo golpe, pero nunca dejó de atacar.", T,
    bg='combate',
    html=H('left', ('h3', 'no fue una victoria rapida', 'No fue rápido'), ('h3 red', 'enormes perdidas', 'Enormes pérdidas'),
           ('h2 tw', 'nunca dejo de atacar', 'Nunca dejó de atacar', G)))
 sc("En la noche del 26 al 27 de octubre, un batallón británico de cañones antitanque se quedó aislado en una posición llamada Snipe. Durante un día entero rechazó ataque tras ataque "
-   "y dejó fuera de combate decenas de carros alemanes e italianos. Fue uno de los episodios más famosos de la batalla.", T,
+   "y dejó fuera de combate decenas de carros alemanes e italianos. Fue uno de los episodios más famosos de la batalla, y su jefe, el teniente coronel Victor Turner, recibió la Cruz Victoria, la máxima condecoración británica.", T,
    bg='artilleria',
    html=H('left', ('date', 'del 26 al 27 de octubre', '26-27 de octubre'), ('h2 tw', 'snipe', 'La posición Snipe'),
           ('h3 amber', 'decenas de carros', 'Decenas de carros detenidos', G)))
@@ -202,6 +207,11 @@ sc("El 2 de noviembre, Montgomery lanzó la Operación Supercharge, el golpe fin
    bg='tanques',
    html=H('left', ('date', 'el 2 de noviembre', '2 de noviembre'), ('h2 tw', 'operacion supercharge', 'Operación Supercharge'),
           ('h3 red', 'casi nada de gasolina', 'Rommel, sin carros ni gasolina', G)))
+sc("En la madrugada del 2 de noviembre, la 9.ª Brigada Acorazada británica recibió la orden de abrir paso a toda costa contra una línea de cañones antitanque. "
+   "De sus casi cien carros, perdió la gran mayoría. Pero abrió el camino.", T,
+   bg='tanques',
+   html=H('left', ('h3', 'brigada acorazada', '9.ª Brigada Acorazada'), ('h3 red', 'perdio la gran mayoria', 'Perdió la mayoría de sus carros'),
+          ('h2 tw', 'abrio el camino', 'Pero abrió el camino', G)))
 sc("Rommel pidió permiso para retirarse. Hitler respondió con una orden: no dar un paso atrás. «A sus tropas no puede mostrarles otro camino que el de la victoria o la muerte». "
    "Rommel obedeció un día. Después empezó la retirada por su cuenta.", T,
    bg='rommel',
@@ -263,7 +273,7 @@ sc("La batalla también se libró en los cines. Los cámaras del ejército brit�
    bg='camaras',
    html=H('left', ('h3', 'los camaras', 'Los cámaras del ejército'), ('h2 tw', 'victoria en el desierto', '«Desert Victory»'),
           ('h3 amber', 'el oscar', 'Óscar al mejor documental', G)))
-sc("Hoy, en El Alamein hay tres grandes cementerios y memoriales: el de la Commonwealth, con más de siete mil tumbas, el alemán y el italiano. "
+sc("Hoy, en El Alamein hay tres grandes cementerios y memoriales: el de la Commonwealth, con más de siete mil tumbas, el alemán, una especie de fortaleza de piedra junto al mar, y el italiano. "
    "Y el desierto guarda todavía una herencia peligrosa: según Egipto, millones de minas de la guerra siguen enterradas en la arena.", M,
    bg='cementerio',
    html=H('left', ('h3', 'tres grandes cementerios', 'Tres cementerios'), ('h3', 'mas de siete mil tumbas', 'Más de 7.000 tumbas de la Commonwealth'),
