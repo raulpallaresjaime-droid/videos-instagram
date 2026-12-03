@@ -59,19 +59,21 @@
    "serie": "bolsa",
    "slug": "homenaje-buffett",
    "tema": "Ha muerto Warren Buffett: las lecciones que deja",
-   "estado": "pendiente",
+   "estado": "programado",
    "carpeta": "videos/2026-12-04_bolsa_homenaje-buffett",
    "extra": true,
-   "aviso": "Publicación extra (viernes) por la muerte de Buffett el 1-12-2026; no desplaza a ningún otro reel. Voz el 3-12."
+   "aviso": "Publicación extra (viernes) por la muerte de Buffett el 1-12-2026; no desplaza a ningún otro reel. Voz el 3-12.",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-1564033952245137407"
   },
   {
    "fecha": "2026-12-06",
    "serie": "bolsa",
    "slug": "bolsa-23-horas",
    "tema": "La bolsa de EE. UU., abierta casi 24 horas (Nasdaq y NYSE Arca, desde el 7-12-2026)",
-   "estado": "pendiente",
+   "estado": "programado",
    "carpeta": "videos/2026-12-06_bolsa_bolsa-23-horas",
-   "aviso": "Reel urgente añadido el 30-11 por decisión de Raúl: todos los reels desde el 6-12 se retrasan un hueco. Voz el 3-12."
+   "aviso": "Reel urgente añadido el 30-11 por decisión de Raúl: todos los reels desde el 6-12 se retrasan un hueco. Voz el 3-12.",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7853873420343162086"
   },
   {
    "fecha": "2026-12-08",
