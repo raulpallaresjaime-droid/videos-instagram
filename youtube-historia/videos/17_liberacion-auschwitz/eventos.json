@@ -1,0 +1,548 @@
+{
+ "total": 920.8000000000001,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 21.19,
+   "mood": "tension"
+  },
+  {
+   "start": 21.19,
+   "end": 32.15,
+   "mood": "melancolia"
+  },
+  {
+   "start": 32.15,
+   "end": 50.95,
+   "mood": "inquietud"
+  },
+  {
+   "start": 50.95,
+   "end": 68.15,
+   "mood": "inquietud"
+  },
+  {
+   "start": 68.15,
+   "end": 87.91,
+   "mood": "melancolia"
+  },
+  {
+   "start": 87.91,
+   "end": 101.75,
+   "mood": "tension"
+  },
+  {
+   "start": 101.75,
+   "end": 118.95,
+   "mood": "tension"
+  },
+  {
+   "start": 118.95,
+   "end": 137.83,
+   "mood": "tension"
+  },
+  {
+   "start": 137.83,
+   "end": 153.59,
+   "mood": "melancolia"
+  },
+  {
+   "start": 153.59,
+   "end": 167.11,
+   "mood": "tension"
+  },
+  {
+   "start": 167.11,
+   "end": 182.39,
+   "mood": "tension"
+  },
+  {
+   "start": 182.39,
+   "end": 201.19,
+   "mood": "melancolia"
+  },
+  {
+   "start": 201.19,
+   "end": 216.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 216.31,
+   "end": 233.83,
+   "mood": "melancolia"
+  },
+  {
+   "start": 233.83,
+   "end": 253.11,
+   "mood": "tension"
+  },
+  {
+   "start": 253.11,
+   "end": 269.67,
+   "mood": "melancolia"
+  },
+  {
+   "start": 269.67,
+   "end": 288.79,
+   "mood": "tension"
+  },
+  {
+   "start": 288.79,
+   "end": 306.79,
+   "mood": "melancolia"
+  },
+  {
+   "start": 306.79,
+   "end": 321.43,
+   "mood": "melancolia"
+  },
+  {
+   "start": 321.43,
+   "end": 341.03,
+   "mood": "tension"
+  },
+  {
+   "start": 341.03,
+   "end": 356.31,
+   "mood": "tension"
+  },
+  {
+   "start": 356.31,
+   "end": 375.99,
+   "mood": "melancolia"
+  },
+  {
+   "start": 375.99,
+   "end": 393.83,
+   "mood": "melancolia"
+  },
+  {
+   "start": 393.83,
+   "end": 413.91,
+   "mood": "melancolia"
+  },
+  {
+   "start": 413.91,
+   "end": 426.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 426.31,
+   "end": 438.15,
+   "mood": "melancolia"
+  },
+  {
+   "start": 438.15,
+   "end": 453.03,
+   "mood": "melancolia"
+  },
+  {
+   "start": 453.03,
+   "end": 468.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 468.79,
+   "end": 483.75,
+   "mood": "melancolia"
+  },
+  {
+   "start": 483.75,
+   "end": 496.47,
+   "mood": "melancolia"
+  },
+  {
+   "start": 496.47,
+   "end": 511.35,
+   "mood": "melancolia"
+  },
+  {
+   "start": 511.35,
+   "end": 537.51,
+   "mood": "melancolia"
+  },
+  {
+   "start": 537.51,
+   "end": 550.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 550.71,
+   "end": 565.15,
+   "mood": "melancolia"
+  },
+  {
+   "start": 565.15,
+   "end": 581.27,
+   "mood": "inquietud"
+  },
+  {
+   "start": 581.27,
+   "end": 591.35,
+   "mood": "melancolia"
+  },
+  {
+   "start": 591.35,
+   "end": 609.99,
+   "mood": "melancolia"
+  },
+  {
+   "start": 609.99,
+   "end": 628.31,
+   "mood": "inquietud"
+  },
+  {
+   "start": 628.31,
+   "end": 646.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 646.31,
+   "end": 663.35,
+   "mood": "inquietud"
+  },
+  {
+   "start": 663.35,
+   "end": 680.55,
+   "mood": "tension"
+  },
+  {
+   "start": 680.55,
+   "end": 698.47,
+   "mood": "inquietud"
+  },
+  {
+   "start": 698.47,
+   "end": 716.55,
+   "mood": "tension"
+  },
+  {
+   "start": 716.55,
+   "end": 728.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 728.31,
+   "end": 744.31,
+   "mood": "inquietud"
+  },
+  {
+   "start": 744.31,
+   "end": 762.71,
+   "mood": "tension"
+  },
+  {
+   "start": 762.71,
+   "end": 775.83,
+   "mood": "inquietud"
+  },
+  {
+   "start": 775.83,
+   "end": 794.63,
+   "mood": "inquietud"
+  },
+  {
+   "start": 794.63,
+   "end": 808.79,
+   "mood": "melancolia"
+  },
+  {
+   "start": 808.79,
+   "end": 820.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 820.71,
+   "end": 832.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 832.31,
+   "end": 849.59,
+   "mood": "melancolia"
+  },
+  {
+   "start": 849.59,
+   "end": 866.47,
+   "mood": "melancolia"
+  },
+  {
+   "start": 866.47,
+   "end": 882.63,
+   "mood": "melancolia"
+  },
+  {
+   "start": 882.63,
+   "end": 895.75,
+   "mood": "melancolia"
+  },
+  {
+   "start": 895.75,
+   "end": 920.8,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "27 de enero de 1945",
+   "cps": 18
+  },
+  {
+   "t": 18.24,
+   "text": "No sabían lo que iban a encontrar",
+   "cps": 18
+  },
+  {
+   "t": 21.59,
+   "text": "Capítulo 17",
+   "cps": 18
+  },
+  {
+   "t": 29.92,
+   "text": "Lo que encontraron los soldados",
+   "cps": 18
+  },
+  {
+   "t": 37.68,
+   "text": "12 de enero de 1945",
+   "cps": 18
+  },
+  {
+   "t": 40.36,
+   "text": "Ofensiva soviética del Vístula",
+   "cps": 18
+  },
+  {
+   "t": 93.44,
+   "text": "Otoño de 1944",
+   "cps": 18
+  },
+  {
+   "t": 99.44,
+   "text": "Borrar las huellas",
+   "cps": 18
+  },
+  {
+   "t": 102,
+   "text": "Noviembre de 1944",
+   "cps": 18
+  },
+  {
+   "t": 120.2,
+   "text": "7 de octubre de 1944",
+   "cps": 18
+  },
+  {
+   "t": 125.84,
+   "text": "La revuelta del Sonderkommando",
+   "cps": 18
+  },
+  {
+   "t": 147.04,
+   "text": "«Para que alguien lo encuentre»",
+   "cps": 18
+  },
+  {
+   "t": 153.84,
+   "text": "17 de enero de 1945 · última lista",
+   "cps": 18
+  },
+  {
+   "t": 182.64,
+   "text": "17-21 de enero",
+   "cps": 18
+  },
+  {
+   "t": 231.8,
+   "text": "Hasta 15.000 muertos",
+   "cps": 18
+  },
+  {
+   "t": 234.72,
+   "text": "Los que se quedaron",
+   "cps": 18
+  },
+  {
+   "t": 253.36,
+   "text": "Diez días de vacío",
+   "cps": 18
+  },
+  {
+   "t": 293.56,
+   "text": "Primo Levi",
+   "cps": 18
+  },
+  {
+   "t": 320,
+   "text": "Una estufa y unas patatas",
+   "cps": 18
+  },
+  {
+   "t": 322.8,
+   "text": "60.º Ejército soviético",
+   "cps": 18
+  },
+  {
+   "t": 336,
+   "text": "231 soldados soviéticos muertos",
+   "cps": 18
+  },
+  {
+   "t": 356.91,
+   "text": "Iván Martyniushkin",
+   "cps": 18
+  },
+  {
+   "t": 378.16,
+   "text": "Anatoli Shapiro",
+   "cps": 18
+  },
+  {
+   "t": 451.36,
+   "text": "Silencio",
+   "cps": 18
+  },
+  {
+   "t": 459.52,
+   "text": "«Canadá»",
+   "cps": 18
+  },
+  {
+   "t": 494.96,
+   "text": "Cada objeto era una persona",
+   "cps": 18
+  },
+  {
+   "t": 497.07,
+   "text": "Otto Frank",
+   "cps": 18
+  },
+  {
+   "t": 531.04,
+   "text": "El diario de Ana Frank",
+   "cps": 18
+  },
+  {
+   "t": 540.32,
+   "text": "Eva y Miriam Mozes",
+   "cps": 18
+  },
+  {
+   "t": 552.16,
+   "text": "La liberación no fue el final",
+   "cps": 18
+  },
+  {
+   "t": 578.8,
+   "text": "≈ 4.500 enfermos atendidos",
+   "cps": 18
+  },
+  {
+   "t": 589.68,
+   "text": "Auschwitz los mató igual",
+   "cps": 18
+  },
+  {
+   "t": 601.36,
+   "text": "«La tregua»",
+   "cps": 18
+  },
+  {
+   "t": 611.92,
+   "text": "Los cámaras soviéticos",
+   "cps": 18
+  },
+  {
+   "t": 644.88,
+   "text": "Pero los niños eran reales",
+   "cps": 18
+  },
+  {
+   "t": 651.52,
+   "text": "2 de febrero de 1945 · Pravda",
+   "cps": 18
+  },
+  {
+   "t": 675.92,
+   "text": "Falso",
+   "cps": 18
+  },
+  {
+   "t": 704.88,
+   "text": "Es al revés",
+   "cps": 18
+  },
+  {
+   "t": 718.88,
+   "text": "La pesadilla seguía",
+   "cps": 18
+  },
+  {
+   "t": 731.2,
+   "text": "Abril-mayo de 1945",
+   "cps": 18
+  },
+  {
+   "t": 744.91,
+   "text": "Dwight Eisenhower",
+   "cps": 18
+  },
+  {
+   "t": 762.96,
+   "text": "1947",
+   "cps": 18
+  },
+  {
+   "t": 767.44,
+   "text": "Museo de Auschwitz",
+   "cps": 18
+  },
+  {
+   "t": 796.4,
+   "text": "Más de un millón de visitantes al año",
+   "cps": 18
+  },
+  {
+   "t": 819.6,
+   "text": "No consiguieron borrarlo",
+   "cps": 18
+  },
+  {
+   "t": 820.96,
+   "text": "Iván Martyniushkin",
+   "cps": 18
+  },
+  {
+   "t": 832.56,
+   "text": "Primo Levi",
+   "cps": 18
+  },
+  {
+   "t": 864.72,
+   "text": "«Yo estuve allí»",
+   "cps": 18
+  },
+  {
+   "t": 866.72,
+   "text": "27 de enero de 1945",
+   "cps": 18
+  },
+  {
+   "t": 879.28,
+   "text": "Por cada superviviente, más de cien asesinados",
+   "cps": 18
+  },
+  {
+   "t": 895.95,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 896.989,
+   "text": "Día D",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
