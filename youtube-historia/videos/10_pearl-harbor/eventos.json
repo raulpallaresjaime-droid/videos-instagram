@@ -1,0 +1,533 @@
+{
+ "total": 901.52,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 20.71,
+   "mood": "tension"
+  },
+  {
+   "start": 20.71,
+   "end": 38.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 38.71,
+   "end": 57.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 57.99,
+   "end": 86.23,
+   "mood": "tension"
+  },
+  {
+   "start": 86.23,
+   "end": 103.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 103.51,
+   "end": 121.51,
+   "mood": "tension"
+  },
+  {
+   "start": 121.51,
+   "end": 139.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 139.91,
+   "end": 156.07,
+   "mood": "inquietud"
+  },
+  {
+   "start": 156.07,
+   "end": 168.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 168.79,
+   "end": 185.35,
+   "mood": "tension"
+  },
+  {
+   "start": 185.35,
+   "end": 202.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 202.87,
+   "end": 220.23,
+   "mood": "inquietud"
+  },
+  {
+   "start": 220.23,
+   "end": 238.87,
+   "mood": "tension"
+  },
+  {
+   "start": 238.87,
+   "end": 254.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 254.71,
+   "end": 274.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 274.87,
+   "end": 292.15,
+   "mood": "tension"
+  },
+  {
+   "start": 292.15,
+   "end": 313.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 313.51,
+   "end": 330.31,
+   "mood": "tension"
+  },
+  {
+   "start": 330.31,
+   "end": 347.67,
+   "mood": "inquietud"
+  },
+  {
+   "start": 347.67,
+   "end": 367.99,
+   "mood": "tension"
+  },
+  {
+   "start": 367.99,
+   "end": 384.63,
+   "mood": "melancolia"
+  },
+  {
+   "start": 384.63,
+   "end": 400.39,
+   "mood": "tension"
+  },
+  {
+   "start": 400.39,
+   "end": 417.19,
+   "mood": "tension"
+  },
+  {
+   "start": 417.19,
+   "end": 432.07,
+   "mood": "tension"
+  },
+  {
+   "start": 432.07,
+   "end": 447.63,
+   "mood": "melancolia"
+  },
+  {
+   "start": 447.63,
+   "end": 463.75,
+   "mood": "tension"
+  },
+  {
+   "start": 463.75,
+   "end": 482.23,
+   "mood": "melancolia"
+  },
+  {
+   "start": 482.23,
+   "end": 500.63,
+   "mood": "inquietud"
+  },
+  {
+   "start": 500.63,
+   "end": 521.03,
+   "mood": "tension"
+  },
+  {
+   "start": 521.03,
+   "end": 537.51,
+   "mood": "tension"
+  },
+  {
+   "start": 537.51,
+   "end": 556.63,
+   "mood": "melancolia"
+  },
+  {
+   "start": 556.63,
+   "end": 571.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 571.99,
+   "end": 589.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 589.91,
+   "end": 606.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 606.31,
+   "end": 623.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 623.59,
+   "end": 635.99,
+   "mood": "tension"
+  },
+  {
+   "start": 635.99,
+   "end": 653.19,
+   "mood": "tension"
+  },
+  {
+   "start": 653.19,
+   "end": 666.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 666.87,
+   "end": 679.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 679.59,
+   "end": 695.27,
+   "mood": "tension"
+  },
+  {
+   "start": 695.27,
+   "end": 709.83,
+   "mood": "inquietud"
+  },
+  {
+   "start": 709.83,
+   "end": 727.11,
+   "mood": "melancolia"
+  },
+  {
+   "start": 727.11,
+   "end": 750.71,
+   "mood": "tension"
+  },
+  {
+   "start": 750.71,
+   "end": 768.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 768.71,
+   "end": 783.59,
+   "mood": "melancolia"
+  },
+  {
+   "start": 783.59,
+   "end": 805.51,
+   "mood": "melancolia"
+  },
+  {
+   "start": 805.51,
+   "end": 823.11,
+   "mood": "inquietud"
+  },
+  {
+   "start": 823.11,
+   "end": 837.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 837.99,
+   "end": 854.87,
+   "mood": "melancolia"
+  },
+  {
+   "start": 854.87,
+   "end": 870.23,
+   "mood": "melancolia"
+  },
+  {
+   "start": 870.23,
+   "end": 878.95,
+   "mood": "melancolia"
+  },
+  {
+   "start": 878.95,
+   "end": 901.52,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "7 de diciembre de 1941 · Oahu",
+   "cps": 18
+  },
+  {
+   "t": 18.96,
+   "text": "«No se preocupen»",
+   "cps": 18
+  },
+  {
+   "t": 21.11,
+   "text": "Capítulo 10",
+   "cps": 18
+  },
+  {
+   "t": 36.84,
+   "text": "La guerra se vuelve mundial",
+   "cps": 18
+  },
+  {
+   "t": 44.76,
+   "text": "El Imperio de Japón",
+   "cps": 18
+  },
+  {
+   "t": 86.48,
+   "text": "27 de septiembre de 1940",
+   "cps": 18
+  },
+  {
+   "t": 91.12,
+   "text": "Pacto Tripartito",
+   "cps": 18
+  },
+  {
+   "t": 114.88,
+   "text": "1 de agosto de 1941",
+   "cps": 18
+  },
+  {
+   "t": 116.086,
+   "text": "Embargode petróleo",
+   "cps": 18
+  },
+  {
+   "t": 146.28,
+   "text": "La Flota del Pacífico",
+   "cps": 18
+  },
+  {
+   "t": 176.64,
+   "text": "Un golpe devastador",
+   "cps": 18
+  },
+  {
+   "t": 186.64,
+   "text": "Noviembre de 1940",
+   "cps": 18
+  },
+  {
+   "t": 198.56,
+   "text": "Tarento",
+   "cps": 18
+  },
+  {
+   "t": 220.48,
+   "text": "26 de noviembre de 1941",
+   "cps": 18
+  },
+  {
+   "t": 228.8,
+   "text": "6 portaaviones",
+   "cps": 18
+  },
+  {
+   "t": 240,
+   "text": "12 días de navegación",
+   "cps": 18
+  },
+  {
+   "t": 264.8,
+   "text": "El código, descifrado",
+   "cps": 18
+  },
+  {
+   "t": 275.12,
+   "text": "27 de noviembre de 1941",
+   "cps": 18
+  },
+  {
+   "t": 282.56,
+   "text": "«Aviso de guerra»",
+   "cps": 18
+  },
+  {
+   "t": 300.08,
+   "text": "Miedo al sabotaje",
+   "cps": 18
+  },
+  {
+   "t": 313.76,
+   "text": "7 de diciembre · 6:00",
+   "cps": 18
+  },
+  {
+   "t": 323.32,
+   "text": "Primera oleada",
+   "cps": 18
+  },
+  {
+   "t": 339.04,
+   "text": "Un minisubmarino hundido",
+   "cps": 18
+  },
+  {
+   "t": 369.6,
+   "text": "Una mañana de domingo",
+   "cps": 18
+  },
+  {
+   "t": 395.2,
+   "text": "«Tora, tora, tora»",
+   "cps": 18
+  },
+  {
+   "t": 404.16,
+   "text": "Los aeródromos",
+   "cps": 18
+  },
+  {
+   "t": 432.32,
+   "text": "USS Oklahoma",
+   "cps": 18
+  },
+  {
+   "t": 447.83,
+   "text": "≈ 8:10",
+   "cps": 18
+  },
+  {
+   "t": 451.68,
+   "text": "USS Arizona",
+   "cps": 18
+  },
+  {
+   "t": 464,
+   "text": "Casi la mitad de los muertos",
+   "cps": 18
+  },
+  {
+   "t": 500.88,
+   "text": "8:40",
+   "cps": 18
+  },
+  {
+   "t": 502.36,
+   "text": "Segunda oleada · 167",
+   "cps": 18
+  },
+  {
+   "t": 527.12,
+   "text": "Malasia · Filipinas · Hong Kong",
+   "cps": 18
+  },
+  {
+   "t": 570.48,
+   "text": "Faltaba lo más importante",
+   "cps": 18
+  },
+  {
+   "t": 572.24,
+   "text": "Los portaaviones, fuera",
+   "cps": 18
+  },
+  {
+   "t": 621.76,
+   "text": "Entregada casi una hora después",
+   "cps": 18
+  },
+  {
+   "t": 624.19,
+   "text": "«Traición»",
+   "cps": 18
+  },
+  {
+   "t": 635,
+   "text": "8 de diciembre de 1941",
+   "cps": 18
+  },
+  {
+   "t": 656.16,
+   "text": "Jeannette Rankin",
+   "cps": 18
+  },
+  {
+   "t": 668.72,
+   "text": "Colas para alistarse",
+   "cps": 18
+  },
+  {
+   "t": 680.19,
+   "text": "11 de diciembre de 1941",
+   "cps": 18
+  },
+  {
+   "t": 686.48,
+   "text": "Hitler declara la guerraa Estados Unidos",
+   "cps": 18
+  },
+  {
+   "t": 707.08,
+   "text": "Contra la mayorpotencia industrial",
+   "cps": 18
+  },
+  {
+   "t": 715.92,
+   "text": "Guerra mundial",
+   "cps": 18
+  },
+  {
+   "t": 755.28,
+   "text": "Febrero de 1942 · Orden 9066",
+   "cps": 18
+  },
+  {
+   "t": 768.96,
+   "text": "Familias tras las alambradas",
+   "cps": 18
+  },
+  {
+   "t": 794.96,
+   "text": "Abril de 1943: derribado",
+   "cps": 18
+  },
+  {
+   "t": 806.11,
+   "text": "«Roosevelt lo sabía»",
+   "cps": 18
+  },
+  {
+   "t": 825.36,
+   "text": "Destituidos",
+   "cps": 18
+  },
+  {
+   "t": 840.64,
+   "text": "El memorial del Arizona",
+   "cps": 18
+  },
+  {
+   "t": 868.32,
+   "text": "Nadie las juntó",
+   "cps": 18
+  },
+  {
+   "t": 879.15,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 880.189,
+   "text": "Wannsee",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
