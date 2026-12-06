@@ -1,0 +1,593 @@
+{
+ "total": 926.1600000000001,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 23.19,
+   "mood": "tension"
+  },
+  {
+   "start": 23.19,
+   "end": 34.79,
+   "mood": "melancolia"
+  },
+  {
+   "start": 34.79,
+   "end": 54.15,
+   "mood": "inquietud"
+  },
+  {
+   "start": 54.15,
+   "end": 68.63,
+   "mood": "tension"
+  },
+  {
+   "start": 68.63,
+   "end": 88.15,
+   "mood": "inquietud"
+  },
+  {
+   "start": 88.15,
+   "end": 106.23,
+   "mood": "inquietud"
+  },
+  {
+   "start": 106.23,
+   "end": 121.27,
+   "mood": "tension"
+  },
+  {
+   "start": 121.27,
+   "end": 135.91,
+   "mood": "tension"
+  },
+  {
+   "start": 135.91,
+   "end": 155.83,
+   "mood": "inquietud"
+  },
+  {
+   "start": 155.83,
+   "end": 169.91,
+   "mood": "tension"
+  },
+  {
+   "start": 169.91,
+   "end": 185.67,
+   "mood": "tension"
+  },
+  {
+   "start": 185.67,
+   "end": 203.91,
+   "mood": "melancolia"
+  },
+  {
+   "start": 203.91,
+   "end": 222.47,
+   "mood": "melancolia"
+  },
+  {
+   "start": 222.47,
+   "end": 237.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 237.99,
+   "end": 255.11,
+   "mood": "inquietud"
+  },
+  {
+   "start": 255.11,
+   "end": 268.63,
+   "mood": "inquietud"
+  },
+  {
+   "start": 268.63,
+   "end": 288.23,
+   "mood": "melancolia"
+  },
+  {
+   "start": 288.23,
+   "end": 305.83,
+   "mood": "inquietud"
+  },
+  {
+   "start": 305.83,
+   "end": 323.19,
+   "mood": "tension"
+  },
+  {
+   "start": 323.19,
+   "end": 339.91,
+   "mood": "melancolia"
+  },
+  {
+   "start": 339.91,
+   "end": 354.15,
+   "mood": "tension"
+  },
+  {
+   "start": 354.15,
+   "end": 367.75,
+   "mood": "inquietud"
+  },
+  {
+   "start": 367.75,
+   "end": 387.35,
+   "mood": "melancolia"
+  },
+  {
+   "start": 387.35,
+   "end": 397.59,
+   "mood": "melancolia"
+  },
+  {
+   "start": 397.59,
+   "end": 421.99,
+   "mood": "melancolia"
+  },
+  {
+   "start": 421.99,
+   "end": 443.03,
+   "mood": "melancolia"
+  },
+  {
+   "start": 443.03,
+   "end": 460.07,
+   "mood": "tension"
+  },
+  {
+   "start": 460.07,
+   "end": 477.11,
+   "mood": "tension"
+  },
+  {
+   "start": 477.11,
+   "end": 490.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 490.87,
+   "end": 508.07,
+   "mood": "tension"
+  },
+  {
+   "start": 508.07,
+   "end": 519.75,
+   "mood": "inquietud"
+  },
+  {
+   "start": 519.75,
+   "end": 533.99,
+   "mood": "tension"
+  },
+  {
+   "start": 533.99,
+   "end": 549.67,
+   "mood": "tension"
+  },
+  {
+   "start": 549.67,
+   "end": 565.91,
+   "mood": "melancolia"
+  },
+  {
+   "start": 565.91,
+   "end": 578.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 578.71,
+   "end": 592.39,
+   "mood": "tension"
+  },
+  {
+   "start": 592.39,
+   "end": 607.67,
+   "mood": "melancolia"
+  },
+  {
+   "start": 607.67,
+   "end": 622.55,
+   "mood": "inquietud"
+  },
+  {
+   "start": 622.55,
+   "end": 638.15,
+   "mood": "melancolia"
+  },
+  {
+   "start": 638.15,
+   "end": 654.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 654.71,
+   "end": 673.03,
+   "mood": "inquietud"
+  },
+  {
+   "start": 673.03,
+   "end": 691.99,
+   "mood": "tension"
+  },
+  {
+   "start": 691.99,
+   "end": 712.15,
+   "mood": "melancolia"
+  },
+  {
+   "start": 712.15,
+   "end": 731.67,
+   "mood": "melancolia"
+  },
+  {
+   "start": 731.67,
+   "end": 748.63,
+   "mood": "inquietud"
+  },
+  {
+   "start": 748.63,
+   "end": 768.47,
+   "mood": "inquietud"
+  },
+  {
+   "start": 768.47,
+   "end": 785.11,
+   "mood": "melancolia"
+  },
+  {
+   "start": 785.11,
+   "end": 804.63,
+   "mood": "melancolia"
+  },
+  {
+   "start": 804.63,
+   "end": 822.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 822.79,
+   "end": 837.11,
+   "mood": "inquietud"
+  },
+  {
+   "start": 837.11,
+   "end": 851.27,
+   "mood": "melancolia"
+  },
+  {
+   "start": 851.27,
+   "end": 868.95,
+   "mood": "melancolia"
+  },
+  {
+   "start": 868.95,
+   "end": 883.75,
+   "mood": "melancolia"
+  },
+  {
+   "start": 883.75,
+   "end": 898.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 898.31,
+   "end": 905.51,
+   "mood": "melancolia"
+  },
+  {
+   "start": 905.51,
+   "end": 926.16,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "19 de abril de 1943 · Varsovia",
+   "cps": 18
+  },
+  {
+   "t": 20.96,
+   "text": "Y aun así disparan",
+   "cps": 18
+  },
+  {
+   "t": 23.59,
+   "text": "Capítulo 14",
+   "cps": 18
+  },
+  {
+   "t": 33.2,
+   "text": "Los que no tenían nada que perder",
+   "cps": 18
+  },
+  {
+   "t": 54.4,
+   "text": "Septiembre de 1939",
+   "cps": 18
+  },
+  {
+   "t": 60.92,
+   "text": "Varsovia bajo las bombas",
+   "cps": 18
+  },
+  {
+   "t": 88.4,
+   "text": "Octubre de 1940",
+   "cps": 18
+  },
+  {
+   "t": 93.24,
+   "text": "El «barrio judío»",
+   "cps": 18
+  },
+  {
+   "t": 106.48,
+   "text": "Noviembre de 1940",
+   "cps": 18
+  },
+  {
+   "t": 111.04,
+   "text": "El muro",
+   "cps": 18
+  },
+  {
+   "t": 133.92,
+   "text": "7-8 personas por habitación",
+   "cps": 18
+  },
+  {
+   "t": 145.44,
+   "text": "El puente de madera",
+   "cps": 18
+  },
+  {
+   "t": 157.6,
+   "text": "El hambre como arma",
+   "cps": 18
+  },
+  {
+   "t": 175.28,
+   "text": "Los contrabandistas eran niños",
+   "cps": 18
+  },
+  {
+   "t": 208.2,
+   "text": "Estudiaron su propia hambre",
+   "cps": 18
+  },
+  {
+   "t": 236.08,
+   "text": "Resistir sin armas",
+   "cps": 18
+  },
+  {
+   "t": 238.59,
+   "text": "Emanuel Ringelblum",
+   "cps": 18
+  },
+  {
+   "t": 262.16,
+   "text": "Wladyslaw Szpilman",
+   "cps": 18
+  },
+  {
+   "t": 276.72,
+   "text": "Encontrado en 1946 y 1950",
+   "cps": 18
+  },
+  {
+   "t": 288.83,
+   "text": "El Judenrat",
+   "cps": 18
+  },
+  {
+   "t": 306.08,
+   "text": "22 de julio de 1942",
+   "cps": 18
+  },
+  {
+   "t": 319.36,
+   "text": "La Umschlagplatz",
+   "cps": 18
+  },
+  {
+   "t": 323.44,
+   "text": "23 de julio de 1942",
+   "cps": 18
+  },
+  {
+   "t": 332.8,
+   "text": "Se quita la vida",
+   "cps": 18
+  },
+  {
+   "t": 343.76,
+   "text": "Destino: Treblinka",
+   "cps": 18
+  },
+  {
+   "t": 370.4,
+   "text": "Se negó",
+   "cps": 18
+  },
+  {
+   "t": 396,
+   "text": "Ninguno volvió",
+   "cps": 18
+  },
+  {
+   "t": 420.24,
+   "text": "Le ayuda Wilm Hosenfeld",
+   "cps": 18
+  },
+  {
+   "t": 423.56,
+   "text": "22 de julio – 21 de septiembre de 1942",
+   "cps": 18
+  },
+  {
+   "t": 458.24,
+   "text": "Morir luchando",
+   "cps": 18
+  },
+  {
+   "t": 460.32,
+   "text": "28 de julio de 1942",
+   "cps": 18
+  },
+  {
+   "t": 468.32,
+   "text": "Mordejai Anielewicz",
+   "cps": 18
+  },
+  {
+   "t": 488.4,
+   "text": "Granadas caseras · molotov",
+   "cps": 18
+  },
+  {
+   "t": 491.12,
+   "text": "18 de enero de 1943",
+   "cps": 18
+  },
+  {
+   "t": 499.64,
+   "text": "Primeros disparos",
+   "cps": 18
+  },
+  {
+   "t": 510,
+   "text": "Una victoria moral",
+   "cps": 18
+  },
+  {
+   "t": 526.16,
+   "text": "Jürgen Stroop",
+   "cps": 18
+  },
+  {
+   "t": 527.76,
+   "text": "19 de abril de 1943 · amanecer",
+   "cps": 18
+  },
+  {
+   "t": 541.44,
+   "text": "Los alemanes se retiran",
+   "cps": 18
+  },
+  {
+   "t": 549.92,
+   "text": "23 de abril de 1943",
+   "cps": 18
+  },
+  {
+   "t": 583.96,
+   "text": "Quemar el gueto",
+   "cps": 18
+  },
+  {
+   "t": 633.76,
+   "text": "Nunca se supo quién era",
+   "cps": 18
+  },
+  {
+   "t": 642.08,
+   "text": "Mila 18",
+   "cps": 18
+  },
+  {
+   "t": 644.12,
+   "text": "8 de mayo de 1943",
+   "cps": 18
+  },
+  {
+   "t": 668.48,
+   "text": "Marek Edelman",
+   "cps": 18
+  },
+  {
+   "t": 673.28,
+   "text": "16 de mayo de 1943",
+   "cps": 18
+  },
+  {
+   "t": 680.8,
+   "text": "Vuelan la Gran Sinagoga",
+   "cps": 18
+  },
+  {
+   "t": 717.36,
+   "text": "Noviembre de 1943",
+   "cps": 18
+  },
+  {
+   "t": 748.88,
+   "text": "Diciembre de 1942 · Zegota",
+   "cps": 18
+  },
+  {
+   "t": 759.52,
+   "text": "Irena Sendler",
+   "cps": 18
+  },
+  {
+   "t": 785.36,
+   "text": "Emanuel Ringelblum",
+   "cps": 18
+  },
+  {
+   "t": 795.68,
+   "text": "Marzo de 1944",
+   "cps": 18
+  },
+  {
+   "t": 806.04,
+   "text": "Agosto de 1944",
+   "cps": 18
+  },
+  {
+   "t": 810.12,
+   "text": "Varsovia se levanta",
+   "cps": 18
+  },
+  {
+   "t": 823.04,
+   "text": "Jürgen Stroop",
+   "cps": 18
+  },
+  {
+   "t": 837.36,
+   "text": "Marek Edelman",
+   "cps": 18
+  },
+  {
+   "t": 851.52,
+   "text": "7 de diciembre de 1970",
+   "cps": 18
+  },
+  {
+   "t": 856.8,
+   "text": "Willy Brandt",
+   "cps": 18
+  },
+  {
+   "t": 894.76,
+   "text": "Eligieron cómo terminar",
+   "cps": 18
+  },
+  {
+   "t": 905.71,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 906.749,
+   "text": "Kursk",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
