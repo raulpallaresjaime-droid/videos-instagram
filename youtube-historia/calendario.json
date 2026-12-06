@@ -107,8 +107,10 @@
       "hora": "16:00",
       "episodio": 10,
       "tema": "Pearl Harbor: el día que Estados Unidos entró en la guerra",
-      "estado": "pendiente",
-      "titulo": "Pearl Harbor: el ataque que Estados Unidos no vio venir"
+      "estado": "programado",
+      "titulo": "Pearl Harbor: el ataque que Estados Unidos no vio venir",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6246098829304574458",
+      "borrador": true
     },
     {
       "fecha": "2027-01-05",
