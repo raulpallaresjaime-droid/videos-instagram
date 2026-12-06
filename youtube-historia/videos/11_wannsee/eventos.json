@@ -1,0 +1,568 @@
+{
+ "total": 973.8399999999999,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 21.35,
+   "mood": "tension"
+  },
+  {
+   "start": 21.35,
+   "end": 35.51,
+   "mood": "melancolia"
+  },
+  {
+   "start": 35.51,
+   "end": 55.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 55.99,
+   "end": 72.07,
+   "mood": "inquietud"
+  },
+  {
+   "start": 72.07,
+   "end": 94.95,
+   "mood": "inquietud"
+  },
+  {
+   "start": 94.95,
+   "end": 116.15,
+   "mood": "tension"
+  },
+  {
+   "start": 116.15,
+   "end": 139.43,
+   "mood": "melancolia"
+  },
+  {
+   "start": 139.43,
+   "end": 161.11,
+   "mood": "tension"
+  },
+  {
+   "start": 161.11,
+   "end": 179.03,
+   "mood": "melancolia"
+  },
+  {
+   "start": 179.03,
+   "end": 196.23,
+   "mood": "inquietud"
+  },
+  {
+   "start": 196.23,
+   "end": 215.27,
+   "mood": "tension"
+  },
+  {
+   "start": 215.27,
+   "end": 234.95,
+   "mood": "tension"
+  },
+  {
+   "start": 234.95,
+   "end": 255.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 255.91,
+   "end": 274.39,
+   "mood": "inquietud"
+  },
+  {
+   "start": 274.39,
+   "end": 295.59,
+   "mood": "tension"
+  },
+  {
+   "start": 295.59,
+   "end": 314.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 314.87,
+   "end": 331.19,
+   "mood": "inquietud"
+  },
+  {
+   "start": 331.19,
+   "end": 344.79,
+   "mood": "tension"
+  },
+  {
+   "start": 344.79,
+   "end": 367.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 367.99,
+   "end": 388.39,
+   "mood": "inquietud"
+  },
+  {
+   "start": 388.39,
+   "end": 405.83,
+   "mood": "tension"
+  },
+  {
+   "start": 405.83,
+   "end": 426.47,
+   "mood": "tension"
+  },
+  {
+   "start": 426.47,
+   "end": 439.35,
+   "mood": "tension"
+  },
+  {
+   "start": 439.35,
+   "end": 461.35,
+   "mood": "inquietud"
+  },
+  {
+   "start": 461.35,
+   "end": 479.11,
+   "mood": "tension"
+  },
+  {
+   "start": 479.11,
+   "end": 502.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 502.31,
+   "end": 521.75,
+   "mood": "melancolia"
+  },
+  {
+   "start": 521.75,
+   "end": 537.51,
+   "mood": "tension"
+  },
+  {
+   "start": 537.51,
+   "end": 553.59,
+   "mood": "tension"
+  },
+  {
+   "start": 553.59,
+   "end": 567.27,
+   "mood": "inquietud"
+  },
+  {
+   "start": 567.27,
+   "end": 587.67,
+   "mood": "inquietud"
+  },
+  {
+   "start": 587.67,
+   "end": 604.15,
+   "mood": "melancolia"
+  },
+  {
+   "start": 604.15,
+   "end": 621.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 621.99,
+   "end": 637.35,
+   "mood": "tension"
+  },
+  {
+   "start": 637.35,
+   "end": 654.87,
+   "mood": "tension"
+  },
+  {
+   "start": 654.87,
+   "end": 671.51,
+   "mood": "melancolia"
+  },
+  {
+   "start": 671.51,
+   "end": 684.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 684.79,
+   "end": 703.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 703.91,
+   "end": 721.67,
+   "mood": "inquietud"
+  },
+  {
+   "start": 721.67,
+   "end": 742.95,
+   "mood": "tension"
+  },
+  {
+   "start": 742.95,
+   "end": 762.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 762.31,
+   "end": 778.63,
+   "mood": "tension"
+  },
+  {
+   "start": 778.63,
+   "end": 793.35,
+   "mood": "melancolia"
+  },
+  {
+   "start": 793.35,
+   "end": 809.03,
+   "mood": "tension"
+  },
+  {
+   "start": 809.03,
+   "end": 828.95,
+   "mood": "melancolia"
+  },
+  {
+   "start": 828.95,
+   "end": 855.03,
+   "mood": "inquietud"
+  },
+  {
+   "start": 855.03,
+   "end": 875.43,
+   "mood": "inquietud"
+  },
+  {
+   "start": 875.43,
+   "end": 891.99,
+   "mood": "tension"
+  },
+  {
+   "start": 891.99,
+   "end": 908.55,
+   "mood": "melancolia"
+  },
+  {
+   "start": 908.55,
+   "end": 925.75,
+   "mood": "melancolia"
+  },
+  {
+   "start": 925.75,
+   "end": 942.23,
+   "mood": "melancolia"
+  },
+  {
+   "start": 942.23,
+   "end": 953.27,
+   "mood": "melancolia"
+  },
+  {
+   "start": 953.27,
+   "end": 973.84,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "20 de enero de 1942 · Berlín",
+   "cps": 18
+  },
+  {
+   "t": 19.2,
+   "text": "11.000.000 de personas",
+   "cps": 18
+  },
+  {
+   "t": 21.75,
+   "text": "Capítulo 11",
+   "cps": 18
+  },
+  {
+   "t": 33.64,
+   "text": "La reunión que organizó el Holocausto",
+   "cps": 18
+  },
+  {
+   "t": 36.96,
+   "text": "1914 · Villa Marlier",
+   "cps": 18
+  },
+  {
+   "t": 42.76,
+   "text": "Jardines hasta el lago",
+   "cps": 18
+  },
+  {
+   "t": 67.28,
+   "text": "Ya había empezado",
+   "cps": 18
+  },
+  {
+   "t": 82.8,
+   "text": "1940",
+   "cps": 18
+  },
+  {
+   "t": 87.36,
+   "text": "Plan Madagascar",
+   "cps": 18
+  },
+  {
+   "t": 95.2,
+   "text": "Verano de 1941",
+   "cps": 18
+  },
+  {
+   "t": 104.8,
+   "text": "Einsatzgruppen",
+   "cps": 18
+  },
+  {
+   "t": 121.84,
+   "text": "29-30 de septiembre de 1941",
+   "cps": 18
+  },
+  {
+   "t": 120.56,
+   "text": "Babi Yar · Kiev",
+   "cps": 18
+  },
+  {
+   "t": 149.12,
+   "text": "8 de diciembre de 1941",
+   "cps": 18
+  },
+  {
+   "t": 153.12,
+   "text": "Chelmno",
+   "cps": 18
+  },
+  {
+   "t": 162.48,
+   "text": "Desde octubre de 1941",
+   "cps": 18
+  },
+  {
+   "t": 165.2,
+   "text": "Trenes hacia el este",
+   "cps": 18
+  },
+  {
+   "t": 196.48,
+   "text": "31 de julio de 1941",
+   "cps": 18
+  },
+  {
+   "t": 235.55,
+   "text": "1931",
+   "cps": 18
+  },
+  {
+   "t": 253.08,
+   "text": "Jefe de la policía del Reich",
+   "cps": 18
+  },
+  {
+   "t": 262.56,
+   "text": "9 de diciembre de 1941",
+   "cps": 18
+  },
+  {
+   "t": 264.56,
+   "text": "Aplazada",
+   "cps": 18
+  },
+  {
+   "t": 274.99,
+   "text": "12 de diciembre de 1941",
+   "cps": 18
+  },
+  {
+   "t": 280.64,
+   "text": "Hitler habla",
+   "cps": 18
+  },
+  {
+   "t": 295.79,
+   "text": "20 de enero de 1942",
+   "cps": 18
+  },
+  {
+   "t": 324.72,
+   "text": "Doctores en Derecho",
+   "cps": 18
+  },
+  {
+   "t": 354.32,
+   "text": "1932 · entra en las SS",
+   "cps": 18
+  },
+  {
+   "t": 359.52,
+   "text": "Viena, 1938",
+   "cps": 18
+  },
+  {
+   "t": 396.8,
+   "text": "«Evacuación»",
+   "cps": 18
+  },
+  {
+   "t": 455.92,
+   "text": "España · 6.000",
+   "cps": 18
+  },
+  {
+   "t": 482.32,
+   "text": "Salónica",
+   "cps": 18
+  },
+  {
+   "t": 490.96,
+   "text": "Marzo-agosto de 1943",
+   "cps": 18
+  },
+  {
+   "t": 505.2,
+   "text": "Budapest · 1944",
+   "cps": 18
+  },
+  {
+   "t": 509.6,
+   "text": "Ángel Sanz Briz",
+   "cps": 18
+  },
+  {
+   "t": 549.76,
+   "text": "Nadie escribió «matar»",
+   "cps": 18
+  },
+  {
+   "t": 553.84,
+   "text": "1961 · Jerusalén",
+   "cps": 18
+  },
+  {
+   "t": 559.36,
+   "text": "«Se habló sin rodeos»",
+   "cps": 18
+  },
+  {
+   "t": 581.16,
+   "text": "Theresienstadt",
+   "cps": 18
+  },
+  {
+   "t": 610.76,
+   "text": "Los «mestizos»",
+   "cps": 18
+  },
+  {
+   "t": 630,
+   "text": "«Esterilizarlos»",
+   "cps": 18
+  },
+  {
+   "t": 653.44,
+   "text": "«Cuanto antes»",
+   "cps": 18
+  },
+  {
+   "t": 655.12,
+   "text": "Unos 90 minutos",
+   "cps": 18
+  },
+  {
+   "t": 672.32,
+   "text": "El acta",
+   "cps": 18
+  },
+  {
+   "t": 692.8,
+   "text": "1947 · encontrada",
+   "cps": 18
+  },
+  {
+   "t": 705.52,
+   "text": "Robert Kempner",
+   "cps": 18
+  },
+  {
+   "t": 713.76,
+   "text": "1948 · Núremberg",
+   "cps": 18
+  },
+  {
+   "t": 744.32,
+   "text": "Auschwitz",
+   "cps": 18
+  },
+  {
+   "t": 763.68,
+   "text": "Se cobraba el billete",
+   "cps": 18
+  },
+  {
+   "t": 793.95,
+   "text": "27 de mayo de 1942 · Praga",
+   "cps": 18
+  },
+  {
+   "t": 804.48,
+   "text": "Atentado",
+   "cps": 18
+  },
+  {
+   "t": 812.76,
+   "text": "Lidice",
+   "cps": 18
+  },
+  {
+   "t": 862.16,
+   "text": "Gerhard Klopfer",
+   "cps": 18
+  },
+  {
+   "t": 881.92,
+   "text": "Mayo de 1960 · capturado",
+   "cps": 18
+  },
+  {
+   "t": 906.4,
+   "text": "La banalidaddel mal",
+   "cps": 18
+  },
+  {
+   "t": 911.76,
+   "text": "20 de enero de 1992",
+   "cps": 18
+  },
+  {
+   "t": 917.4,
+   "text": "Museo y lugar de memoria",
+   "cps": 18
+  },
+  {
+   "t": 938.24,
+   "text": "Los trenes, a su hora",
+   "cps": 18
+  },
+  {
+   "t": 953.47,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 954.509,
+   "text": "Midway",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
