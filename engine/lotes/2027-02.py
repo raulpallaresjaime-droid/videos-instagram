@@ -379,7 +379,7 @@ guardar("2027-02-28_nadie_buffett-despues-50", "nadie", NADIE, "Buffett hizo cas
 ], """
 Buffett compró su primera acción con 11 años… y aun así casi toda su fortuna llegó después de los 50 😳
 
-Según Morgan Housel, en «La psicología del dinero», de unos 84.500 millones de dólares, unos 84.200 los ganó después de cumplir 50. Su habilidad es invertir, pero su secreto es el tiempo.
+Según Morgan Housel, en «La psicología del dinero», de unos 84.500 millones de dólares, unos 84.200 los ganó después de cumplir 50. Su habilidad era invertir, pero su secreto fue el tiempo.
 
 Con el interés compuesto, lo grande siempre llega al final. Lo que más importa no es cuánto ganas cada año, sino cuántos años aguantas.
 
