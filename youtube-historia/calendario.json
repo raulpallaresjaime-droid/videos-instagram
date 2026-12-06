@@ -119,8 +119,10 @@
       "carpeta": "11_wannsee",
       "tema": "Conferencia de Wannsee",
       "titulo": "Wannsee: la reunión de 90 minutos que organizó el Holocausto",
-      "estado": "pendiente",
-      "aprobado_por_raul": "2026-11-29"
+      "estado": "programado",
+      "aprobado_por_raul": "2026-11-29",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5444436765720854828",
+      "borrador": true
     },
     {
       "fecha": "2027-01-07",
