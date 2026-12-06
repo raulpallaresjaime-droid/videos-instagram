@@ -1,0 +1,593 @@
+{
+ "total": 858.9599999999999,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 20.07,
+   "mood": "tension"
+  },
+  {
+   "start": 20.07,
+   "end": 34.23,
+   "mood": "melancolia"
+  },
+  {
+   "start": 34.23,
+   "end": 49.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 49.99,
+   "end": 68.63,
+   "mood": "inquietud"
+  },
+  {
+   "start": 68.63,
+   "end": 87.11,
+   "mood": "inquietud"
+  },
+  {
+   "start": 87.11,
+   "end": 110.79,
+   "mood": "melancolia"
+  },
+  {
+   "start": 110.79,
+   "end": 123.75,
+   "mood": "inquietud"
+  },
+  {
+   "start": 123.75,
+   "end": 135.27,
+   "mood": "tension"
+  },
+  {
+   "start": 135.27,
+   "end": 151.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 151.91,
+   "end": 165.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 165.59,
+   "end": 181.27,
+   "mood": "tension"
+  },
+  {
+   "start": 181.27,
+   "end": 197.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 197.51,
+   "end": 213.59,
+   "mood": "tension"
+  },
+  {
+   "start": 213.59,
+   "end": 227.67,
+   "mood": "tension"
+  },
+  {
+   "start": 227.67,
+   "end": 242.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 242.87,
+   "end": 258.71,
+   "mood": "tension"
+  },
+  {
+   "start": 258.71,
+   "end": 277.83,
+   "mood": "tension"
+  },
+  {
+   "start": 277.83,
+   "end": 292.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 292.87,
+   "end": 307.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 307.59,
+   "end": 325.19,
+   "mood": "inquietud"
+  },
+  {
+   "start": 325.19,
+   "end": 340.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 340.87,
+   "end": 358.39,
+   "mood": "tension"
+  },
+  {
+   "start": 358.39,
+   "end": 376.07,
+   "mood": "tension"
+  },
+  {
+   "start": 376.07,
+   "end": 390.39,
+   "mood": "tension"
+  },
+  {
+   "start": 390.39,
+   "end": 402.95,
+   "mood": "inquietud"
+  },
+  {
+   "start": 402.95,
+   "end": 416.47,
+   "mood": "tension"
+  },
+  {
+   "start": 416.47,
+   "end": 435.71,
+   "mood": "tension"
+  },
+  {
+   "start": 435.71,
+   "end": 451.27,
+   "mood": "tension"
+  },
+  {
+   "start": 451.27,
+   "end": 466.31,
+   "mood": "tension"
+  },
+  {
+   "start": 466.31,
+   "end": 481.35,
+   "mood": "tension"
+  },
+  {
+   "start": 481.35,
+   "end": 494.39,
+   "mood": "inquietud"
+  },
+  {
+   "start": 494.39,
+   "end": 512.07,
+   "mood": "tension"
+  },
+  {
+   "start": 512.07,
+   "end": 525.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 525.99,
+   "end": 538.31,
+   "mood": "inquietud"
+  },
+  {
+   "start": 538.31,
+   "end": 554.23,
+   "mood": "inquietud"
+  },
+  {
+   "start": 554.23,
+   "end": 567.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 567.99,
+   "end": 582.63,
+   "mood": "tension"
+  },
+  {
+   "start": 582.63,
+   "end": 597.11,
+   "mood": "inquietud"
+  },
+  {
+   "start": 597.11,
+   "end": 608.31,
+   "mood": "inquietud"
+  },
+  {
+   "start": 608.31,
+   "end": 621.51,
+   "mood": "melancolia"
+  },
+  {
+   "start": 621.51,
+   "end": 639.99,
+   "mood": "tension"
+  },
+  {
+   "start": 639.99,
+   "end": 654.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 654.87,
+   "end": 667.43,
+   "mood": "melancolia"
+  },
+  {
+   "start": 667.43,
+   "end": 679.99,
+   "mood": "tension"
+  },
+  {
+   "start": 679.99,
+   "end": 691.15,
+   "mood": "tension"
+  },
+  {
+   "start": 691.15,
+   "end": 705.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 705.59,
+   "end": 720.47,
+   "mood": "melancolia"
+  },
+  {
+   "start": 720.47,
+   "end": 735.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 735.51,
+   "end": 748.55,
+   "mood": "melancolia"
+  },
+  {
+   "start": 748.55,
+   "end": 763.03,
+   "mood": "melancolia"
+  },
+  {
+   "start": 763.03,
+   "end": 779.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 779.99,
+   "end": 799.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 799.91,
+   "end": 815.59,
+   "mood": "melancolia"
+  },
+  {
+   "start": 815.59,
+   "end": 830.23,
+   "mood": "melancolia"
+  },
+  {
+   "start": 830.23,
+   "end": 838.95,
+   "mood": "melancolia"
+  },
+  {
+   "start": 838.95,
+   "end": 858.96,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "5 de julio de 1943 · madrugada",
+   "cps": 18
+  },
+  {
+   "t": 16.32,
+   "text": "Los estaban esperando",
+   "cps": 18
+  },
+  {
+   "t": 20.47,
+   "text": "Capítulo 15",
+   "cps": 18
+  },
+  {
+   "t": 32.04,
+   "text": "La última ofensiva de Hitler en el este",
+   "cps": 18
+  },
+  {
+   "t": 36.48,
+   "text": "Febrero de 1943",
+   "cps": 18
+  },
+  {
+   "t": 39.2,
+   "text": "Stalingrado",
+   "cps": 18
+  },
+  {
+   "t": 50.59,
+   "text": "Erich von Manstein",
+   "cps": 18
+  },
+  {
+   "t": 80.88,
+   "text": "Norte + sur = cerco",
+   "cps": 18
+  },
+  {
+   "t": 87.36,
+   "text": "La ciudad de Kursk",
+   "cps": 18
+  },
+  {
+   "t": 94.56,
+   "text": "Liberada en febrero de 1943",
+   "cps": 18
+  },
+  {
+   "t": 113.28,
+   "text": "En mayo",
+   "cps": 18
+  },
+  {
+   "t": 127.76,
+   "text": "15 de abril de 1943",
+   "cps": 18
+  },
+  {
+   "t": 139.44,
+   "text": "Panther · Tiger",
+   "cps": 18
+  },
+  {
+   "t": 150.6,
+   "text": "5 de julio",
+   "cps": 18
+  },
+  {
+   "t": 152.8,
+   "text": "Heinz Guderian",
+   "cps": 18
+  },
+  {
+   "t": 167.52,
+   "text": "Un regalo para el enemigo",
+   "cps": 18
+  },
+  {
+   "t": 187.52,
+   "text": "John Cairncross",
+   "cps": 18
+  },
+  {
+   "t": 202.4,
+   "text": "Zhúkov · Vasilevski",
+   "cps": 18
+  },
+  {
+   "t": 238.76,
+   "text": "Civiles con palas",
+   "cps": 18
+  },
+  {
+   "t": 245.76,
+   "text": "Los partisanos",
+   "cps": 18
+  },
+  {
+   "t": 281.04,
+   "text": "Tiger",
+   "cps": 18
+  },
+  {
+   "t": 288.84,
+   "text": "Panther",
+   "cps": 18
+  },
+  {
+   "t": 309.68,
+   "text": "T-34",
+   "cps": 18
+  },
+  {
+   "t": 320.16,
+   "text": "Il-2 Shturmovik",
+   "cps": 18
+  },
+  {
+   "t": 333.12,
+   "text": "Stuka con cañones",
+   "cps": 18
+  },
+  {
+   "t": 341.6,
+   "text": "5 de julio de 1943",
+   "cps": 18
+  },
+  {
+   "t": 356.16,
+   "text": "Ataque por el norte y por el sur",
+   "cps": 18
+  },
+  {
+   "t": 374.08,
+   "text": "≈ 10 km en una semana",
+   "cps": 18
+  },
+  {
+   "t": 392.72,
+   "text": "Ferdinand",
+   "cps": 18
+  },
+  {
+   "t": 406.04,
+   "text": "Ponyri",
+   "cps": 18
+  },
+  {
+   "t": 427.68,
+   "text": "≈ 30-35 km",
+   "cps": 18
+  },
+  {
+   "t": 439.2,
+   "text": "Prójorovka",
+   "cps": 18
+  },
+  {
+   "t": 451.52,
+   "text": "12 de julio de 1943",
+   "cps": 18
+  },
+  {
+   "t": 454.32,
+   "text": "Choque de carros",
+   "cps": 18
+  },
+  {
+   "t": 472.48,
+   "text": "Su propia zanja antitanque",
+   "cps": 18
+  },
+  {
+   "t": 484.72,
+   "text": "«El mayor choque de la historia»",
+   "cps": 18
+  },
+  {
+   "t": 505.36,
+   "text": "Cientos frente a decenas",
+   "cps": 18
+  },
+  {
+   "t": 516.56,
+   "text": "Una investigación",
+   "cps": 18
+  },
+  {
+   "t": 526.6,
+   "text": "Pero cumplió su objetivo",
+   "cps": 18
+  },
+  {
+   "t": 538.56,
+   "text": "10 de julio · Sicilia",
+   "cps": 18
+  },
+  {
+   "t": 546.56,
+   "text": "13 de julio",
+   "cps": 18
+  },
+  {
+   "t": 552.08,
+   "text": "Ciudadela, suspendida",
+   "cps": 18
+  },
+  {
+   "t": 565.52,
+   "text": "Algo más peligroso",
+   "cps": 18
+  },
+  {
+   "t": 568.24,
+   "text": "12 de julio",
+   "cps": 18
+  },
+  {
+   "t": 573.2,
+   "text": "Operación Kutúzov",
+   "cps": 18
+  },
+  {
+   "t": 580.72,
+   "text": "Operación Rumiántsev",
+   "cps": 18
+  },
+  {
+   "t": 586.32,
+   "text": "5 de agosto de 1943",
+   "cps": 18
+  },
+  {
+   "t": 588.88,
+   "text": "Oriol y Bélgorod",
+   "cps": 18
+  },
+  {
+   "t": 597.36,
+   "text": "23 de agosto de 1943",
+   "cps": 18
+  },
+  {
+   "t": 598.64,
+   "text": "Járkov, liberada",
+   "cps": 18
+  },
+  {
+   "t": 608.56,
+   "text": "Un precio terrible",
+   "cps": 18
+  },
+  {
+   "t": 633.12,
+   "text": "Alemania no",
+   "cps": 18
+  },
+  {
+   "t": 644.08,
+   "text": "URSS: más del doble de carros",
+   "cps": 18
+  },
+  {
+   "t": 655.12,
+   "text": "Guderian",
+   "cps": 18
+  },
+  {
+   "t": 674.8,
+   "text": "Solo retirada",
+   "cps": 18
+  },
+  {
+   "t": 703.84,
+   "text": "Demasiados frentes",
+   "cps": 18
+  },
+  {
+   "t": 721.44,
+   "text": "Mujeres en primera línea",
+   "cps": 18
+  },
+  {
+   "t": 752,
+   "text": "Tierra quemada",
+   "cps": 18
+  },
+  {
+   "t": 801.04,
+   "text": "El campo de Prójorovka",
+   "cps": 18
+  },
+  {
+   "t": 839.15,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 840.189,
+   "text": "Mengele",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
