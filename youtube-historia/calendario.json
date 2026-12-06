@@ -131,8 +131,10 @@
       "carpeta": "12_midway",
       "tema": "Batalla de Midway",
       "titulo": "Midway: los 5 minutos que cambiaron la guerra del Pacífico",
-      "estado": "pendiente",
-      "aprobado_por_raul": "2026-11-29"
+      "estado": "programado",
+      "aprobado_por_raul": "2026-11-29",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4476180468210418683",
+      "borrador": true
     },
     {
       "fecha": "2027-01-12",
