@@ -1,0 +1,633 @@
+{
+ "total": 1141.36,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 22.39,
+   "mood": "tension"
+  },
+  {
+   "start": 22.39,
+   "end": 43.19,
+   "mood": "melancolia"
+  },
+  {
+   "start": 43.19,
+   "end": 59.51,
+   "mood": "melancolia"
+  },
+  {
+   "start": 59.51,
+   "end": 79.67,
+   "mood": "inquietud"
+  },
+  {
+   "start": 79.67,
+   "end": 107.35,
+   "mood": "inquietud"
+  },
+  {
+   "start": 107.35,
+   "end": 118.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 118.31,
+   "end": 141.03,
+   "mood": "tension"
+  },
+  {
+   "start": 141.03,
+   "end": 165.03,
+   "mood": "tension"
+  },
+  {
+   "start": 165.03,
+   "end": 183.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 183.51,
+   "end": 204.31,
+   "mood": "inquietud"
+  },
+  {
+   "start": 204.31,
+   "end": 218.47,
+   "mood": "tension"
+  },
+  {
+   "start": 218.47,
+   "end": 234.63,
+   "mood": "tension"
+  },
+  {
+   "start": 234.63,
+   "end": 263.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 263.99,
+   "end": 279.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 279.59,
+   "end": 308.55,
+   "mood": "inquietud"
+  },
+  {
+   "start": 308.55,
+   "end": 338.31,
+   "mood": "tension"
+  },
+  {
+   "start": 338.31,
+   "end": 352.71,
+   "mood": "tension"
+  },
+  {
+   "start": 352.71,
+   "end": 365.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 365.51,
+   "end": 382.31,
+   "mood": "inquietud"
+  },
+  {
+   "start": 382.31,
+   "end": 404.07,
+   "mood": "inquietud"
+  },
+  {
+   "start": 404.07,
+   "end": 434.63,
+   "mood": "inquietud"
+  },
+  {
+   "start": 434.63,
+   "end": 447.43,
+   "mood": "inquietud"
+  },
+  {
+   "start": 447.43,
+   "end": 464.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 464.71,
+   "end": 477.51,
+   "mood": "melancolia"
+  },
+  {
+   "start": 477.51,
+   "end": 497.83,
+   "mood": "tension"
+  },
+  {
+   "start": 497.83,
+   "end": 520.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 520.71,
+   "end": 552.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 552.71,
+   "end": 576.07,
+   "mood": "inquietud"
+  },
+  {
+   "start": 576.07,
+   "end": 595.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 595.59,
+   "end": 606.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 606.79,
+   "end": 620.95,
+   "mood": "inquietud"
+  },
+  {
+   "start": 620.95,
+   "end": 642.55,
+   "mood": "inquietud"
+  },
+  {
+   "start": 642.55,
+   "end": 665.27,
+   "mood": "tension"
+  },
+  {
+   "start": 665.27,
+   "end": 685.11,
+   "mood": "melancolia"
+  },
+  {
+   "start": 685.11,
+   "end": 715.35,
+   "mood": "inquietud"
+  },
+  {
+   "start": 715.35,
+   "end": 743.43,
+   "mood": "tension"
+  },
+  {
+   "start": 743.43,
+   "end": 764.31,
+   "mood": "inquietud"
+  },
+  {
+   "start": 764.31,
+   "end": 796.47,
+   "mood": "tension"
+  },
+  {
+   "start": 796.47,
+   "end": 829.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 829.51,
+   "end": 847.27,
+   "mood": "inquietud"
+  },
+  {
+   "start": 847.27,
+   "end": 872.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 872.87,
+   "end": 894.15,
+   "mood": "melancolia"
+  },
+  {
+   "start": 894.15,
+   "end": 910.23,
+   "mood": "melancolia"
+  },
+  {
+   "start": 910.23,
+   "end": 926.07,
+   "mood": "inquietud"
+  },
+  {
+   "start": 926.07,
+   "end": 943.67,
+   "mood": "inquietud"
+  },
+  {
+   "start": 943.67,
+   "end": 959.23,
+   "mood": "inquietud"
+  },
+  {
+   "start": 959.23,
+   "end": 983.03,
+   "mood": "inquietud"
+  },
+  {
+   "start": 983.03,
+   "end": 1012.31,
+   "mood": "tension"
+  },
+  {
+   "start": 1012.31,
+   "end": 1036.87,
+   "mood": "melancolia"
+  },
+  {
+   "start": 1036.87,
+   "end": 1051.83,
+   "mood": "melancolia"
+  },
+  {
+   "start": 1051.83,
+   "end": 1066.59,
+   "mood": "melancolia"
+  },
+  {
+   "start": 1066.59,
+   "end": 1083.67,
+   "mood": "inquietud"
+  },
+  {
+   "start": 1083.67,
+   "end": 1101.67,
+   "mood": "melancolia"
+  },
+  {
+   "start": 1101.67,
+   "end": 1113.59,
+   "mood": "melancolia"
+  },
+  {
+   "start": 1113.59,
+   "end": 1124.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 1124.71,
+   "end": 1141.36,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "4 de mayo de 2017",
+   "cps": 18
+  },
+  {
+   "t": 20.96,
+   "text": "Dos policías",
+   "cps": 18
+  },
+  {
+   "t": 22.69,
+   "text": "Caso 1",
+   "cps": 18
+  },
+  {
+   "t": 23.173,
+   "text": "El crimen de laGuardia Urbana",
+   "cps": 18
+  },
+  {
+   "t": 46.4,
+   "text": "Pedro Rodríguez",
+   "cps": 18
+  },
+  {
+   "t": 75.84,
+   "text": "Un triángulo sentimental",
+   "cps": 18
+  },
+  {
+   "t": 98.16,
+   "text": "Eran compañeros",
+   "cps": 18
+  },
+  {
+   "t": 113.52,
+   "text": "Fechas · lugares · hechos probados",
+   "cps": 18
+  },
+  {
+   "t": 118.51,
+   "text": "Noche del 1 al 2 de mayo de 2017",
+   "cps": 18
+  },
+  {
+   "t": 130.24,
+   "text": "Albert López estuvo en la casa",
+   "cps": 18
+  },
+  {
+   "t": 141.03,
+   "text": "Hechos probados",
+   "cps": 18
+  },
+  {
+   "t": 164.12,
+   "text": "Asesinato con alevosía",
+   "cps": 18
+  },
+  {
+   "t": 165.28,
+   "text": "Alevosía",
+   "cps": 18
+  },
+  {
+   "t": 204.56,
+   "text": "Noche del 2 al 3 de mayo",
+   "cps": 18
+  },
+  {
+   "t": 212.88,
+   "text": "Pantano de Foix",
+   "cps": 18
+  },
+  {
+   "t": 218.72,
+   "text": "4 de mayo de 2017",
+   "cps": 18
+  },
+  {
+   "t": 222.96,
+   "text": "Mossos d'Esquadra",
+   "cps": 18
+  },
+  {
+   "t": 272.68,
+   "text": "Una pregunta incómoda",
+   "cps": 18
+  },
+  {
+   "t": 303.2,
+   "text": "Juntos dibujan una historia",
+   "cps": 18
+  },
+  {
+   "t": 308.55,
+   "text": "Recreación",
+   "cps": 18
+  },
+  {
+   "t": 338.56,
+   "text": "Mediados de mayo de 2017",
+   "cps": 18
+  },
+  {
+   "t": 341.6,
+   "text": "Detenidos",
+   "cps": 18
+  },
+  {
+   "t": 358,
+   "text": "Después, cada uno señala al otro",
+   "cps": 18
+  },
+  {
+   "t": 365.51,
+   "text": "Recreación",
+   "cps": 18
+  },
+  {
+   "t": 367.8,
+   "text": "La reconstrucción",
+   "cps": 18
+  },
+  {
+   "t": 382.31,
+   "text": "Versión de Rosa Peral",
+   "cps": 18
+  },
+  {
+   "t": 404.07,
+   "text": "Versión de Albert López",
+   "cps": 18
+  },
+  {
+   "t": 435.23,
+   "text": "Dos versiones incompatibles",
+   "cps": 18
+  },
+  {
+   "t": 447.63,
+   "text": "2017-2020",
+   "cps": 18
+  },
+  {
+   "t": 458.48,
+   "text": "En todas las televisiones",
+   "cps": 18
+  },
+  {
+   "t": 465.31,
+   "text": "El ruido",
+   "cps": 18
+  },
+  {
+   "t": 478.11,
+   "text": "3 de febrero de 2020",
+   "cps": 18
+  },
+  {
+   "t": 482.96,
+   "text": "Jurado popular",
+   "cps": 18
+  },
+  {
+   "t": 521.31,
+   "text": "Segunda sesión",
+   "cps": 18
+  },
+  {
+   "t": 536.96,
+   "text": "Testimonio de referencia",
+   "cps": 18
+  },
+  {
+   "t": 552.71,
+   "text": "Según la prensa",
+   "cps": 18
+  },
+  {
+   "t": 577.387,
+   "text": "11 de marzo de 2020",
+   "cps": 18
+  },
+  {
+   "t": 576.07,
+   "text": "Versión de Rosa Peral",
+   "cps": 18
+  },
+  {
+   "t": 601.6,
+   "text": "Hubo un plan",
+   "cps": 18
+  },
+  {
+   "t": 611.84,
+   "text": "El culpable es el otro",
+   "cps": 18
+  },
+  {
+   "t": 629.72,
+   "text": "Indicios",
+   "cps": 18
+  },
+  {
+   "t": 647.2,
+   "text": "Marzo de 2020",
+   "cps": 18
+  },
+  {
+   "t": 643.15,
+   "text": "Llega la pandemia",
+   "cps": 18
+  },
+  {
+   "t": 665.52,
+   "text": "17 de marzo de 2020",
+   "cps": 18
+  },
+  {
+   "t": 685.11,
+   "text": "Así funciona",
+   "cps": 18
+  },
+  {
+   "t": 715.55,
+   "text": "23 de marzo de 2020",
+   "cps": 18
+  },
+  {
+   "t": 762.88,
+   "text": "= suma de indicios",
+   "cps": 18
+  },
+  {
+   "t": 764.56,
+   "text": "15 de abril de 2020",
+   "cps": 18
+  },
+  {
+   "t": 770.64,
+   "text": "Rosa Peral · 25 años",
+   "cps": 18
+  },
+  {
+   "t": 772.88,
+   "text": "Albert López · 20 años",
+   "cps": 18
+  },
+  {
+   "t": 813.44,
+   "text": "TSJC · noviembre de 2020",
+   "cps": 18
+  },
+  {
+   "t": 829.81,
+   "text": "Coautoría",
+   "cps": 18
+  },
+  {
+   "t": 858.96,
+   "text": "3 de septiembre de 2021",
+   "cps": 18
+  },
+  {
+   "t": 869.04,
+   "text": "Sentencia firme",
+   "cps": 18
+  },
+  {
+   "t": 873.47,
+   "text": "2023",
+   "cps": 18
+  },
+  {
+   "t": 894.75,
+   "text": "Ficción ≠ sentencia",
+   "cps": 18
+  },
+  {
+   "t": 910.48,
+   "text": "Abril de 2024",
+   "cps": 18
+  },
+  {
+   "t": 916.48,
+   "text": "Quatre Camins",
+   "cps": 18
+  },
+  {
+   "t": 959.48,
+   "text": "2025",
+   "cps": 18
+  },
+  {
+   "t": 963.36,
+   "text": "Recurso de revisión",
+   "cps": 18
+  },
+  {
+   "t": 983.28,
+   "text": "17 de julio de 2025",
+   "cps": 18
+  },
+  {
+   "t": 986.88,
+   "text": "Revisión denegada",
+   "cps": 18
+  },
+  {
+   "t": 1037.12,
+   "text": "Septiembre de 2025",
+   "cps": 18
+  },
+  {
+   "t": 1059.554,
+   "text": "18 de noviembre de 2025",
+   "cps": 18
+  },
+  {
+   "t": 1058.96,
+   "text": "Absuelto",
+   "cps": 18
+  },
+  {
+   "t": 1084.27,
+   "text": "Pedro Rodríguez",
+   "cps": 18
+  },
+  {
+   "t": 1112.36,
+   "text": "Pedro no está",
+   "cps": 18
+  },
+  {
+   "t": 1124.91,
+   "text": "Caso 1",
+   "cps": 18
+  },
+  {
+   "t": 1125.393,
+   "text": "Suscríbete",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}

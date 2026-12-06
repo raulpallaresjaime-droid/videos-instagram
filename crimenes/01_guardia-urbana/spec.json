@@ -1,0 +1,446 @@
+{
+ "title": "El crimen de la Guardia Urbana",
+ "brand": "Crímenes reales · piloto",
+ "voice": "JSouvZziOrLXZOlrsYkf",
+ "model": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.5,
+  "similarity_boost": 0.75
+ },
+ "tail": 4,
+ "scenes": [
+  {
+   "id": "0",
+   "say": "4 de mayo de 2017. En una pista de tierra junto al pantano de Foix, a una hora de Barcelona, aparece un coche quemado. Dentro está Pedro Rodríguez, de 38 años, agente de la Guardia Urbana de Barcelona. En pocos días, la investigación apunta a dos compañeros suyos. Dos policías.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0\">4 de mayo de 2017</div><div class=\"big in\" data-t=\"0.3\">Foix</div><div class=\"h3 red tw in\" data-cue=\"dos policias\" style=\"margin-top:30px\">Dos policías</div></div>",
+   "imgs": [
+    {
+     "img": "img/foix.jpg",
+     "cap": "Pantano de Foix (foto actual)"
+    },
+    {
+     "img": "img/mapa_bcn.jpg",
+     "cue": "en pocos dias",
+     "cap": "Mapa esquemático (recreación)"
+    }
+   ],
+   "shade": true
+  },
+  {
+   "id": "1",
+   "say": "Esta es la historia del crimen de la Guardia Urbana. Un caso que llenó horas de televisión, que inspiró una serie y que todavía hoy tiene una pregunta abierta. Vamos a contarlo solo con lo que dicen las sentencias y la prensa seria. Y cuando hablen los acusados, te diremos que es su versión.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.3\">Caso 1</div><div class=\"h1 in tw\" data-t=\"0.6\">El crimen de la<br>Guardia Urbana</div><div class=\"rule in\" data-t=\"0.9\"></div><div class=\"h3 dim in\" data-cue=\"las sentencias\">Solo lo que dicen las sentencias</div></div>"
+  },
+  {
+   "id": "2",
+   "say": "Empecemos por quien no puede contarlo. Pedro Rodríguez tenía 38 años y era agente de la Guardia Urbana de Barcelona, la policía local de la ciudad. Vivía con su pareja en una casa del Garraf, en la costa, al sur de Barcelona.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"pedro rodriguez\">Pedro Rodríguez</div><div class=\"h3 dim in\" data-cue=\"tenia 38 anos\">38 años · agente de la Guardia Urbana</div><div class=\"h3 amber in\" data-cue=\"del garraf\" style=\"margin-top:30px\">Vivía en el Garraf</div></div>",
+   "imgs": [
+    {
+     "img": "img/garraf.jpg",
+     "cap": "La costa del Garraf (foto actual)"
+    },
+    {
+     "img": "img/vilanova.jpg",
+     "cue": "al sur de barcelona",
+     "cap": "Vilanova i la Geltrú, en el Garraf (foto actual)"
+    }
+   ],
+   "shade": true
+  },
+  {
+   "id": "3",
+   "say": "Su pareja era Rosa Peral, también agente de la Guardia Urbana. Y había un tercer nombre: Albert López, otro agente del mismo cuerpo, Rosa mantenía una relación con los dos. Tres policías del mismo cuerpo, y un triángulo sentimental que el jurado dio por probado.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"rosa peral\">Rosa Peral · agente</div><div class=\"h3 in\" data-cue=\"albert lopez\">Albert López · agente</div><div class=\"h2 red tw in\" data-cue=\"un triangulo\" style=\"margin-top:30px\">Un triángulo sentimental</div></div>"
+  },
+  {
+   "id": "3b",
+   "say": "La Guardia Urbana es la policía municipal de Barcelona: patrulla las calles, regula el tráfico, atiende emergencias. Sus agentes comparten turnos, coches y vestuarios. Por eso este caso golpeó tan fuerte dentro del cuerpo: la víctima y los dos condenados eran compañeros. Rosa Peral, incluso, había recibido en 2013 la Medalla de Honor al Mérito del Ayuntamiento de Barcelona.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"la policia municipal\">Policía municipal de Barcelona</div><div class=\"h2 tw in\" data-cue=\"eran companeros\">Eran compañeros</div><div class=\"h3 amber in\" data-cue=\"en 2013\" style=\"margin-top:30px\">2013: Medalla de Honor al Mérito</div></div>",
+   "imgs": [
+    {
+     "img": "img/gu_coche.jpg",
+     "cap": "Coche patrulla de la Guardia Urbana de Barcelona (imagen de archivo)"
+    }
+   ],
+   "shade": true
+  },
+  {
+   "id": "4",
+   "say": "No vas a ver aquí sus caras. No es necesario para entender lo que pasó. Lo importante está en las fechas, en los lugares y en lo que los tribunales dieron por probado.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"sus caras\">Sin caras</div><div class=\"h2 tw in\" data-cue=\"las fechas\" style=\"margin-top:30px\">Fechas · lugares · hechos probados</div></div>"
+  },
+  {
+   "id": "5",
+   "say": "Según la sentencia, todo ocurrió la noche del 1 al 2 de mayo de 2017, en la casa en la que vivían Pedro y Rosa. Aquella noche, Albert López estuvo en esa casa. Eso no lo discutió nadie en el juicio. Lo que cada uno contó después sobre lo que pasó dentro es lo que convirtió este caso en un laberinto.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0.2\">Noche del 1 al 2 de mayo de 2017</div><div class=\"h2 tw in\" data-cue=\"en esa casa\">Albert López estuvo en la casa</div><div class=\"h3 dim in\" data-cue=\"un laberinto\" style=\"margin-top:30px\">Lo que pasó dentro: un laberinto</div></div>"
+  },
+  {
+   "id": "6",
+   "say": "El jurado consideró probado que Rosa Peral y Albert López actuaron de común acuerdo para acabar con la vida de Pedro. Que aprovecharon que estaba dormido o descansando, sin posibilidad de defenderse. Según recogió la prensa a partir de la sentencia, el tribunal señala además que lo drogaron o medicaron. Por eso fue asesinato con alevosía.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0\">Hechos probados</div><div class=\"h3 in\" data-cue=\"de comun acuerdo\">De común acuerdo</div><div class=\"h3 in\" data-cue=\"dormido o descansando\">Dormido o descansando</div><div class=\"h3 dim in\" data-cue=\"segun recogio la prensa\">«Drogaron o medicaron», según la prensa</div><div class=\"h2 red tw in\" data-cue=\"alevosia\" style=\"margin-top:30px\">Asesinato con alevosía</div></div>"
+  },
+  {
+   "id": "6b",
+   "say": "La alevosía es un término jurídico. Significa matar asegurándose de que la víctima no pueda defenderse. Es lo que convierte un homicidio en asesinato, y lo que eleva la pena: en España, el asesinato se castiga con entre 15 y 25 años de prisión.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"la alevosia\">Alevosía</div><div class=\"h3 in\" data-cue=\"no pueda defenderse\">La víctima no puede defenderse</div><div class=\"h3 amber in\" data-cue=\"entre 15 y 25\" style=\"margin-top:30px\">Asesinato: 15 a 25 años</div></div>"
+  },
+  {
+   "id": "7",
+   "say": "La sentencia no pudo precisar quién de los dos causó la muerte con sus propias manos. Habla de que lo hicieron conjuntamente, o al menos uno de ellos con el acuerdo del otro. Para la ley, a efectos de la condena, eso bastaba. Pero esa frase es el corazón de todo lo que vino después.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"no pudo precisar\">¿Quién de los dos?</div><div class=\"q in\" data-cue=\"conjuntamente\" style=\"margin-top:30px\">«Conjuntamente, o al menos uno de ellos»</div></div>"
+  },
+  {
+   "id": "8",
+   "say": "La noche siguiente, según la sentencia, los dos condenados llevaron a Pedro en su propio coche hasta una zona apartada junto al pantano de Foix, a unos quince kilómetros de la casa, y le prendieron fuego.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"la noche siguiente\">Noche del 2 al 3 de mayo</div><div class=\"h2 tw in\" data-cue=\"pantano de foix\">Pantano de Foix</div><div class=\"h3 in\" data-cue=\"quince kilometros\" style=\"margin-top:30px\">A unos 15 km de la casa</div></div>",
+   "imgs": [
+    {
+     "img": "img/mapa_foix.jpg",
+     "cap": "Mapa esquemático (recreación)"
+    },
+    {
+     "img": "img/foix2.jpg",
+     "cue": "una zona apartada",
+     "cap": "Pantano de Foix (foto actual)"
+    }
+   ],
+   "shade": true
+  },
+  {
+   "id": "9",
+   "say": "El 4 de mayo, el coche apareció calcinado. Los Mossos d'Esquadra, la policía catalana, tardaron poco en identificar a la víctima. Y la noticia corrió por la Guardia Urbana: el muerto era uno de los suyos.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 4 de mayo\">4 de mayo de 2017</div><div class=\"h2 tw in\" data-cue=\"mossos\">Mossos d'Esquadra</div><div class=\"h3 red in\" data-cue=\"uno de los suyos\" style=\"margin-top:30px\">Era uno de los suyos</div></div>",
+   "imgs": [
+    {
+     "img": "img/mossos.jpg",
+     "cap": "Coche de los Mossos d'Esquadra (imagen de archivo)"
+    },
+    {
+     "img": "img/foix3.jpg",
+     "cue": "tardaron poco",
+     "cap": "Pantano de Foix (foto actual)"
+    }
+   ],
+   "shade": true
+  },
+  {
+   "id": "9b",
+   "say": "Ordenemos las fechas, porque aquí cada día cuenta. La noche del 1 al 2 de mayo, Pedro muere en la casa. La noche siguiente, del 2 al 3, su coche sale hacia el pantano de Foix, donde se le prende fuego. El 4 de mayo aparece el coche. Y unos ocho días después llegan las detenciones. En menos de dos semanas, el caso ya tenía dos sospechosos, y los dos eran policías.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"tl\"><div class=\"e in\" data-cue=\"la noche del 1 al 2\"><div class=\"d\">1-2 mayo</div><div class=\"t\">La casa</div></div><div class=\"e in\" data-cue=\"del 2 al 3\"><div class=\"d\">2-3 mayo</div><div class=\"t\">Foix</div></div><div class=\"e in\" data-cue=\"el 4 de mayo aparece\"><div class=\"d\">4 mayo</div><div class=\"t\">Hallazgo</div></div><div class=\"e in\" data-cue=\"llegan las detenciones\"><div class=\"d\">~12 mayo</div><div class=\"t\">Detenciones</div></div></div></div>"
+  },
+  {
+   "id": "10",
+   "say": "Los Mossos empezaron a reconstruir las últimas horas de Pedro: con quién había estado, dónde y cuándo. Y la pregunta era incómoda, porque todo apuntaba hacia dentro de su propia casa y de su propio cuerpo de policía.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"las ultimas horas\">Las últimas horas de Pedro</div><div class=\"h2 amber tw in\" data-cue=\"incomoda\" style=\"margin-top:30px\">Una pregunta incómoda</div></div>",
+   "imgs": [
+    {
+     "img": "img/barcelona.jpg",
+     "cap": "Barcelona (foto actual)"
+    }
+   ],
+   "shade": true
+  },
+  {
+   "id": "11",
+   "say": "La investigación se apoyó en lo que suele hablar más alto que las palabras: los datos. Según explicaría después el Tribunal Superior de Justicia de Cataluña, el caso se construyó con llamadas, geolocalizaciones, registros de telefonía, vestigios y testigos. Datos objetivos que, uno a uno, no prueban un asesinato, pero que juntos empezaron a dibujar una historia muy distinta de la que se había contado.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"llamadas\">Llamadas</div><div class=\"h3 in\" data-cue=\"geolocalizaciones\">Geolocalizaciones</div><div class=\"h3 in\" data-cue=\"vestigios\">Vestigios · testigos</div><div class=\"h2 amber tw in\" data-cue=\"juntos empezaron\" style=\"margin-top:30px\">Juntos dibujan una historia</div></div>"
+  },
+  {
+   "id": "11b",
+   "say": "Uno de esos datos acabaría siendo central. Según el veredicto del jurado, aquella noche Rosa Peral llamó a Albert López: primero una llamada perdida, después una conversación de unos cuatro minutos. Y a continuación se activó un teléfono de prepago. Para el jurado, esa secuencia fue la señal para poner en marcha el plan. Para las defensas, era otra cosa. Pero la llamada existió, y quedó registrada.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0\">Recreación</div><div class=\"h3 in\" data-cue=\"una llamada perdida\">Llamada perdida</div><div class=\"h3 in\" data-cue=\"cuatro minutos\">Llamada · unos 4 minutos</div><div class=\"h3 red in\" data-cue=\"telefono de prepago\">Se activa un prepago</div><div class=\"h3 dim in\" data-cue=\"quedo registrada\" style=\"margin-top:30px\">Según el veredicto del jurado</div></div>"
+  },
+  {
+   "id": "12",
+   "say": "Unos ocho días después del hallazgo, los Mossos detuvieron a Rosa Peral y a Albert López. Dos agentes de policía, detenidos por la muerte de un compañero. El juez los envió a prisión provisional.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"unos ocho dias\">Mediados de mayo de 2017</div><div class=\"h2 tw in\" data-cue=\"detuvieron\">Detenidos</div><div class=\"h3 in\" data-cue=\"prision provisional\" style=\"margin-top:30px\">Prisión provisional</div></div>",
+   "imgs": [
+    {
+     "img": "img/prision.jpg",
+     "cap": "Un centro penitenciario catalán (imagen de archivo)"
+    }
+   ],
+   "shade": true
+  },
+  {
+   "id": "13",
+   "say": "Al principio, los dos negaron los hechos. Con el tiempo, cada uno acabó señalando al otro. Y ninguno admitió haber matado a Pedro. Esa acusación cruzada iba a durar años.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"negaron los hechos\">Primero, niegan los hechos</div><div class=\"h2 red tw in\" data-cue=\"senalando al otro\" style=\"margin-top:30px\">Después, cada uno señala al otro</div></div>"
+  },
+  {
+   "id": "13b",
+   "say": "Durante la investigación se hizo una reconstrucción de los hechos en la casa, con cada acusado por separado. Según la televisión pública catalana, que tuvo acceso a ella, cada uno volvió a culpar al otro, con dos relatos imposibles de encajar.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0\">Recreación</div><div class=\"h2 tw in\" data-cue=\"una reconstruccion\">La reconstrucción</div><div class=\"h3 dim in\" data-cue=\"imposibles de encajar\" style=\"margin-top:30px\">Dos relatos imposibles de encajar</div></div>"
+  },
+  {
+   "id": "14",
+   "say": "Esta es la versión de Rosa Peral. Según ella, Albert López era un hombre violento que no aceptaba que siguiera con Pedro. Aquella noche, dijo, la acosó con mensajes, entró en la casa de madrugada, hacia las tres, y mató a Pedro por celos. Ella aseguró que no contó lo ocurrido porque le tenía miedo.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0\">Versión de Rosa Peral</div><div class=\"h3 in\" data-cue=\"un hombre violento\">Albert, «violento»</div><div class=\"h3 in\" data-cue=\"hacia las tres\">Entró de madrugada</div><div class=\"h3 in\" data-cue=\"por celos\">Mató a Pedro por celos</div><div class=\"h3 dim in\" data-cue=\"le tenia miedo\" style=\"margin-top:30px\">Calló por miedo</div></div>"
+  },
+  {
+   "id": "15",
+   "say": "Y esta es la versión de Albert López en el juicio. Según él, fue Rosa quien mató a Pedro, después de una discusión en la que, decía, Pedro la había agredido. Según su relato, recogido en la sentencia, aquella noche Rosa lo llamó muy nerviosa, llorando, le dijo que se había peleado con Pedro, que lo había matado, y le pidió que fuera a ayudarla. Él fue. Admitió que la ayudó a deshacerse del cuerpo, pero negó haberlo matado.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0\">Versión de Albert López</div><div class=\"h3 in\" data-cue=\"fue rosa\">Fue Rosa</div><div class=\"h3 in\" data-cue=\"lo llamo\">Rosa lo llamó, llorando</div><div class=\"h3 in\" data-cue=\"deshacerse del cuerpo\">La ayudó después</div><div class=\"h3 dim in\" data-cue=\"nego haberlo matado\" style=\"margin-top:30px\">No lo mató</div></div>"
+  },
+  {
+   "id": "16",
+   "say": "Dos versiones incompatibles. Las dos coinciden en algo: que Pedro murió en aquella casa. En lo que no coinciden es en quién lo mató. Y ahí entró el jurado.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"incompatibles\">Dos versiones incompatibles</div><div class=\"h3 amber in\" data-cue=\"en aquella casa\">Coinciden: murió en la casa</div><div class=\"h3 red in\" data-cue=\"quien lo mato\" style=\"margin-top:30px\">No coinciden: quién lo mató</div></div>"
+  },
+  {
+   "id": "17",
+   "say": "La investigación duró más de dos años. Hubo informes de los Mossos, pruebas forenses, análisis de los teléfonos y decenas de testigos. El caso saltó a todas las televisiones: dos policías, un triángulo amoroso y un coche en llamas.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0.2\">2017-2020</div><div class=\"h3 in\" data-cue=\"informes\">Informes · forenses · teléfonos</div><div class=\"h2 tw in\" data-cue=\"todas las televisiones\" style=\"margin-top:30px\">En todas las televisiones</div></div>"
+  },
+  {
+   "id": "18",
+   "say": "Y con la fama llegó el ruido. Programas, tertulias y rumores sobre la vida privada de los implicados. Muchas de esas historias nunca se probaron. Aquí no las vamos a repetir.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"el ruido\">El ruido</div><div class=\"h3 dim in\" data-cue=\"no las vamos a repetir\" style=\"margin-top:30px\">Rumores que no repetiremos</div></div>"
+  },
+  {
+   "id": "19",
+   "say": "El juicio empezó el 3 de febrero de 2020 en la Audiencia de Barcelona, con jurado popular. Duró veintiséis sesiones, hasta el 17 de marzo. Declararon decenas de testigos y peritos. Los dos acusados se sentaron en la misma sala, separados, señalándose el uno al otro.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 3 de febrero\">3 de febrero de 2020</div><div class=\"h2 tw in\" data-cue=\"jurado popular\">Jurado popular</div><div class=\"h3 in\" data-cue=\"veintiseis sesiones\" style=\"margin-top:30px\">26 sesiones</div></div>"
+  },
+  {
+   "id": "19b",
+   "say": "Por aquella sala pasaron cincuenta y siete testigos, treinta y ocho peritos y quince forenses. Compañeros de la Guardia Urbana, agentes de los Mossos, familiares y amigos de los acusados, y también las personas que encontraron el coche quemado junto al pantano. Cada uno aportaba una pieza. Ninguno había visto lo que pasó dentro de la casa.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"big in\" data-cue=\"cincuenta y siete\">57</div><div class=\"h3 in\" data-cue=\"cincuenta y siete\">testigos</div><div class=\"h3 amber in\" data-cue=\"treinta y ocho\" style=\"margin-top:30px\">38 peritos · 15 forenses</div></div>"
+  },
+  {
+   "id": "20",
+   "say": "Hubo momentos tensos. En la segunda sesión, el magistrado dejó fuera un testimonio que la acusación consideraba importante, porque quien lo contaba no había presenciado los hechos: lo había oído de otra persona. Es lo que los juristas llaman un testimonio de referencia: alguien que cuenta lo que otra persona le dijo. La ley lo admite solo en casos excepcionales, porque no se puede interrogar a la fuente original. En un juicio, lo que se oye contar no vale lo mismo que lo que se ve.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"la segunda sesion\">Segunda sesión</div><div class=\"h2 tw in\" data-cue=\"testimonio de referencia\">Testimonio de referencia</div><div class=\"h3 red in\" data-cue=\"dejo fuera\" style=\"margin-top:30px\">No admitido</div></div>"
+  },
+  {
+   "id": "20b",
+   "say": "Otra declaración fue muy comentada. Según publicó la prensa que cubrió el juicio, una interna que había coincidido con Rosa Peral en prisión aseguró que ella le había contado que había drogado a Pedro antes del crimen. Era un testimonio más: el jurado no tenía por qué darlo por bueno. Rosa Peral, por su parte, ha mantenido siempre su inocencia.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0\">Según la prensa</div><div class=\"h3 in\" data-cue=\"una interna\">Una interna declara</div><div class=\"h3 dim in\" data-cue=\"no tenia por que\">El jurado no tenía por qué creerla</div><div class=\"h3 amber in\" data-cue=\"su inocencia\" style=\"margin-top:30px\">Rosa Peral: inocente, según su versión</div></div>"
+  },
+  {
+   "id": "20c",
+   "say": "El 11 de marzo de 2020 llegó uno de los momentos más esperados: la declaración de Rosa Peral. Según la crónica publicada ese mismo día, dijo que aquella noche oyó golpes. También se desvinculó de él: admitió que habían tenido una relación, pero renegó de ella ante el jurado.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"el 11 de marzo\">11 de marzo de 2020</div><div class=\"tag in\" data-t=\"0\">Versión de Rosa Peral</div><div class=\"h3 in\" data-cue=\"oyo golpes\">Oyó golpes</div><div class=\"h3 dim in\" data-cue=\"renego de ella\" style=\"margin-top:30px\">Reniega de la relación</div></div>"
+  },
+  {
+   "id": "21",
+   "say": "La Fiscalía y la acusación de la familia de Pedro sostuvieron que no fue un arrebato. Que hubo un plan entre los dos, y que la noche del crimen fue el final de ese plan.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"la fiscalia\">Fiscalía y familia de Pedro</div><div class=\"h2 red tw in\" data-cue=\"hubo un plan\" style=\"margin-top:30px\">Hubo un plan</div></div>"
+  },
+  {
+   "id": "22",
+   "say": "Las defensas pidieron la absolución. Cada una sostuvo que el culpable era el otro acusado. Para el jurado, eso suponía un reto: dos personas que se acusan mutuamente, y ninguna admite haber matado.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"la absolucion\">Las defensas piden la absolución</div><div class=\"h2 tw in\" data-cue=\"el otro acusado\" style=\"margin-top:30px\">El culpable es el otro</div></div>"
+  },
+  {
+   "id": "22b",
+   "say": "No había ningún testigo de lo que ocurrió dentro de la casa. El jurado, nueve ciudadanos elegidos por sorteo, tenía que decidir con indicios: datos que, por sí solos, no prueban nada, pero que sumados apuntan en una dirección. En España, para declarar culpable a alguien hacen falta al menos siete de los nueve votos.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h3 dim in\" data-cue=\"ningun testigo\">Sin testigos directos</div><div class=\"h2 tw in\" data-cue=\"indicios\">Indicios</div><div class=\"h3 amber in\" data-cue=\"siete de los nueve\" style=\"margin-top:30px\">7 de 9 votos</div></div>"
+  },
+  {
+   "id": "22c",
+   "say": "Y entonces, en plena recta final, llegó la pandemia. En marzo de 2020, el coronavirus lo paralizó todo. Rosa Peral dio positivo en la prisión de mujeres de Wad-Ras, que quedó aislada. Abogados y fiscal tuvieron que guardar cuarentena. Según la televisión pública catalana, el miedo al virus aceleró el final del juicio.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"en marzo de 2020\">Marzo de 2020</div><div class=\"h2 red tw in\" data-cue=\"la pandemia\">Llega la pandemia</div><div class=\"h3 in\" data-cue=\"wad-ras\">Positivo en Wad-Ras</div><div class=\"h3 dim in\" data-cue=\"cuarentena\" style=\"margin-top:30px\">Abogados y fiscal, en cuarentena</div></div>"
+  },
+  {
+   "id": "22d",
+   "say": "El 17 de marzo, Rosa Peral ejerció su derecho a la última palabra por videoconferencia. Pidió al jurado que no cometiera una injusticia, y que el asesino pagara, en referencia a Albert López. Después, los nueve jurados se encerraron a deliberar en una ciudad que empezaba a quedarse vacía.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"el 17 de marzo\">17 de marzo de 2020</div><div class=\"q in\" data-cue=\"no cometiera una injusticia\">«Que no cometan una injusticia»</div><div class=\"h3 dim in\" data-cue=\"por videoconferencia\" style=\"margin-top:30px\">Última palabra por videoconferencia</div></div>"
+  },
+  {
+   "id": "22e",
+   "say": "En España, los asesinatos se juzgan con jurado popular desde una ley de 1995. Los jurados no son jueces: son ciudadanos. El magistrado les entrega por escrito una lista de hechos, y ellos deben votar cuáles dan por probados y explicar brevemente por qué. Para declarar probado un hecho en contra del acusado hacen falta siete votos de nueve. Después, es el magistrado quien redacta la sentencia y fija la pena.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0\">Así funciona</div><div class=\"h3 in\" data-cue=\"una lista de hechos\">1 · Lista de hechos</div><div class=\"h3 in\" data-cue=\"explicar brevemente\">2 · Votan y explican</div><div class=\"h3 in\" data-cue=\"siete votos de nueve\">3 · 7 de 9 en contra del acusado</div><div class=\"h3 amber in\" data-cue=\"redacta la sentencia\" style=\"margin-top:30px\">4 · El magistrado redacta la sentencia</div></div>"
+  },
+  {
+   "id": "23",
+   "say": "El 23 de marzo de 2020, después de varios días de deliberación, el jurado declaró culpables de asesinato a los dos: ocho votos contra uno en el caso de Rosa Peral, y siete contra dos en el de Albert López. Ninguno de los dos estaba en la sala: las restricciones de la pandemia lo impidieron. Para condenar no necesitaba saber quién había dado el golpe final: le bastaba con que los dos hubieran actuado juntos.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-t=\"0.2\">23 de marzo de 2020</div><div class=\"big red in\" data-cue=\"culpables\">Culpables</div><div class=\"h3 in\" data-cue=\"ocho votos\" style=\"margin-top:30px\">Rosa Peral: 8-1 · Albert López: 7-2</div></div>"
+  },
+  {
+   "id": "23b",
+   "say": "El jurado explicó sus razones. Consideró probado que aquella llamada de la noche del crimen sirvió para activar el plan, y que todo lo que vino después, el coche, el traslado hasta el pantano y el fuego, fue obra de los dos. No necesitaba una confesión ni un testigo directo: le bastó la suma de indicios.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"aquella llamada\">La llamada</div><div class=\"h3 in\" data-cue=\"el coche\">El coche</div><div class=\"h3 in\" data-cue=\"el fuego\">El traslado y el fuego</div><div class=\"h2 amber tw in\" data-cue=\"suma de indicios\" style=\"margin-top:30px\">= suma de indicios</div></div>"
+  },
+  {
+   "id": "24",
+   "say": "El 15 de abril de 2020, la Audiencia de Barcelona fijó las penas. Rosa Peral, 25 años de prisión. Albert López, 20. A ella se le aplicó una pena mayor por la agravante de parentesco: el Código Penal castiga con más dureza el delito cometido contra el cónyuge o contra la persona con la que se mantiene una relación de afectividad similar. Pedro era su pareja. Además, los dos debían indemnizar a la familia de Pedro con unos 880.000 euros.",
+   "mood": "tension",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"el 15 de abril\">15 de abril de 2020</div><div class=\"h2 tw in\" data-cue=\"25 anos\">Rosa Peral · 25 años</div><div class=\"h2 tw in\" data-cue=\"albert lopez, 20\">Albert López · 20 años</div><div class=\"h3 dim in\" data-cue=\"parentesco\">Agravante de parentesco</div><div class=\"h3 amber in\" data-cue=\"880.000\" style=\"margin-top:30px\">Unos 880.000 € a la familia</div></div>"
+  },
+  {
+   "id": "25",
+   "say": "Los dos recurrieron. La defensa de Rosa Peral alegó que el jurado no había motivado bien su veredicto y que se habían vulnerado sus garantías. La de Albert López se quejó, entre otras cosas, de que no se hubiera admitido aquel testimonio de referencia. A finales de noviembre de 2020, el Tribunal Superior de Justicia de Cataluña rechazó todos los recursos. Y dejó una frase: el jurado no había actuado por simple sospecha, sino por una convicción basada en varios indicios valorados en conjunto.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"los dos recurrieron\">Recursos</div><div class=\"date in\" data-cue=\"noviembre de 2020\">TSJC · noviembre de 2020</div><div class=\"q in\" data-cue=\"simple sospecha\" style=\"margin-top:30px\">«No por simple sospecha»</div></div>",
+   "imgs": [
+    {
+     "img": "img/palau.jpg",
+     "cap": "Palau de Justícia de Barcelona, sede del TSJC (foto actual)"
+    }
+   ],
+   "shade": true
+  },
+  {
+   "id": "25b",
+   "say": "Las defensas insistieron en que nunca se había probado quién mató a Pedro. Los tribunales respondieron que no hacía falta: cuando dos personas ejecutan juntas un plan para matar, la ley las castiga a las dos como autoras, aunque no se sepa exactamente qué hizo cada una.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-t=\"0.3\">Coautoría</div><div class=\"h3 in\" data-cue=\"juntas un plan\">Un plan común</div><div class=\"h3 amber in\" data-cue=\"como autoras\" style=\"margin-top:30px\">Dos autores</div></div>"
+  },
+  {
+   "id": "26",
+   "say": "Quedaba el Tribunal Supremo. Allí no se repite el juicio: el recurso de casación solo revisa si la ley se aplicó bien y si se respetaron los derechos de los acusados. El 3 de septiembre de 2021, el Supremo desestimó los recursos de los dos y confirmó las condenas en todos sus términos. La sentencia era firme. Para la justicia, el caso estaba cerrado.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"tribunal supremo\">Tribunal Supremo</div><div class=\"date in\" data-cue=\"el 3 de septiembre de 2021\">3 de septiembre de 2021</div><div class=\"h2 tw in\" data-cue=\"firme\" style=\"margin-top:30px\">Sentencia firme</div></div>"
+  },
+  {
+   "id": "27",
+   "say": "Pero el caso no se cerró en la calle. En 2023, una plataforma de televisión estrenó «El cuerpo en llamas», una serie de ficción inspirada en el caso, que se vio en medio mundo. A la vez llegó un documental, «Las cintas de Rosa Peral», con grabaciones de la propia Rosa, que seguía defendiendo su inocencia.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"en 2023\">2023</div><div class=\"h3 in\" data-cue=\"el cuerpo en llamas\">«El cuerpo en llamas» · ficción</div><div class=\"h3 in\" data-cue=\"las cintas de rosa peral\" style=\"margin-top:30px\">«Las cintas de Rosa Peral» · documental</div></div>"
+  },
+  {
+   "id": "28",
+   "say": "Conviene recordarlo: una serie de ficción no es una sentencia. Cambia nombres, inventa diálogos y escenas. Rosa Peral llegó a demandar a la plataforma por su derecho al honor, y la Audiencia de Barcelona ordenó que su demanda se tramitara.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"no es una sentencia\">Ficción ≠ sentencia</div><div class=\"h3 dim in\" data-cue=\"derecho al honor\" style=\"margin-top:30px\">Demanda por el derecho al honor</div></div>"
+  },
+  {
+   "id": "29",
+   "say": "En abril de 2024, se conoció que Albert López, en el marco de su tratamiento en la prisión de Quatre Camins, había reconocido ante la junta de tratamiento su participación en el crimen. Era un paso que le permitía optar a permisos penitenciarios.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"en abril de 2024\">Abril de 2024</div><div class=\"h2 tw in\" data-cue=\"quatre camins\">Quatre Camins</div><div class=\"h3 in\" data-cue=\"junta de tratamiento\" style=\"margin-top:30px\">Ante la junta de tratamiento</div></div>",
+   "imgs": [
+    {
+     "img": "img/quatre_camins.jpg",
+     "cap": "Centro penitenciario de Quatre Camins (foto actual)"
+    }
+   ],
+   "shade": true
+  },
+  {
+   "id": "30",
+   "say": "Su abogado matizó enseguida que no había confesado el asesinato, solo su participación en lo que pasó después. Pero para la defensa de Rosa Peral fue la prueba que esperaba: si él reconocía ahora haber participado, decían, quizá ella no había matado a nadie.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"su abogado\">Su abogado: «no confesó el asesinato»</div><div class=\"h3 amber in\" data-cue=\"la defensa de rosa peral\" style=\"margin-top:30px\">Defensa de Peral: «un hecho nuevo»</div></div>"
+  },
+  {
+   "id": "30b",
+   "say": "La abogada de Rosa Peral fue tajante: López, dijo, había mentido en todo lo que había declarado hasta entonces. Y si ahora reconocía haber participado, sus acusaciones contra ella quedaban, según la defensa, en entredicho.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"mentido en todo\">«Ha mentido en todo»</div><div class=\"h3 dim in\" data-cue=\"en entredicho\" style=\"margin-top:30px\">Según la defensa de Rosa Peral</div></div>"
+  },
+  {
+   "id": "31",
+   "say": "En 2025, Rosa Peral pidió al Tribunal Supremo que revisara su condena. Una revisión es un recurso extraordinario, previsto en el artículo 954 de la Ley de Enjuiciamiento Criminal: solo se admite si aparece un hecho nuevo que demuestre que la condena fue un error. Su defensa sostenía que lo dicho por López en prisión era exactamente eso.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"en 2025\">2025</div><div class=\"h2 tw in\" data-cue=\"revisara su condena\">Recurso de revisión</div><div class=\"h3 dim in\" data-cue=\"articulo 954\" style=\"margin-top:30px\">Art. 954 LECrim · solo con hechos nuevos</div></div>"
+  },
+  {
+   "id": "32",
+   "say": "El 17 de julio de 2025, el Supremo dijo que no. Siguiendo el informe de la Fiscalía, consideró que lo que había dicho López no añadía nada a los hechos probados, que reflejaban con claridad la participación conjunta de los dos. Y añadió que esos hechos, avalados por el TSJC y confirmados por el propio Supremo, no quedaban neutralizados por la declaración posterior de un coacusado. La condena de Rosa Peral seguía en pie.",
+   "mood": "tension",
+   "html": "<div class=\"ov left\"><div class=\"date in\" data-cue=\"el 17 de julio\">17 de julio de 2025</div><div class=\"h2 red tw in\" data-cue=\"dijo que no\">Revisión denegada</div><div class=\"q in\" data-cue=\"participacion conjunta\" style=\"margin-top:30px\">«La participación conjunta de los dos»</div></div>"
+  },
+  {
+   "id": "33",
+   "say": "Hoy, Rosa Peral cumple su condena en la prisión de Mas d'Enric, en Tarragona. Albert López, que en 2025 completó un programa de tratamiento para delitos violentos, ya ha disfrutado de algún permiso penitenciario. Y en septiembre de 2025, el Ayuntamiento de Barcelona inició la retirada de la medalla que le había concedido como agente; después, el pleno municipal la revocó.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov left\"><div class=\"h3 in\" data-cue=\"mas d'enric\">Rosa Peral · Mas d'Enric</div><div class=\"h3 in\" data-cue=\"algun permiso\">Albert López · permisos</div><div class=\"h3 amber in\" data-cue=\"la medalla\" style=\"margin-top:30px\">La medalla, revocada</div></div>"
+  },
+  {
+   "id": "33b",
+   "say": "En septiembre de 2025, la abogada de Rosa Peral se quejó públicamente de que su clienta no había obtenido ningún permiso, pese a haberlo pedido varias veces, mientras que López sí había salido. Las dos condenas siguen su curso.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"date in\" data-cue=\"en septiembre de 2025\">Septiembre de 2025</div><div class=\"h3 in\" data-cue=\"ningun permiso\">Peral: sin permisos</div><div class=\"h3 in\" data-cue=\"lopez si\" style=\"margin-top:30px\">López: sí</div></div>"
+  },
+  {
+   "id": "34",
+   "say": "El caso ha seguido dejando causas en los juzgados. El padre de Rosa Peral fue juzgado por falso testimonio y absuelto el 18 de noviembre de 2025: el juez consideró que lo que se le atribuía no encajaba en ese delito.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"el padre de rosa peral\">El padre de Rosa Peral</div><div class=\"date in\" data-cue=\"el 18 de noviembre\">18 de noviembre de 2025</div><div class=\"h2 tw in\" data-cue=\"absuelto\" style=\"margin-top:30px\">Absuelto</div></div>"
+  },
+  {
+   "id": "35",
+   "say": "Así que volvemos a la frase de la sentencia: conjuntamente, o al menos uno de ellos. La justicia ha respondido a la pregunta de quiénes son responsables. Lo que nunca ha quedado claro, al menos en público, es qué pasó exactamente dentro de aquella casa.",
+   "mood": "inquietud",
+   "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"conjuntamente\">«Conjuntamente, o al menos uno de ellos»</div><div class=\"h3 dim in\" data-cue=\"dentro de aquella casa\" style=\"margin-top:30px\">¿Qué pasó dentro de la casa?</div></div>"
+  },
+  {
+   "id": "36",
+   "say": "Lo que sí sabemos es esto. Pedro Rodríguez tenía 38 años. Era policía. Una noche de mayo, en su propia casa, mientras descansaba, le quitaron la vida. Y las dos personas condenadas por su muerte eran, precisamente, compañeros suyos.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h2 tw in\" data-cue=\"pedro rodriguez\">Pedro Rodríguez</div><div class=\"h3 dim in\" data-cue=\"tenia 38 anos\" style=\"margin-top:30px\">38 años · policía</div></div>"
+  },
+  {
+   "id": "37",
+   "say": "Su familia, que ejerció la acusación en el juicio, tuvo que escuchar dos versiones que se contradecían. Para ellos no hay serie ni documental que cambie lo esencial: Pedro no está.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"h3 in\" data-cue=\"su familia\">Su familia</div><div class=\"h2 amber tw in\" data-cue=\"pedro no esta\" style=\"margin-top:30px\">Pedro no está</div></div>",
+   "imgs": [
+    {
+     "img": "img/foix.jpg",
+     "kb": "still",
+     "cap": "Pantano de Foix (foto actual)"
+    }
+   ],
+   "shade": true
+  },
+  {
+   "id": "38",
+   "say": "Porque lo más inquietante de este caso no es la pregunta que queda abierta. Es que todos sus protagonistas llevaban el mismo uniforme: el de quienes tenían que protegernos.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"q in\" data-cue=\"el mismo uniforme\">Todos llevaban el mismo uniforme:<br>el de quienes tenían que protegernos.</div></div>"
+  },
+  {
+   "id": "39",
+   "say": "Este ha sido nuestro primer caso. Si quieres que contemos más historias así, con rigor y con respeto por las víctimas, suscríbete. Y cuéntanos en los comentarios qué caso quieres que investiguemos.",
+   "mood": "melancolia",
+   "html": "<div class=\"ov center\"><div class=\"tag in\" data-t=\"0.2\">Caso 1</div><div class=\"h2 in tw\" data-t=\"0.4\">Suscríbete</div><div class=\"rule in\" data-t=\"0.6\"></div><div class=\"h3 dim in\" data-cue=\"que caso\">¿Qué caso investigamos?</div><div class=\"who in\" data-cue=\"suscribete\" data-d=\"1\" style=\"font-size:24px;margin-top:80px\">Fuentes: sentencias de la Audiencia Provincial de Barcelona (2020), TSJC (2020) y Tribunal Supremo (STS 658/2021 y auto de 17-7-2025); CGPJ; Ara, 3Cat, eldiario.es/EFE, VilaWeb, Diari de Tarragona, Confilegal, Crónica Global, Metrópoli Abierta. Sin imágenes de las personas. Las recreaciones están rotuladas.</div></div>"
+  }
+ ],
+ "thumb": {
+  "img": "img/foix.jpg",
+  "fy": 0.5,
+  "l1": "Dos policías",
+  "l2": "Dos versiones"
+ }
+}

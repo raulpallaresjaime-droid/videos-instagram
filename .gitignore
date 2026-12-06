@@ -14,3 +14,9 @@ youtube-historia/videos/*/_page*.html
 __pycache__/
 youtube_new.mp4
 youtube-historia/videos/_tmp*/
+crimenes/*/tts_parts/
+crimenes/*/_page_*.html
+crimenes/*/_part_*.mp4
+crimenes/*/mezcla.wav
+crimenes/*/video.mp4
+crimenes/*/preview_*.jpg
