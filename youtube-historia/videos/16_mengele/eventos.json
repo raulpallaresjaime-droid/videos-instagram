@@ -1,0 +1,588 @@
+{
+ "total": 915.12,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 17.91,
+   "mood": "tension"
+  },
+  {
+   "start": 17.91,
+   "end": 33.43,
+   "mood": "melancolia"
+  },
+  {
+   "start": 33.43,
+   "end": 49.83,
+   "mood": "inquietud"
+  },
+  {
+   "start": 49.83,
+   "end": 65.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 65.99,
+   "end": 81.99,
+   "mood": "tension"
+  },
+  {
+   "start": 81.99,
+   "end": 99.19,
+   "mood": "inquietud"
+  },
+  {
+   "start": 99.19,
+   "end": 115.27,
+   "mood": "tension"
+  },
+  {
+   "start": 115.27,
+   "end": 129.27,
+   "mood": "melancolia"
+  },
+  {
+   "start": 129.27,
+   "end": 144.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 144.79,
+   "end": 160.39,
+   "mood": "tension"
+  },
+  {
+   "start": 160.39,
+   "end": 179.03,
+   "mood": "melancolia"
+  },
+  {
+   "start": 179.03,
+   "end": 197.75,
+   "mood": "tension"
+  },
+  {
+   "start": 197.75,
+   "end": 209.75,
+   "mood": "tension"
+  },
+  {
+   "start": 209.75,
+   "end": 228.71,
+   "mood": "tension"
+  },
+  {
+   "start": 228.71,
+   "end": 246.47,
+   "mood": "melancolia"
+  },
+  {
+   "start": 246.47,
+   "end": 267.27,
+   "mood": "tension"
+  },
+  {
+   "start": 267.27,
+   "end": 280.95,
+   "mood": "melancolia"
+  },
+  {
+   "start": 280.95,
+   "end": 296.87,
+   "mood": "melancolia"
+  },
+  {
+   "start": 296.87,
+   "end": 315.27,
+   "mood": "inquietud"
+  },
+  {
+   "start": 315.27,
+   "end": 331.19,
+   "mood": "inquietud"
+  },
+  {
+   "start": 331.19,
+   "end": 354.63,
+   "mood": "melancolia"
+  },
+  {
+   "start": 354.63,
+   "end": 369.67,
+   "mood": "tension"
+  },
+  {
+   "start": 369.67,
+   "end": 390.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 390.71,
+   "end": 407.75,
+   "mood": "inquietud"
+  },
+  {
+   "start": 407.75,
+   "end": 428.15,
+   "mood": "tension"
+  },
+  {
+   "start": 428.15,
+   "end": 445.67,
+   "mood": "inquietud"
+  },
+  {
+   "start": 445.67,
+   "end": 461.35,
+   "mood": "tension"
+  },
+  {
+   "start": 461.35,
+   "end": 476.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 476.79,
+   "end": 492.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 492.79,
+   "end": 512.23,
+   "mood": "tension"
+  },
+  {
+   "start": 512.23,
+   "end": 531.11,
+   "mood": "tension"
+  },
+  {
+   "start": 531.11,
+   "end": 548.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 548.71,
+   "end": 564.07,
+   "mood": "inquietud"
+  },
+  {
+   "start": 564.07,
+   "end": 583.67,
+   "mood": "inquietud"
+  },
+  {
+   "start": 583.67,
+   "end": 604.23,
+   "mood": "melancolia"
+  },
+  {
+   "start": 604.23,
+   "end": 620.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 620.71,
+   "end": 640.23,
+   "mood": "melancolia"
+  },
+  {
+   "start": 640.23,
+   "end": 656.63,
+   "mood": "melancolia"
+  },
+  {
+   "start": 656.63,
+   "end": 677.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 677.99,
+   "end": 693.99,
+   "mood": "tension"
+  },
+  {
+   "start": 693.99,
+   "end": 714.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 714.31,
+   "end": 732.31,
+   "mood": "inquietud"
+  },
+  {
+   "start": 732.31,
+   "end": 749.51,
+   "mood": "melancolia"
+  },
+  {
+   "start": 749.51,
+   "end": 763.83,
+   "mood": "inquietud"
+  },
+  {
+   "start": 763.83,
+   "end": 781.19,
+   "mood": "melancolia"
+  },
+  {
+   "start": 781.19,
+   "end": 803.35,
+   "mood": "melancolia"
+  },
+  {
+   "start": 803.35,
+   "end": 819.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 819.99,
+   "end": 838.47,
+   "mood": "inquietud"
+  },
+  {
+   "start": 838.47,
+   "end": 857.03,
+   "mood": "inquietud"
+  },
+  {
+   "start": 857.03,
+   "end": 871.99,
+   "mood": "melancolia"
+  },
+  {
+   "start": 871.99,
+   "end": 886.95,
+   "mood": "melancolia"
+  },
+  {
+   "start": 886.95,
+   "end": 893.27,
+   "mood": "melancolia"
+  },
+  {
+   "start": 893.27,
+   "end": 915.12,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "7 de febrero de 1979 · Brasil",
+   "cps": 18
+  },
+  {
+   "t": 15.12,
+   "text": "El nazi más buscado del mundo",
+   "cps": 18
+  },
+  {
+   "t": 18.31,
+   "text": "Capítulo 16",
+   "cps": 18
+  },
+  {
+   "t": 30.56,
+   "text": "34 años sin ser juzgado",
+   "cps": 18
+  },
+  {
+   "t": 34.88,
+   "text": "1911 · Günzburg (Baviera)",
+   "cps": 18
+  },
+  {
+   "t": 55.6,
+   "text": "Dos doctorados",
+   "cps": 18
+  },
+  {
+   "t": 66.59,
+   "text": "Otmar von Verschuer",
+   "cps": 18
+  },
+  {
+   "t": 99.44,
+   "text": "30 de mayo de 1943",
+   "cps": 18
+  },
+  {
+   "t": 103.6,
+   "text": "Llega a Auschwitz",
+   "cps": 18
+  },
+  {
+   "t": 143.04,
+   "text": "Su calma daba miedo",
+   "cps": 18
+  },
+  {
+   "t": 146.56,
+   "text": "La selección",
+   "cps": 18
+  },
+  {
+   "t": 179.28,
+   "text": "Mayo-julio de 1944",
+   "cps": 18
+  },
+  {
+   "t": 204.2,
+   "text": "«¡Gemelos!»",
+   "cps": 18
+  },
+  {
+   "t": 211.2,
+   "text": "Cientos de parejas de gemelos",
+   "cps": 18
+  },
+  {
+   "t": 231.04,
+   "text": "Cobayas",
+   "cps": 18
+  },
+  {
+   "t": 261.92,
+   "text": "Envíos a Berlín",
+   "cps": 18
+  },
+  {
+   "t": 277.84,
+   "text": "«Casos interesantes»",
+   "cps": 18
+  },
+  {
+   "t": 290,
+   "text": "Clauberg · Schumann",
+   "cps": 18
+  },
+  {
+   "t": 304.24,
+   "text": "Miklós Nyiszli",
+   "cps": 18
+  },
+  {
+   "t": 318.72,
+   "text": "El «campo gitano»",
+   "cps": 18
+  },
+  {
+   "t": 331.44,
+   "text": "2-3 de agosto de 1944",
+   "cps": 18
+  },
+  {
+   "t": 360.16,
+   "text": "17 de enero de 1945",
+   "cps": 18
+  },
+  {
+   "t": 365.04,
+   "text": "Mengele huye",
+   "cps": 18
+  },
+  {
+   "t": 375.76,
+   "text": "Y lo dejaron ir",
+   "cps": 18
+  },
+  {
+   "t": 408,
+   "text": "1946-1947 · Núremberg",
+   "cps": 18
+  },
+  {
+   "t": 414.6,
+   "text": "El juicio de los médicos",
+   "cps": 18
+  },
+  {
+   "t": 429.6,
+   "text": "El Código de Núremberg",
+   "cps": 18
+  },
+  {
+   "t": 445.92,
+   "text": "1949",
+   "cps": 18
+  },
+  {
+   "t": 459.84,
+   "text": "Rumbo a Argentina",
+   "cps": 18
+  },
+  {
+   "t": 461.6,
+   "text": "La Argentina de Perón",
+   "cps": 18
+  },
+  {
+   "t": 477.39,
+   "text": "1956",
+   "cps": 18
+  },
+  {
+   "t": 481.12,
+   "text": "Recupera su nombre",
+   "cps": 18
+  },
+  {
+   "t": 499.2,
+   "text": "1959",
+   "cps": 18
+  },
+  {
+   "t": 504.28,
+   "text": "Huye a Paraguay",
+   "cps": 18
+  },
+  {
+   "t": 512.48,
+   "text": "Mayo de 1960",
+   "cps": 18
+  },
+  {
+   "t": 530.32,
+   "text": "Mengele ya se había ido",
+   "cps": 18
+  },
+  {
+   "t": 533.08,
+   "text": "Brasil",
+   "cps": 18
+  },
+  {
+   "t": 557.84,
+   "text": "Simon Wiesenthal",
+   "cps": 18
+  },
+  {
+   "t": 564.32,
+   "text": "1978",
+   "cps": 18
+  },
+  {
+   "t": 567.6,
+   "text": "«Los niños del Brasil»",
+   "cps": 18
+  },
+  {
+   "t": 618.64,
+   "text": "Compasión solo por sí mismo",
+   "cps": 18
+  },
+  {
+   "t": 620.96,
+   "text": "1977",
+   "cps": 18
+  },
+  {
+   "t": 623.04,
+   "text": "Su hijo Rolf",
+   "cps": 18
+  },
+  {
+   "t": 654.44,
+   "text": "1979 · Bertioga",
+   "cps": 18
+  },
+  {
+   "t": 661.84,
+   "text": "1985",
+   "cps": 18
+  },
+  {
+   "t": 673.4,
+   "text": "Búsqueda conjunta",
+   "cps": 18
+  },
+  {
+   "t": 685.28,
+   "text": "Junio de 1985 · Embu",
+   "cps": 18
+  },
+  {
+   "t": 687.76,
+   "text": "La exhumación",
+   "cps": 18
+  },
+  {
+   "t": 701.76,
+   "text": "1992 · ADN",
+   "cps": 18
+  },
+  {
+   "t": 712.4,
+   "text": "Nunca fue juzgado",
+   "cps": 18
+  },
+  {
+   "t": 726.16,
+   "text": "Eva y Miriam Mozes",
+   "cps": 18
+  },
+  {
+   "t": 750.72,
+   "text": "Sobrevivieron",
+   "cps": 18
+  },
+  {
+   "t": 771.68,
+   "text": "Eva funda un museo",
+   "cps": 18
+  },
+  {
+   "t": 781.44,
+   "text": "1995 · Auschwitz",
+   "cps": 18
+  },
+  {
+   "t": 786.32,
+   "text": "Perdona a Mengele",
+   "cps": 18
+  },
+  {
+   "t": 809.12,
+   "text": "Hans Münch",
+   "cps": 18
+  },
+  {
+   "t": 820.59,
+   "text": "Verschuer",
+   "cps": 18
+  },
+  {
+   "t": 838.72,
+   "text": "1963-1965 · Frankfurt",
+   "cps": 18
+  },
+  {
+   "t": 843.92,
+   "text": "El juicio de Auschwitz",
+   "cps": 18
+  },
+  {
+   "t": 868.48,
+   "text": "Hoy enseñan a estudiantes de medicina",
+   "cps": 18
+  },
+  {
+   "t": 873.04,
+   "text": "Murió libre",
+   "cps": 18
+  },
+  {
+   "t": 893.47,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 894.509,
+   "text": "La liberación de Auschwitz",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
