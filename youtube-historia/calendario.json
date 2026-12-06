@@ -143,8 +143,10 @@
       "carpeta": "13_las-ss-por-dentro",
       "tema": "Las SS: cómo se entrenaba y adoctrinaba (enfoque crítico, sin glorificar)",
       "titulo": "Las SS por dentro: así convertían a jóvenes normales en verdugos",
-      "estado": "pendiente",
-      "aprobado_por_raul": "2026-11-29"
+      "estado": "programado",
+      "aprobado_por_raul": "2026-11-29",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6442250747039102829",
+      "borrador": true
     },
     {
       "fecha": "2027-01-14",
