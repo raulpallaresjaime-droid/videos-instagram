@@ -1,0 +1,603 @@
+{
+ "total": 982.9599999999999,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 21.91,
+   "mood": "tension"
+  },
+  {
+   "start": 21.91,
+   "end": 32.95,
+   "mood": "melancolia"
+  },
+  {
+   "start": 32.95,
+   "end": 50.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 50.79,
+   "end": 68.47,
+   "mood": "inquietud"
+  },
+  {
+   "start": 68.47,
+   "end": 89.51,
+   "mood": "tension"
+  },
+  {
+   "start": 89.51,
+   "end": 106.95,
+   "mood": "inquietud"
+  },
+  {
+   "start": 106.95,
+   "end": 122.07,
+   "mood": "tension"
+  },
+  {
+   "start": 122.07,
+   "end": 141.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 141.99,
+   "end": 158.23,
+   "mood": "inquietud"
+  },
+  {
+   "start": 158.23,
+   "end": 174.95,
+   "mood": "inquietud"
+  },
+  {
+   "start": 174.95,
+   "end": 193.67,
+   "mood": "inquietud"
+  },
+  {
+   "start": 193.67,
+   "end": 210.71,
+   "mood": "tension"
+  },
+  {
+   "start": 210.71,
+   "end": 230.47,
+   "mood": "inquietud"
+  },
+  {
+   "start": 230.47,
+   "end": 243.67,
+   "mood": "inquietud"
+  },
+  {
+   "start": 243.67,
+   "end": 262.87,
+   "mood": "tension"
+  },
+  {
+   "start": 262.87,
+   "end": 278.87,
+   "mood": "tension"
+  },
+  {
+   "start": 278.87,
+   "end": 296.07,
+   "mood": "tension"
+  },
+  {
+   "start": 296.07,
+   "end": 313.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 313.51,
+   "end": 333.91,
+   "mood": "tension"
+  },
+  {
+   "start": 333.91,
+   "end": 351.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 351.99,
+   "end": 369.11,
+   "mood": "tension"
+  },
+  {
+   "start": 369.11,
+   "end": 386.63,
+   "mood": "tension"
+  },
+  {
+   "start": 386.63,
+   "end": 403.35,
+   "mood": "tension"
+  },
+  {
+   "start": 403.35,
+   "end": 420.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 420.71,
+   "end": 437.19,
+   "mood": "tension"
+  },
+  {
+   "start": 437.19,
+   "end": 454.79,
+   "mood": "tension"
+  },
+  {
+   "start": 454.79,
+   "end": 475.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 475.99,
+   "end": 491.67,
+   "mood": "tension"
+  },
+  {
+   "start": 491.67,
+   "end": 508.95,
+   "mood": "tension"
+  },
+  {
+   "start": 508.95,
+   "end": 522.27,
+   "mood": "tension"
+  },
+  {
+   "start": 522.27,
+   "end": 539.11,
+   "mood": "melancolia"
+  },
+  {
+   "start": 539.11,
+   "end": 554.47,
+   "mood": "melancolia"
+  },
+  {
+   "start": 554.47,
+   "end": 571.67,
+   "mood": "tension"
+  },
+  {
+   "start": 571.67,
+   "end": 591.11,
+   "mood": "tension"
+  },
+  {
+   "start": 591.11,
+   "end": 606.75,
+   "mood": "tension"
+  },
+  {
+   "start": 606.75,
+   "end": 622.47,
+   "mood": "tension"
+  },
+  {
+   "start": 622.47,
+   "end": 640.87,
+   "mood": "tension"
+  },
+  {
+   "start": 640.87,
+   "end": 657.11,
+   "mood": "melancolia"
+  },
+  {
+   "start": 657.11,
+   "end": 672.31,
+   "mood": "tension"
+  },
+  {
+   "start": 672.31,
+   "end": 690.07,
+   "mood": "tension"
+  },
+  {
+   "start": 690.07,
+   "end": 703.91,
+   "mood": "melancolia"
+  },
+  {
+   "start": 703.91,
+   "end": 717.19,
+   "mood": "melancolia"
+  },
+  {
+   "start": 717.19,
+   "end": 735.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 735.91,
+   "end": 748.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 748.79,
+   "end": 767.99,
+   "mood": "melancolia"
+  },
+  {
+   "start": 767.99,
+   "end": 781.35,
+   "mood": "tension"
+  },
+  {
+   "start": 781.35,
+   "end": 793.43,
+   "mood": "inquietud"
+  },
+  {
+   "start": 793.43,
+   "end": 807.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 807.91,
+   "end": 823.75,
+   "mood": "inquietud"
+  },
+  {
+   "start": 823.75,
+   "end": 841.51,
+   "mood": "tension"
+  },
+  {
+   "start": 841.51,
+   "end": 855.67,
+   "mood": "melancolia"
+  },
+  {
+   "start": 855.67,
+   "end": 868.15,
+   "mood": "inquietud"
+  },
+  {
+   "start": 868.15,
+   "end": 884.23,
+   "mood": "melancolia"
+  },
+  {
+   "start": 884.23,
+   "end": 903.19,
+   "mood": "melancolia"
+  },
+  {
+   "start": 903.19,
+   "end": 918.55,
+   "mood": "inquietud"
+  },
+  {
+   "start": 918.55,
+   "end": 936.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 936.71,
+   "end": 952.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 952.71,
+   "end": 961.43,
+   "mood": "melancolia"
+  },
+  {
+   "start": 961.43,
+   "end": 982.96,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "4 de junio de 1942 · Pacífico",
+   "cps": 18
+  },
+  {
+   "t": 16.8,
+   "text": "5 minutos · 3 portaaviones",
+   "cps": 18
+  },
+  {
+   "t": 22.31,
+   "text": "Capítulo 12",
+   "cps": 18
+  },
+  {
+   "t": 30.587,
+   "text": "Los cinco minutos que cambiaron la guerra",
+   "cps": 18
+  },
+  {
+   "t": 33.2,
+   "text": "Primavera de 1942",
+   "cps": 18
+  },
+  {
+   "t": 45.92,
+   "text": "Un imperio inmenso",
+   "cps": 18
+  },
+  {
+   "t": 68.72,
+   "text": "18 de abril de 1942",
+   "cps": 18
+  },
+  {
+   "t": 77.88,
+   "text": "Bombas sobre Tokio",
+   "cps": 18
+  },
+  {
+   "t": 96.16,
+   "text": "Midway",
+   "cps": 18
+  },
+  {
+   "t": 119.2,
+   "text": "Cebo y trampa",
+   "cps": 18
+  },
+  {
+   "t": 161.6,
+   "text": "Mayo de 1942",
+   "cps": 18
+  },
+  {
+   "t": 163.08,
+   "text": "Mar del Coral",
+   "cps": 18
+  },
+  {
+   "t": 191.28,
+   "text": "Japón: 2 portaaviones menos",
+   "cps": 18
+  },
+  {
+   "t": 203.2,
+   "text": "El código japonés",
+   "cps": 18
+  },
+  {
+   "t": 242.8,
+   "text": "Una trampa",
+   "cps": 18
+  },
+  {
+   "t": 262.22,
+   "text": "AF = Midway",
+   "cps": 18
+  },
+  {
+   "t": 274.88,
+   "text": "Conocían el plan",
+   "cps": 18
+  },
+  {
+   "t": 294.84,
+   "text": "Atacar primero",
+   "cps": 18
+  },
+  {
+   "t": 304.16,
+   "text": "Yorktown",
+   "cps": 18
+  },
+  {
+   "t": 325.12,
+   "text": "30 de mayo de 1942",
+   "cps": 18
+  },
+  {
+   "t": 352.24,
+   "text": "4 de junio · madrugada",
+   "cps": 18
+  },
+  {
+   "t": 369.36,
+   "text": "Bombas sobre Midway",
+   "cps": 18
+  },
+  {
+   "t": 396.4,
+   "text": "Un desastre",
+   "cps": 18
+  },
+  {
+   "t": 409.92,
+   "text": "¿Atacar Midway otra vez?",
+   "cps": 18
+  },
+  {
+   "t": 423.413,
+   "text": "≈ 7:15",
+   "cps": 18
+  },
+  {
+   "t": 425.28,
+   "text": "Torpedos → bombas",
+   "cps": 18
+  },
+  {
+   "t": 453.04,
+   "text": "«Un portaaviones»",
+   "cps": 18
+  },
+  {
+   "t": 470.88,
+   "text": "Eligió esperar",
+   "cps": 18
+  },
+  {
+   "t": 490.24,
+   "text": "Polvorines",
+   "cps": 18
+  },
+  {
+   "t": 492.27,
+   "text": "Spruance no espera",
+   "cps": 18
+  },
+  {
+   "t": 512,
+   "text": "Los torpederos",
+   "cps": 18
+  },
+  {
+   "t": 550.56,
+   "text": "Ningún impacto",
+   "cps": 18
+  },
+  {
+   "t": 569.64,
+   "text": "Cielo vacío",
+   "cps": 18
+  },
+  {
+   "t": 572.27,
+   "text": "Wade McClusky",
+   "cps": 18
+  },
+  {
+   "t": 604.08,
+   "text": "Cubiertas llenas",
+   "cps": 18
+  },
+  {
+   "t": 622.72,
+   "text": "Soryu",
+   "cps": 18
+  },
+  {
+   "t": 653.52,
+   "text": "Cientos de muertos en cada barco",
+   "cps": 18
+  },
+  {
+   "t": 657.68,
+   "text": "Queda uno: el Hiryu",
+   "cps": 18
+  },
+  {
+   "t": 689.04,
+   "text": "Abandonado",
+   "cps": 18
+  },
+  {
+   "t": 695.92,
+   "text": "El Hiryu, alcanzado",
+   "cps": 18
+  },
+  {
+   "t": 708.16,
+   "text": "5 de junio de 1942",
+   "cps": 18
+  },
+  {
+   "t": 710.32,
+   "text": "El Hiryu, aún a flote",
+   "cps": 18
+  },
+  {
+   "t": 734.72,
+   "text": "Evita la trampa",
+   "cps": 18
+  },
+  {
+   "t": 736.16,
+   "text": "5 de junio",
+   "cps": 18
+  },
+  {
+   "t": 738.16,
+   "text": "Operación suspendida",
+   "cps": 18
+  },
+  {
+   "t": 754.64,
+   "text": "6 de junio",
+   "cps": 18
+  },
+  {
+   "t": 764,
+   "text": "Yorktown · 7 de junio",
+   "cps": 18
+  },
+  {
+   "t": 794.64,
+   "text": "Derrota oculta",
+   "cps": 18
+  },
+  {
+   "t": 812.32,
+   "text": "Los portaaviones",
+   "cps": 18
+  },
+  {
+   "t": 834.72,
+   "text": "Agosto de 1942",
+   "cps": 18
+  },
+  {
+   "t": 837.48,
+   "text": "Guadalcanal",
+   "cps": 18
+  },
+  {
+   "t": 852.64,
+   "text": "¿Cuánto tardaría?",
+   "cps": 18
+  },
+  {
+   "t": 856.27,
+   "text": "¿Suerte?",
+   "cps": 18
+  },
+  {
+   "t": 878.96,
+   "text": "Los pilotos de los torpederos",
+   "cps": 18
+  },
+  {
+   "t": 903.6,
+   "text": "John Ford",
+   "cps": 18
+  },
+  {
+   "t": 924.32,
+   "text": "2019",
+   "cps": 18
+  },
+  {
+   "t": 930.187,
+   "text": "Kaga y Akagi, localizados",
+   "cps": 18
+  },
+  {
+   "t": 949,
+   "text": "Valor",
+   "cps": 18
+  },
+  {
+   "t": 961.63,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 962.669,
+   "text": "Las SS por dentro",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
