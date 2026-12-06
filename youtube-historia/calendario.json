@@ -97,8 +97,10 @@
       "hora": "16:00",
       "episodio": 9,
       "tema": "Stalingrado: la batalla que cambió la guerra",
-      "estado": "pendiente",
-      "titulo": "Stalingrado: la batalla que se luchó casa por casa"
+      "estado": "programado",
+      "titulo": "Stalingrado: la batalla que se luchó casa por casa",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=3192564366842678903",
+      "borrador": true
     },
     {
       "fecha": "2026-12-31",
