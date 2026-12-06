@@ -155,8 +155,10 @@
       "carpeta": "14_gueto-de-varsovia",
       "tema": "Gueto de Varsovia y el levantamiento de 1943",
       "titulo": "Gueto de Varsovia: el levantamiento de los que no tenían nada que perder",
-      "estado": "pendiente",
-      "aprobado_por_raul": "2026-11-29"
+      "estado": "programado",
+      "aprobado_por_raul": "2026-11-29",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=8179457467486192389",
+      "borrador": true
     },
     {
       "fecha": "2027-01-19",
