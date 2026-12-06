@@ -1,0 +1,623 @@
+{
+ "total": 949.6000000000001,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 25.19,
+   "mood": "tension"
+  },
+  {
+   "start": 25.19,
+   "end": 39.11,
+   "mood": "melancolia"
+  },
+  {
+   "start": 39.11,
+   "end": 59.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 59.99,
+   "end": 76.15,
+   "mood": "inquietud"
+  },
+  {
+   "start": 76.15,
+   "end": 95.83,
+   "mood": "tension"
+  },
+  {
+   "start": 95.83,
+   "end": 116.63,
+   "mood": "tension"
+  },
+  {
+   "start": 116.63,
+   "end": 136.71,
+   "mood": "tension"
+  },
+  {
+   "start": 136.71,
+   "end": 153.83,
+   "mood": "inquietud"
+  },
+  {
+   "start": 153.83,
+   "end": 172.47,
+   "mood": "inquietud"
+  },
+  {
+   "start": 172.47,
+   "end": 193.03,
+   "mood": "inquietud"
+  },
+  {
+   "start": 193.03,
+   "end": 211.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 211.59,
+   "end": 228.63,
+   "mood": "tension"
+  },
+  {
+   "start": 228.63,
+   "end": 246.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 246.79,
+   "end": 264.31,
+   "mood": "tension"
+  },
+  {
+   "start": 264.31,
+   "end": 279.59,
+   "mood": "tension"
+  },
+  {
+   "start": 279.59,
+   "end": 296.47,
+   "mood": "inquietud"
+  },
+  {
+   "start": 296.47,
+   "end": 310.55,
+   "mood": "tension"
+  },
+  {
+   "start": 310.55,
+   "end": 327.19,
+   "mood": "tension"
+  },
+  {
+   "start": 327.19,
+   "end": 344.31,
+   "mood": "tension"
+  },
+  {
+   "start": 344.31,
+   "end": 362.15,
+   "mood": "tension"
+  },
+  {
+   "start": 362.15,
+   "end": 377.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 377.99,
+   "end": 397.27,
+   "mood": "tension"
+  },
+  {
+   "start": 397.27,
+   "end": 411.11,
+   "mood": "inquietud"
+  },
+  {
+   "start": 411.11,
+   "end": 426.87,
+   "mood": "melancolia"
+  },
+  {
+   "start": 426.87,
+   "end": 444.47,
+   "mood": "inquietud"
+  },
+  {
+   "start": 444.47,
+   "end": 460.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 460.79,
+   "end": 476.79,
+   "mood": "tension"
+  },
+  {
+   "start": 476.79,
+   "end": 491.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 491.59,
+   "end": 510.47,
+   "mood": "melancolia"
+  },
+  {
+   "start": 510.47,
+   "end": 523.27,
+   "mood": "melancolia"
+  },
+  {
+   "start": 523.27,
+   "end": 541.03,
+   "mood": "tension"
+  },
+  {
+   "start": 541.03,
+   "end": 558.71,
+   "mood": "tension"
+  },
+  {
+   "start": 558.71,
+   "end": 576.31,
+   "mood": "inquietud"
+  },
+  {
+   "start": 576.31,
+   "end": 596.39,
+   "mood": "tension"
+  },
+  {
+   "start": 596.39,
+   "end": 613.75,
+   "mood": "melancolia"
+  },
+  {
+   "start": 613.75,
+   "end": 627.35,
+   "mood": "inquietud"
+  },
+  {
+   "start": 627.35,
+   "end": 644.23,
+   "mood": "inquietud"
+  },
+  {
+   "start": 644.23,
+   "end": 663.75,
+   "mood": "tension"
+  },
+  {
+   "start": 663.75,
+   "end": 683.59,
+   "mood": "melancolia"
+  },
+  {
+   "start": 683.59,
+   "end": 702.07,
+   "mood": "inquietud"
+  },
+  {
+   "start": 702.07,
+   "end": 719.35,
+   "mood": "tension"
+  },
+  {
+   "start": 719.35,
+   "end": 735.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 735.99,
+   "end": 752.31,
+   "mood": "tension"
+  },
+  {
+   "start": 752.31,
+   "end": 766.19,
+   "mood": "tension"
+  },
+  {
+   "start": 766.19,
+   "end": 781.11,
+   "mood": "tension"
+  },
+  {
+   "start": 781.11,
+   "end": 795.67,
+   "mood": "melancolia"
+  },
+  {
+   "start": 795.67,
+   "end": 808.95,
+   "mood": "inquietud"
+  },
+  {
+   "start": 808.95,
+   "end": 824.23,
+   "mood": "melancolia"
+  },
+  {
+   "start": 824.23,
+   "end": 836.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 836.71,
+   "end": 851.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 851.91,
+   "end": 868.79,
+   "mood": "melancolia"
+  },
+  {
+   "start": 868.79,
+   "end": 883.43,
+   "mood": "inquietud"
+  },
+  {
+   "start": 883.43,
+   "end": 899.27,
+   "mood": "inquietud"
+  },
+  {
+   "start": 899.27,
+   "end": 915.35,
+   "mood": "melancolia"
+  },
+  {
+   "start": 915.35,
+   "end": 926.07,
+   "mood": "melancolia"
+  },
+  {
+   "start": 926.07,
+   "end": 949.6,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "Lüneburg · 15 de julio de 2015",
+   "cps": 18
+  },
+  {
+   "t": 22.96,
+   "text": "Cómplice de 300.000 asesinatos",
+   "cps": 18
+  },
+  {
+   "t": 25.59,
+   "text": "Capítulo 13",
+   "cps": 18
+  },
+  {
+   "t": 36.4,
+   "text": "Cómo se fabricaba un verdugo",
+   "cps": 18
+  },
+  {
+   "t": 40.64,
+   "text": "1925",
+   "cps": 18
+  },
+  {
+   "t": 44.44,
+   "text": "Guardaespaldas de Hitler",
+   "cps": 18
+  },
+  {
+   "t": 70.8,
+   "text": "Obsesión: la raza",
+   "cps": 18
+  },
+  {
+   "t": 97.28,
+   "text": "30 de junio de 1934",
+   "cps": 18
+  },
+  {
+   "t": 102.4,
+   "text": "La Noche de los Cuchillos Largos",
+   "cps": 18
+  },
+  {
+   "t": 132.32,
+   "text": "Matarían a quien él señalara",
+   "cps": 18
+  },
+  {
+   "t": 171.76,
+   "text": "Sentirse superior",
+   "cps": 18
+  },
+  {
+   "t": 183.08,
+   "text": "1935",
+   "cps": 18
+  },
+  {
+   "t": 186.16,
+   "text": "Lebensborn",
+   "cps": 18
+  },
+  {
+   "t": 206.96,
+   "text": "Prestigio · uniforme · carrera",
+   "cps": 18
+  },
+  {
+   "t": 226.48,
+   "text": "El odio llegaba después",
+   "cps": 18
+  },
+  {
+   "t": 228.88,
+   "text": "Oskar Gröning",
+   "cps": 18
+  },
+  {
+   "t": 233.04,
+   "text": "1940 · 19 años · voluntario",
+   "cps": 18
+  },
+  {
+   "t": 258.32,
+   "text": "Una lucha a muerte entre razas",
+   "cps": 18
+  },
+  {
+   "t": 276.88,
+   "text": "Primero la mente, después las manos",
+   "cps": 18
+  },
+  {
+   "t": 290.88,
+   "text": "Obedecer sin preguntar",
+   "cps": 18
+  },
+  {
+   "t": 297.07,
+   "text": "«Dureza»",
+   "cps": 18
+  },
+  {
+   "t": 313.52,
+   "text": "Dachau · 1933",
+   "cps": 18
+  },
+  {
+   "t": 327.44,
+   "text": "Desde 1935",
+   "cps": 18
+  },
+  {
+   "t": 330.96,
+   "text": "Escuela de guardias",
+   "cps": 18
+  },
+  {
+   "t": 344.91,
+   "text": "Rudolf Höss",
+   "cps": 18
+  },
+  {
+   "t": 353.6,
+   "text": "Dachau · 1934",
+   "cps": 18
+  },
+  {
+   "t": 362.75,
+   "text": "1936",
+   "cps": 18
+  },
+  {
+   "t": 367.04,
+   "text": "Unidades de la calavera",
+   "cps": 18
+  },
+  {
+   "t": 383.28,
+   "text": "División Totenkopf",
+   "cps": 18
+  },
+  {
+   "t": 386.8,
+   "text": "Mayo de 1940 · Le Paradis",
+   "cps": 18
+  },
+  {
+   "t": 409.16,
+   "text": "«Una nueva aristocracia»",
+   "cps": 18
+  },
+  {
+   "t": 414.16,
+   "text": "Wewelsburg",
+   "cps": 18
+  },
+  {
+   "t": 439.6,
+   "text": "Mano de obra esclava",
+   "cps": 18
+  },
+  {
+   "t": 465.48,
+   "text": "Waffen-SS",
+   "cps": 18
+  },
+  {
+   "t": 481.6,
+   "text": "Los hechos dicen otra cosa",
+   "cps": 18
+  },
+  {
+   "t": 491.84,
+   "text": "10 de junio de 1944",
+   "cps": 18
+  },
+  {
+   "t": 498.72,
+   "text": "Oradour-sur-Glane",
+   "cps": 18
+  },
+  {
+   "t": 510.84,
+   "text": "Diciembre de 1944",
+   "cps": 18
+  },
+  {
+   "t": 514.8,
+   "text": "Malmedy",
+   "cps": 18
+  },
+  {
+   "t": 529.36,
+   "text": "Einsatzgruppen",
+   "cps": 18
+  },
+  {
+   "t": 541.63,
+   "text": "Otto Ohlendorf",
+   "cps": 18
+  },
+  {
+   "t": 576.91,
+   "text": "Agosto de 1941 · Minsk",
+   "cps": 18
+  },
+  {
+   "t": 594.88,
+   "text": "«Más llevadero» para los verdugos",
+   "cps": 18
+  },
+  {
+   "t": 610.96,
+   "text": "Las víctimas nunca importaron",
+   "cps": 18
+  },
+  {
+   "t": 616.68,
+   "text": "¿Hacía falta ser de las SS?",
+   "cps": 18
+  },
+  {
+   "t": 627.76,
+   "text": "Batallón 101",
+   "cps": 18
+  },
+  {
+   "t": 644.48,
+   "text": "13 de julio de 1942",
+   "cps": 18
+  },
+  {
+   "t": 648.56,
+   "text": "Józefów",
+   "cps": 18
+  },
+  {
+   "t": 709.04,
+   "text": "Ningún fusilado por negarse",
+   "cps": 18
+  },
+  {
+   "t": 719.95,
+   "text": "1961 · Yale",
+   "cps": 18
+  },
+  {
+   "t": 724.64,
+   "text": "Stanley Milgram",
+   "cps": 18
+  },
+  {
+   "t": 747.92,
+   "text": "El poder de la obediencia",
+   "cps": 18
+  },
+  {
+   "t": 752.91,
+   "text": "4 de octubre de 1943 · Poznan",
+   "cps": 18
+  },
+  {
+   "t": 760.68,
+   "text": "Himmler habla a sus generales",
+   "cps": 18
+  },
+  {
+   "t": 793.6,
+   "text": "El mal, como deber",
+   "cps": 18
+  },
+  {
+   "t": 796.52,
+   "text": "Oskar Gröning",
+   "cps": 18
+  },
+  {
+   "t": 797.84,
+   "text": "Auschwitz · 1942",
+   "cps": 18
+  },
+  {
+   "t": 822.48,
+   "text": "Nunca denunció nada",
+   "cps": 18
+  },
+  {
+   "t": 852.51,
+   "text": "2015",
+   "cps": 18
+  },
+  {
+   "t": 860.68,
+   "text": "Sin ellos, no habría Auschwitz",
+   "cps": 18
+  },
+  {
+   "t": 869.04,
+   "text": "Núremberg · 1946",
+   "cps": 18
+  },
+  {
+   "t": 874.56,
+   "text": "Organización criminal",
+   "cps": 18
+  },
+  {
+   "t": 884.03,
+   "text": "Mayo de 1945",
+   "cps": 18
+  },
+  {
+   "t": 896.08,
+   "text": "Se suicida",
+   "cps": 18
+  },
+  {
+   "t": 914.08,
+   "text": "Lo impensable",
+   "cps": 18
+  },
+  {
+   "t": 926.27,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 927.309,
+   "text": "El gueto de Varsovia",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
