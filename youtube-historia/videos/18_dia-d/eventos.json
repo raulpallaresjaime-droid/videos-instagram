@@ -1,0 +1,513 @@
+{
+ "total": 890.2399999999999,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 19.43,
+   "mood": "tension"
+  },
+  {
+   "start": 19.43,
+   "end": 32.23,
+   "mood": "melancolia"
+  },
+  {
+   "start": 32.23,
+   "end": 48.63,
+   "mood": "inquietud"
+  },
+  {
+   "start": 48.63,
+   "end": 65.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 65.99,
+   "end": 77.83,
+   "mood": "inquietud"
+  },
+  {
+   "start": 77.83,
+   "end": 91.75,
+   "mood": "tension"
+  },
+  {
+   "start": 91.75,
+   "end": 112.23,
+   "mood": "tension"
+  },
+  {
+   "start": 112.23,
+   "end": 130.31,
+   "mood": "tension"
+  },
+  {
+   "start": 130.31,
+   "end": 143.27,
+   "mood": "inquietud"
+  },
+  {
+   "start": 143.27,
+   "end": 162.23,
+   "mood": "tension"
+  },
+  {
+   "start": 162.23,
+   "end": 175.83,
+   "mood": "tension"
+  },
+  {
+   "start": 175.83,
+   "end": 189.75,
+   "mood": "inquietud"
+  },
+  {
+   "start": 189.75,
+   "end": 208.07,
+   "mood": "inquietud"
+  },
+  {
+   "start": 208.07,
+   "end": 224.15,
+   "mood": "tension"
+  },
+  {
+   "start": 224.15,
+   "end": 238.55,
+   "mood": "inquietud"
+  },
+  {
+   "start": 238.55,
+   "end": 254.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 254.71,
+   "end": 269.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 269.59,
+   "end": 285.27,
+   "mood": "tension"
+  },
+  {
+   "start": 285.27,
+   "end": 299.75,
+   "mood": "tension"
+  },
+  {
+   "start": 299.75,
+   "end": 316.39,
+   "mood": "melancolia"
+  },
+  {
+   "start": 316.39,
+   "end": 333.19,
+   "mood": "inquietud"
+  },
+  {
+   "start": 333.19,
+   "end": 350.23,
+   "mood": "inquietud"
+  },
+  {
+   "start": 350.23,
+   "end": 369.71,
+   "mood": "tension"
+  },
+  {
+   "start": 369.71,
+   "end": 383.27,
+   "mood": "tension"
+  },
+  {
+   "start": 383.27,
+   "end": 396.23,
+   "mood": "tension"
+  },
+  {
+   "start": 396.23,
+   "end": 413.43,
+   "mood": "tension"
+  },
+  {
+   "start": 413.43,
+   "end": 428.63,
+   "mood": "inquietud"
+  },
+  {
+   "start": 428.63,
+   "end": 445.51,
+   "mood": "tension"
+  },
+  {
+   "start": 445.51,
+   "end": 463.91,
+   "mood": "tension"
+  },
+  {
+   "start": 463.91,
+   "end": 478.63,
+   "mood": "tension"
+  },
+  {
+   "start": 478.63,
+   "end": 495.75,
+   "mood": "tension"
+  },
+  {
+   "start": 495.75,
+   "end": 511.03,
+   "mood": "tension"
+  },
+  {
+   "start": 511.03,
+   "end": 527.35,
+   "mood": "melancolia"
+  },
+  {
+   "start": 527.35,
+   "end": 550.15,
+   "mood": "tension"
+  },
+  {
+   "start": 550.15,
+   "end": 572.47,
+   "mood": "inquietud"
+  },
+  {
+   "start": 572.47,
+   "end": 586.31,
+   "mood": "inquietud"
+  },
+  {
+   "start": 586.31,
+   "end": 600.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 600.71,
+   "end": 612.55,
+   "mood": "inquietud"
+  },
+  {
+   "start": 612.55,
+   "end": 629.75,
+   "mood": "tension"
+  },
+  {
+   "start": 629.75,
+   "end": 643.75,
+   "mood": "tension"
+  },
+  {
+   "start": 643.75,
+   "end": 660.07,
+   "mood": "inquietud"
+  },
+  {
+   "start": 660.07,
+   "end": 680.07,
+   "mood": "inquietud"
+  },
+  {
+   "start": 680.07,
+   "end": 695.67,
+   "mood": "melancolia"
+  },
+  {
+   "start": 695.67,
+   "end": 716.15,
+   "mood": "melancolia"
+  },
+  {
+   "start": 716.15,
+   "end": 730.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 730.71,
+   "end": 744.87,
+   "mood": "tension"
+  },
+  {
+   "start": 744.87,
+   "end": 756.31,
+   "mood": "tension"
+  },
+  {
+   "start": 756.31,
+   "end": 774.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 774.71,
+   "end": 792.39,
+   "mood": "melancolia"
+  },
+  {
+   "start": 792.39,
+   "end": 805.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 805.51,
+   "end": 817.27,
+   "mood": "melancolia"
+  },
+  {
+   "start": 817.27,
+   "end": 831.43,
+   "mood": "melancolia"
+  },
+  {
+   "start": 831.43,
+   "end": 844.87,
+   "mood": "melancolia"
+  },
+  {
+   "start": 844.87,
+   "end": 858.63,
+   "mood": "melancolia"
+  },
+  {
+   "start": 858.63,
+   "end": 869.19,
+   "mood": "melancolia"
+  },
+  {
+   "start": 869.19,
+   "end": 890.24,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "6 de junio de 1944 · 6:30",
+   "cps": 18
+  },
+  {
+   "t": 13.2,
+   "text": "Cuando baje la rampa…",
+   "cps": 18
+  },
+  {
+   "t": 19.83,
+   "text": "Capítulo 18",
+   "cps": 18
+  },
+  {
+   "t": 30.56,
+   "text": "Las 24 horas que decidieron Europa",
+   "cps": 18
+  },
+  {
+   "t": 46.72,
+   "text": "«¡Un segundo frente!»",
+   "cps": 18
+  },
+  {
+   "t": 60.48,
+   "text": "Operación Overlord",
+   "cps": 18
+  },
+  {
+   "t": 76.2,
+   "text": "Dwight D. Eisenhower",
+   "cps": 18
+  },
+  {
+   "t": 79.36,
+   "text": "El Muro del Atlántico",
+   "cps": 18
+  },
+  {
+   "t": 92.35,
+   "text": "Erwin Rommel",
+   "cps": 18
+  },
+  {
+   "t": 137.36,
+   "text": "Calais",
+   "cps": 18
+  },
+  {
+   "t": 147.4,
+   "text": "Operación Fortitude",
+   "cps": 18
+  },
+  {
+   "t": 165.84,
+   "text": "George S. Patton",
+   "cps": 18
+  },
+  {
+   "t": 176.43,
+   "text": "Juan Pujol García",
+   "cps": 18
+  },
+  {
+   "t": 188.88,
+   "text": "«Garbo»",
+   "cps": 18
+  },
+  {
+   "t": 219.04,
+   "text": "Semanas de espera inútil",
+   "cps": 18
+  },
+  {
+   "t": 241.56,
+   "text": "Inglaterra, un campamento gigante",
+   "cps": 18
+  },
+  {
+   "t": 261.76,
+   "text": "…se llevaron uno",
+   "cps": 18
+  },
+  {
+   "t": 340.8,
+   "text": "Rommel, en casa",
+   "cps": 18
+  },
+  {
+   "t": 369.96,
+   "text": "Pasada la medianoche",
+   "cps": 18
+  },
+  {
+   "t": 392.4,
+   "text": "El puente Pegasus",
+   "cps": 18
+  },
+  {
+   "t": 417.76,
+   "text": "Sainte-Mère-Église",
+   "cps": 18
+  },
+  {
+   "t": 464.16,
+   "text": "Omaha",
+   "cps": 18
+  },
+  {
+   "t": 494.8,
+   "text": "Atrapados en la arena",
+   "cps": 18
+  },
+  {
+   "t": 502.8,
+   "text": "Pequeños grupos suben las laderas",
+   "cps": 18
+  },
+  {
+   "t": 525.56,
+   "text": "«Bloody Omaha»",
+   "cps": 18
+  },
+  {
+   "t": 534.56,
+   "text": "Pointe du Hoc",
+   "cps": 18
+  },
+  {
+   "t": 550.4,
+   "text": "Utah",
+   "cps": 18
+  },
+  {
+   "t": 572.96,
+   "text": "Gold · Sword",
+   "cps": 18
+  },
+  {
+   "t": 600.96,
+   "text": "Juno",
+   "cps": 18
+  },
+  {
+   "t": 623.04,
+   "text": "Hitler dormía",
+   "cps": 18
+  },
+  {
+   "t": 677.8,
+   "text": "Ya nadie podría echarlos",
+   "cps": 18
+  },
+  {
+   "t": 736.6,
+   "text": "El bocage",
+   "cps": 18
+  },
+  {
+   "t": 745.12,
+   "text": "Agosto de 1944",
+   "cps": 18
+  },
+  {
+   "t": 749.16,
+   "text": "La bolsa de Falaise",
+   "cps": 18
+  },
+  {
+   "t": 759.68,
+   "text": "24 de agosto de 1944",
+   "cps": 18
+  },
+  {
+   "t": 765.16,
+   "text": "La Nueve",
+   "cps": 18
+  },
+  {
+   "t": 786.56,
+   "text": "El primer paso…",
+   "cps": 18
+  },
+  {
+   "t": 792.64,
+   "text": "25 de agosto de 1944",
+   "cps": 18
+  },
+  {
+   "t": 794.16,
+   "text": "París, libre",
+   "cps": 18
+  },
+  {
+   "t": 808.24,
+   "text": "Colleville-sur-Mer",
+   "cps": 18
+  },
+  {
+   "t": 823.68,
+   "text": "La Cambe",
+   "cps": 18
+  },
+  {
+   "t": 837.44,
+   "text": "Cada año son menos",
+   "cps": 18
+  },
+  {
+   "t": 857.44,
+   "text": "Pero dibujó la Europa de la posguerra",
+   "cps": 18
+  },
+  {
+   "t": 869.39,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 870.429,
+   "text": "Las armas nazis",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
