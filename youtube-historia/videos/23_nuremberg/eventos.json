@@ -1,0 +1,543 @@
+{
+ "total": 898.8,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 19.99,
+   "mood": "tension"
+  },
+  {
+   "start": 19.99,
+   "end": 34.79,
+   "mood": "melancolia"
+  },
+  {
+   "start": 34.79,
+   "end": 53.99,
+   "mood": "tension"
+  },
+  {
+   "start": 53.99,
+   "end": 71.43,
+   "mood": "inquietud"
+  },
+  {
+   "start": 71.43,
+   "end": 91.19,
+   "mood": "inquietud"
+  },
+  {
+   "start": 91.19,
+   "end": 109.11,
+   "mood": "inquietud"
+  },
+  {
+   "start": 109.11,
+   "end": 129.43,
+   "mood": "inquietud"
+  },
+  {
+   "start": 129.43,
+   "end": 149.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 149.99,
+   "end": 168.47,
+   "mood": "tension"
+  },
+  {
+   "start": 168.47,
+   "end": 184.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 184.79,
+   "end": 205.11,
+   "mood": "inquietud"
+  },
+  {
+   "start": 205.11,
+   "end": 225.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 225.51,
+   "end": 241.43,
+   "mood": "inquietud"
+  },
+  {
+   "start": 241.43,
+   "end": 258.47,
+   "mood": "tension"
+  },
+  {
+   "start": 258.47,
+   "end": 276.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 276.71,
+   "end": 293.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 293.91,
+   "end": 312.79,
+   "mood": "tension"
+  },
+  {
+   "start": 312.79,
+   "end": 328.23,
+   "mood": "tension"
+  },
+  {
+   "start": 328.23,
+   "end": 343.59,
+   "mood": "tension"
+  },
+  {
+   "start": 343.59,
+   "end": 363.43,
+   "mood": "inquietud"
+  },
+  {
+   "start": 363.43,
+   "end": 382.95,
+   "mood": "inquietud"
+  },
+  {
+   "start": 382.95,
+   "end": 399.35,
+   "mood": "tension"
+  },
+  {
+   "start": 399.35,
+   "end": 417.19,
+   "mood": "inquietud"
+  },
+  {
+   "start": 417.19,
+   "end": 435.67,
+   "mood": "tension"
+  },
+  {
+   "start": 435.67,
+   "end": 457.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 457.91,
+   "end": 472.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 472.87,
+   "end": 485.43,
+   "mood": "tension"
+  },
+  {
+   "start": 485.43,
+   "end": 500.55,
+   "mood": "tension"
+  },
+  {
+   "start": 500.55,
+   "end": 517.19,
+   "mood": "inquietud"
+  },
+  {
+   "start": 517.19,
+   "end": 536.79,
+   "mood": "tension"
+  },
+  {
+   "start": 536.79,
+   "end": 552.87,
+   "mood": "melancolia"
+  },
+  {
+   "start": 552.87,
+   "end": 566.55,
+   "mood": "melancolia"
+  },
+  {
+   "start": 566.55,
+   "end": 581.75,
+   "mood": "inquietud"
+  },
+  {
+   "start": 581.75,
+   "end": 595.11,
+   "mood": "tension"
+  },
+  {
+   "start": 595.11,
+   "end": 608.31,
+   "mood": "tension"
+  },
+  {
+   "start": 608.31,
+   "end": 624.55,
+   "mood": "inquietud"
+  },
+  {
+   "start": 624.55,
+   "end": 641.43,
+   "mood": "melancolia"
+  },
+  {
+   "start": 641.43,
+   "end": 664.15,
+   "mood": "inquietud"
+  },
+  {
+   "start": 664.15,
+   "end": 691.11,
+   "mood": "inquietud"
+  },
+  {
+   "start": 691.11,
+   "end": 708.79,
+   "mood": "tension"
+  },
+  {
+   "start": 708.79,
+   "end": 722.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 722.79,
+   "end": 748.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 748.71,
+   "end": 762.95,
+   "mood": "melancolia"
+  },
+  {
+   "start": 762.95,
+   "end": 775.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 775.59,
+   "end": 798.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 798.79,
+   "end": 813.67,
+   "mood": "tension"
+  },
+  {
+   "start": 813.67,
+   "end": 833.03,
+   "mood": "inquietud"
+  },
+  {
+   "start": 833.03,
+   "end": 847.83,
+   "mood": "inquietud"
+  },
+  {
+   "start": 847.83,
+   "end": 867.03,
+   "mood": "melancolia"
+  },
+  {
+   "start": 867.03,
+   "end": 878.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 878.31,
+   "end": 898.8,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "16 de octubre de 1946 · 1:00",
+   "cps": 18
+  },
+  {
+   "t": 17.84,
+   "text": "Sus cuerpos desaparecerán",
+   "cps": 18
+  },
+  {
+   "t": 20.39,
+   "text": "Capítulo 23",
+   "cps": 18
+  },
+  {
+   "t": 32.56,
+   "text": "Juicio, sentencia… y los cuerpos",
+   "cps": 18
+  },
+  {
+   "t": 51.36,
+   "text": "Stalin: «50.000 oficiales»",
+   "cps": 18
+  },
+  {
+   "t": 58.56,
+   "text": "Un juicio de verdad",
+   "cps": 18
+  },
+  {
+   "t": 71.68,
+   "text": "Londres, agosto de 1945",
+   "cps": 18
+  },
+  {
+   "t": 88.96,
+   "text": "Crímenes contra la humanidad",
+   "cps": 18
+  },
+  {
+   "t": 100.64,
+   "text": "La ciudad de los congresos nazis",
+   "cps": 18
+  },
+  {
+   "t": 133.68,
+   "text": "Hermann Göring",
+   "cps": 18
+  },
+  {
+   "t": 167.12,
+   "text": "Eligieron el crimen",
+   "cps": 18
+  },
+  {
+   "t": 182.48,
+   "text": "Las manos, fuera de la manta",
+   "cps": 18
+  },
+  {
+   "t": 185.04,
+   "text": "Rudolf Hess",
+   "cps": 18
+  },
+  {
+   "t": 206.32,
+   "text": "20 de noviembre de 1945",
+   "cps": 18
+  },
+  {
+   "t": 209.64,
+   "text": "Sala 600",
+   "cps": 18
+  },
+  {
+   "t": 226.11,
+   "text": "Robert Jackson",
+   "cps": 18
+  },
+  {
+   "t": 254.64,
+   "text": "Toneladas de documentos suyos",
+   "cps": 18
+  },
+  {
+   "t": 258.72,
+   "text": "29 de noviembre de 1945",
+   "cps": 18
+  },
+  {
+   "t": 260.96,
+   "text": "La película de los campos",
+   "cps": 18
+  },
+  {
+   "t": 281.76,
+   "text": "Francisco Boix",
+   "cps": 18
+  },
+  {
+   "t": 299.44,
+   "text": "Marie-Claude Vaillant-Couturier",
+   "cps": 18
+  },
+  {
+   "t": 313.39,
+   "text": "Otto Ohlendorf",
+   "cps": 18
+  },
+  {
+   "t": 326.48,
+   "text": "«Unas 90.000»",
+   "cps": 18
+  },
+  {
+   "t": 328.83,
+   "text": "Rudolf Höss",
+   "cps": 18
+  },
+  {
+   "t": 343.84,
+   "text": "Hans Frank",
+   "cps": 18
+  },
+  {
+   "t": 364.48,
+   "text": "Karl Dönitz",
+   "cps": 18
+  },
+  {
+   "t": 394.88,
+   "text": "Acorralado por sus documentos",
+   "cps": 18
+  },
+  {
+   "t": 399.6,
+   "text": "Albert Speer",
+   "cps": 18
+  },
+  {
+   "t": 471.68,
+   "text": "El juez soviético, en contra",
+   "cps": 18
+  },
+  {
+   "t": 480.24,
+   "text": "Denegado: la horca",
+   "cps": 18
+  },
+  {
+   "t": 486.03,
+   "text": "15 de octubre, noche",
+   "cps": 18
+  },
+  {
+   "t": 498.64,
+   "text": "Una cápsula de cianuro",
+   "cps": 18
+  },
+  {
+   "t": 513.96,
+   "text": "«Una pluma con algo dentro»",
+   "cps": 18
+  },
+  {
+   "t": 517.44,
+   "text": "16 de octubre · 1:11",
+   "cps": 18
+  },
+  {
+   "t": 535.28,
+   "text": "El verdugo: John C. Woods",
+   "cps": 18
+  },
+  {
+   "t": 546,
+   "text": "Streicher: «Heil Hitler»",
+   "cps": 18
+  },
+  {
+   "t": 565.04,
+   "text": "Aquí no las mostraremos",
+   "cps": 18
+  },
+  {
+   "t": 592.16,
+   "text": "Que no hubiera tumbas que venerar",
+   "cps": 18
+  },
+  {
+   "t": 605.44,
+   "text": "Múnich",
+   "cps": 18
+  },
+  {
+   "t": 620.56,
+   "text": "Vigilados por las cuatro potencias",
+   "cps": 18
+  },
+  {
+   "t": 629.72,
+   "text": "El río Isar",
+   "cps": 18
+  },
+  {
+   "t": 636.48,
+   "text": "Ninguna tumba · ninguna lápida",
+   "cps": 18
+  },
+  {
+   "t": 664.75,
+   "text": "Rudolf Hess",
+   "cps": 18
+  },
+  {
+   "t": 703.52,
+   "text": "Miles de neonazis cada año",
+   "cps": 18
+  },
+  {
+   "t": 709.04,
+   "text": "2011",
+   "cps": 18
+  },
+  {
+   "t": 717.24,
+   "text": "Cenizas al mar",
+   "cps": 18
+  },
+  {
+   "t": 751.84,
+   "text": "1999",
+   "cps": 18
+  },
+  {
+   "t": 757.44,
+   "text": "Cenizas al Báltico",
+   "cps": 18
+  },
+  {
+   "t": 764.56,
+   "text": "John C. Woods",
+   "cps": 18
+  },
+  {
+   "t": 794.76,
+   "text": "El juicio de los médicos",
+   "cps": 18
+  },
+  {
+   "t": 809.28,
+   "text": "Miles, nunca juzgados",
+   "cps": 18
+  },
+  {
+   "t": 830.16,
+   "text": "2002: Corte Penal Internacional",
+   "cps": 18
+  },
+  {
+   "t": 833.92,
+   "text": "La sala 600, hoy",
+   "cps": 18
+  },
+  {
+   "t": 864.12,
+   "text": "Pero con pruebas, defensa y sentencias",
+   "cps": 18
+  },
+  {
+   "t": 878.51,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 879.549,
+   "text": "Iwo Jima",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
