@@ -1,0 +1,558 @@
+{
+ "total": 870.8799999999999,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 19.03,
+   "mood": "tension"
+  },
+  {
+   "start": 19.03,
+   "end": 31.75,
+   "mood": "melancolia"
+  },
+  {
+   "start": 31.75,
+   "end": 50.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 50.79,
+   "end": 67.67,
+   "mood": "inquietud"
+  },
+  {
+   "start": 67.67,
+   "end": 86.63,
+   "mood": "inquietud"
+  },
+  {
+   "start": 86.63,
+   "end": 103.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 103.91,
+   "end": 120.63,
+   "mood": "tension"
+  },
+  {
+   "start": 120.63,
+   "end": 139.67,
+   "mood": "melancolia"
+  },
+  {
+   "start": 139.67,
+   "end": 157.35,
+   "mood": "tension"
+  },
+  {
+   "start": 157.35,
+   "end": 170.95,
+   "mood": "melancolia"
+  },
+  {
+   "start": 170.95,
+   "end": 191.83,
+   "mood": "inquietud"
+  },
+  {
+   "start": 191.83,
+   "end": 204.47,
+   "mood": "tension"
+  },
+  {
+   "start": 204.47,
+   "end": 220.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 220.79,
+   "end": 235.91,
+   "mood": "tension"
+  },
+  {
+   "start": 235.91,
+   "end": 251.59,
+   "mood": "tension"
+  },
+  {
+   "start": 251.59,
+   "end": 266.55,
+   "mood": "inquietud"
+  },
+  {
+   "start": 266.55,
+   "end": 282.23,
+   "mood": "tension"
+  },
+  {
+   "start": 282.23,
+   "end": 297.19,
+   "mood": "inquietud"
+  },
+  {
+   "start": 297.19,
+   "end": 312.55,
+   "mood": "inquietud"
+  },
+  {
+   "start": 312.55,
+   "end": 329.35,
+   "mood": "inquietud"
+  },
+  {
+   "start": 329.35,
+   "end": 341.67,
+   "mood": "inquietud"
+  },
+  {
+   "start": 341.67,
+   "end": 360.15,
+   "mood": "tension"
+  },
+  {
+   "start": 360.15,
+   "end": 375.99,
+   "mood": "melancolia"
+  },
+  {
+   "start": 375.99,
+   "end": 389.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 389.51,
+   "end": 402.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 402.87,
+   "end": 413.39,
+   "mood": "inquietud"
+  },
+  {
+   "start": 413.39,
+   "end": 427.35,
+   "mood": "tension"
+  },
+  {
+   "start": 427.35,
+   "end": 440.71,
+   "mood": "tension"
+  },
+  {
+   "start": 440.71,
+   "end": 455.91,
+   "mood": "tension"
+  },
+  {
+   "start": 455.91,
+   "end": 475.03,
+   "mood": "inquietud"
+  },
+  {
+   "start": 475.03,
+   "end": 486.07,
+   "mood": "inquietud"
+  },
+  {
+   "start": 486.07,
+   "end": 502.39,
+   "mood": "melancolia"
+  },
+  {
+   "start": 502.39,
+   "end": 519.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 519.59,
+   "end": 535.75,
+   "mood": "melancolia"
+  },
+  {
+   "start": 535.75,
+   "end": 553.67,
+   "mood": "tension"
+  },
+  {
+   "start": 553.67,
+   "end": 570.47,
+   "mood": "melancolia"
+  },
+  {
+   "start": 570.47,
+   "end": 587.27,
+   "mood": "tension"
+  },
+  {
+   "start": 587.27,
+   "end": 607.19,
+   "mood": "melancolia"
+  },
+  {
+   "start": 607.19,
+   "end": 622.63,
+   "mood": "melancolia"
+  },
+  {
+   "start": 622.63,
+   "end": 638.39,
+   "mood": "inquietud"
+  },
+  {
+   "start": 638.39,
+   "end": 655.27,
+   "mood": "inquietud"
+  },
+  {
+   "start": 655.27,
+   "end": 672.07,
+   "mood": "melancolia"
+  },
+  {
+   "start": 672.07,
+   "end": 689.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 689.99,
+   "end": 709.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 709.99,
+   "end": 723.03,
+   "mood": "tension"
+  },
+  {
+   "start": 723.03,
+   "end": 740.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 740.71,
+   "end": 756.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 756.71,
+   "end": 773.51,
+   "mood": "melancolia"
+  },
+  {
+   "start": 773.51,
+   "end": 791.19,
+   "mood": "inquietud"
+  },
+  {
+   "start": 791.19,
+   "end": 812.07,
+   "mood": "inquietud"
+  },
+  {
+   "start": 812.07,
+   "end": 827.27,
+   "mood": "inquietud"
+  },
+  {
+   "start": 827.27,
+   "end": 844.47,
+   "mood": "melancolia"
+  },
+  {
+   "start": 844.47,
+   "end": 852.87,
+   "mood": "melancolia"
+  },
+  {
+   "start": 852.87,
+   "end": 870.88,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "23 de febrero de 1945",
+   "cps": 18
+  },
+  {
+   "t": 15.28,
+   "text": "3 de los 6 no volvieron",
+   "cps": 18
+  },
+  {
+   "t": 19.43,
+   "text": "Capítulo 24",
+   "cps": 18
+  },
+  {
+   "t": 29.68,
+   "text": "La isla y la foto",
+   "cps": 18
+  },
+  {
+   "t": 37.48,
+   "text": "21 km²",
+   "cps": 18
+  },
+  {
+   "t": 63.88,
+   "text": "Un puesto de alerta japonés",
+   "cps": 18
+  },
+  {
+   "t": 82.08,
+   "text": "Suelo japonés",
+   "cps": 18
+  },
+  {
+   "t": 87.23,
+   "text": "Tadamichi Kuribayashi",
+   "cps": 18
+  },
+  {
+   "t": 108,
+   "text": "Que costara tanta sangre…",
+   "cps": 18
+  },
+  {
+   "t": 128.08,
+   "text": "1944: evacuados",
+   "cps": 18
+  },
+  {
+   "t": 137.28,
+   "text": "Nunca volvieron",
+   "cps": 18
+  },
+  {
+   "t": 155.44,
+   "text": "Una fortaleza invisible",
+   "cps": 18
+  },
+  {
+   "t": 157.95,
+   "text": "«Mata a diez antes de morir»",
+   "cps": 18
+  },
+  {
+   "t": 185.28,
+   "text": "«No quedará nadie vivo»",
+   "cps": 18
+  },
+  {
+   "t": 192.08,
+   "text": "Se equivocaban",
+   "cps": 18
+  },
+  {
+   "t": 204.72,
+   "text": "19 de febrero de 1945 · 9:00",
+   "cps": 18
+  },
+  {
+   "t": 227.12,
+   "text": "La isla abre fuego",
+   "cps": 18
+  },
+  {
+   "t": 249.12,
+   "text": "Más de 2.000 bajas el primer día",
+   "cps": 18
+  },
+  {
+   "t": 253.8,
+   "text": "Monte Suribachi",
+   "cps": 18
+  },
+  {
+   "t": 277.227,
+   "text": "23 de febrero: hacia la cima",
+   "cps": 18
+  },
+  {
+   "t": 282.48,
+   "text": "10:30",
+   "cps": 18
+  },
+  {
+   "t": 285.2,
+   "text": "La primera bandera",
+   "cps": 18
+  },
+  {
+   "t": 297.84,
+   "text": "No es la bandera de la foto",
+   "cps": 18
+  },
+  {
+   "t": 322.08,
+   "text": "James Forrestal",
+   "cps": 18
+  },
+  {
+   "t": 337.52,
+   "text": "Joe Rosenthal · Associated Press",
+   "cps": 18
+  },
+  {
+   "t": 352.88,
+   "text": "Una sola foto",
+   "cps": 18
+  },
+  {
+   "t": 362.8,
+   "text": "Bill Genaust",
+   "cps": 18
+  },
+  {
+   "t": 386.6,
+   "text": "En todas las portadas",
+   "cps": 18
+  },
+  {
+   "t": 401.76,
+   "text": "Un malentendido de por vida",
+   "cps": 18
+  },
+  {
+   "t": 403.8,
+   "text": "Premio Pulitzer 1945",
+   "cps": 18
+  },
+  {
+   "t": 425.44,
+   "text": "Lo peor estaba al norte",
+   "cps": 18
+  },
+  {
+   "t": 439.08,
+   "text": "Unos metros al día",
+   "cps": 18
+  },
+  {
+   "t": 454.56,
+   "text": "Y aparecían a su espalda",
+   "cps": 18
+  },
+  {
+   "t": 460.4,
+   "text": "Los navajos",
+   "cps": 18
+  },
+  {
+   "t": 501.36,
+   "text": "Y siguieron luchando",
+   "cps": 18
+  },
+  {
+   "t": 502.64,
+   "text": "4 de marzo de 1945",
+   "cps": 18
+  },
+  {
+   "t": 516.16,
+   "text": "Más de 2.000 aterrizajes de emergencia",
+   "cps": 18
+  },
+  {
+   "t": 536,
+   "text": "16 de marzo: «asegurada»",
+   "cps": 18
+  },
+  {
+   "t": 551.92,
+   "text": "El último gran combate",
+   "cps": 18
+  },
+  {
+   "t": 583.28,
+   "text": "La batalla más sangrienta de los marines",
+   "cps": 18
+  },
+  {
+   "t": 616.48,
+   "text": "Repatriados a Estados Unidos",
+   "cps": 18
+  },
+  {
+   "t": 636.76,
+   "text": "Hacia la bomba atómica",
+   "cps": 18
+  },
+  {
+   "t": 652.72,
+   "text": "Miles de millones de dólares",
+   "cps": 18
+  },
+  {
+   "t": 655.52,
+   "text": "Ira Hayes",
+   "cps": 18
+  },
+  {
+   "t": 672.67,
+   "text": "Los nombres estaban mal",
+   "cps": 18
+  },
+  {
+   "t": 714.72,
+   "text": "…solo Ira Hayes estaba en la foto",
+   "cps": 18
+  },
+  {
+   "t": 729.76,
+   "text": "1954",
+   "cps": 18
+  },
+  {
+   "t": 738.4,
+   "text": "Monumento a los Marines",
+   "cps": 18
+  },
+  {
+   "t": 752.88,
+   "text": "Un instante de esperanza",
+   "cps": 18
+  },
+  {
+   "t": 769.64,
+   "text": "Más de 10.000 sin recuperar",
+   "cps": 18
+  },
+  {
+   "t": 785.56,
+   "text": "Enero de 1949",
+   "cps": 18
+  },
+  {
+   "t": 788.12,
+   "text": "Casi cuatro años después",
+   "cps": 18
+  },
+  {
+   "t": 812.67,
+   "text": "2006",
+   "cps": 18
+  },
+  {
+   "t": 843.12,
+   "text": "Y los que nadie fotografió",
+   "cps": 18
+  },
+  {
+   "t": 853.07,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 854.109,
+   "text": "Muy pronto",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
