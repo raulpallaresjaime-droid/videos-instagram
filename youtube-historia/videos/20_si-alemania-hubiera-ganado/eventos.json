@@ -1,0 +1,513 @@
+{
+ "total": 907.84,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 21.19,
+   "mood": "tension"
+  },
+  {
+   "start": 21.19,
+   "end": 35.91,
+   "mood": "melancolia"
+  },
+  {
+   "start": 35.91,
+   "end": 50.83,
+   "mood": "inquietud"
+  },
+  {
+   "start": 50.83,
+   "end": 71.03,
+   "mood": "inquietud"
+  },
+  {
+   "start": 71.03,
+   "end": 91.27,
+   "mood": "tension"
+  },
+  {
+   "start": 91.27,
+   "end": 106.55,
+   "mood": "tension"
+  },
+  {
+   "start": 106.55,
+   "end": 124.55,
+   "mood": "inquietud"
+  },
+  {
+   "start": 124.55,
+   "end": 145.27,
+   "mood": "tension"
+  },
+  {
+   "start": 145.27,
+   "end": 164.07,
+   "mood": "tension"
+  },
+  {
+   "start": 164.07,
+   "end": 181.83,
+   "mood": "melancolia"
+  },
+  {
+   "start": 181.83,
+   "end": 197.35,
+   "mood": "inquietud"
+  },
+  {
+   "start": 197.35,
+   "end": 210.63,
+   "mood": "inquietud"
+  },
+  {
+   "start": 210.63,
+   "end": 229.59,
+   "mood": "tension"
+  },
+  {
+   "start": 229.59,
+   "end": 246.87,
+   "mood": "tension"
+  },
+  {
+   "start": 246.87,
+   "end": 264.39,
+   "mood": "inquietud"
+  },
+  {
+   "start": 264.39,
+   "end": 285.03,
+   "mood": "melancolia"
+  },
+  {
+   "start": 285.03,
+   "end": 300.15,
+   "mood": "melancolia"
+  },
+  {
+   "start": 300.15,
+   "end": 321.27,
+   "mood": "tension"
+  },
+  {
+   "start": 321.27,
+   "end": 339.91,
+   "mood": "melancolia"
+  },
+  {
+   "start": 339.91,
+   "end": 355.83,
+   "mood": "tension"
+  },
+  {
+   "start": 355.83,
+   "end": 377.67,
+   "mood": "tension"
+  },
+  {
+   "start": 377.67,
+   "end": 394.87,
+   "mood": "tension"
+  },
+  {
+   "start": 394.87,
+   "end": 410.87,
+   "mood": "melancolia"
+  },
+  {
+   "start": 410.87,
+   "end": 426.55,
+   "mood": "tension"
+  },
+  {
+   "start": 426.55,
+   "end": 437.91,
+   "mood": "melancolia"
+  },
+  {
+   "start": 437.91,
+   "end": 454.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 454.71,
+   "end": 471.03,
+   "mood": "melancolia"
+  },
+  {
+   "start": 471.03,
+   "end": 488.31,
+   "mood": "tension"
+  },
+  {
+   "start": 488.31,
+   "end": 501.99,
+   "mood": "tension"
+  },
+  {
+   "start": 501.99,
+   "end": 517.19,
+   "mood": "inquietud"
+  },
+  {
+   "start": 517.19,
+   "end": 531.75,
+   "mood": "tension"
+  },
+  {
+   "start": 531.75,
+   "end": 549.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 549.51,
+   "end": 568.95,
+   "mood": "tension"
+  },
+  {
+   "start": 568.95,
+   "end": 579.83,
+   "mood": "melancolia"
+  },
+  {
+   "start": 579.83,
+   "end": 601.27,
+   "mood": "inquietud"
+  },
+  {
+   "start": 601.27,
+   "end": 619.83,
+   "mood": "inquietud"
+  },
+  {
+   "start": 619.83,
+   "end": 635.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 635.51,
+   "end": 656.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 656.71,
+   "end": 675.11,
+   "mood": "melancolia"
+  },
+  {
+   "start": 675.11,
+   "end": 696.47,
+   "mood": "inquietud"
+  },
+  {
+   "start": 696.47,
+   "end": 718.55,
+   "mood": "inquietud"
+  },
+  {
+   "start": 718.55,
+   "end": 738.55,
+   "mood": "tension"
+  },
+  {
+   "start": 738.55,
+   "end": 754.47,
+   "mood": "tension"
+  },
+  {
+   "start": 754.47,
+   "end": 769.19,
+   "mood": "melancolia"
+  },
+  {
+   "start": 769.19,
+   "end": 784.87,
+   "mood": "melancolia"
+  },
+  {
+   "start": 784.87,
+   "end": 799.27,
+   "mood": "melancolia"
+  },
+  {
+   "start": 799.27,
+   "end": 817.35,
+   "mood": "melancolia"
+  },
+  {
+   "start": 817.35,
+   "end": 835.51,
+   "mood": "tension"
+  },
+  {
+   "start": 835.51,
+   "end": 855.83,
+   "mood": "tension"
+  },
+  {
+   "start": 855.83,
+   "end": 871.75,
+   "mood": "melancolia"
+  },
+  {
+   "start": 871.75,
+   "end": 888.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 888.31,
+   "end": 907.84,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "Berlín, 1950 · lo que planearon",
+   "cps": 18
+  },
+  {
+   "t": 19.92,
+   "text": "Todo estaba por escrito",
+   "cps": 18
+  },
+  {
+   "t": 21.59,
+   "text": "Capítulo 20",
+   "cps": 18
+  },
+  {
+   "t": 34.16,
+   "text": "Solo con sus propios documentos",
+   "cps": 18
+  },
+  {
+   "t": 45.12,
+   "text": "…pero sí lo que querían hacer",
+   "cps": 18
+  },
+  {
+   "t": 58.48,
+   "text": "«Espacio vital»",
+   "cps": 18
+  },
+  {
+   "t": 98.68,
+   "text": "Línea Arcángel-Astracán",
+   "cps": 18
+  },
+  {
+   "t": 120.72,
+   "text": "Generalplan Ost",
+   "cps": 18
+  },
+  {
+   "t": 179.92,
+   "text": "Decenas de millones de muertos",
+   "cps": 18
+  },
+  {
+   "t": 190,
+   "text": "«Campesinos soldado»",
+   "cps": 18
+  },
+  {
+   "t": 201.6,
+   "text": "Crimea → «Gotengau»",
+   "cps": 18
+  },
+  {
+   "t": 211.23,
+   "text": "Memorando de Himmler, 1940",
+   "cps": 18
+  },
+  {
+   "t": 231.96,
+   "text": "Martin Bormann, 1942",
+   "cps": 18
+  },
+  {
+   "t": 256.72,
+   "text": "2006: Alemania lo reconoce",
+   "cps": 18
+  },
+  {
+   "t": 297.36,
+   "text": "Nunca supieron quiénes eran",
+   "cps": 18
+  },
+  {
+   "t": 302.8,
+   "text": "Erich Koch, Ucrania",
+   "cps": 18
+  },
+  {
+   "t": 344.72,
+   "text": "La lista racial",
+   "cps": 18
+  },
+  {
+   "t": 359.36,
+   "text": "2 de mayo de 1941",
+   "cps": 18
+  },
+  {
+   "t": 356.48,
+   "text": "El Plan del Hambre",
+   "cps": 18
+  },
+  {
+   "t": 379.36,
+   "text": "Herbert Backe",
+   "cps": 18
+  },
+  {
+   "t": 411.47,
+   "text": "Diario de Franz Halder",
+   "cps": 18
+  },
+  {
+   "t": 443.68,
+   "text": "Wannsee, enero de 1942",
+   "cps": 18
+  },
+  {
+   "t": 464.4,
+   "text": "España: 6.000",
+   "cps": 18
+  },
+  {
+   "t": 472.4,
+   "text": "1940",
+   "cps": 18
+  },
+  {
+   "t": 478.72,
+   "text": "El Plan Madagascar",
+   "cps": 18
+  },
+  {
+   "t": 493.04,
+   "text": "Operación León Marino",
+   "cps": 18
+  },
+  {
+   "t": 519.2,
+   "text": "Septiembre de 1940",
+   "cps": 18
+  },
+  {
+   "t": 525.2,
+   "text": "Hombres de 17 a 45 años → al continente",
+   "cps": 18
+  },
+  {
+   "t": 532.35,
+   "text": "23 de octubre de 1940",
+   "cps": 18
+  },
+  {
+   "t": 542.053,
+   "text": "Hendaya",
+   "cps": 18
+  },
+  {
+   "t": 553.24,
+   "text": "Operación Félix: Gibraltar",
+   "cps": 18
+  },
+  {
+   "t": 576.2,
+   "text": "6.000 judíos, en la lista",
+   "cps": 18
+  },
+  {
+   "t": 595.2,
+   "text": "«Bombardero América»",
+   "cps": 18
+  },
+  {
+   "t": 610.56,
+   "text": "Gran Reich Germánico",
+   "cps": 18
+  },
+  {
+   "t": 620.43,
+   "text": "Albert Speer",
+   "cps": 18
+  },
+  {
+   "t": 633.4,
+   "text": "Prevista para 1950",
+   "cps": 18
+  },
+  {
+   "t": 665.76,
+   "text": "Mauthausen · Flossenbürg",
+   "cps": 18
+  },
+  {
+   "t": 690.56,
+   "text": "Se hundió 18 cm",
+   "cps": 18
+  },
+  {
+   "t": 698.48,
+   "text": "Linz",
+   "cps": 18
+  },
+  {
+   "t": 742.32,
+   "text": "Posen, octubre de 1943",
+   "cps": 18
+  },
+  {
+   "t": 738.8,
+   "text": "Heinrich Himmler",
+   "cps": 18
+  },
+  {
+   "t": 767.72,
+   "text": "Abajo: trabajar hasta morir",
+   "cps": 18
+  },
+  {
+   "t": 779.04,
+   "text": "Bielorrusia: 1 de cada 4 murió",
+   "cps": 18
+  },
+  {
+   "t": 793.36,
+   "text": "No era una hipótesis",
+   "cps": 18
+  },
+  {
+   "t": 819.84,
+   "text": "Konrad Meyer",
+   "cps": 18
+  },
+  {
+   "t": 854.64,
+   "text": "Mintió",
+   "cps": 18
+  },
+  {
+   "t": 863.16,
+   "text": "…pero sí lo que se salvó",
+   "cps": 18
+  },
+  {
+   "t": 888.51,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 889.549,
+   "text": "La batalla de Berlín",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
