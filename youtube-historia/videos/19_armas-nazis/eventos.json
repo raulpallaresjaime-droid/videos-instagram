@@ -1,0 +1,568 @@
+{
+ "total": 910.0000000000001,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 19.67,
+   "mood": "tension"
+  },
+  {
+   "start": 19.67,
+   "end": 30.63,
+   "mood": "melancolia"
+  },
+  {
+   "start": 30.63,
+   "end": 46.95,
+   "mood": "inquietud"
+  },
+  {
+   "start": 46.95,
+   "end": 62.63,
+   "mood": "tension"
+  },
+  {
+   "start": 62.63,
+   "end": 80.55,
+   "mood": "tension"
+  },
+  {
+   "start": 80.55,
+   "end": 95.83,
+   "mood": "tension"
+  },
+  {
+   "start": 95.83,
+   "end": 113.11,
+   "mood": "inquietud"
+  },
+  {
+   "start": 113.11,
+   "end": 127.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 127.99,
+   "end": 142.87,
+   "mood": "tension"
+  },
+  {
+   "start": 142.87,
+   "end": 157.59,
+   "mood": "tension"
+  },
+  {
+   "start": 157.59,
+   "end": 172.39,
+   "mood": "melancolia"
+  },
+  {
+   "start": 172.39,
+   "end": 188.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 188.31,
+   "end": 205.19,
+   "mood": "melancolia"
+  },
+  {
+   "start": 205.19,
+   "end": 225.11,
+   "mood": "melancolia"
+  },
+  {
+   "start": 225.11,
+   "end": 243.19,
+   "mood": "tension"
+  },
+  {
+   "start": 243.19,
+   "end": 261.83,
+   "mood": "melancolia"
+  },
+  {
+   "start": 261.83,
+   "end": 277.03,
+   "mood": "tension"
+  },
+  {
+   "start": 277.03,
+   "end": 297.83,
+   "mood": "melancolia"
+  },
+  {
+   "start": 297.83,
+   "end": 315.11,
+   "mood": "melancolia"
+  },
+  {
+   "start": 315.11,
+   "end": 334.07,
+   "mood": "tension"
+  },
+  {
+   "start": 334.07,
+   "end": 349.27,
+   "mood": "inquietud"
+  },
+  {
+   "start": 349.27,
+   "end": 365.75,
+   "mood": "inquietud"
+  },
+  {
+   "start": 365.75,
+   "end": 377.59,
+   "mood": "tension"
+  },
+  {
+   "start": 377.59,
+   "end": 398.39,
+   "mood": "melancolia"
+  },
+  {
+   "start": 398.39,
+   "end": 414.07,
+   "mood": "tension"
+  },
+  {
+   "start": 414.07,
+   "end": 432.39,
+   "mood": "inquietud"
+  },
+  {
+   "start": 432.39,
+   "end": 449.03,
+   "mood": "tension"
+  },
+  {
+   "start": 449.03,
+   "end": 463.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 463.91,
+   "end": 482.87,
+   "mood": "tension"
+  },
+  {
+   "start": 482.87,
+   "end": 500.95,
+   "mood": "inquietud"
+  },
+  {
+   "start": 500.95,
+   "end": 517.03,
+   "mood": "inquietud"
+  },
+  {
+   "start": 517.03,
+   "end": 537.67,
+   "mood": "tension"
+  },
+  {
+   "start": 537.67,
+   "end": 555.67,
+   "mood": "tension"
+  },
+  {
+   "start": 555.67,
+   "end": 568.95,
+   "mood": "inquietud"
+  },
+  {
+   "start": 568.95,
+   "end": 584.15,
+   "mood": "inquietud"
+  },
+  {
+   "start": 584.15,
+   "end": 603.91,
+   "mood": "tension"
+  },
+  {
+   "start": 603.91,
+   "end": 619.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 619.59,
+   "end": 641.43,
+   "mood": "inquietud"
+  },
+  {
+   "start": 641.43,
+   "end": 652.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 652.71,
+   "end": 674.31,
+   "mood": "inquietud"
+  },
+  {
+   "start": 674.31,
+   "end": 688.63,
+   "mood": "inquietud"
+  },
+  {
+   "start": 688.63,
+   "end": 709.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 709.91,
+   "end": 724.95,
+   "mood": "inquietud"
+  },
+  {
+   "start": 724.95,
+   "end": 742.23,
+   "mood": "inquietud"
+  },
+  {
+   "start": 742.23,
+   "end": 762.39,
+   "mood": "inquietud"
+  },
+  {
+   "start": 762.39,
+   "end": 781.67,
+   "mood": "inquietud"
+  },
+  {
+   "start": 781.67,
+   "end": 799.35,
+   "mood": "inquietud"
+  },
+  {
+   "start": 799.35,
+   "end": 818.67,
+   "mood": "tension"
+  },
+  {
+   "start": 818.67,
+   "end": 830.87,
+   "mood": "melancolia"
+  },
+  {
+   "start": 830.87,
+   "end": 845.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 845.99,
+   "end": 861.43,
+   "mood": "melancolia"
+  },
+  {
+   "start": 861.43,
+   "end": 877.27,
+   "mood": "melancolia"
+  },
+  {
+   "start": 877.27,
+   "end": 886.23,
+   "mood": "melancolia"
+  },
+  {
+   "start": 886.23,
+   "end": 910,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "16 de julio de 1969 · Florida",
+   "cps": 18
+  },
+  {
+   "t": 18.56,
+   "text": "Su diseñador trabajó para Hitler",
+   "cps": 18
+  },
+  {
+   "t": 20.07,
+   "text": "Capítulo 19",
+   "cps": 18
+  },
+  {
+   "t": 29.28,
+   "text": "De la V-2 a la Luna",
+   "cps": 18
+  },
+  {
+   "t": 30.88,
+   "text": "Desde 1943",
+   "cps": 18
+  },
+  {
+   "t": 39.44,
+   "text": "«Armas milagrosas»",
+   "cps": 18
+  },
+  {
+   "t": 59.52,
+   "text": "Para aterrorizar ciudades",
+   "cps": 18
+  },
+  {
+   "t": 62.88,
+   "text": "V-1",
+   "cps": 18
+  },
+  {
+   "t": 80.8,
+   "text": "V-2",
+   "cps": 18
+  },
+  {
+   "t": 113.71,
+   "text": "Peenemünde",
+   "cps": 18
+  },
+  {
+   "t": 138.64,
+   "text": "SS desde 1940",
+   "cps": 18
+  },
+  {
+   "t": 143.12,
+   "text": "Agosto de 1943",
+   "cps": 18
+  },
+  {
+   "t": 155.52,
+   "text": "Dentro de una montaña",
+   "cps": 18
+  },
+  {
+   "t": 171.52,
+   "text": "Mittelbau-Dora",
+   "cps": 18
+  },
+  {
+   "t": 174.12,
+   "text": "Un infierno",
+   "cps": 18
+  },
+  {
+   "t": 222.84,
+   "text": "Mató más al fabricarla",
+   "cps": 18
+  },
+  {
+   "t": 240.64,
+   "text": "Lo sabía",
+   "cps": 18
+  },
+  {
+   "t": 262.08,
+   "text": "8 de septiembre de 1944",
+   "cps": 18
+  },
+  {
+   "t": 272.08,
+   "text": "+3.000 V-2 lanzadas",
+   "cps": 18
+  },
+  {
+   "t": 302.16,
+   "text": "16 de diciembre de 1944",
+   "cps": 18
+  },
+  {
+   "t": 332.08,
+   "text": "Sus piezas vuelan a Londres",
+   "cps": 18
+  },
+  {
+   "t": 340.16,
+   "text": "Messerschmitt Me 262",
+   "cps": 18
+  },
+  {
+   "t": 374.96,
+   "text": "Pero los cerebros valían oro",
+   "cps": 18
+  },
+  {
+   "t": 377.84,
+   "text": "11 de abril de 1945",
+   "cps": 18
+  },
+  {
+   "t": 389.6,
+   "text": "Nordhausen",
+   "cps": 18
+  },
+  {
+   "t": 398.64,
+   "text": "Primavera de 1945",
+   "cps": 18
+  },
+  {
+   "t": 403.92,
+   "text": "La caza de cerebros",
+   "cps": 18
+  },
+  {
+   "t": 414.67,
+   "text": "2 de mayo de 1945",
+   "cps": 18
+  },
+  {
+   "t": 428.72,
+   "text": "Eligió a EE. UU.",
+   "cps": 18
+  },
+  {
+   "t": 443.44,
+   "text": "Piezas para ≈ 100 V-2",
+   "cps": 18
+  },
+  {
+   "t": 450.2,
+   "text": "Operación Paperclip",
+   "cps": 18
+  },
+  {
+   "t": 479.76,
+   "text": "La ciencia pesó más que la justicia",
+   "cps": 18
+  },
+  {
+   "t": 505.52,
+   "text": "20 de julio de 1969",
+   "cps": 18
+  },
+  {
+   "t": 514.72,
+   "text": "Nadie preguntó por Dora",
+   "cps": 18
+  },
+  {
+   "t": 519.44,
+   "text": "Arthur Rudolph",
+   "cps": 18
+  },
+  {
+   "t": 540.24,
+   "text": "Hubertus Strughold",
+   "cps": 18
+  },
+  {
+   "t": 555.92,
+   "text": "Kurt Debus",
+   "cps": 18
+  },
+  {
+   "t": 587.12,
+   "text": "22 de octubre de 1946",
+   "cps": 18
+  },
+  {
+   "t": 593,
+   "text": "+2.000 especialistas",
+   "cps": 18
+  },
+  {
+   "t": 605.28,
+   "text": "Operación Osoaviajim",
+   "cps": 18
+  },
+  {
+   "t": 620.19,
+   "text": "Serguéi Koroliov",
+   "cps": 18
+  },
+  {
+   "t": 649,
+   "text": "Una misma fuente: la V-2",
+   "cps": 18
+  },
+  {
+   "t": 661.52,
+   "text": "Alas en flecha",
+   "cps": 18
+  },
+  {
+   "t": 690.4,
+   "text": "Kurt Tank",
+   "cps": 18
+  },
+  {
+   "t": 710.2,
+   "text": "¿Y España?",
+   "cps": 18
+  },
+  {
+   "t": 733.04,
+   "text": "HA-200 Saeta",
+   "cps": 18
+  },
+  {
+   "t": 734.88,
+   "text": "1955",
+   "cps": 18
+  },
+  {
+   "t": 780.72,
+   "text": "El Buchón",
+   "cps": 18
+  },
+  {
+   "t": 783.32,
+   "text": "En servicio hasta 1965",
+   "cps": 18
+  },
+  {
+   "t": 788.2,
+   "text": "«La batalla de Inglaterra» (1969)",
+   "cps": 18
+  },
+  {
+   "t": 799.6,
+   "text": "1947 · Dachau",
+   "cps": 18
+  },
+  {
+   "t": 816.56,
+   "text": "Los ingenieros, ni juzgados",
+   "cps": 18
+  },
+  {
+   "t": 821.44,
+   "text": "Memorial de Mittelbau-Dora",
+   "cps": 18
+  },
+  {
+   "t": 847.04,
+   "text": "1912-1977",
+   "cps": 18
+  },
+  {
+   "t": 858.16,
+   "text": "Y aceptó la muerte de miles",
+   "cps": 18
+  },
+  {
+   "t": 872.48,
+   "text": "Y olvidaron a los presos",
+   "cps": 18
+  },
+  {
+   "t": 886.43,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 887.469,
+   "text": "¿Y si Alemania hubiera ganado?",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
