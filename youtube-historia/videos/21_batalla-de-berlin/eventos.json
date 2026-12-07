@@ -1,0 +1,608 @@
+{
+ "total": 854.4800000000001,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 18.23,
+   "mood": "tension"
+  },
+  {
+   "start": 18.23,
+   "end": 30.07,
+   "mood": "melancolia"
+  },
+  {
+   "start": 30.07,
+   "end": 45.19,
+   "mood": "inquietud"
+  },
+  {
+   "start": 45.19,
+   "end": 64.47,
+   "mood": "tension"
+  },
+  {
+   "start": 64.47,
+   "end": 77.75,
+   "mood": "melancolia"
+  },
+  {
+   "start": 77.75,
+   "end": 94.95,
+   "mood": "melancolia"
+  },
+  {
+   "start": 94.95,
+   "end": 116.31,
+   "mood": "tension"
+  },
+  {
+   "start": 116.31,
+   "end": 130.87,
+   "mood": "tension"
+  },
+  {
+   "start": 130.87,
+   "end": 144.39,
+   "mood": "melancolia"
+  },
+  {
+   "start": 144.39,
+   "end": 159.83,
+   "mood": "melancolia"
+  },
+  {
+   "start": 159.83,
+   "end": 174.31,
+   "mood": "tension"
+  },
+  {
+   "start": 174.31,
+   "end": 186.63,
+   "mood": "inquietud"
+  },
+  {
+   "start": 186.63,
+   "end": 200.07,
+   "mood": "tension"
+  },
+  {
+   "start": 200.07,
+   "end": 213.51,
+   "mood": "tension"
+  },
+  {
+   "start": 213.51,
+   "end": 230.95,
+   "mood": "tension"
+  },
+  {
+   "start": 230.95,
+   "end": 246.87,
+   "mood": "melancolia"
+  },
+  {
+   "start": 246.87,
+   "end": 261.91,
+   "mood": "tension"
+  },
+  {
+   "start": 261.91,
+   "end": 276.15,
+   "mood": "tension"
+  },
+  {
+   "start": 276.15,
+   "end": 291.35,
+   "mood": "inquietud"
+  },
+  {
+   "start": 291.35,
+   "end": 307.67,
+   "mood": "inquietud"
+  },
+  {
+   "start": 307.67,
+   "end": 327.75,
+   "mood": "tension"
+  },
+  {
+   "start": 327.75,
+   "end": 342.47,
+   "mood": "melancolia"
+  },
+  {
+   "start": 342.47,
+   "end": 355.27,
+   "mood": "tension"
+  },
+  {
+   "start": 355.27,
+   "end": 372.39,
+   "mood": "inquietud"
+  },
+  {
+   "start": 372.39,
+   "end": 384.79,
+   "mood": "melancolia"
+  },
+  {
+   "start": 384.79,
+   "end": 398.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 398.87,
+   "end": 416.47,
+   "mood": "melancolia"
+  },
+  {
+   "start": 416.47,
+   "end": 434.71,
+   "mood": "tension"
+  },
+  {
+   "start": 434.71,
+   "end": 448.47,
+   "mood": "tension"
+  },
+  {
+   "start": 448.47,
+   "end": 464.95,
+   "mood": "melancolia"
+  },
+  {
+   "start": 464.95,
+   "end": 482.15,
+   "mood": "inquietud"
+  },
+  {
+   "start": 482.15,
+   "end": 492.07,
+   "mood": "tension"
+  },
+  {
+   "start": 492.07,
+   "end": 504.63,
+   "mood": "melancolia"
+  },
+  {
+   "start": 504.63,
+   "end": 519.35,
+   "mood": "melancolia"
+  },
+  {
+   "start": 519.35,
+   "end": 533.99,
+   "mood": "tension"
+  },
+  {
+   "start": 533.99,
+   "end": 551.03,
+   "mood": "inquietud"
+  },
+  {
+   "start": 551.03,
+   "end": 568.31,
+   "mood": "melancolia"
+  },
+  {
+   "start": 568.31,
+   "end": 586.79,
+   "mood": "tension"
+  },
+  {
+   "start": 586.79,
+   "end": 600.07,
+   "mood": "tension"
+  },
+  {
+   "start": 600.07,
+   "end": 613.19,
+   "mood": "inquietud"
+  },
+  {
+   "start": 613.19,
+   "end": 632.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 632.79,
+   "end": 648.47,
+   "mood": "melancolia"
+  },
+  {
+   "start": 648.47,
+   "end": 667.35,
+   "mood": "melancolia"
+  },
+  {
+   "start": 667.35,
+   "end": 679.27,
+   "mood": "melancolia"
+  },
+  {
+   "start": 679.27,
+   "end": 700.737,
+   "mood": "inquietud"
+  },
+  {
+   "start": 700.737,
+   "end": 716.47,
+   "mood": "inquietud"
+  },
+  {
+   "start": 716.47,
+   "end": 733.19,
+   "mood": "tension"
+  },
+  {
+   "start": 733.19,
+   "end": 753.43,
+   "mood": "inquietud"
+  },
+  {
+   "start": 753.43,
+   "end": 771.11,
+   "mood": "inquietud"
+  },
+  {
+   "start": 771.11,
+   "end": 784.87,
+   "mood": "melancolia"
+  },
+  {
+   "start": 784.87,
+   "end": 806.39,
+   "mood": "inquietud"
+  },
+  {
+   "start": 806.39,
+   "end": 818.15,
+   "mood": "melancolia"
+  },
+  {
+   "start": 818.15,
+   "end": 828.55,
+   "mood": "melancolia"
+  },
+  {
+   "start": 828.55,
+   "end": 854.48,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "30 de abril de 1945 · 15:30",
+   "cps": 18
+  },
+  {
+   "t": 16.2,
+   "text": "Los soviéticos, a unos cientos de metros",
+   "cps": 18
+  },
+  {
+   "t": 18.63,
+   "text": "Capítulo 21",
+   "cps": 18
+  },
+  {
+   "t": 28.24,
+   "text": "Los últimos días del Tercer Reich",
+   "cps": 18
+  },
+  {
+   "t": 33.6,
+   "text": "Alemania, rodeada",
+   "cps": 18
+  },
+  {
+   "t": 45.44,
+   "text": "16 de enero de 1945",
+   "cps": 18
+  },
+  {
+   "t": 48.24,
+   "text": "El Führerbunker",
+   "cps": 18
+  },
+  {
+   "t": 76.52,
+   "text": "¿Párkinson?",
+   "cps": 18
+  },
+  {
+   "t": 78,
+   "text": "20 de marzo de 1945",
+   "cps": 18
+  },
+  {
+   "t": 89.44,
+   "text": "Algunos tenían 12 años",
+   "cps": 18
+  },
+  {
+   "t": 114.6,
+   "text": "Speer la sabotea",
+   "cps": 18
+  },
+  {
+   "t": 123.04,
+   "text": "El Volkssturm",
+   "cps": 18
+  },
+  {
+   "t": 142.96,
+   "text": "Morir por nada",
+   "cps": 18
+  },
+  {
+   "t": 150.64,
+   "text": "Los puentes de Pichelsdorf",
+   "cps": 18
+  },
+  {
+   "t": 174.56,
+   "text": "Stalin",
+   "cps": 18
+  },
+  {
+   "t": 198.24,
+   "text": "La rivalidad costó miles de vidas",
+   "cps": 18
+  },
+  {
+   "t": 200.32,
+   "text": "16 de abril de 1945",
+   "cps": 18
+  },
+  {
+   "t": 206.48,
+   "text": "Las colinas de Seelow",
+   "cps": 18
+  },
+  {
+   "t": 224.52,
+   "text": "Una carnicería",
+   "cps": 18
+  },
+  {
+   "t": 231.2,
+   "text": "20 de abril · 56 años",
+   "cps": 18
+  },
+  {
+   "t": 247.12,
+   "text": "22 de abril",
+   "cps": 18
+  },
+  {
+   "t": 254.56,
+   "text": "«La guerra está perdida»",
+   "cps": 18
+  },
+  {
+   "t": 262.51,
+   "text": "El telegrama de Göring",
+   "cps": 18
+  },
+  {
+   "t": 276.75,
+   "text": "Albert Speer",
+   "cps": 18
+  },
+  {
+   "t": 291.6,
+   "text": "25 de abril de 1945",
+   "cps": 18
+  },
+  {
+   "t": 303.84,
+   "text": "Torgau: soviéticos y americanos se dan la mano",
+   "cps": 18
+  },
+  {
+   "t": 311.92,
+   "text": "El ejército de Wenck",
+   "cps": 18
+  },
+  {
+   "t": 341.2,
+   "text": "Sin agua · sin luz · sin comida",
+   "cps": 18
+  },
+  {
+   "t": 344.16,
+   "text": "Calle a calle",
+   "cps": 18
+  },
+  {
+   "t": 371.12,
+   "text": "Para ellos, la libertad",
+   "cps": 18
+  },
+  {
+   "t": 382.2,
+   "text": "Matando a su propia gente",
+   "cps": 18
+  },
+  {
+   "t": 396.04,
+   "text": "Hasta el final, junto al búnker",
+   "cps": 18
+  },
+  {
+   "t": 414.96,
+   "text": "Todos esperaban el final",
+   "cps": 18
+  },
+  {
+   "t": 416.72,
+   "text": "28 de abril",
+   "cps": 18
+  },
+  {
+   "t": 433.4,
+   "text": "Fegelein, fusilado",
+   "cps": 18
+  },
+  {
+   "t": 435.31,
+   "text": "Mussolini, 28 de abril",
+   "cps": 18
+  },
+  {
+   "t": 449.547,
+   "text": "29 de abril",
+   "cps": 18
+  },
+  {
+   "t": 459.92,
+   "text": "Su testamento: odio hasta el final",
+   "cps": 18
+  },
+  {
+   "t": 465.2,
+   "text": "Eva Braun",
+   "cps": 18
+  },
+  {
+   "t": 488.72,
+   "text": "Lo probó con su perra, Blondi",
+   "cps": 18
+  },
+  {
+   "t": 492.32,
+   "text": "30 de abril",
+   "cps": 18
+  },
+  {
+   "t": 503.6,
+   "text": "Suicidio",
+   "cps": 18
+  },
+  {
+   "t": 517.68,
+   "text": "En un cráter de bomba",
+   "cps": 18
+  },
+  {
+   "t": 522.48,
+   "text": "El Reichstag",
+   "cps": 18
+  },
+  {
+   "t": 546.16,
+   "text": "Le borraron un reloj",
+   "cps": 18
+  },
+  {
+   "t": 551.28,
+   "text": "1 de mayo",
+   "cps": 18
+  },
+  {
+   "t": 564.92,
+   "text": "Sus seis hijos, asesinados",
+   "cps": 18
+  },
+  {
+   "t": 572.96,
+   "text": "Martin Bormann",
+   "cps": 18
+  },
+  {
+   "t": 587.04,
+   "text": "1 de mayo · radio alemana",
+   "cps": 18
+  },
+  {
+   "t": 597.28,
+   "text": "Mentira hasta el final",
+   "cps": 18
+  },
+  {
+   "t": 600.32,
+   "text": "2 de mayo de 1945",
+   "cps": 18
+  },
+  {
+   "t": 602,
+   "text": "Helmuth Weidling",
+   "cps": 18
+  },
+  {
+   "t": 613.44,
+   "text": "8 de mayo de 1945",
+   "cps": 18
+  },
+  {
+   "t": 622.88,
+   "text": "Fin de la guerra en Europa",
+   "cps": 18
+  },
+  {
+   "t": 646.88,
+   "text": "Y decenas de miles de civiles",
+   "cps": 18
+  },
+  {
+   "t": 656.08,
+   "text": "Decenas de miles de mujeres",
+   "cps": 18
+  },
+  {
+   "t": 677.32,
+   "text": "«Mujeres de los escombros»",
+   "cps": 18
+  },
+  {
+   "t": 690.8,
+   "text": "Potsdam, julio de 1945",
+   "cps": 18
+  },
+  {
+   "t": 710.36,
+   "text": "Identificado por los dientes",
+   "cps": 18
+  },
+  {
+   "t": 727.04,
+   "text": "«Quizá en España o Argentina»",
+   "cps": 18
+  },
+  {
+   "t": 764.72,
+   "text": "Hoy: un aparcamiento",
+   "cps": 18
+  },
+  {
+   "t": 781.68,
+   "text": "Al lado: el monumento a los judíos asesinados",
+   "cps": 18
+  },
+  {
+   "t": 785.12,
+   "text": "El Reichstag hoy",
+   "cps": 18
+  },
+  {
+   "t": 810.4,
+   "text": "Duró doce",
+   "cps": 18
+  },
+  {
+   "t": 828.75,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 829.789,
+   "text": "Dresde",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
