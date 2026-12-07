@@ -1,0 +1,528 @@
+{
+ "total": 864.4,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 18.39,
+   "mood": "tension"
+  },
+  {
+   "start": 18.39,
+   "end": 30.79,
+   "mood": "melancolia"
+  },
+  {
+   "start": 30.79,
+   "end": 48.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 48.79,
+   "end": 63.63,
+   "mood": "inquietud"
+  },
+  {
+   "start": 63.63,
+   "end": 77.99,
+   "mood": "tension"
+  },
+  {
+   "start": 77.99,
+   "end": 93.83,
+   "mood": "melancolia"
+  },
+  {
+   "start": 93.83,
+   "end": 112.87,
+   "mood": "melancolia"
+  },
+  {
+   "start": 112.87,
+   "end": 130.63,
+   "mood": "tension"
+  },
+  {
+   "start": 130.63,
+   "end": 151.91,
+   "mood": "melancolia"
+  },
+  {
+   "start": 151.91,
+   "end": 170.63,
+   "mood": "tension"
+  },
+  {
+   "start": 170.63,
+   "end": 189.51,
+   "mood": "melancolia"
+  },
+  {
+   "start": 189.51,
+   "end": 203.75,
+   "mood": "melancolia"
+  },
+  {
+   "start": 203.75,
+   "end": 221.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 221.51,
+   "end": 236.23,
+   "mood": "tension"
+  },
+  {
+   "start": 236.23,
+   "end": 250.23,
+   "mood": "tension"
+  },
+  {
+   "start": 250.23,
+   "end": 266.63,
+   "mood": "tension"
+  },
+  {
+   "start": 266.63,
+   "end": 285.51,
+   "mood": "melancolia"
+  },
+  {
+   "start": 285.51,
+   "end": 303.99,
+   "mood": "tension"
+  },
+  {
+   "start": 303.99,
+   "end": 319.51,
+   "mood": "melancolia"
+  },
+  {
+   "start": 319.51,
+   "end": 336.47,
+   "mood": "melancolia"
+  },
+  {
+   "start": 336.47,
+   "end": 351.19,
+   "mood": "melancolia"
+  },
+  {
+   "start": 351.19,
+   "end": 367.43,
+   "mood": "inquietud"
+  },
+  {
+   "start": 367.43,
+   "end": 383.75,
+   "mood": "tension"
+  },
+  {
+   "start": 383.75,
+   "end": 399.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 399.59,
+   "end": 413.11,
+   "mood": "melancolia"
+  },
+  {
+   "start": 413.11,
+   "end": 427.11,
+   "mood": "melancolia"
+  },
+  {
+   "start": 427.11,
+   "end": 444.47,
+   "mood": "melancolia"
+  },
+  {
+   "start": 444.47,
+   "end": 463.51,
+   "mood": "inquietud"
+  },
+  {
+   "start": 463.51,
+   "end": 482.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 482.71,
+   "end": 499.83,
+   "mood": "melancolia"
+  },
+  {
+   "start": 499.83,
+   "end": 518.79,
+   "mood": "tension"
+  },
+  {
+   "start": 518.79,
+   "end": 536.55,
+   "mood": "melancolia"
+  },
+  {
+   "start": 536.55,
+   "end": 551.35,
+   "mood": "tension"
+  },
+  {
+   "start": 551.35,
+   "end": 568.39,
+   "mood": "tension"
+  },
+  {
+   "start": 568.39,
+   "end": 587.11,
+   "mood": "tension"
+  },
+  {
+   "start": 587.11,
+   "end": 607.11,
+   "mood": "inquietud"
+  },
+  {
+   "start": 607.11,
+   "end": 627.59,
+   "mood": "tension"
+  },
+  {
+   "start": 627.59,
+   "end": 645.03,
+   "mood": "inquietud"
+  },
+  {
+   "start": 645.03,
+   "end": 661.11,
+   "mood": "tension"
+  },
+  {
+   "start": 661.11,
+   "end": 680.39,
+   "mood": "tension"
+  },
+  {
+   "start": 680.39,
+   "end": 697.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 697.99,
+   "end": 714.15,
+   "mood": "melancolia"
+  },
+  {
+   "start": 714.15,
+   "end": 730.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 730.71,
+   "end": 753.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 753.87,
+   "end": 773.11,
+   "mood": "inquietud"
+  },
+  {
+   "start": 773.11,
+   "end": 786.39,
+   "mood": "melancolia"
+  },
+  {
+   "start": 786.39,
+   "end": 800.71,
+   "mood": "inquietud"
+  },
+  {
+   "start": 800.71,
+   "end": 813.75,
+   "mood": "melancolia"
+  },
+  {
+   "start": 813.75,
+   "end": 831.03,
+   "mood": "melancolia"
+  },
+  {
+   "start": 831.03,
+   "end": 841.83,
+   "mood": "melancolia"
+  },
+  {
+   "start": 841.83,
+   "end": 864.4,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "13 de febrero de 1945 · 22:00",
+   "cps": 18
+  },
+  {
+   "t": 16.72,
+   "text": "Un mar de fuego",
+   "cps": 18
+  },
+  {
+   "t": 18.79,
+   "text": "Capítulo 22",
+   "cps": 18
+  },
+  {
+   "t": 28.16,
+   "text": "El bombardeo que todavía divide",
+   "cps": 18
+  },
+  {
+   "t": 34.56,
+   "text": "«La Florencia del Elba»",
+   "cps": 18
+  },
+  {
+   "t": 56,
+   "text": "«A nosotros no nos tocará»",
+   "cps": 18
+  },
+  {
+   "t": 76.64,
+   "text": "Óptica · electricidad · munición",
+   "cps": 18
+  },
+  {
+   "t": 90.88,
+   "text": "Dormían en estaciones y parques",
+   "cps": 18
+  },
+  {
+   "t": 132.96,
+   "text": "26 de abril de 1937",
+   "cps": 18
+  },
+  {
+   "t": 141.68,
+   "text": "Guernica, de Picasso",
+   "cps": 18
+  },
+  {
+   "t": 152.51,
+   "text": "Arthur «Bombardero» Harris",
+   "cps": 18
+  },
+  {
+   "t": 170.88,
+   "text": "Hamburgo, julio de 1943",
+   "cps": 18
+  },
+  {
+   "t": 219.64,
+   "text": "Dresde, en la lista",
+   "cps": 18
+  },
+  {
+   "t": 232.16,
+   "text": "Y mostrar a los soviéticos",
+   "cps": 18
+  },
+  {
+   "t": 237.04,
+   "text": "13 de febrero · 22:10",
+   "cps": 18
+  },
+  {
+   "t": 246.32,
+   "text": "≈ 250 Lancaster",
+   "cps": 18
+  },
+  {
+   "t": 264.4,
+   "text": "El mayor incendio posible",
+   "cps": 18
+  },
+  {
+   "t": 280.2,
+   "text": "Los refugiados, en la calle",
+   "cps": 18
+  },
+  {
+   "t": 285.76,
+   "text": "14 de febrero · 01:30",
+   "cps": 18
+  },
+  {
+   "t": 290.88,
+   "text": "+500 Lancaster",
+   "cps": 18
+  },
+  {
+   "t": 317.68,
+   "text": "Las bombas llegaron también allí",
+   "cps": 18
+  },
+  {
+   "t": 343.44,
+   "text": "Asfixiados por el humo",
+   "cps": 18
+  },
+  {
+   "t": 359.28,
+   "text": "«Una alfombra de fuego»",
+   "cps": 18
+  },
+  {
+   "t": 367.68,
+   "text": "14 de febrero · mediodía",
+   "cps": 18
+  },
+  {
+   "t": 380.8,
+   "text": "+1.000 bombarderos en total",
+   "cps": 18
+  },
+  {
+   "t": 393.04,
+   "text": "Sin pruebas documentales",
+   "cps": 18
+  },
+  {
+   "t": 411.04,
+   "text": "15 de febrero: la cúpula se derrumba",
+   "cps": 18
+  },
+  {
+   "t": 441.76,
+   "text": "Muchas víctimas, sin nombre",
+   "cps": 18
+  },
+  {
+   "t": 444.72,
+   "text": "Mayo de 1945",
+   "cps": 18
+  },
+  {
+   "t": 457.28,
+   "text": "La Madonna Sixtina, a Moscú",
+   "cps": 18
+  },
+  {
+   "t": 464.11,
+   "text": "Kurt Vonnegut",
+   "cps": 18
+  },
+  {
+   "t": 494.92,
+   "text": "«Matadero cinco» (1969)",
+   "cps": 18
+  },
+  {
+   "t": 500.43,
+   "text": "Victor Klemperer",
+   "cps": 18
+  },
+  {
+   "t": 526.72,
+   "text": "Sobrevive",
+   "cps": 18
+  },
+  {
+   "t": 551.84,
+   "text": "Falsa, inflada a propósito",
+   "cps": 18
+  },
+  {
+   "t": 571.2,
+   "text": "David Irving",
+   "cps": 18
+  },
+  {
+   "t": 623.28,
+   "text": "«Holocausto de bombas»: manipulación",
+   "cps": 18
+  },
+  {
+   "t": 629.6,
+   "text": "¿Un crimen de guerra?",
+   "cps": 18
+  },
+  {
+   "t": 660.24,
+   "text": "Un castigo desproporcionado",
+   "cps": 18
+  },
+  {
+   "t": 663.68,
+   "text": "28 de marzo de 1945",
+   "cps": 18
+  },
+  {
+   "t": 661.68,
+   "text": "Churchill duda",
+   "cps": 18
+  },
+  {
+   "t": 680.64,
+   "text": "Arthur Harris",
+   "cps": 18
+  },
+  {
+   "t": 720.48,
+   "text": "Las ruinas, tal como estaban",
+   "cps": 18
+  },
+  {
+   "t": 730.96,
+   "text": "1959",
+   "cps": 18
+  },
+  {
+   "t": 734.24,
+   "text": "Dresde y Coventry, hermanadas",
+   "cps": 18
+  },
+  {
+   "t": 766.72,
+   "text": "Un tablero de ajedrez: piedras nuevas y de 1945",
+   "cps": 18
+  },
+  {
+   "t": 779.32,
+   "text": "Hecha por el hijo de un piloto del bombardeo",
+   "cps": 18
+  },
+  {
+   "t": 784.52,
+   "text": "Reabierta en 2005",
+   "cps": 18
+  },
+  {
+   "t": 792.24,
+   "text": "El Neumarkt",
+   "cps": 18
+  },
+  {
+   "t": 804.88,
+   "text": "Una cadena humana",
+   "cps": 18
+  },
+  {
+   "t": 819.84,
+   "text": "Pero sí un símbolo",
+   "cps": 18
+  },
+  {
+   "t": 842.03,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 843.069,
+   "text": "Núremberg",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
