@@ -1,0 +1,583 @@
+{
+ "total": 861.76,
+ "scenes": [
+  {
+   "start": 0,
+   "end": 18.15,
+   "mood": "tension"
+  },
+  {
+   "start": 18.15,
+   "end": 31.75,
+   "mood": "melancolia"
+  },
+  {
+   "start": 31.75,
+   "end": 51.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 51.91,
+   "end": 70.39,
+   "mood": "inquietud"
+  },
+  {
+   "start": 70.39,
+   "end": 94.95,
+   "mood": "tension"
+  },
+  {
+   "start": 94.95,
+   "end": 112.07,
+   "mood": "tension"
+  },
+  {
+   "start": 112.07,
+   "end": 130.71,
+   "mood": "tension"
+  },
+  {
+   "start": 130.71,
+   "end": 143.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 143.91,
+   "end": 163.11,
+   "mood": "inquietud"
+  },
+  {
+   "start": 163.11,
+   "end": 177.91,
+   "mood": "tension"
+  },
+  {
+   "start": 177.91,
+   "end": 194.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 194.71,
+   "end": 207.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 207.59,
+   "end": 220.15,
+   "mood": "inquietud"
+  },
+  {
+   "start": 220.15,
+   "end": 233.83,
+   "mood": "inquietud"
+  },
+  {
+   "start": 233.83,
+   "end": 251.75,
+   "mood": "tension"
+  },
+  {
+   "start": 251.75,
+   "end": 270.23,
+   "mood": "inquietud"
+  },
+  {
+   "start": 270.23,
+   "end": 282.63,
+   "mood": "melancolia"
+  },
+  {
+   "start": 282.63,
+   "end": 294.87,
+   "mood": "inquietud"
+  },
+  {
+   "start": 294.87,
+   "end": 310.63,
+   "mood": "tension"
+  },
+  {
+   "start": 310.63,
+   "end": 324.79,
+   "mood": "inquietud"
+  },
+  {
+   "start": 324.79,
+   "end": 340.55,
+   "mood": "tension"
+  },
+  {
+   "start": 340.55,
+   "end": 353.75,
+   "mood": "tension"
+  },
+  {
+   "start": 353.75,
+   "end": 367.59,
+   "mood": "tension"
+  },
+  {
+   "start": 367.59,
+   "end": 385.03,
+   "mood": "tension"
+  },
+  {
+   "start": 385.03,
+   "end": 402.39,
+   "mood": "inquietud"
+  },
+  {
+   "start": 402.39,
+   "end": 417.67,
+   "mood": "tension"
+  },
+  {
+   "start": 417.67,
+   "end": 433.43,
+   "mood": "tension"
+  },
+  {
+   "start": 433.43,
+   "end": 443.91,
+   "mood": "inquietud"
+  },
+  {
+   "start": 443.91,
+   "end": 459.19,
+   "mood": "tension"
+  },
+  {
+   "start": 459.19,
+   "end": 473.27,
+   "mood": "tension"
+  },
+  {
+   "start": 473.27,
+   "end": 499.35,
+   "mood": "tension"
+  },
+  {
+   "start": 499.35,
+   "end": 513.43,
+   "mood": "inquietud"
+  },
+  {
+   "start": 513.43,
+   "end": 527.11,
+   "mood": "tension"
+  },
+  {
+   "start": 527.11,
+   "end": 546.87,
+   "mood": "tension"
+  },
+  {
+   "start": 546.87,
+   "end": 563.35,
+   "mood": "melancolia"
+  },
+  {
+   "start": 563.35,
+   "end": 577.35,
+   "mood": "tension"
+  },
+  {
+   "start": 577.35,
+   "end": 592.63,
+   "mood": "melancolia"
+  },
+  {
+   "start": 592.63,
+   "end": 609.27,
+   "mood": "tension"
+  },
+  {
+   "start": 609.27,
+   "end": 625.19,
+   "mood": "inquietud"
+  },
+  {
+   "start": 625.19,
+   "end": 639.35,
+   "mood": "melancolia"
+  },
+  {
+   "start": 639.35,
+   "end": 657.67,
+   "mood": "melancolia"
+  },
+  {
+   "start": 657.67,
+   "end": 674.71,
+   "mood": "melancolia"
+  },
+  {
+   "start": 674.71,
+   "end": 691.51,
+   "mood": "tension"
+  },
+  {
+   "start": 691.51,
+   "end": 710.15,
+   "mood": "inquietud"
+  },
+  {
+   "start": 710.15,
+   "end": 726.39,
+   "mood": "inquietud"
+  },
+  {
+   "start": 726.39,
+   "end": 743.83,
+   "mood": "melancolia"
+  },
+  {
+   "start": 743.83,
+   "end": 759.99,
+   "mood": "inquietud"
+  },
+  {
+   "start": 759.99,
+   "end": 777.43,
+   "mood": "inquietud"
+  },
+  {
+   "start": 777.43,
+   "end": 793.11,
+   "mood": "melancolia"
+  },
+  {
+   "start": 793.11,
+   "end": 809.59,
+   "mood": "inquietud"
+  },
+  {
+   "start": 809.59,
+   "end": 824.07,
+   "mood": "melancolia"
+  },
+  {
+   "start": 824.07,
+   "end": 834.95,
+   "mood": "melancolia"
+  },
+  {
+   "start": 834.95,
+   "end": 843.99,
+   "mood": "melancolia"
+  },
+  {
+   "start": 843.99,
+   "end": 861.76,
+   "mood": "melancolia"
+  }
+ ],
+ "typing": [
+  {
+   "t": 0,
+   "text": "20 de julio de 1944 · 12:42",
+   "cps": 18
+  },
+  {
+   "t": 16.64,
+   "text": "Y sobrevive",
+   "cps": 18
+  },
+  {
+   "t": 18.55,
+   "text": "Capítulo 25",
+   "cps": 18
+  },
+  {
+   "t": 29.68,
+   "text": "El atentado contra Hitler",
+   "cps": 18
+  },
+  {
+   "t": 40.24,
+   "text": "Una resistencia en el ejército",
+   "cps": 18
+  },
+  {
+   "t": 52.51,
+   "text": "Ludwig Beck",
+   "cps": 18
+  },
+  {
+   "t": 70.99,
+   "text": "Noviembre de 1939",
+   "cps": 18
+  },
+  {
+   "t": 77.68,
+   "text": "Georg Elser, carpintero",
+   "cps": 18
+  },
+  {
+   "t": 95.55,
+   "text": "Marzo de 1943",
+   "cps": 18
+  },
+  {
+   "t": 100.4,
+   "text": "Henning von Tresckow",
+   "cps": 18
+  },
+  {
+   "t": 125.04,
+   "text": "Hitler se fue en minutos",
+   "cps": 18
+  },
+  {
+   "t": 141.6,
+   "text": "Alguien que llegara hasta él",
+   "cps": 18
+  },
+  {
+   "t": 144.51,
+   "text": "Claus von Stauffenberg",
+   "cps": 18
+  },
+  {
+   "t": 176.72,
+   "text": "Hitler tenía que desaparecer",
+   "cps": 18
+  },
+  {
+   "t": 178.16,
+   "text": "Túnez, abril de 1943",
+   "cps": 18
+  },
+  {
+   "t": 192.96,
+   "text": "Más decidido que nunca",
+   "cps": 18
+  },
+  {
+   "t": 204.44,
+   "text": "Acceso a Hitler",
+   "cps": 18
+  },
+  {
+   "t": 218,
+   "text": "Operación Valquiria",
+   "cps": 18
+  },
+  {
+   "t": 231.92,
+   "text": "Reescrito en secreto",
+   "cps": 18
+  },
+  {
+   "t": 250.08,
+   "text": "Un gobierno que pediría la paz",
+   "cps": 18
+  },
+  {
+   "t": 258.08,
+   "text": "Helmuth James von Moltke",
+   "cps": 18
+  },
+  {
+   "t": 270.83,
+   "text": "«A toda costa»",
+   "cps": 18
+  },
+  {
+   "t": 293.52,
+   "text": "No la activó",
+   "cps": 18
+  },
+  {
+   "t": 296.6,
+   "text": "La Guarida del Lobo",
+   "cps": 18
+  },
+  {
+   "t": 314.72,
+   "text": "Un barracón de madera",
+   "cps": 18
+  },
+  {
+   "t": 339.28,
+   "text": "Solo un paquete activado",
+   "cps": 18
+  },
+  {
+   "t": 351.52,
+   "text": "«Una llamada urgente»",
+   "cps": 18
+  },
+  {
+   "t": 358.72,
+   "text": "Heinz Brandt",
+   "cps": 18
+  },
+  {
+   "t": 365.72,
+   "text": "La pata de la mesa, en medio",
+   "cps": 18
+  },
+  {
+   "t": 367.84,
+   "text": "12:42",
+   "cps": 18
+  },
+  {
+   "t": 383.68,
+   "text": "Hitler, vivo",
+   "cps": 18
+  },
+  {
+   "t": 394.96,
+   "text": "Vuelo a Berlín",
+   "cps": 18
+  },
+  {
+   "t": 412.8,
+   "text": "El general Olbricht duda",
+   "cps": 18
+  },
+  {
+   "t": 420.56,
+   "text": "El Bendlerblock",
+   "cps": 18
+  },
+  {
+   "t": 434.03,
+   "text": "General Friedrich Fromm",
+   "cps": 18
+  },
+  {
+   "t": 457.84,
+   "text": "Al teléfono: Hitler",
+   "cps": 18
+  },
+  {
+   "t": 469.44,
+   "text": "La radio: Hitler vive",
+   "cps": 18
+  },
+  {
+   "t": 477.04,
+   "text": "París, 20 de julio",
+   "cps": 18
+  },
+  {
+   "t": 480.88,
+   "text": "General von Stülpnagel",
+   "cps": 18
+  },
+  {
+   "t": 510,
+   "text": "«La providencia me salvó»",
+   "cps": 18
+  },
+  {
+   "t": 524.64,
+   "text": "Fromm borra las pruebas",
+   "cps": 18
+  },
+  {
+   "t": 545.4,
+   "text": "Cuatro condenados",
+   "cps": 18
+  },
+  {
+   "t": 563.6,
+   "text": "21 de julio · 1:00",
+   "cps": 18
+  },
+  {
+   "t": 576.32,
+   "text": "Ajustó cuentas",
+   "cps": 18
+  },
+  {
+   "t": 590.24,
+   "text": "Miles de detenidos",
+   "cps": 18
+  },
+  {
+   "t": 596.88,
+   "text": "Roland Freisler",
+   "cps": 18
+  },
+  {
+   "t": 629.2,
+   "text": "Plötzensee",
+   "cps": 18
+  },
+  {
+   "t": 656.64,
+   "text": "Los niños, con otros apellidos",
+   "cps": 18
+  },
+  {
+   "t": 670.12,
+   "text": "Berthold, general de la Bundeswehr",
+   "cps": 18
+  },
+  {
+   "t": 675.31,
+   "text": "Erwin Rommel",
+   "cps": 18
+  },
+  {
+   "t": 701.76,
+   "text": "Freisler muere en un bombardeo",
+   "cps": 18
+  },
+  {
+   "t": 725.16,
+   "text": "Horas de dudas",
+   "cps": 18
+  },
+  {
+   "t": 734.64,
+   "text": "Más muertos que en cinco años",
+   "cps": 18
+  },
+  {
+   "t": 751.44,
+   "text": "1952",
+   "cps": 18
+  },
+  {
+   "t": 754.64,
+   "text": "Remer los insulta en público",
+   "cps": 18
+  },
+  {
+   "t": 760.88,
+   "text": "Fritz Bauer",
+   "cps": 18
+  },
+  {
+   "t": 787.733,
+   "text": "Cada 20 de julio, la jura de bandera",
+   "cps": 18
+  },
+  {
+   "t": 820.24,
+   "text": "Arriesgaron su vida",
+   "cps": 18
+  },
+  {
+   "t": 833.52,
+   "text": "Hubo quien dijo basta",
+   "cps": 18
+  },
+  {
+   "t": 844.19,
+   "text": "Próximo capítulo",
+   "cps": 18
+  },
+  {
+   "t": 845.229,
+   "text": "Muy pronto",
+   "cps": 18
+  }
+ ],
+ "hits": []
+}
