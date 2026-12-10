@@ -1,22 +1,47 @@
 [
- {"n": "01_berlin_1950", "ini": "0:00", "fin": "0:36", "gancho": "No es ciencia ficción",
+ {
+  "n": "01_berlin_1950",
+  "ini": "0:00",
+  "fin": "0:36",
+  "gancho": "No es ciencia ficción",
   "titulo": "¿Y si Alemania hubiera ganado? Lo que los nazis dejaron escrito",
   "desc": "Berlín, 1950: una cúpula de casi 300 metros y millones de eslavos desaparecidos. No es ficción: son sus planes.",
-  "tags": "#historia #segundaguerramundial #shorts"},
- {"n": "02_contar_500", "ini": "3:30", "fin": "4:07", "gancho": "Solo contar hasta 500",
+  "tags": "#historia #segundaguerramundial #shorts"
+ },
+ {
+  "n": "02_contar_500",
+  "ini": "3:30",
+  "fin": "4:07",
+  "gancho": "Solo contar hasta 500",
   "titulo": "La educación que Himmler planeaba para los pueblos del este",
   "desc": "Contar hasta 500, escribir su nombre y obedecer a los alemanes. Leer no lo consideraba necesario.",
-  "tags": "#historia #segundaguerramundial #shorts"},
- {"n": "03_lista_negra", "ini": "8:08", "fin": "8:52", "gancho": "Churchill estaba en la lista",
+  "tags": "#historia #segundaguerramundial #shorts"
+ },
+ {
+  "n": "03_lista_negra",
+  "ini": "8:08",
+  "fin": "8:52",
+  "gancho": "Churchill estaba en la lista",
   "titulo": "La lista negra de las SS para invadir Gran Bretaña",
   "desc": "Unas 2.800 personas: Churchill, escritores, científicos. Y una orden para llevarse a los hombres en edad de luchar.",
-  "tags": "#historia #segundaguerramundial #shorts"},
- {"n": "04_espana", "ini": "8:52", "fin": "9:40", "gancho": "Hitler también tenía planes para España",
+  "tags": "#historia #segundaguerramundial #shorts"
+ },
+ {
+  "n": "04_espana",
+  "ini": "8:53",
+  "fin": "9:40",
+  "gancho": "Hitler también tenía planes para España",
   "titulo": "Operación Félix y Operación Isabel: los planes de Hitler para España",
   "desc": "Atravesar el país para tomar Gibraltar y preparar la ocupación de la península. Y los 6.000 judíos españoles, en la lista de Wannsee.",
-  "tags": "#historia #espana #shorts"},
- {"n": "05_germania", "ini": "10:20", "fin": "11:00", "gancho": "Una cúpula de 290 metros",
+  "tags": "#historia #espana #shorts"
+ },
+ {
+  "n": "05_germania",
+  "ini": "10:20",
+  "fin": "11:00",
+  "gancho": "Una cúpula de 290 metros",
   "titulo": "Germania: la capital que Hitler quería construir en Berlín",
   "desc": "Una avenida de cinco kilómetros, un arco de más de 100 metros y una cúpula donde cabía varias veces la de San Pedro.",
-  "tags": "#historia #segundaguerramundial #shorts"}
+  "tags": "#historia #segundaguerramundial #shorts"
+ }
 ]
