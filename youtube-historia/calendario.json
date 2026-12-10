@@ -191,8 +191,10 @@
       "carpeta": "17_liberacion-auschwitz",
       "tema": "Liberación de Auschwitz (víspera del 27 de enero)",
       "titulo": "Liberación de Auschwitz: lo que encontraron los soldados el 27 de enero de 1945",
-      "estado": "pendiente",
-      "aprobado_por_raul": "2026-11-29"
+      "estado": "programado",
+      "aprobado_por_raul": "2026-11-29",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-5054890544860215384",
+      "borrador": true
     },
     {
       "fecha": "2027-01-28",
@@ -201,8 +203,10 @@
       "carpeta": "18_dia-d",
       "tema": "Día D: desembarco de Normandía",
       "titulo": "Día D: las 24 horas que decidieron el destino de Europa",
-      "estado": "pendiente",
-      "aprobado_por_raul": "2026-11-29"
+      "estado": "programado",
+      "aprobado_por_raul": "2026-11-29",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-8992504341626927369",
+      "borrador": true
     },
     {
       "fecha": "2027-02-02",
@@ -211,8 +215,10 @@
       "carpeta": "19_armas-nazis",
       "tema": "Qué fue de las armas nazis tras la derrota (V-2, Paperclip, España)",
       "titulo": "Armas nazis: qué fue de ellas tras la derrota (de la V-2 a la NASA)",
-      "estado": "pendiente",
-      "aprobado_por_raul": "2026-11-29"
+      "estado": "programado",
+      "aprobado_por_raul": "2026-11-29",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5226175548693497153",
+      "borrador": true
     },
     {
       "fecha": "2027-02-04",
@@ -221,8 +227,10 @@
       "carpeta": "20_si-alemania-hubiera-ganado",
       "tema": "Planes reales nazis si ganaban (Generalplan Ost, Germania), sin inventar",
       "titulo": "¿Y si Alemania hubiera ganado? Los planes reales de los nazis para Europa",
-      "estado": "pendiente",
-      "aprobado_por_raul": "2026-11-29"
+      "estado": "programado",
+      "aprobado_por_raul": "2026-11-29",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=8931381658268616366",
+      "borrador": true
     },
     {
       "fecha": "2027-02-09",
@@ -231,8 +239,10 @@
       "carpeta": "21_batalla-de-berlin",
       "tema": "Batalla de Berlín y el búnker",
       "titulo": "Batalla de Berlín: los últimos días del Tercer Reich",
-      "estado": "pendiente",
-      "aprobado_por_raul": "2026-11-29"
+      "estado": "programado",
+      "aprobado_por_raul": "2026-11-29",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-4853043907345168863",
+      "borrador": true
     },
     {
       "fecha": "2027-02-11",
@@ -241,8 +251,10 @@
       "carpeta": "22_dresde",
       "tema": "Bombardeo de Dresde (aniversario 13-2)",
       "titulo": "Dresde: el bombardeo que todavía divide a los historiadores",
-      "estado": "pendiente",
-      "aprobado_por_raul": "2026-11-29"
+      "estado": "programado",
+      "aprobado_por_raul": "2026-11-29",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-2187104531306691465",
+      "borrador": true
     },
     {
       "fecha": "2027-02-16",
@@ -251,8 +263,10 @@
       "carpeta": "23_nuremberg",
       "tema": "Juicios de Núremberg y qué pasó con los cuerpos de los ejecutados (sin fotos de cadáveres)",
       "titulo": "Juicios de Núremberg: qué pasó con los cuerpos de los nazis ejecutados",
-      "estado": "pendiente",
-      "aprobado_por_raul": "2026-11-29"
+      "estado": "programado",
+      "aprobado_por_raul": "2026-11-29",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3997288635890711303",
+      "borrador": true
     },
     {
       "fecha": "2027-02-18",
@@ -261,8 +275,10 @@
       "carpeta": "24_iwo-jima",
       "tema": "Iwo Jima (aniversario 19-2)",
       "titulo": "Iwo Jima: la foto que se convirtió en símbolo",
-      "estado": "pendiente",
-      "aprobado_por_raul": "2026-11-29"
+      "estado": "programado",
+      "aprobado_por_raul": "2026-11-29",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=3128222112217907857",
+      "borrador": true
     },
     {
       "fecha": "2027-02-23",
