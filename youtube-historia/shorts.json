@@ -630,6 +630,51 @@
       "titulo": "Irena Sendler: la mujer que sacó a niños del gueto de Varsovia",
       "estado": "programado",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=1892862329382850447"
+    },
+    {
+      "fecha": "2027-02-19",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/15_kursk/shorts/01_primero.mp4",
+      "capitulo": 15,
+      "titulo": "Kursk: los soviéticos dispararon primero",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-307968836029167929"
+    },
+    {
+      "fecha": "2027-02-20",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/15_kursk/shorts/02_estomago.mp4",
+      "capitulo": 15,
+      "titulo": "Lo que Hitler confesó a Guderian sobre la ofensiva de Kursk",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-4039205113427113358"
+    },
+    {
+      "fecha": "2027-02-21",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/15_kursk/shorts/03_defensas.mp4",
+      "capitulo": 15,
+      "titulo": "Las defensas soviéticas de Kursk: trincheras, minas y civiles cavando",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-8529818738400604544"
+    },
+    {
+      "fecha": "2027-02-22",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/15_kursk/shorts/04_projorovka.mp4",
+      "capitulo": 15,
+      "titulo": "Prójorovka: la batalla de carros que la propaganda soviética contó al revés",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3773022370903012533"
+    },
+    {
+      "fecha": "2027-02-23",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/15_kursk/shorts/05_reponer.mp4",
+      "capitulo": 15,
+      "titulo": "Por qué Alemania perdió Kursk aunque destruyó más carros",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6224529061710839768"
     }
   ]
 }
