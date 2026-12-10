@@ -1,0 +1,50 @@
+{
+  "nota": "Shorts de YouTube de Sombras del 39: borradores en Metricool, uno al día a las 19:00 (Europe/Madrid), nunca antes de que se publique su capítulo.",
+  "shorts": [
+    {
+      "fecha": "2026-12-11",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/03_auschwitz/shorts/01_pilecki.mp4",
+      "capitulo": 3,
+      "titulo": "El hombre que entró voluntario en Auschwitz",
+      "estado": "borrador",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-4539301829551898179"
+    },
+    {
+      "fecha": "2026-12-12",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/03_auschwitz/shorts/02_seleccion.mp4",
+      "capitulo": 3,
+      "titulo": "Auschwitz: un gesto decidía quién vivía",
+      "estado": "borrador",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5028455960972314438"
+    },
+    {
+      "fecha": "2026-12-13",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/03_auschwitz/shorts/03_tatuajes.mp4",
+      "capitulo": 3,
+      "titulo": "El único campo nazi que tatuaba a sus presos",
+      "estado": "borrador",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4969020551362658321"
+    },
+    {
+      "fecha": "2026-12-14",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/03_auschwitz/shorts/04_revuelta.mp4",
+      "capitulo": 3,
+      "titulo": "La revuelta dentro de Auschwitz",
+      "estado": "borrador",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6058532422650541670"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/03_auschwitz/shorts/05_hoss.mp4",
+      "capitulo": 3,
+      "titulo": "Qué fue del comandante de Auschwitz",
+      "estado": "borrador",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-2354271091841547084"
+    }
+  ]
+}
