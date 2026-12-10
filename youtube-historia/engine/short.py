@@ -53,20 +53,43 @@ def snap(words, a, b):
     return i0, i1
 
 
+FUNC = set('de del la el los las lo un una unos unas a al en y e o u que se su sus por para con sin sobre entre hasta desde como ni'.split())
+
+
 def lines(ws):
-    """Agrupa palabras en líneas de 2-4 palabras (corta en puntuación y a ~20 caracteres)."""
+    """Bloques de 6-10 palabras (1-2 líneas), cortados en pausas naturales y visibles 1,5-3 s
+    (revisión de Raúl, 10-12-2026: antes eran 2-4 palabras y cambiaban demasiado rápido)."""
+    strong = lambda t: re.search(r'[.?!…;:]["»”)]*$', t)
+    weak = lambda t: re.search(r',["»”)]*$', t)
     out, cur = [], []
     for k, w in enumerate(ws):
         cur.append(w)
-        txt = ' '.join(x['t'] for x in cur)
-        punct = re.search(r'[,.;:?!…»]$', w['t'])
-        nxt = ws[k + 1]['t'] if k + 1 < len(ws) else ''
-        if len(cur) >= 4 or (len(cur) >= 2 and (punct or len(txt) + len(nxt) + 1 > 20)) or (punct and len(cur) == 1 and len(w['t']) > 7):
+        n, d = len(cur), cur[-1]['e'] - cur[0]['s']
+        nxt = ws[k + 1] if k + 1 < len(ws) else None
+        if (strong(w['t']) and (d >= 1.5 or n >= 4)) or (weak(w['t']) and n >= 6 and d >= 1.5):
             out.append(cur); cur = []
+        elif n >= 10 or d >= 3.0 or (n >= 6 and d >= 2.4 and nxt and len(nxt['t']) > 3):
+            # corte forzado: retroceder a la última pausa (coma o punto) del bloque si deja al menos 3 palabras
+            j = max((i for i in range(1, n - 1) if strong(cur[i]['t']) or (i >= 2 and weak(cur[i]['t']))), default=None)
+            if j is None:  # sin pausa: no acabar el bloque en artículo, preposición o conjunción
+                j = n - 1
+                while j > 2 and cur[j]['t'].lower() in FUNC: j -= 1
+            out.append(cur[:j + 1]); cur = cur[j + 1:]
     if cur:
-        if out and len(cur) == 1 and len(' '.join(x['t'] for x in out[-1])) + len(cur[0]['t']) < 24: out[-1] += cur
+        if out and len(out[-1]) + len(cur) <= 12: out[-1] += cur
         else: out.append(cur)
     return out
+
+
+def wrap(txt, maxc=26):
+    """Parte el bloque en 2 líneas equilibradas si no cabe en una (prefiere cortar tras una coma)."""
+    if len(txt) <= maxc: return txt
+    ws = txt.split(' '); best, bi = 1e9, 1
+    for i in range(1, len(ws)):
+        a, b = ' '.join(ws[:i]), ' '.join(ws[i:])
+        cost = abs(len(a) - len(b)) - (6 if a.endswith(',') else 0)
+        if cost < best: best, bi = cost, i
+    return ' '.join(ws[:bi]) + '\\N' + ' '.join(ws[bi:])
 
 
 def ts(t):
@@ -105,7 +128,7 @@ def main():
     L = lines(seg)
     for k, ln in enumerate(L):
         s = ln[0]['s'] - t0; e = (L[k + 1][0]['s'] - t0) if k + 1 < len(L) else (ln[-1]['e'] - t0 + 0.3)
-        ev.append('Dialogue: 0,%s,%s,Sub,,0,0,0,,%s' % (ts(s), ts(min(e, dur)), esc(' '.join(w['t'] for w in ln)).upper()))
+        ev.append('Dialogue: 0,%s,%s,Sub,,0,0,0,,%s' % (ts(s), ts(min(e, dur)), wrap(esc(' '.join(w['t'] for w in ln)).upper())))
     ev.append('Dialogue: 1,%s,%s,Brand,,0,0,0,,SOMBRAS DEL 39' % (ts(0), ts(dur + END)))
     ev.append('Dialogue: 1,%s,%s,Hook,,0,0,0,,%s' % (ts(0), ts(dur), esc(hook.upper())))
     ev.append('Dialogue: 2,%s,%s,End,,0,0,0,,CAPÍTULO COMPLETO\\NEN EL CANAL\\N{\\fnDejaVu Sans\\b1}↑' % (ts(dur), ts(dur + END)))
@@ -117,7 +140,7 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,Oswald,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,7,2,2,60,60,450,1
+Style: Sub,Oswald,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,5,2,2,60,60,430,1
 Style: Hook,Oswald,104,&H0000D7FF,&H0000D7FF,&H00000000,&H64000000,1,0,0,0,100,100,1,0,1,7,2,8,50,50,250,1
 Style: Brand,Oswald,46,&H00D0E0E8,&H00D0E0E8,&H00000000,&H64000000,0,0,0,0,100,100,8,0,1,3,0,8,40,40,120,1
 Style: End,Oswald,110,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,2,0,1,7,2,5,60,60,0,1
@@ -128,6 +151,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
     tmp = tempfile.mkdtemp(prefix='short_')
     assf = os.path.join(tmp, 'subs.ass'); open(assf, 'w').write(ass)
+    tmpout = os.path.join(tmp, 'short.mp4')
     fc = ('[0:v]split[a][b];'
           '[a]scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,boxblur=28:2,eq=brightness=-0.12:saturation=0.8[bg];'
           '[b]scale=%d:-2[fg];'
@@ -140,10 +164,13 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         cmd = ['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', '-ss', '%.3f' % t0, '-t', '%.3f' % dur, '-i', src,
                '-filter_complex', fc, '-map', '[v]', '-map', '[au]', '-t', '%.3f' % (dur + END),
                '-c:v', 'libx264', '-preset', 'medium', '-crf', str(crf), '-pix_fmt', 'yuv420p',
-               '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out]
+               '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', tmpout]
         subprocess.run(cmd, check=True)
-        mb = os.path.getsize(out) / 1e6
+        mb = os.path.getsize(tmpout) / 1e6
         if mb < 50: break
+    # Se escribe aparte y se mueve al final: un «git pull --autostash» de otro proceso no puede dejarlo a medias.
+    subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', tmpout], check=True, capture_output=True)
+    os.replace(tmpout, out) if os.stat(tmpout).st_dev == os.stat(os.path.dirname(os.path.abspath(out))).st_dev else (subprocess.run(['mv', tmpout, out], check=True))
     print('OK %s · %.1f s · %.1f MB' % (out, dur + END, mb))
 
 
