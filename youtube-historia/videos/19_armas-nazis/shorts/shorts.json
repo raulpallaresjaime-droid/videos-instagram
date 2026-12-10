@@ -1,0 +1,22 @@
+[
+ {"n": "01_luna", "ini": "0:00", "fin": "0:30", "gancho": "De Hitler a la Luna",
+  "titulo": "El ingeniero del cohete a la Luna había construido cohetes para Hitler",
+  "desc": "Julio de 1969: despega el Saturno V. Su diseño lo dirigió Wernher von Braun, el hombre de las V-2.",
+  "tags": "#historia #nasa #shorts"},
+ {"n": "02_espacio", "ini": "1:20", "fin": "1:53", "gancho": "No se oía llegar",
+  "titulo": "La V-2: el primer misil balístico y el primer objeto en llegar al espacio",
+  "desc": "Caía a más de cinco veces la velocidad del sonido. En 1944, una prueba llegó a unos 175 km de altura.",
+  "tags": "#historia #segundaguerramundial #shorts"},
+ {"n": "03_dora", "ini": "3:08", "fin": "3:44", "gancho": "Mató más al fabricarla",
+  "titulo": "Mittelbau-Dora: la V-2 mató a más personas fabricándola que usándola",
+  "desc": "Unos 60.000 presos pasaron por los túneles de Dora y unos 20.000 murieron. Los ataques con la V-2 mataron a entre 5.000 y 9.000.",
+  "tags": "#historia #segundaguerramundial #shorts"},
+ {"n": "04_paperclip", "ini": "6:54", "fin": "7:44", "gancho": "Eligió a los americanos",
+  "titulo": "Operación Paperclip: cómo Estados Unidos se llevó a los científicos de Hitler",
+  "desc": "Von Braun se entregó a los americanos. Más de 1.600 científicos y técnicos alemanes acabaron en Estados Unidos.",
+  "tags": "#historia #segundaguerramundial #shorts"},
+ {"n": "05_buchon", "ini": "12:42", "fin": "13:19", "gancho": "Los aviones nazis del cine eran españoles",
+  "titulo": "El Buchón: el Messerschmitt español con motor británico",
+  "desc": "España fabricó el caza alemán con motores Rolls-Royce. Después salieron en «La batalla de Inglaterra» haciendo de aviones nazis.",
+  "tags": "#historia #aviacion #shorts"}
+]
