@@ -1,5 +1,5 @@
 {
-  "nota": "Shorts de YouTube de Sombras del 39: borradores en Metricool, uno al día a las 19:00 (Europe/Madrid), nunca antes de que se publique su capítulo.",
+  "nota": "Shorts de YouTube de Sombras del 39: uno al día a las 19:00 (Europe/Madrid), nunca antes de que se publique su capítulo. Programados directamente (draft:false), autorizado por Raúl.",
   "shorts": [
     {
       "fecha": "2026-12-11",
@@ -45,6 +45,141 @@
       "titulo": "Qué fue del comandante de Auschwitz",
       "estado": "programado",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-2354271091841547084"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/04_noche-cristales-rotos/shorts/01_sinagogas.mp4",
+      "capitulo": 4,
+      "titulo": "La noche en que ardieron 1.400 sinagogas",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4356508850943508544"
+    },
+    {
+      "fecha": "2026-12-17",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/04_noche-cristales-rotos/shorts/02_grynszpan.mp4",
+      "capitulo": 4,
+      "titulo": "La postal que desató la Noche de los cristales rotos",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=8325164447257478239"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/04_noche-cristales-rotos/shorts/03_bomberos.mp4",
+      "capitulo": 4,
+      "titulo": "La orden que recibieron los bomberos en 1938",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7640410233087963962"
+    },
+    {
+      "fecha": "2026-12-19",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/04_noche-cristales-rotos/shorts/04_goring.mp4",
+      "capitulo": 4,
+      "titulo": "Quién pagó los destrozos de la Noche de los cristales rotos",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=8763850993085399218"
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/04_noche-cristales-rotos/shorts/05_saint_louis.mp4",
+      "capitulo": 4,
+      "titulo": "El barco de refugiados judíos que nadie dejó desembarcar",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7962345878684873426"
+    },
+    {
+      "fecha": "2026-12-21",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/01_hitler-llega-al-poder/shorts/01_nunca_gano.mp4",
+      "capitulo": 1,
+      "titulo": "Hitler nunca ganó la mayoría absoluta en unas elecciones libres",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=7695118433076465544"
+    },
+    {
+      "fecha": "2026-12-22",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/01_hitler-llega-al-poder/shorts/02_inflacion.mp4",
+      "capitulo": 1,
+      "titulo": "Cuando un dólar valía 4,2 billones de marcos",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-1254243138108308693"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/01_hitler-llega-al-poder/shorts/03_carcel.mp4",
+      "capitulo": 1,
+      "titulo": "La lección que Hitler aprendió en la cárcel",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4255801539778399173"
+    },
+    {
+      "fecha": "2026-12-24",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/01_hitler-llega-al-poder/shorts/04_papen.mp4",
+      "capitulo": 1,
+      "titulo": "Los políticos que creyeron que podrían controlar a Hitler",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=921743412842613263"
+    },
+    {
+      "fecha": "2026-12-25",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/01_hitler-llega-al-poder/shorts/05_reichstag.mp4",
+      "capitulo": 1,
+      "titulo": "El incendio del Reichstag: la excusa que Hitler necesitaba",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-4559160517130894301"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/02_de-dachau-a-auschwitz/shorts/01_dachau.mp4",
+      "capitulo": 2,
+      "titulo": "Dachau: así empezó el sistema de campos nazi",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-8771438263170676964"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/02_de-dachau-a-auschwitz/shorts/02_eicke.mp4",
+      "capitulo": 2,
+      "titulo": "Theodor Eicke, el hombre que creó el modelo de los campos nazis",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-2512339219943634050"
+    },
+    {
+      "fecha": "2026-12-28",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/02_de-dachau-a-auschwitz/shorts/03_triangulos.mp4",
+      "capitulo": 2,
+      "titulo": "Qué significaban los triángulos de colores de los campos nazis",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=7013139976742781511"
+    },
+    {
+      "fecha": "2026-12-29",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/02_de-dachau-a-auschwitz/shorts/04_mauthausen.mp4",
+      "capitulo": 2,
+      "titulo": "Mauthausen: la escalera de la muerte",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-2410573797771229353"
+    },
+    {
+      "fecha": "2026-12-30",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/02_de-dachau-a-auschwitz/shorts/05_exterminio.mp4",
+      "capitulo": 2,
+      "titulo": "La diferencia entre un campo de concentración y uno de exterminio",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6454325908300477355"
     }
   ]
 }
