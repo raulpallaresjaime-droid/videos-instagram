@@ -226,6 +226,10 @@ Dejar **los episodios de la semana siguiente** (martes y jueves 16:00 Europe/Mad
    `providers: [{"network":"youtube"}]`, `videoThumbnailUrl` = miniatura, texto = descripción, y
    `youtubeData: {title, type:"video", privacy:"public", tags, category:"EDUCATION", madeForKids:false, isAiGeneratedContent:false}`.
 5. Estado `programado` + `plannerUrl` en `calendario.json`, commit + push.
+**Shorts (desde el 10-12-2026):** 4-5 por capítulo con `youtube-historia/engine/short.py` (vertical, fondo desenfocado,
+subtítulos pequeños de 6-10 palabras que duran 1,5-3 s, gancho arriba, «Capítulo completo en el canal»). Uno al día a las
+19:00, nunca antes de que su capítulo esté publicado; lista en `youtube-historia/shorts.json`. **Raúl autoriza programarlos
+directamente (`draft: false`)**, porque salen de capítulos que él ya revisó. Solo los Shorts: los capítulos siguen en borrador.
 6. Informe corto para Raúl: qué se ha dejado en borrador, enlaces, temas nuevos y lo que no se haya podido verificar.
    Saldo de ElevenLabs compartido con Instagram. Con `eleven_v4` cada carácter de guion consume ~0,5 créditos
    (un episodio de 15-20 min ≈ 7.000 créditos). Decir siempre el saldo que queda; si no llega, avisar.
