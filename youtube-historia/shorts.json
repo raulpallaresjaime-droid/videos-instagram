@@ -495,6 +495,51 @@
       "titulo": "La copia número 16: cómo se descubrió el acta de Wannsee",
       "estado": "programado",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-8305753314115695919"
+    },
+    {
+      "fecha": "2027-02-04",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/12_midway/shorts/01_cinco_minutos.mp4",
+      "capitulo": 12,
+      "titulo": "Midway: los cinco minutos que hundieron a la flota japonesa",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-374476857028360496"
+    },
+    {
+      "fecha": "2027-02-05",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/12_midway/shorts/02_af.mp4",
+      "capitulo": 12,
+      "titulo": "La trampa del agua: cómo Estados Unidos descubrió el plan japonés en Midway",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=2807525660055653715"
+    },
+    {
+      "fecha": "2027-02-06",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/12_midway/shorts/03_yorktown.mp4",
+      "capitulo": 12,
+      "titulo": "El portaaviones Yorktown, reparado en tres días para Midway",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4339774085035606630"
+    },
+    {
+      "fecha": "2027-02-07",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/12_midway/shorts/04_torpedo8.mp4",
+      "capitulo": 12,
+      "titulo": "El escuadrón Torpedo 8: 30 hombres y un solo superviviente",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-1910503984400347371"
+    },
+    {
+      "fecha": "2027-02-08",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/12_midway/shorts/05_mcclusky.mp4",
+      "capitulo": 12,
+      "titulo": "El destructor japonés que guio a los bombarderos de Midway",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7336944928565738993"
     }
   ]
 }
