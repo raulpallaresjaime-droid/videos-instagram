@@ -675,6 +675,96 @@
       "titulo": "Por qué Alemania perdió Kursk aunque destruyó más carros",
       "estado": "programado",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6224529061710839768"
+    },
+    {
+      "fecha": "2027-02-24",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/16_mengele/shorts/01_playa.mp4",
+      "capitulo": 16,
+      "titulo": "Josef Mengele: el criminal nazi más buscado murió en una playa de Brasil",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4465753045184236041"
+    },
+    {
+      "fecha": "2027-02-25",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/16_mengele/shorts/02_gemelos.mp4",
+      "capitulo": 16,
+      "titulo": "«Zwillinge»: lo que buscaba Mengele en la rampa de Auschwitz",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4063584937703721826"
+    },
+    {
+      "fecha": "2027-02-26",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/16_mengele/shorts/03_libre.mp4",
+      "capitulo": 16,
+      "titulo": "Los estadounidenses capturaron a Mengele en 1945 y lo soltaron",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5960212322916649459"
+    },
+    {
+      "fecha": "2027-02-27",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/16_mengele/shorts/04_paraguay.mp4",
+      "capitulo": 16,
+      "titulo": "Todos buscaban a Mengele en Paraguay. Vivía cerca de São Paulo",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7456360645401754615"
+    },
+    {
+      "fecha": "2027-02-28",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/16_mengele/shorts/05_eva.mp4",
+      "capitulo": 16,
+      "titulo": "Eva Mozes: la niña que sobrevivió a Mengele",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=1208930151681902716"
+    },
+    {
+      "fecha": "2027-03-01",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/17_liberacion-auschwitz/shorts/01_nieve.mp4",
+      "capitulo": 17,
+      "titulo": "27 de enero de 1945: los soldados que entraron en Auschwitz sin saber qué era",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-4540388518573423961"
+    },
+    {
+      "fecha": "2027-03-02",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/17_liberacion-auschwitz/shorts/02_verguenza.mp4",
+      "capitulo": 17,
+      "titulo": "Cómo describió Primo Levi la llegada de los soldados a Auschwitz",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-8713973948165373123"
+    },
+    {
+      "fecha": "2027-03-03",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/17_liberacion-auschwitz/shorts/03_otto_frank.mp4",
+      "capitulo": 17,
+      "titulo": "Otto Frank: el único de la familia de Ana Frank que sobrevivió",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-4213342437842989247"
+    },
+    {
+      "fecha": "2027-03-04",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/17_liberacion-auschwitz/shorts/04_cifra.mp4",
+      "capitulo": 17,
+      "titulo": "Los 4 millones de Auschwitz: la cifra falsa y la real",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=8246916497601020931"
+    },
+    {
+      "fecha": "2027-03-05",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/17_liberacion-auschwitz/shorts/05_nadie.mp4",
+      "capitulo": 17,
+      "titulo": "Los últimos supervivientes de Auschwitz",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7539909575944941994"
     }
   ]
 }
