@@ -810,6 +810,51 @@
       "titulo": "La Nueve: los republicanos españoles que entraron primero en París",
       "estado": "programado",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=3649142768080211328"
+    },
+    {
+      "fecha": "2027-03-11",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/19_armas-nazis/shorts/01_luna.mp4",
+      "capitulo": 19,
+      "titulo": "El ingeniero del cohete a la Luna había construido cohetes para Hitler",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-1084281386147754160"
+    },
+    {
+      "fecha": "2027-03-12",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/19_armas-nazis/shorts/02_espacio.mp4",
+      "capitulo": 19,
+      "titulo": "La V-2: el primer misil balístico y el primer objeto en llegar al espacio",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-1493610394234303030"
+    },
+    {
+      "fecha": "2027-03-13",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/19_armas-nazis/shorts/03_dora.mp4",
+      "capitulo": 19,
+      "titulo": "Mittelbau-Dora: la V-2 mató a más personas fabricándola que usándola",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-2646660034401712332"
+    },
+    {
+      "fecha": "2027-03-14",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/19_armas-nazis/shorts/04_paperclip.mp4",
+      "capitulo": 19,
+      "titulo": "Operación Paperclip: cómo Estados Unidos se llevó a los científicos de Hitler",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4286567674506463944"
+    },
+    {
+      "fecha": "2027-03-15",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/19_armas-nazis/shorts/05_buchon.mp4",
+      "capitulo": 19,
+      "titulo": "El Buchón: el Messerschmitt español con motor británico",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-8325714267575858546"
     }
   ]
 }
