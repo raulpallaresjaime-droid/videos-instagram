@@ -450,6 +450,51 @@
       "titulo": "Los 120.000 estadounidenses de origen japonés encerrados tras Pearl Harbor",
       "estado": "programado",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=8828627890771479718"
+    },
+    {
+      "fecha": "2027-01-30",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/11_wannsee/shorts/01_cafe.mp4",
+      "capitulo": 11,
+      "titulo": "Wannsee: la reunión de 90 minutos que organizó el Holocausto",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=2926150689862992771"
+    },
+    {
+      "fecha": "2027-01-31",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/11_wannsee/shorts/02_lista.mp4",
+      "capitulo": 11,
+      "titulo": "La lista de Wannsee: 11 millones de judíos, España incluida",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-4303793804802504103"
+    },
+    {
+      "fecha": "2027-02-01",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/11_wannsee/shorts/03_sefardies.mp4",
+      "capitulo": 11,
+      "titulo": "Los judíos sefardíes de Salónica y el diplomático español que salvó a 5.000",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7370274614423698695"
+    },
+    {
+      "fecha": "2027-02-02",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/11_wannsee/shorts/04_acta.mp4",
+      "capitulo": 11,
+      "titulo": "El lenguaje del acta de Wannsee",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7419272791045619584"
+    },
+    {
+      "fecha": "2027-02-03",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/11_wannsee/shorts/05_copia16.mp4",
+      "capitulo": 11,
+      "titulo": "La copia número 16: cómo se descubrió el acta de Wannsee",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-8305753314115695919"
     }
   ]
 }
