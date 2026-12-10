@@ -405,6 +405,51 @@
       "titulo": "Por qué Hitler ascendió a Paulus a mariscal el día antes de su rendición",
       "estado": "programado",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-1717551297065365587"
+    },
+    {
+      "fecha": "2027-01-25",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/10_pearl-harbor/shorts/01_radar.mp4",
+      "capitulo": 10,
+      "titulo": "Pearl Harbor: el aviso del radar que nadie escuchó",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=7395296723459327539"
+    },
+    {
+      "fecha": "2027-01-26",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/10_pearl-harbor/shorts/02_arizona.mp4",
+      "capitulo": 10,
+      "titulo": "El acorazado Arizona: casi la mitad de los muertos de Pearl Harbor",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=907660728461247074"
+    },
+    {
+      "fecha": "2027-01-27",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/10_pearl-harbor/shorts/03_rankin.mp4",
+      "capitulo": 10,
+      "titulo": "La única congresista que votó contra la guerra tras Pearl Harbor",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=7490158309273586038"
+    },
+    {
+      "fecha": "2027-01-28",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/10_pearl-harbor/shorts/04_piezas.mp4",
+      "capitulo": 10,
+      "titulo": "Pearl Harbor: los avisos que nadie supo juntar a tiempo",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-2465808884943731712"
+    },
+    {
+      "fecha": "2027-01-29",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/10_pearl-harbor/shorts/05_internamiento.mp4",
+      "capitulo": 10,
+      "titulo": "Los 120.000 estadounidenses de origen japonés encerrados tras Pearl Harbor",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=8828627890771479718"
     }
   ]
 }
