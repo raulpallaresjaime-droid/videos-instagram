@@ -1,22 +1,47 @@
 [
- {"n": "01_nunca_gano", "ini": "0:00", "fin": "0:33", "gancho": "Nunca ganó la mayoría absoluta",
+ {
+  "n": "01_nunca_gano",
+  "ini": "0:00",
+  "fin": "0:33",
+  "gancho": "Nunca ganó la mayoría absoluta",
   "titulo": "Hitler nunca ganó la mayoría absoluta en unas elecciones libres",
   "desc": "Su mejor resultado fue un 43,9 %. Y aun así, en 18 meses pasó de canciller vigilado a dueño absoluto de Alemania.",
-  "tags": "#historia #hitler #shorts"},
- {"n": "02_inflacion", "ini": "1:57", "fin": "2:27", "gancho": "Un dólar: 4,2 billones de marcos",
+  "tags": "#historia #hitler #shorts"
+ },
+ {
+  "n": "02_inflacion",
+  "ini": "1:57",
+  "fin": "2:27",
+  "gancho": "Un dólar: 4,2 billones de marcos",
   "titulo": "Cuando un dólar valía 4,2 billones de marcos",
   "desc": "La hiperinflación alemana de 1923: los ahorros de toda una vida no servían ni para comprar pan.",
-  "tags": "#historia #alemania #shorts"},
- {"n": "03_carcel", "ini": "2:50", "fin": "3:40", "gancho": "Su celda parecía un hotel",
+  "tags": "#historia #alemania #shorts"
+ },
+ {
+  "n": "03_carcel",
+  "ini": "2:50",
+  "fin": "3:40",
+  "gancho": "Su celda parecía un hotel",
   "titulo": "La lección que Hitler aprendió en la cárcel",
   "desc": "Tras el golpe fallido de 1923, Hitler pasó menos de un año entre rejas. Allí dictó Mi lucha y decidió conquistar el poder desde dentro de la democracia.",
-  "tags": "#historia #hitler #shorts"},
- {"n": "04_papen", "ini": "6:18", "fin": "7:05", "gancho": "Creyeron que podrían controlarlo",
+  "tags": "#historia #hitler #shorts"
+ },
+ {
+  "n": "04_papen",
+  "ini": "6:18",
+  "fin": "7:05",
+  "gancho": "Creyeron que podrían controlarlo",
   "titulo": "Los políticos que creyeron que podrían controlar a Hitler",
   "desc": "Lo que no le dieron las urnas se lo dieron los despachos: el 30 de enero de 1933, Hitler fue nombrado canciller.",
-  "tags": "#historia #segundaguerramundial #shorts"},
- {"n": "05_ley_habilitante", "ini": "8:12", "fin": "8:55", "gancho": "El Parlamento votó su final",
-  "titulo": "El día que el Parlamento alemán votó su propia desaparición",
-  "desc": "23 de marzo de 1933: la Ley Habilitante se aprobó por 444 votos a 94, con el edificio rodeado por las SA y las SS.",
-  "tags": "#historia #hitler #shorts"}
+  "tags": "#historia #segundaguerramundial #shorts"
+ },
+ {
+  "n": "05_reichstag",
+  "ini": "7:05",
+  "fin": "7:36",
+  "gancho": "El incendio que lo cambió todo",
+  "titulo": "El incendio del Reichstag: la excusa que Hitler necesitaba",
+  "desc": "27 de febrero de 1933: arde el Parlamento alemán. Al día siguiente se suspenden la libertad de expresión, de prensa y de reunión. El decreto seguirá en vigor hasta el final del régimen.",
+  "tags": "#historia #segundaguerramundial #shorts"
+ }
 ]
