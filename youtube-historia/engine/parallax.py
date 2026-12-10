@@ -70,7 +70,7 @@ def render(src, out_dir, secs, fx=0.5, fy=0.5, move='in', W=1920, H=1080):
     if img is None:
         sys.exit(f'No se puede leer {src}')
     d_full = depth_map(img, src)
-    M = 1.12  # margen para que el movimiento nunca enseñe los bordes de la foto
+    M = 1.16  # margen para que el movimiento nunca enseñe los bordes de la foto
     base = cover(img, W, H, fx, fy, M)
     d = cover(d_full[..., None].repeat(3, 2), W, H, fx, fy, M)[..., 0]
     d = prep_depth(d)
@@ -78,8 +78,8 @@ def render(src, out_dir, secs, fx=0.5, fy=0.5, move='in', W=1920, H=1080):
     gx, gy = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
     cx, cy = W / 2, H / 2
     # movimientos: (zoom del fondo, zoom extra del primer plano, desplazamiento lateral, vertical)
-    MV = {'in': (0.03, 0.07, 0.012, 0.0), 'out': (0.03, 0.07, -0.012, 0.0),
-          'left': (0.015, 0.035, 0.035, 0.0), 'right': (0.015, 0.035, -0.035, 0.0), 'up': (0.015, 0.035, 0.0, 0.025)}
+    MV = {'in': (0.06, 0.10, 0.03, 0.0), 'out': (0.06, 0.10, -0.03, 0.0),
+          'left': (0.04, 0.06, 0.06, 0.0), 'right': (0.04, 0.06, -0.06, 0.0), 'up': (0.04, 0.06, 0.0, 0.04)}
     zb, zf, sx, sy = MV.get(move, MV['in'])
     n = max(1, int(round(secs * FPS)))
     os.makedirs(out_dir, exist_ok=True)
