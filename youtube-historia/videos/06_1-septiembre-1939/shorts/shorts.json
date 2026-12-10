@@ -1,22 +1,47 @@
 [
- {"n": "01_primer_disparo", "ini": "0:00", "fin": "0:33", "gancho": "Así empezó la Segunda Guerra Mundial",
+ {
+  "n": "01_primer_disparo",
+  "ini": "0:00",
+  "fin": "0:33",
+  "gancho": "Así empezó la Segunda Guerra Mundial",
   "titulo": "4:45 de la madrugada: el primer disparo de la Segunda Guerra Mundial",
   "desc": "1 de septiembre de 1939: un viejo acorazado alemán en visita de cortesía abre fuego contra Westerplatte.",
-  "tags": "#historia #segundaguerramundial #shorts"},
- {"n": "02_pacto_secreto", "ini": "2:23", "fin": "3:02", "gancho": "El pacto secreto de Hitler y Stalin",
+  "tags": "#historia #segundaguerramundial #shorts"
+ },
+ {
+  "n": "02_pacto_secreto",
+  "ini": "2:23",
+  "fin": "3:02",
+  "gancho": "El pacto secreto de Hitler y Stalin",
   "titulo": "El protocolo secreto del pacto entre Hitler y Stalin",
   "desc": "23 de agosto de 1939: nazis y soviéticos firman un pacto de no agresión. En secreto, se reparten Europa del Este y Polonia.",
-  "tags": "#historia #segundaguerramundial #shorts"},
- {"n": "03_gleiwitz", "ini": "4:16", "fin": "5:07", "gancho": "La guerra empezó con un montaje",
+  "tags": "#historia #segundaguerramundial #shorts"
+ },
+ {
+  "n": "03_gleiwitz",
+  "ini": "4:16",
+  "fin": "5:07",
+  "gancho": "La guerra empezó con un montaje",
   "titulo": "Gleiwitz: el ataque falso que justificó la invasión de Polonia",
   "desc": "Hombres de las SS disfrazados de polacos asaltan una emisora alemana. Todo era un montaje para tener una excusa.",
-  "tags": "#historia #segundaguerramundial #shorts"},
- {"n": "04_caballeria", "ini": "7:12", "fin": "7:50", "gancho": "Lanzas contra tanques: el mito",
+  "tags": "#historia #segundaguerramundial #shorts"
+ },
+ {
+  "n": "04_caballeria",
+  "ini": "7:12",
+  "fin": "7:50",
+  "gancho": "Lanzas contra tanques: el mito",
   "titulo": "¿Cargó la caballería polaca contra los tanques alemanes?",
   "desc": "Krojanty, 1 de septiembre de 1939: lo que de verdad pasó y cómo la propaganda lo convirtió en un mito que duró décadas.",
-  "tags": "#historia #segundaguerramundial #shorts"},
- {"n": "05_reichstag", "ini": "8:53", "fin": "9:33", "gancho": "La mentira de Hitler en el Reichstag",
-  "titulo": "«Se está devolviendo el fuego»: la mentira de Hitler del 1 de septiembre",
-  "desc": "Hitler anunció la guerra con una frase famosa. Ni la hora era cierta ni nadie estaba devolviendo nada: Alemania era el agresor.",
-  "tags": "#historia #segundaguerramundial #shorts"}
+  "tags": "#historia #segundaguerramundial #shorts"
+ },
+ {
+  "n": "05_westerplatte",
+  "ini": "8:23",
+  "fin": "8:53",
+  "gancho": "Esperaban horas. Aguantaron 7 días",
+  "titulo": "Westerplatte: 200 soldados polacos resistieron siete días",
+  "desc": "1 de septiembre de 1939: bombardeos desde el mar, desde el aire y ataques de infantería. Los alemanes esperaban tomarlo en unas horas.",
+  "tags": "#historia #segundaguerramundial #shorts"
+ }
 ]
