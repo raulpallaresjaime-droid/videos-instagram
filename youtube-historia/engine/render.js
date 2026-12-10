@@ -4,6 +4,7 @@
 //   video.mp4      1920x1080, 30 fps, con la mezcla final (voz + música + efectos)
 // Con --preview solo guarda fotogramas sueltos (preview_<t>.jpg).
 // Uso interno: --part i/N renderiza solo un tramo de fotogramas (sin audio).
+// Pruebas: --range a,b --out x.mp4 renderiza solo de a a b segundos (sin audio, sin tocar eventos.json).
 const fs = require('fs');
 const path = require('path');
 const { spawn, execFileSync } = require('child_process');
@@ -14,6 +15,7 @@ const arg = k => { const i = process.argv.indexOf(k); return i > 0 ? process.arg
 const dir = path.resolve(process.argv[2]);
 const preview = arg('--preview') ? arg('--preview').split(',').map(Number) : null;
 const part = arg('--part') ? arg('--part').split('/').map(Number) : null;
+const range = arg('--range') ? arg('--range').split(',').map(Number) : null; // --range a,b --out x.mp4: solo ese tramo, sin audio
 const WORKERS = +(arg('--workers') || 3);
 const spec = JSON.parse(fs.readFileSync(path.join(dir, 'spec.json'), 'utf8'));
 const al = JSON.parse(fs.readFileSync(path.join(dir, 'align.json'), 'utf8'));
@@ -52,7 +54,8 @@ function cueTime(sc, cue, n = 1) {
 // su capa se ralentiza hasta 0,6× y después se congela (el render avisa).
 // `who` = rótulo de identificación (nombre + cargo) que aparece al entrar la capa y dura ~7 s.
 // `blur` = desenfoque fuerte (true = 26 px, o un número) para lo más duro.
-const KB = { clip: [1.0, 1.05, 0, 0], in: [1.0, 1.12, 0, 0], out: [1.14, 1.0, 0, 0], left: [1.12, 1.12, 0.6, -0.6], right: [1.12, 1.12, -0.6, 0.6],
+// `kb: "3d"` = efecto 3D con mapa de profundidad (parallax.py); `"kb3d": true` en el spec (o KB3D=1) lo aplica a todas las fotos.
+const KB = { flat: [1.0, 1.0, 0, 0], clip: [1.0, 1.05, 0, 0], in: [1.0, 1.12, 0, 0], out: [1.14, 1.0, 0, 0], left: [1.12, 1.12, 0.6, -0.6], right: [1.12, 1.12, -0.6, 0.6],
   up: [1.12, 1.12, 0, 0], still: [1.04, 1.1, 0, 0] };
 const XF = 0.8, CLIP_FPS = 30, CLIP_CACHE = path.join(dir, '_clips_cache');
 const resolve = p => { const a = path.join(dir, p); return fs.existsSync(a) ? a : path.join(__dirname, '..', p); };
@@ -70,6 +73,9 @@ scenes.forEach((s, i) => {
   items.forEach((L, j) => {
     L.e = j + 1 < items.length ? items[j + 1].a + XF : s.end + FADE;           // fin de la capa (cubierta por la siguiente)
     L.out = j + 1 < items.length ? items[j + 1].a : s.end;                     // cuándo empieza a irse
+    // efecto 3D (2.5D): "kb": "3d" en la capa, o "kb3d": true en el spec / KB3D=1 para todas las fotos (no fondos ni desenfocadas)
+    const want3d = L.img && !L.dark && !L.blur && (L.kb === '3d' || ((spec.kb3d || process.env.KB3D === '1') && !L.kb))
+      && (!range || (L.e > range[0] && L.a < range[1]));
     L.kb = KB[L.kb] ? L.kb : L.clip ? 'clip' : (i + j) % 2 ? 'in' : 'out';
     const key = (L.img || L.clip) + (L.clip ? '@' + (L.clipStart || 0) : '');
     (usage[key] = usage[key] || []).push(i);
@@ -89,6 +95,18 @@ scenes.forEach((s, i) => {
       }
       L.frames = fs.readdirSync(L.cdir).filter(f => f.endsWith('.jpg')).length;
       L.src = path.join(L.cdir, '00001.jpg');
+    } else if (want3d) { // la foto se convierte en una secuencia de fotogramas con paralaje (parallax.py) y se trata como un clip
+      const need = L.e - L.a + 0.3, move = ['in', 'left', 'out', 'right'][(i + j) % 4];
+      const [W, H] = s.side ? [1076, 1080] : [1920, 1080];
+      L.cdir = path.join(CLIP_CACHE, `${i}_${j}_3d_${path.basename(L.img).replace(/\W/g, '_')}`);
+      if (!fs.existsSync(path.join(L.cdir, '.ok'))) {
+        fs.mkdirSync(L.cdir, { recursive: true });
+        execFileSync('python3', [path.join(__dirname, 'parallax.py'), resolve(L.img), L.cdir, need.toFixed(2), '--fx', String(L.fx ?? 0.5),
+          '--fy', String(L.fy ?? 0.5), '--move', move, '--w', String(W), '--h', String(H)], { stdio: 'ignore' });
+      }
+      L.frames = fs.readdirSync(L.cdir).filter(f => f.endsWith('.jpg')).length;
+      L.rate = 1; L.kb = 'flat'; L.fx = 0.5; L.fy = 0.5; L.is3d = true;
+      L.src = path.join(L.cdir, '00001.jpg');
     } else L.src = resolve(L.img);
     if (!fs.existsSync(L.src)) throw new Error(`No existe la imagen ${L.img || L.clip} (escena ${i})`);
   });
@@ -105,7 +123,7 @@ function sceneHTML(s, i) {
   const cls = ['scene', s.photo ? '' : 'paper', s.side ? 'side-' + s.side : ''].join(' ');
   let ph = '', labs = '';
   s.layers.forEach((L, j) => {
-    const at = ` data-clip="${L.clip ? j : ''}"`;
+    const at = ` data-clip="${L.clip || L.is3d ? j : ''}"`;
     const bl = L.blur ? ` style="--blur:${L.blur === true ? 12 : L.blur}px"` : '';
     ph += `<div class="layer${L.blur ? ' blurred' : ''}" data-l="${j}"${bl}>`;
     if (s.side) ph += `<div class="ph blur"><img src="file://${L.src}" data-fill="1"${at}></div>`;
@@ -267,9 +285,10 @@ async function setup(page) {
   const page = await browser.newPage({ viewport: { width: 1920, height: 1080 } });
   const { cueMap, times } = await setup(page);
 
-  if (part) { // tramo de fotogramas sin audio
-    const [i, n] = part, a = Math.floor(N * i / n), b = Math.floor(N * (i + 1) / n);
-    const out = path.join(dir, `_part_${i}.mp4`);
+  if (part || range) { // tramo de fotogramas sin audio
+    const [i, n] = part || [0, 1];
+    const a = range ? Math.round(range[0] * FPS) : Math.floor(N * i / n), b = range ? Math.round(range[1] * FPS) : Math.floor(N * (i + 1) / n);
+    const out = range ? path.resolve(arg('--out')) : path.join(dir, `_part_${i}.mp4`);
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-i', '-',
       '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] });
     const t0 = Date.now();
