@@ -765,6 +765,51 @@
       "titulo": "Los últimos supervivientes de Auschwitz",
       "estado": "programado",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7539909575944941994"
+    },
+    {
+      "fecha": "2027-03-06",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/18_dia-d/shorts/01_lanchas.mp4",
+      "capitulo": 18,
+      "titulo": "Día D: lo que vivieron los soldados en las lanchas de desembarco",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-8895632078881274807"
+    },
+    {
+      "fecha": "2027-03-07",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/18_dia-d/shorts/02_garbo.mp4",
+      "capitulo": 18,
+      "titulo": "Garbo: el espía español que engañó a Hitler con 27 agentes inventados",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4192201469681483849"
+    },
+    {
+      "fecha": "2027-03-08",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/18_dia-d/shorts/03_eisenhower.mp4",
+      "capitulo": 18,
+      "titulo": "«De acuerdo, adelante»: la decisión de Eisenhower antes del Día D",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=1963956601843697358"
+    },
+    {
+      "fecha": "2027-03-09",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/18_dia-d/shorts/04_hitler_dormia.mp4",
+      "capitulo": 18,
+      "titulo": "Hitler dormía mientras los aliados desembarcaban en Normandía",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6417359322705866809"
+    },
+    {
+      "fecha": "2027-03-10",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/18_dia-d/shorts/05_la_nueve.mp4",
+      "capitulo": 18,
+      "titulo": "La Nueve: los republicanos españoles que entraron primero en París",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=3649142768080211328"
     }
   ]
 }
