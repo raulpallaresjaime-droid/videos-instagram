@@ -900,6 +900,231 @@
       "titulo": "Germania: la capital que Hitler quería construir en Berlín",
       "estado": "programado",
       "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=1337768928342787132"
+    },
+    {
+      "fecha": "2027-03-21",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/21_batalla-de-berlin/shorts/01_disparo.mp4",
+      "capitulo": 21,
+      "titulo": "30 de abril de 1945: las últimas horas de Hitler en el búnker",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-8571998727439759021"
+    },
+    {
+      "fecha": "2027-03-22",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/21_batalla-de-berlin/shorts/02_ultima_imagen.mp4",
+      "capitulo": 21,
+      "titulo": "La última aparición de Hitler en un noticiario",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7205730642219872377"
+    },
+    {
+      "fecha": "2027-03-23",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/21_batalla-de-berlin/shorts/03_derrumbe.mp4",
+      "capitulo": 21,
+      "titulo": "22 de abril de 1945: el día que Hitler admitió que había perdido la guerra",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-1522652853235662367"
+    },
+    {
+      "fecha": "2027-03-24",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/21_batalla-de-berlin/shorts/04_bandera.mp4",
+      "capitulo": 21,
+      "titulo": "La bandera sobre el Reichstag: la foto famosa que se retocó",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=2092105206025372266"
+    },
+    {
+      "fecha": "2027-03-25",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/21_batalla-de-berlin/shorts/05_restos.mp4",
+      "capitulo": 21,
+      "titulo": "Qué pasó con los restos de Hitler",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-4860248631287920400"
+    },
+    {
+      "fecha": "2027-03-26",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/22_dresde/shorts/01_carnaval.mp4",
+      "capitulo": 22,
+      "titulo": "El bombardeo de Dresde: la noche que ardió la Florencia del Elba",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=3955488289044513922"
+    },
+    {
+      "fecha": "2027-03-27",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/22_dresde/shorts/02_vonnegut.mp4",
+      "capitulo": 22,
+      "titulo": "Kurt Vonnegut sobrevivió al bombardeo de Dresde en un matadero",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=6614014617996970623"
+    },
+    {
+      "fecha": "2027-03-28",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/22_dresde/shorts/03_klemperer.mp4",
+      "capitulo": 22,
+      "titulo": "Victor Klemperer: iban a deportarlo tres días después del bombardeo",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=7694729565329705534"
+    },
+    {
+      "fecha": "2027-03-29",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/22_dresde/shorts/04_cifra.mp4",
+      "capitulo": 22,
+      "titulo": "Cuántas personas murieron en Dresde: la cifra real",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4832661462409365170"
+    },
+    {
+      "fecha": "2027-03-30",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/22_dresde/shorts/05_cruz.mp4",
+      "capitulo": 22,
+      "titulo": "La Frauenkirche de Dresde y la cruz que regalaron los británicos",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-2716078585294468687"
+    },
+    {
+      "fecha": "2027-03-31",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/23_nuremberg/shorts/01_madrugada.mp4",
+      "capitulo": 23,
+      "titulo": "Núremberg, 16 de octubre de 1946: el final de los jefes nazis",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-2388996618580508368"
+    },
+    {
+      "fecha": "2027-04-01",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/23_nuremberg/shorts/02_inteligencia.mp4",
+      "capitulo": 23,
+      "titulo": "Los acusados de Núremberg hicieron un test de inteligencia",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-545395583783580920"
+    },
+    {
+      "fecha": "2027-04-02",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/23_nuremberg/shorts/03_pelicula.mp4",
+      "capitulo": 23,
+      "titulo": "La película que proyectaron a los acusados de Núremberg",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5986219521672822804"
+    },
+    {
+      "fecha": "2027-04-03",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/23_nuremberg/shorts/04_cenizas.mp4",
+      "capitulo": 23,
+      "titulo": "Qué se hizo con los cuerpos de los condenados de Núremberg",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=2849756955777385298"
+    },
+    {
+      "fecha": "2027-04-04",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/23_nuremberg/shorts/05_ley.mp4",
+      "capitulo": 23,
+      "titulo": "¿Fue justo el juicio de Núremberg?",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=523904376407738265"
+    },
+    {
+      "fecha": "2027-04-05",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/24_iwo-jima/shorts/01_foto.mp4",
+      "capitulo": 24,
+      "titulo": "Iwo Jima: la historia detrás de la foto de la bandera",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=3747780419682648231"
+    },
+    {
+      "fecha": "2027-04-06",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/24_iwo-jima/shorts/02_primera_bandera.mp4",
+      "capitulo": 24,
+      "titulo": "La foto de Iwo Jima no muestra la primera bandera",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7874047983433202073"
+    },
+    {
+      "fecha": "2027-04-07",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/24_iwo-jima/shorts/03_navajos.mp4",
+      "capitulo": 24,
+      "titulo": "Los navajos de Iwo Jima: el código que Japón nunca descifró",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5490896346414859218"
+    },
+    {
+      "fecha": "2027-04-08",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/24_iwo-jima/shorts/04_ira_hayes.mp4",
+      "capitulo": 24,
+      "titulo": "Ira Hayes: el marine de la foto de Iwo Jima que no soportó ser un héroe",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=2327974379566614664"
+    },
+    {
+      "fecha": "2027-04-09",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/24_iwo-jima/shorts/05_nombres.mp4",
+      "capitulo": 24,
+      "titulo": "Los nombres equivocados de la foto de Iwo Jima",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5170891073233437061"
+    },
+    {
+      "fecha": "2027-04-10",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/25_operacion-valquiria/shorts/01_explosion.mp4",
+      "capitulo": 25,
+      "titulo": "Operación Valquiria: la bomba que estuvo a punto de matar a Hitler",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-2727624969358260929"
+    },
+    {
+      "fecha": "2027-04-11",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/25_operacion-valquiria/shorts/02_fallidos.mp4",
+      "capitulo": 25,
+      "titulo": "Los atentados contra Hitler que fallaron antes de Valquiria",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-805711049684464412"
+    },
+    {
+      "fecha": "2027-04-12",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/25_operacion-valquiria/shorts/03_maletin.mp4",
+      "capitulo": 25,
+      "titulo": "El maletín que salvó a Hitler el 20 de julio de 1944",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=5935902684934130144"
+    },
+    {
+      "fecha": "2027-04-13",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/25_operacion-valquiria/shorts/04_llamada.mp4",
+      "capitulo": 25,
+      "titulo": "La llamada de teléfono que hundió el golpe contra Hitler",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-5538146623719259945"
+    },
+    {
+      "fecha": "2027-04-14",
+      "hora": "19:00",
+      "archivo": "youtube-historia/videos/25_operacion-valquiria/shorts/05_familias.mp4",
+      "capitulo": 25,
+      "titulo": "Qué pasó con la familia de Stauffenberg",
+      "estado": "programado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=2870043633088612164"
     }
   ]
 }

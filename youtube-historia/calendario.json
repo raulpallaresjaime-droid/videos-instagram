@@ -287,8 +287,10 @@
       "carpeta": "25_operacion-valquiria",
       "tema": "Operación Valquiria: atentado de Stauffenberg, 20-7-1944 (sustituye a la Rosa Blanca: sin fotos con licencia válida)",
       "titulo": "Operación Valquiria: el día que casi matan a Hitler",
-      "estado": "pendiente",
-      "aprobado_por_raul": "2026-11-30"
+      "estado": "programado",
+      "aprobado_por_raul": "2026-11-30",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4815788348066647763",
+      "borrador": true
     },
     {
       "fecha": "2027-02-25",
