@@ -212,6 +212,9 @@ Dejar **los episodios de la semana siguiente** (martes y jueves 16:00 Europe/Mad
      complementa sin repetirlo: la cara de un personaje, un dato enorme, contraste fuerte, pocas palabras; nunca
      símbolos nazis ni nada explícito. Proponer título + 1 alternativa + idea de miniatura y esperar el visto bueno.
    - Nombres con letras no españolas (ł, ż, ś…): sin ellas en `say` y en los títulos (la tipografía no las tiene).
+   - **Ritmo (comentario de un espectador del cap. 4, aprobado por Raúl el 11-12-2026; desde el cap. 26):** no saturar de cifras.
+     Voz algo más lenta (velocidad 0,9-0,95 si el modelo lo admite), pausa de 1-2 s tras cada dato importante y la cifra en
+     pantalla unos segundos más. Sin acortar contenido.
    - `node youtube-historia/engine/tts.js <carpeta>` (voz Salva `hyKxCTlAqtnW188CgltM`, `eleven_v4`).
    - Revisar con `render.js <carpeta> --preview t1,t2,…` (un fotograma por escena) y corregir solapes/huecos.
    - `node youtube-historia/engine/render.js <carpeta>` (~30 min, mezcla voz + música + tecleo) y
