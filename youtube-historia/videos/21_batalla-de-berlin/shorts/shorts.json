@@ -1,22 +1,47 @@
 [
- {"n": "01_disparo", "ini": "0:00", "fin": "0:30", "gancho": "Un disparo bajo tierra",
+ {
+  "n": "01_disparo",
+  "ini": "0:00",
+  "fin": "0:30",
+  "gancho": "Un disparo bajo tierra",
   "titulo": "30 de abril de 1945: las últimas horas de Hitler en el búnker",
   "desc": "Ocho metros bajo tierra se oye un disparo. Arriba, los soldados soviéticos están a pocos cientos de metros.",
-  "tags": "#historia #berlin #shorts"},
- {"n": "02_ultima_imagen", "ini": "1:04", "fin": "1:35", "gancho": "Su última imagen: niños de 12 años",
+  "tags": "#historia #berlin #shorts"
+ },
+ {
+  "n": "02_ultima_imagen",
+  "ini": "1:08",
+  "fin": "1:35",
+  "gancho": "Su última imagen: niños de 12 años",
   "titulo": "La última aparición de Hitler en un noticiario",
   "desc": "20 de marzo de 1945: encorvado y con la mano temblando, condecora a chicos de las Juventudes Hitlerianas. Algunos tenían doce años.",
-  "tags": "#historia #segundaguerramundial #shorts"},
- {"n": "03_derrumbe", "ini": "4:07", "fin": "4:46", "gancho": "Por fin lo reconoció",
+  "tags": "#historia #segundaguerramundial #shorts"
+ },
+ {
+  "n": "03_derrumbe",
+  "ini": "4:12",
+  "fin": "4:46",
+  "gancho": "Por fin lo reconoció",
   "titulo": "22 de abril de 1945: el día que Hitler admitió que había perdido la guerra",
   "desc": "Gritó que todos lo habían traicionado y decidió quedarse en Berlín. Göring fue destituido y Speer le confesó su sabotaje.",
-  "tags": "#historia #berlin #shorts"},
- {"n": "04_bandera", "ini": "8:39", "fin": "9:11", "gancho": "La foto estaba retocada",
+  "tags": "#historia #berlin #shorts"
+ },
+ {
+  "n": "04_bandera",
+  "ini": "8:39",
+  "fin": "9:11",
+  "gancho": "La foto estaba retocada",
   "titulo": "La bandera sobre el Reichstag: la foto famosa que se retocó",
   "desc": "Se luchó planta por planta. La imagen más conocida del final de la guerra se retocó: un soldado llevaba dos relojes.",
-  "tags": "#historia #berlin #shorts"},
- {"n": "05_restos", "ini": "11:40", "fin": "12:33", "gancho": "Qué pasó con el cuerpo de Hitler",
+  "tags": "#historia #berlin #shorts"
+ },
+ {
+  "n": "05_restos",
+  "ini": "11:40",
+  "fin": "12:33",
+  "gancho": "Qué pasó con el cuerpo de Hitler",
   "titulo": "Qué pasó con los restos de Hitler",
   "desc": "Identificado por los dientes, enterrado en secreto varias veces y, en 1970, reducido a cenizas por orden del KGB.",
-  "tags": "#historia #berlin #shorts"}
+  "tags": "#historia #berlin #shorts"
+ }
 ]
