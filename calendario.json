@@ -126,6 +126,16 @@
    "fecha_original": "2026-12-15"
   },
   {
+   "fecha": "2026-12-18",
+   "serie": "bolsa",
+   "slug": "nasdaq100-anthropic",
+   "tema": "La recomposición del Nasdaq-100: entra Anthropic (y por qué casi no pesa… todavía)",
+   "estado": "hecho",
+   "carpeta": "videos/2026-12-18_bolsa_nasdaq100-anthropic",
+   "extra": true,
+   "aviso": "Publicación extra (viernes 18-12, día en que los fondos indexados compran) por la recomposición del Nasdaq-100; encargo del CEO del 13-12. No desplaza a ningún otro reel."
+  },
+  {
    "fecha": "2026-12-20",
    "serie": "fondo",
    "slug": "tracking-error",

@@ -1,0 +1,62 @@
+{
+ "series": "bolsa",
+ "topic": "El <span class=\"c-teal\">Nasdaq-100</span>",
+ "title_post": "Anthropic entra en el Nasdaq-100",
+ "coverScene": 1,
+ "scenes": [
+  {
+   "dark": true,
+   "say": "Este viernes, los fondos que copian al Nasdaq-100 van a comprar miles de millones de dólares en acciones de Anthropic. Y aun así, Anthropic entrará pesando alrededor de un uno por ciento. ¿Por qué tan poco?",
+   "html": "<div class=\"big c-teal in\" data-t=\"0\" style=\"text-align:center\">18-12</div><div class=\"note in\" data-t=\"0.3\" style=\"margin:20px 0;color:#cfcabd\">los fondos del Nasdaq-100 compran Anthropic</div><div class=\"row\" style=\"margin-top:30px\"><span class=\"pill orange lg in\" data-cue=\"uno por ciento\">≈ 1 %</span></div><div class=\"q in\" data-cue=\"por que tan poco\" style=\"\">¿Por qué <em class=\"c-orange\">tan poco</em>?</div>"
+  },
+  {
+   "dark": true,
+   "say": "Hoy, en la serie de bolsa: Anthropic entra en el Nasdaq-100. Y por qué casi no pesa… todavía.",
+   "html": "<div class=\"kicker in\" data-t=\"0\">Finanzas desde cero</div><div class=\"hero sm in\" data-t=\"0.2\">Anthropic entra en el <em class=\"c-teal\">Nasdaq-100</em></div>"
+  },
+  {
+   "title": "Qué es el <em class=\"c-teal\">Nasdaq-100</em>",
+   "say": "El Nasdaq-100 es una lista con las cien mayores empresas que cotizan en el Nasdaq, sin contar los bancos. Cada diciembre se revisa: entran las que han crecido y salen las que se han quedado atrás. Y los fondos que lo copian tienen que comprar y vender a la vez.",
+   "html": "<div class=\"row\" style=\"\"><span class=\"pill navy lg in\" data-cue=\"cien mayores\">100 empresas</span></div><div class=\"row\" style=\"margin-top:24px\"><span class=\"pill sand lg in\" data-cue=\"sin contar\">Sin bancos</span></div><div class=\"row\" style=\"margin-top:24px\"><span class=\"pill teal lg in\" data-cue=\"cada diciembre\">Revisión cada diciembre</span></div><div class=\"note in\" data-cue=\"tienen que comprar\" style=\"margin-top:50px\">Los fondos indexados compran y venden a la vez</div>"
+  },
+  {
+   "title": "Los cambios de <em class=\"c-orange\">este año</em>",
+   "say": "Este año entran cinco: Anthropic, General Motors, Hilton, Kimberly-Clark y Medline. Y salen otras cinco: Alnylam, CoreWeave, DexCom, Microchip y Old Dominion. El cambio es oficial el lunes 21 de diciembre, así que los fondos compran al cierre del viernes 18.",
+   "html": "<div class=\"row\" style=\"gap:60px;align-items:flex-start\"><div class=\"col\" style=\"gap:16px\"><span class=\"pill teal lg in\" data-cue=\"entran cinco\">Entran</span><span class=\"pill sand in\" data-cue=\"anthropic\">Anthropic</span><span class=\"pill sand in\" data-cue=\"general motors\">General Motors</span><span class=\"pill sand in\" data-cue=\"hilton\">Hilton</span><span class=\"pill sand in\" data-cue=\"kimberly\">Kimberly-Clark</span><span class=\"pill sand in\" data-cue=\"medline\">Medline</span></div><div class=\"col\" style=\"gap:16px\"><span class=\"pill orange lg in\" data-cue=\"salen otras\">Salen</span><span class=\"pill sand in\" data-cue=\"alnylam\">Alnylam</span><span class=\"pill sand in\" data-cue=\"coreweave\">CoreWeave</span><span class=\"pill sand in\" data-cue=\"dexcom\">DexCom</span><span class=\"pill sand in\" data-cue=\"microchip\">Microchip</span><span class=\"pill sand in\" data-cue=\"old dominion\">Old Dominion</span></div></div><div class=\"note in\" data-cue=\"lunes 21\" style=\"margin-top:40px\">Efectivo el lunes 21-12 · los fondos compran el viernes 18-12</div>",
+   "sub": "Fuente: Nasdaq, 11-12-2026"
+  },
+  {
+   "title": "Una entrada <em class=\"c-teal\">exprés</em>",
+   "say": "Anthropic acaba de salir a bolsa, y antes habría tenido que esperar meses. Pero este año Nasdaq creó una regla nueva, la entrada rápida: si una empresa recién salida a bolsa está entre las cuarenta más grandes, puede entrar en pocas semanas. Es la misma regla por la que entró SpaceX en julio.",
+   "html": "<div class=\"steps\" style=\"\"><div class=\"step navy in\" data-cue=\"salir a bolsa\"><div class=\"n\">1</div><div><div class=\"t\">Sale a bolsa</div><div class=\"d\">Antes había que esperar meses</div></div></div><div class=\"step teal in\" data-cue=\"cuarenta\"><div class=\"n\">2</div><div><div class=\"t\">Está entre las 40 mayores</div><div class=\"d\">Por tamaño en bolsa</div></div></div><div class=\"step orange in\" data-cue=\"pocas semanas\"><div class=\"n\">3</div><div><div class=\"t\">Entra en pocas semanas</div><div class=\"d\">Así entró SpaceX en julio</div></div></div></div>",
+   "sub": "«Fast Entry», regla de Nasdaq de 2026"
+  },
+  {
+   "title": "Por qué pesa <em class=\"c-orange\">tan poco</em>",
+   "say": "En el índice, cada empresa pesa según su tamaño. Pero hay un límite: si menos de un tercio de sus acciones se pueden comprar en bolsa, solo cuenta como mucho tres veces el valor de esas acciones. Y en Anthropic, la mayoría siguen en manos de fundadores, empleados e inversores, que todavía no pueden venderlas.",
+   "html": "<div class=\"card navy in\" data-cue=\"hay un limite\" style=\"width:100%\"><div class=\"lab\">La regla</div><div class=\"txt\">Menos de ⅓ en bolsa → cuenta como máximo 3 × lo que se puede comprar</div></div><div class=\"row\" style=\"margin-top:40px;gap:16px\"><span class=\"pill sand in\" data-cue=\"fundadores\">Fundadores</span><span class=\"pill sand in\" data-cue=\"empleados\">Empleados</span><span class=\"pill sand in\" data-cue=\"inversores\">Inversores</span></div><div class=\"note in\" data-cue=\"todavia no pueden\" style=\"margin-top:30px\">Acciones bloqueadas: todavía no se pueden vender</div>"
+  },
+  {
+   "title": "Hagamos la <em class=\"c-teal\">cuenta</em>",
+   "say": "Imagina una empresa que vale mil euros, pero de la que solo se pueden comprar cincuenta euros en acciones. Tres veces cincuenta son ciento cincuenta. Para el índice, esa empresa no cuenta como mil, sino como ciento cincuenta. Por eso Anthropic entra con alrededor del uno por ciento.",
+   "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"vale mil\"><span>Lo que vale</span><i class=\"navy grow\" style=\"--w:100%\">1.000 €</i></div><div class=\"b in\" data-cue=\"cincuenta euros\"><span>Se puede comprar</span><i class=\"orange grow short\" style=\"--w:5%\">50 €</i></div><div class=\"b in\" data-cue=\"tres veces\"><span>Cuenta en el índice</span><i class=\"teal grow short\" style=\"--w:15%\">150 €</i></div></div><div class=\"row\" style=\"margin-top:50px\"><span class=\"pill teal lg in\" data-cue=\"alrededor del uno\">Anthropic: ≈ 1 % del índice</span></div>",
+   "sub": "Ejemplo ilustrativo"
+  },
+  {
+   "title": "Irá <em class=\"c-teal\">subiendo</em>",
+   "say": "Pero esto cambia con el tiempo. Cuando vencen los bloqueos, los antiguos dueños pueden vender, hay más acciones en bolsa y el peso sube. Le pasó a SpaceX: entró en julio con alrededor de un uno coma tres por ciento y, en la revisión de septiembre, pasó a casi un tres. Para Anthropic, la próxima oportunidad es la revisión de marzo.",
+   "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"entro en julio\"><span>SpaceX · julio</span><i class=\"navy grow\" style=\"--w:46%\">≈ 1,3 %</i></div><div class=\"b in\" data-cue=\"casi un tres\"><span>SpaceX · septiembre</span><i class=\"teal grow\" style=\"--w:100%\">≈ 2,8 %</i></div></div><div class=\"row\" style=\"margin-top:50px\"><span class=\"pill orange lg in\" data-cue=\"revision de marzo\">Anthropic: próxima revisión en marzo</span></div>",
+   "sub": "Datos aproximados"
+  },
+  {
+   "title": "¿Y a ti en qué te <em class=\"c-navy\">afecta</em>?",
+   "say": "¿Y a ti en qué te afecta? Si tienes un fondo o un ETF que copia el Nasdaq-100, desde el lunes ya tienes un poquito de Anthropic. Y si su peso sube, tendrás más sin hacer nada. Eso es lo bueno de un índice: se actualiza solo.",
+   "html": "<div class=\"card teal in\" data-cue=\"ya tienes\" style=\"width:100%\"><div class=\"lab\">Tu fondo del Nasdaq-100</div><div class=\"txt\">Desde el 21-12 ya incluye un poco de Anthropic</div></div><div class=\"row\" style=\"margin-top:50px\"><span class=\"pill navy lg in\" data-cue=\"se actualiza solo\">Se actualiza solo</span></div>"
+  },
+  {
+   "dark": true,
+   "say": "Porque un índice no te pide que elijas a los ganadores. Los va metiendo él solo.",
+   "html": "<div class=\"final in\" data-t=\"0\">Un índice no te pide que elijas a los ganadores: los va metiendo <em class=\"c-teal\">él solo</em>.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Fuentes: Nasdaq (11-12-2026) y metodología del Nasdaq-100. Pesos: estimaciones de mercado (J.P. Morgan, LSEG); datos aproximados.<br>Contenido educativo, no es recomendación de inversión.</div>"
+  }
+ ]
+}
