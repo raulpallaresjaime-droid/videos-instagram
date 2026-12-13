@@ -201,7 +201,7 @@ guardar("2027-03-11_bolsa_per-multiplos", "bolsa", 'El <span class="c-teal">PER<
     hook("Una acción cuesta diez euros y otra cuesta cien. ¿Cuál es más cara? Seguramente piensas que la de cien. Pues puede que no. Con una sola división lo sabes.",
          row(pill("10 €", "teal", t="0", lg=True), pill("100 €", "orange", t="0.3", lg=True), style="gap:40px") +
          q('¿Cuál es más <em class="c-orange">cara</em>?', c="cual es mas cara") +
-         note("Spoiler: puede que no la que crees", c="puede que no")),
+         note("Spoiler: puede que no la que crees", c="puede que no", style="margin-top:30px;color:#cfcabd")),
     portada("bolsa", 'El PER: ¿cara o <em class="c-teal">barata</em>?',
             "Hoy, en la serie de bolsa: el PER. Cómo saber si una acción está cara o barata."),
     esc('El precio solo no dice <em class="c-orange">nada</em>',
@@ -257,7 +257,7 @@ if "lbo" in sys.argv:
     guardar("2027-03-14_fondo_lbo", "fondo", 'Un <span class="c-teal">LBO</span> paso a paso', "Un LBO paso a paso", [
         hook("Un fondo pone treinta y dos millones de euros. Cinco años después recupera ochenta y cuatro. Casi multiplica su dinero por tres sin que la empresa haya duplicado su beneficio. ¿Cómo?",
              big("32 M€", t="0", cls="c-navy", style="text-align:center") +
-             note("se convierten en", t="0.3") +
+             note("se convierten en", t="0.3", style="margin:20px 0;color:#cfcabd") +
              big("84 M€", c="ochenta y cuatro", cls="c-teal", style="text-align:center;margin-top:20px") +
              q('¿<em class="c-orange">Cómo</em>?', c="como")),
         portada("fondo", 'Un <em class="c-teal">LBO</em> paso a paso',
