@@ -7,7 +7,7 @@
   {
    "dark": true,
    "say": "Un fondo pone treinta y dos millones de euros. Cinco años después recupera ochenta y cuatro. Casi multiplica su dinero por tres sin que la empresa haya duplicado su beneficio. ¿Cómo?",
-   "html": "<div class=\"big c-navy in\" data-t=\"0\" style=\"text-align:center\">32 M€</div><div class=\"note in\" data-t=\"0.3\" style=\"margin-top:30px\">se convierten en</div><div class=\"big c-teal in\" data-cue=\"ochenta y cuatro\" style=\"text-align:center;margin-top:20px\">84 M€</div><div class=\"q in\" data-cue=\"como\" style=\"\">¿<em class=\"c-orange\">Cómo</em>?</div>"
+   "html": "<div class=\"big c-navy in\" data-t=\"0\" style=\"text-align:center\">32 M€</div><div class=\"note in\" data-t=\"0.3\" style=\"margin:20px 0;color:#cfcabd\">se convierten en</div><div class=\"big c-teal in\" data-cue=\"ochenta y cuatro\" style=\"text-align:center;margin-top:20px\">84 M€</div><div class=\"q in\" data-cue=\"como\" style=\"\">¿<em class=\"c-orange\">Cómo</em>?</div>"
   },
   {
    "dark": true,

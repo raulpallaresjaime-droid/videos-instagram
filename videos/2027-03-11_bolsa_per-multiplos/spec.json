@@ -7,7 +7,7 @@
   {
    "dark": true,
    "say": "Una acción cuesta diez euros y otra cuesta cien. ¿Cuál es más cara? Seguramente piensas que la de cien. Pues puede que no. Con una sola división lo sabes.",
-   "html": "<div class=\"row\" style=\"gap:40px\"><span class=\"pill teal lg in\" data-t=\"0\">10 €</span><span class=\"pill orange lg in\" data-t=\"0.3\">100 €</span></div><div class=\"q in\" data-cue=\"cual es mas cara\" style=\"\">¿Cuál es más <em class=\"c-orange\">cara</em>?</div><div class=\"note in\" data-cue=\"puede que no\" style=\"margin-top:30px\">Spoiler: puede que no la que crees</div>"
+   "html": "<div class=\"row\" style=\"gap:40px\"><span class=\"pill teal lg in\" data-t=\"0\">10 €</span><span class=\"pill orange lg in\" data-t=\"0.3\">100 €</span></div><div class=\"q in\" data-cue=\"cual es mas cara\" style=\"\">¿Cuál es más <em class=\"c-orange\">cara</em>?</div><div class=\"note in\" data-cue=\"puede que no\" style=\"margin-top:30px;color:#cfcabd\">Spoiler: puede que no la que crees</div>"
   },
   {
    "dark": true,
