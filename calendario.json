@@ -451,41 +451,51 @@
    "serie": "nadie",
    "slug": "ley-benford",
    "tema": "Ley de Benford: ¿por qué la mayoría de los números de la vida real empiezan por 1?",
-   "estado": "pendiente",
+   "estado": "programado",
    "carpeta": "videos/2027-03-04_nadie_ley-benford",
-   "origen": "Tema propuesto por Raúl (12-12-2026). Ocupa el hueco de «Riesgo en renta variable», que pasa al final de los pendientes."
+   "origen": "Tema propuesto por Raúl (12-12-2026). Ocupa el hueco de «Riesgo en renta variable», que pasa al final de los pendientes.",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-2205765332906783775",
+   "metricool_tiktok": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-7400064041164388071"
   },
   {
    "fecha": "2027-03-07",
    "serie": "fondo",
    "slug": "ebitda-ebit-fcf",
    "tema": "EBITDA, EBIT o FCF",
-   "estado": "pendiente",
-   "carpeta": "videos/2027-03-07_fondo_ebitda-ebit-fcf"
+   "estado": "programado",
+   "carpeta": "videos/2027-03-07_fondo_ebitda-ebit-fcf",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=8759522771381012965",
+   "metricool_tiktok": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-6881105139698611335"
   },
   {
    "fecha": "2027-03-09",
    "serie": "nadie",
    "slug": "intereses-hipoteca",
    "tema": "Lo que pagas de intereses en tu hipoteca los primeros años ⭐",
-   "estado": "pendiente",
-   "carpeta": "videos/2027-03-09_nadie_intereses-hipoteca"
+   "estado": "programado",
+   "carpeta": "videos/2027-03-09_nadie_intereses-hipoteca",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4393537943820649528",
+   "metricool_tiktok": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3799998256734845376"
   },
   {
    "fecha": "2027-03-11",
    "serie": "bolsa",
    "slug": "per-multiplos",
    "tema": "El PER y los múltiplos básicos: ¿cómo sabes si una acción está cara o barata? Con una sola división",
-   "estado": "pendiente",
-   "carpeta": "videos/2027-03-11_bolsa_per-multiplos"
+   "estado": "programado",
+   "carpeta": "videos/2027-03-11_bolsa_per-multiplos",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=8273754650206881653",
+   "metricool_tiktok": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-4223542012008182744"
   },
   {
    "fecha": "2027-03-14",
    "serie": "fondo",
    "slug": "lbo",
    "tema": "Un LBO paso a paso: compra con deuda, amortización y salida, con IRR y MOIC ⭐",
-   "estado": "pendiente",
-   "carpeta": "videos/2027-03-14_fondo_lbo"
+   "estado": "programado",
+   "carpeta": "videos/2027-03-14_fondo_lbo",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=4078284313027955906",
+   "metricool_tiktok": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-3280033419444009637"
   },
   {
    "fecha": "2027-03-16",
