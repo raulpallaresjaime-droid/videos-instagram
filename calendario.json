@@ -130,10 +130,12 @@
    "serie": "bolsa",
    "slug": "nasdaq100-anthropic",
    "tema": "La recomposición del Nasdaq-100: entra Anthropic (y por qué casi no pesa… todavía)",
-   "estado": "hecho",
+   "estado": "programado",
    "carpeta": "videos/2026-12-18_bolsa_nasdaq100-anthropic",
    "extra": true,
-   "aviso": "Publicación extra (viernes 18-12, día en que los fondos indexados compran) por la recomposición del Nasdaq-100; encargo del CEO del 13-12. No desplaza a ningún otro reel."
+   "aviso": "Publicación extra (viernes 18-12, día en que los fondos indexados compran) por la recomposición del Nasdaq-100; encargo del CEO del 13-12. No desplaza a ningún otro reel.",
+   "metricool": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=6093173807333327600",
+   "metricool_tiktok": "https://app.metricool.com/planner/calendar?blogId=8071218&openWithPostUuid=-1980636483967303097"
   },
   {
    "fecha": "2026-12-20",

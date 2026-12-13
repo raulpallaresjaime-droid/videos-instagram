@@ -59,7 +59,7 @@ guardar("2026-12-18_bolsa_nasdaq100-anthropic", "bolsa", 'El <span class="c-teal
           "Porque un índice no te pide que elijas a los ganadores. Los va metiendo él solo.",
           "Fuentes: Nasdaq (11-12-2026) y metodología del Nasdaq-100. Pesos: estimaciones de mercado (J.P. Morgan, LSEG); datos aproximados."),
 ], """
-Este viernes los fondos del Nasdaq-100 compran miles de millones en acciones de Anthropic… y aun así entra pesando alrededor del 1 % 🤔
+Hoy, al cierre, los fondos del Nasdaq-100 compran miles de millones en acciones de Anthropic… y aun así entra pesando alrededor del 1 % 🤔
 
 El 21 de diciembre entran Anthropic, General Motors, Hilton, Kimberly-Clark y Medline, y salen Alnylam, CoreWeave, DexCom, Microchip y Old Dominion.
 
