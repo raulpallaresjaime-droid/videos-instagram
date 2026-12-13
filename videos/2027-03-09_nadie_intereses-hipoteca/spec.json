@@ -1,0 +1,52 @@
+{
+ "series": "nadie",
+ "topic": "<span class=\"k\">Lo que</span> <span class=\"c-orange\">nadie te cuenta</span>",
+ "title_post": "Los intereses de tu hipoteca",
+ "coverScene": 1,
+ "scenes": [
+  {
+   "dark": true,
+   "say": "Llevas diez años pagando tu hipoteca. Has pagado más de cien mil euros. Y todavía debes ciento cincuenta y dos mil de los doscientos mil que pediste. ¿Dónde ha ido tu dinero?",
+   "html": "<div class=\"big c-orange in\" data-t=\"0\" style=\"text-align:center\">10 años</div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill sand lg in\" data-cue=\"más de cien mil\">Pagado: 101.185 €</span></div><div class=\"row\" style=\"margin-top:24px\"><span class=\"pill orange lg in\" data-cue=\"todavía debes\">Aún debes: 152.040 €</span></div><div class=\"q in\" data-cue=\"donde ha ido\" style=\"\">¿Dónde ha ido tu <em class=\"c-orange\">dinero</em>?</div>"
+  },
+  {
+   "dark": true,
+   "say": "Esto es lo que nadie te cuenta sobre los intereses de tu hipoteca.",
+   "html": "<div class=\"kicker in\" data-t=\"0\">Lo que nadie te cuenta</div><div class=\"hero sm in\" data-t=\"0.2\">Los intereses de tu <em class=\"c-orange\">hipoteca</em></div>"
+  },
+  {
+   "title": "La <em class=\"c-navy\">hipoteca</em> del ejemplo",
+   "say": "Imagina una hipoteca de doscientos mil euros a treinta años, a un tres por ciento fijo, que es más o menos el tipo medio de las nuevas hipotecas en España. La cuota sale de unos ochocientos cuarenta y tres euros al mes. Siempre la misma. Pero por dentro cambia muchísimo.",
+   "html": "<div class=\"row\" style=\"gap:24px\"><div class=\"card navy in\" data-cue=\"doscientos mil\" style=\"min-width:300px\"><div class=\"lab\">Préstamo</div><div class=\"val\">200.000 €</div></div><div class=\"card  in\" data-cue=\"treinta años\" style=\"min-width:300px\"><div class=\"lab\">Plazo</div><div class=\"val\">30 años</div></div></div><div class=\"row\" style=\"gap:24px;margin-top:24px\"><div class=\"card teal in\" data-cue=\"tres por ciento\" style=\"min-width:300px\"><div class=\"lab\">Tipo fijo</div><div class=\"val\">3 %</div></div><div class=\"card orange in\" data-cue=\"ochocientos cuarenta\" style=\"min-width:300px\"><div class=\"lab\">Cuota</div><div class=\"val\">843 €/mes</div></div></div>",
+   "sub": "Ejemplo ilustrativo · tipo medio en España ≈ 3 % (INE, sept. 2026)"
+  },
+  {
+   "title": "La primera <em class=\"c-orange\">cuota</em>",
+   "say": "Fíjate en la primera cuota. De esos ochocientos cuarenta y tres euros, quinientos son intereses para el banco. Solo trescientos cuarenta y tres bajan tu deuda. Casi el sesenta por ciento de lo que pagas no reduce lo que debes.",
+   "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"quinientos\"><span>Intereses</span><i class=\"orange grow\" style=\"--w:100%\">500 €</i></div><div class=\"b in\" data-cue=\"trescientos cuarenta y tres\"><span>Baja tu deuda</span><i class=\"teal grow\" style=\"--w:69%\">343 €</i></div></div><div class=\"big c-orange in\" data-cue=\"sesenta por ciento\" style=\"text-align:center;margin-top:40px\">≈ 60 %</div><div class=\"note in\" data-cue=\"no reduce\" style=\"margin-top:30px\">de la primera cuota son intereses</div>",
+   "sub": "Sistema de amortización francés · ejemplo ilustrativo"
+  },
+  {
+   "title": "¿Por qué <em class=\"c-navy\">pasa</em>?",
+   "say": "¿Por qué? Porque los intereses se calculan sobre lo que todavía debes. Al principio debes casi todo, así que pagas muchos intereses. Con los años la deuda baja, los intereses también, y cada vez más parte de la cuota va a devolver el préstamo. Es el sistema de amortización francés, el habitual en España.",
+   "html": "<div class=\"cols\" style=\"height:460px;\"><div class=\"c in\" data-cue=\"debes casi todo\" style=\"width:180px\"><b>500 €</b><i class=\"orange grow\" style=\"--h:100%\"></i><span>Año 1</span></div><div class=\"c in\" data-cue=\"la deuda baja\" style=\"width:180px\"><b>394 €</b><i class=\"orange grow\" style=\"--h:79%\"></i><span>Año 10</span></div><div class=\"c in\" data-cue=\"los intereses también\" style=\"width:180px\"><b>237 €</b><i class=\"orange grow\" style=\"--h:47%\"></i><span>Año 20</span></div><div class=\"c in\" data-cue=\"cada vez más\" style=\"width:180px\"><b>2 €</b><i class=\"orange grow\" style=\"--h:1%\"></i><span>Último</span></div></div><div class=\"note in\" data-cue=\"amortizacion frances\" style=\"margin-top:70px\">Intereses de la cuota (1.er mes de cada año)</div>",
+   "sub": "Ejemplo ilustrativo"
+  },
+  {
+   "title": "El punto de <em class=\"c-teal\">cruce</em>",
+   "say": "En esta hipoteca, hasta el séptimo año no empiezas a devolver más préstamo que intereses. Y en los primeros diez años pagas más de la mitad de todos los intereses de la hipoteca: unos cincuenta y tres mil euros de un total de ciento tres mil.",
+   "html": "<div class=\"row\" style=\"\"><span class=\"pill teal lg in\" data-cue=\"séptimo año\">Año 7: cruce</span></div><div class=\"bars\" style=\"margin-top:40px\"><div class=\"b in\" data-cue=\"primeros diez\"><span>10 primeros años</span><i class=\"orange grow\" style=\"--w:100%\">53.225 €</i></div><div class=\"b in\" data-cue=\"ciento tres mil\"><span>20 años restantes</span><i class=\"sand grow\" style=\"--w:95%\">50.330 €</i></div></div><div class=\"note in\" data-cue=\"más de la mitad\" style=\"margin-top:30px\">Más de la mitad de los intereses, en el primer tercio</div>",
+   "sub": "Ejemplo ilustrativo · intereses totales ≈ 103.555 €"
+  },
+  {
+   "title": "Por eso amortizar <em class=\"c-teal\">pronto</em> rinde más",
+   "say": "Por eso, si un día te sobra dinero y decides amortizar, cuanto antes lo hagas, más intereses te ahorras, porque ese dinero deja de generar intereses todos los años que quedan. Eso sí: mira antes si tu banco cobra comisión por amortizar, y no te quedes sin colchón para imprevistos.",
+   "html": "<div class=\"steps\" style=\"\"><div class=\"step teal in\" data-cue=\"cuanto antes\"><div class=\"n\">1</div><div><div class=\"t\">Cuanto antes, más ahorro</div><div class=\"d\">Ese dinero deja de generar intereses</div></div></div><div class=\"step navy in\" data-cue=\"comisión\"><div class=\"n\">2</div><div><div class=\"t\">Mira la comisión</div><div class=\"d\">Algunos bancos cobran por amortizar</div></div></div><div class=\"step orange in\" data-cue=\"colchón\"><div class=\"n\">3</div><div><div class=\"t\">Guarda un colchón</div><div class=\"d\">Para imprevistos</div></div></div></div>"
+  },
+  {
+   "dark": true,
+   "say": "Al principio, tu hipoteca paga sobre todo al banco. Al final, te paga a ti.",
+   "html": "<div class=\"final in\" data-t=\"0\">Al principio, tu hipoteca paga sobre todo <em class=\"c-orange\">al banco</em>. Al final, a ti.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Ejemplo ilustrativo: 200.000 € a 30 años al 3 % fijo (cuota francesa). Tipo medio de las nuevas hipotecas sobre vivienda ≈ 3 %: INE, septiembre de 2026.<br>Contenido educativo, no es recomendación de inversión.</div>"
+  }
+ ]
+}

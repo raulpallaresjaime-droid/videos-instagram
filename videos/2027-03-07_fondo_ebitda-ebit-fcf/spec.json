@@ -1,0 +1,57 @@
+{
+ "series": "fondo",
+ "topic": "EBITDA, EBIT o <span class=\"c-teal\">FCF</span>",
+ "title_post": "EBITDA, EBIT o FCF",
+ "coverScene": 1,
+ "scenes": [
+  {
+   "dark": true,
+   "say": "Una empresa dice que gana cien mil euros. Otra, que gana setenta mil. Y una tercera, que solo genera veinte mil. Y son la misma empresa. ¿Cuál es la cifra buena?",
+   "html": "<div class=\"big c-teal in\" data-t=\"0\" style=\"text-align:center\">100.000 €</div><div class=\"big c-navy in\" data-cue=\"setenta mil\" style=\"text-align:center;margin-top:20px\">70.000 €</div><div class=\"big c-orange in\" data-cue=\"veinte mil\" style=\"text-align:center;margin-top:20px\">20.000 €</div><div class=\"q in\" data-cue=\"misma empresa\" style=\"\">Y son la <em class=\"c-orange\">misma</em> empresa</div>"
+  },
+  {
+   "dark": true,
+   "say": "Hoy, en finanzas a fondo: EBITDA, EBIT y flujo de caja libre. Qué mide cada uno y cuál mirar.",
+   "html": "<div class=\"kicker in\" data-t=\"0\">Finanzas a fondo</div><div class=\"hero sm in\" data-t=\"0.2\">EBITDA, EBIT o <em class=\"c-teal\">FCF</em></div>"
+  },
+  {
+   "title": "Café <em class=\"c-navy\">Lumen</em>",
+   "say": "Volvamos a nuestra cafetería inventada, Café Lumen. Vende quinientos mil euros al año. Después de pagar el café, los sueldos y el alquiler, le quedan cien mil. Ese es su EBITDA: el beneficio antes de intereses, impuestos, depreciaciones y amortizaciones.",
+   "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"quinientos mil\"><span>Ventas</span><i class=\"sand grow\" style=\"--w:100%\">500.000 €</i></div><div class=\"b in\" data-cue=\"los sueldos\"><span>Costes</span><i class=\"navy grow\" style=\"--w:80%\">−400.000 €</i></div><div class=\"b in\" data-cue=\"ese es su ebitda\"><span>EBITDA</span><i class=\"teal grow short\" style=\"--w:20%\">100.000 €</i></div></div>",
+   "sub": "Ejemplo ilustrativo"
+  },
+  {
+   "title": "1 · EBITDA: lo que da el <em class=\"c-teal\">negocio</em>",
+   "say": "El EBITDA te dice cuánto genera el negocio en sí, sin mirar cómo se financia ni lo que gastó en máquinas. Por eso sirve para comparar empresas parecidas. Pero tiene una trampa: hace como si las máquinas no se gastaran nunca.",
+   "html": "<div class=\"card teal in\" data-cue=\"en sí\" style=\"width:100%\"><div class=\"lab\">EBITDA</div><div class=\"txt\">Lo que genera el negocio, antes de deuda, impuestos y desgaste</div></div><div class=\"row\" style=\"margin-top:40px;gap:20px\"><span class=\"pill teal lg in\" data-cue=\"comparar\">Sirve para comparar</span><span class=\"pill orange lg in\" data-cue=\"una trampa\">Ignora el desgaste</span></div>"
+  },
+  {
+   "title": "2 · EBIT: cuenta el <em class=\"c-navy\">desgaste</em>",
+   "say": "La cafetera de Café Lumen costó ciento cincuenta mil euros y dura cinco años. Cada año pierde treinta mil de valor: eso es la amortización. Si la restas, el EBIT, el beneficio de explotación, queda en setenta mil. Es una cifra más honesta: las cafeteras se gastan.",
+   "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"ciento cincuenta\"><span>EBITDA</span><i class=\"teal grow\" style=\"--w:100%\">100.000 €</i></div><div class=\"b in\" data-cue=\"treinta mil\"><span>Amortización</span><i class=\"orange grow\" style=\"--w:30%\">−30.000 €</i></div><div class=\"b in\" data-cue=\"queda en setenta\"><span>EBIT</span><i class=\"navy grow\" style=\"--w:70%\">70.000 €</i></div></div>",
+   "sub": "Cafetera de 150.000 € a 5 años · ejemplo ilustrativo"
+  },
+  {
+   "title": "3 · FCF: el dinero que <em class=\"c-orange\">sobra</em>",
+   "say": "Y el flujo de caja libre es el dinero que de verdad queda. Al EBITDA le restas los impuestos, el dinero que se queda atascado en existencias y cobros pendientes, y lo que gastas este año en máquinas nuevas. A Café Lumen, de cien mil le quedan veinte mil.",
+   "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"le restas\"><span>EBITDA</span><i class=\"teal grow\" style=\"--w:100%\">100.000 €</i></div><div class=\"b in\" data-cue=\"los impuestos\"><span>Impuestos</span><i class=\"sand grow short\" style=\"--w:15%\">−15.000 €</i></div><div class=\"b in\" data-cue=\"atascado\"><span>Circulante</span><i class=\"sand grow short\" style=\"--w:15%\">−15.000 €</i></div><div class=\"b in\" data-cue=\"máquinas nuevas\"><span>Inversión</span><i class=\"orange grow\" style=\"--w:50%\">−50.000 €</i></div><div class=\"b in\" data-cue=\"veinte mil\"><span>FCF</span><i class=\"navy grow short\" style=\"--w:20%\">20.000 €</i></div></div>",
+   "sub": "Ejemplo ilustrativo"
+  },
+  {
+   "title": "El aviso de <em class=\"c-orange\">Buffett</em>",
+   "say": "Warren Buffett lo dijo con mucha gracia en su carta a los accionistas del año 2000. Ante las empresas que solo presumen de EBITDA, se preguntaba si sus directivos creen que el ratoncito Pérez paga las inversiones.",
+   "html": "<div class=\"card navy in\" data-cue=\"ratoncito\" style=\"width:100%\"><div class=\"lab\">Warren Buffett · carta de 2000</div><div class=\"txt\">«¿Creen que el ratoncito Pérez paga las inversiones?»</div></div><div class=\"note in\" data-cue=\"paga las inversiones\" style=\"margin-top:40px\">Las máquinas se pagan con dinero de verdad</div>",
+   "sub": "Carta a los accionistas de Berkshire Hathaway (2000), traducción libre"
+  },
+  {
+   "title": "¿Cuál <em class=\"c-teal\">miro</em>?",
+   "say": "Entonces, ¿cuál miras? El EBITDA, para comparar negocios parecidos. El EBIT, para saber cuánto gana de verdad después del desgaste. Y el flujo de caja libre, para saber cuánto dinero puede repartir, devolver deuda o reinvertir. Si una empresa tiene mucho EBITDA y nada de caja, pregúntate dónde se va el dinero.",
+   "html": "<div class=\"steps\" style=\"\"><div class=\"step teal in\" data-cue=\"para comparar\"><div class=\"n\">1</div><div><div class=\"t\">EBITDA</div><div class=\"d\">Para comparar negocios parecidos</div></div></div><div class=\"step navy in\" data-cue=\"el desgaste\"><div class=\"n\">2</div><div><div class=\"t\">EBIT</div><div class=\"d\">Lo que gana tras el desgaste</div></div></div><div class=\"step ink in\" data-cue=\"puede repartir\"><div class=\"n\">3</div><div><div class=\"t\">FCF</div><div class=\"d\">El dinero que puede repartir o reinvertir</div></div></div><div class=\"step orange in\" data-cue=\"nada de caja\"><div class=\"n\">!</div><div><div class=\"t\">Mucho EBITDA y nada de caja</div><div class=\"d\">¿Dónde se va el dinero?</div></div></div></div>"
+  },
+  {
+   "dark": true,
+   "say": "El EBITDA te dice lo que el negocio podría ganar. La caja, lo que de verdad queda.",
+   "html": "<div class=\"final in\" data-t=\"0\">El EBITDA dice lo que <em class=\"c-teal\">podría</em> ganar. La caja, lo que <em class=\"c-orange\">de verdad</em> queda.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Ejemplo ilustrativo (Café Lumen). Cita: carta de Warren Buffett a los accionistas de Berkshire Hathaway (2000).<br>Contenido educativo, no es recomendación de inversión.</div>"
+  }
+ ]
+}

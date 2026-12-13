@@ -1,0 +1,64 @@
+{
+ "series": "fondo",
+ "topic": "Un <span class=\"c-teal\">LBO</span> paso a paso",
+ "title_post": "Un LBO paso a paso",
+ "coverScene": 1,
+ "scenes": [
+  {
+   "dark": true,
+   "say": "Un fondo pone treinta y dos millones de euros. Cinco años después recupera ochenta y cuatro. Casi multiplica su dinero por tres sin que la empresa haya duplicado su beneficio. ¿Cómo?",
+   "html": "<div class=\"big c-navy in\" data-t=\"0\" style=\"text-align:center\">32 M€</div><div class=\"note in\" data-t=\"0.3\" style=\"margin-top:30px\">se convierten en</div><div class=\"big c-teal in\" data-cue=\"ochenta y cuatro\" style=\"text-align:center;margin-top:20px\">84 M€</div><div class=\"q in\" data-cue=\"como\" style=\"\">¿<em class=\"c-orange\">Cómo</em>?</div>"
+  },
+  {
+   "dark": true,
+   "say": "Hoy, en finanzas a fondo: un LBO paso a paso. Comprar una empresa con deuda.",
+   "html": "<div class=\"kicker in\" data-t=\"0\">Finanzas a fondo</div><div class=\"hero sm in\" data-t=\"0.2\">Un <em class=\"c-teal\">LBO</em> paso a paso</div>"
+  },
+  {
+   "title": "1 · La <em class=\"c-navy\">compra</em>",
+   "say": "Un fondo de private equity compra una empresa que gana diez millones de EBITDA al año. Paga ocho veces esa cifra: ochenta millones. Pero solo pone treinta y dos de su bolsillo. Los otros cuarenta y ocho los pide prestados. Eso es un LBO: una compra apalancada.",
+   "html": "<div class=\"row\" style=\"gap:24px\"><div class=\"card  in\" data-cue=\"diez millones\" style=\"min-width:300px\"><div class=\"lab\">EBITDA</div><div class=\"val\">10 M€</div></div><div class=\"card navy in\" data-cue=\"ochenta millones\" style=\"min-width:300px\"><div class=\"lab\">Precio (8×)</div><div class=\"val\">80 M€</div></div></div><div class=\"bars\" style=\"margin-top:40px\"><div class=\"b in\" data-cue=\"treinta y dos\"><span>Fondo</span><i class=\"teal grow\" style=\"--w:40%\">32 M€</i></div><div class=\"b in\" data-cue=\"cuarenta y ocho\"><span>Deuda</span><i class=\"orange grow\" style=\"--w:60%\">48 M€</i></div></div>",
+   "sub": "Ejemplo ilustrativo"
+  },
+  {
+   "title": "2 · La deuda la paga la <em class=\"c-orange\">empresa</em>",
+   "say": "El truco es que esa deuda no la devuelve el fondo: la devuelve la propia empresa, con el dinero que genera cada año. En cinco años, la empresa paga intereses y además devuelve veintiocho millones. La deuda baja de cuarenta y ocho a veinte.",
+   "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"no la devuelve\"><span>Deuda al comprar</span><i class=\"orange grow\" style=\"--w:100%\">48 M€</i></div><div class=\"b in\" data-cue=\"de cuarenta y ocho a veinte\"><span>Deuda a 5 años</span><i class=\"orange grow\" style=\"--w:42%\">20 M€</i></div></div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill teal lg in\" data-cue=\"veintiocho\">Devuelto: 28 M€</span></div>",
+   "sub": "Ejemplo ilustrativo"
+  },
+  {
+   "title": "3 · El negocio <em class=\"c-teal\">crece</em>",
+   "say": "Mientras tanto, el fondo mejora el negocio y el EBITDA sube de diez a trece millones. Si vende al mismo múltiplo, ocho veces, la empresa vale ciento cuatro millones.",
+   "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"de diez\"><span>EBITDA año 0</span><i class=\"sand grow\" style=\"--w:77%\">10 M€</i></div><div class=\"b in\" data-cue=\"a trece\"><span>EBITDA año 5</span><i class=\"teal grow\" style=\"--w:100%\">13 M€</i></div></div><div class=\"big c-navy in\" data-cue=\"ciento cuatro\" style=\"text-align:center;margin-top:50px;font-size:80px\">13 × 8 = 104 M€</div>",
+   "sub": "Ejemplo ilustrativo"
+  },
+  {
+   "title": "4 · La <em class=\"c-teal\">salida</em>",
+   "say": "Al vender, primero se devuelven los veinte millones que quedan de deuda. Lo que sobra, ochenta y cuatro millones, es para el fondo. Puso treinta y dos y se lleva ochenta y cuatro.",
+   "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"al vender\"><span>Precio de venta</span><i class=\"navy grow\" style=\"--w:100%\">104 M€</i></div><div class=\"b in\" data-cue=\"veinte millones\"><span>Deuda pendiente</span><i class=\"orange grow short\" style=\"--w:19%\">−20 M€</i></div><div class=\"b in\" data-cue=\"lo que sobra\"><span>Para el fondo</span><i class=\"teal grow\" style=\"--w:81%\">84 M€</i></div></div>",
+   "sub": "Ejemplo ilustrativo"
+  },
+  {
+   "title": "MOIC e <em class=\"c-navy\">IRR</em>",
+   "say": "Esto se mide con dos números. El MOIC, cuántas veces multiplicas el dinero: ochenta y cuatro entre treinta y dos, dos coma seis veces. Y la IRR, la rentabilidad anual equivalente: en cinco años, un veintiuno por ciento al año.",
+   "html": "<div class=\"row\" style=\"gap:24px\"><div class=\"card teal in\" data-cue=\"cuántas veces\" style=\"min-width:300px\"><div class=\"lab\">MOIC</div><div class=\"val\">2,6×</div></div><div class=\"card navy in\" data-cue=\"veintiuno\" style=\"min-width:300px\"><div class=\"lab\">IRR</div><div class=\"val\">≈ 21 %</div></div></div><div class=\"note in\" data-cue=\"ochenta y cuatro entre\" style=\"margin-top:30px\">84 ÷ 32 ≈ 2,6 · en 5 años ≈ 21 % anual</div>",
+   "sub": "Ejemplo ilustrativo"
+  },
+  {
+   "title": "Las tres <em class=\"c-teal\">palancas</em>",
+   "say": "Fíjate de dónde sale la ganancia. De tres sitios: el negocio crece, la empresa devuelve la deuda con su propio dinero, y a veces se vende a un múltiplo más alto que el de compra. Aquí no hizo falta la tercera.",
+   "html": "<div class=\"steps\" style=\"\"><div class=\"step teal in\" data-cue=\"el negocio crece\"><div class=\"n\">1</div><div><div class=\"t\">Crecer</div><div class=\"d\">El EBITDA sube</div></div></div><div class=\"step navy in\" data-cue=\"devuelve la deuda\"><div class=\"n\">2</div><div><div class=\"t\">Pagar deuda</div><div class=\"d\">Con el dinero de la propia empresa</div></div></div><div class=\"step ink in\" data-cue=\"múltiplo más alto\"><div class=\"n\">3</div><div><div class=\"t\">Múltiplo</div><div class=\"d\">Vender más caro de lo que se compró</div></div></div></div>"
+  },
+  {
+   "title": "Y si sale <em class=\"c-orange\">mal</em>",
+   "say": "Pero la deuda corta por los dos lados. Si el EBITDA cae a ocho millones y la empresa solo consigue bajar la deuda a treinta y cinco, al vender a ocho veces valdría sesenta y cuatro. Quitando la deuda, al fondo le quedan veintinueve. Menos de lo que puso.",
+   "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"sesenta y cuatro\"><span>Valor de venta</span><i class=\"navy grow\" style=\"--w:100%\">64 M€</i></div><div class=\"b in\" data-cue=\"treinta y cinco\"><span>Deuda pendiente</span><i class=\"orange grow\" style=\"--w:55%\">−35 M€</i></div><div class=\"b in\" data-cue=\"veintinueve\"><span>Para el fondo</span><i class=\"orange grow\" style=\"--w:45%\">29 M€</i></div></div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill orange lg in\" data-cue=\"menos de lo que puso\">Pierde dinero</span></div>",
+   "sub": "Ejemplo ilustrativo"
+  },
+  {
+   "dark": true,
+   "say": "La deuda no crea valor por sí sola. Multiplica lo que pasa. Lo bueno y lo malo.",
+   "html": "<div class=\"final in\" data-t=\"0\">La deuda <em class=\"c-teal\">multiplica</em> lo que pasa. Lo bueno y lo <em class=\"c-orange\">malo</em>.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Ejemplo ilustrativo y simplificado (sin comisiones ni impuestos).<br>Contenido educativo, no es recomendación de inversión.</div>"
+  }
+ ]
+}

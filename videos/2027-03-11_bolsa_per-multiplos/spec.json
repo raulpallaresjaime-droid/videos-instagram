@@ -1,0 +1,55 @@
+{
+ "series": "bolsa",
+ "topic": "El <span class=\"c-teal\">PER</span>",
+ "title_post": "El PER: ¿cara o barata?",
+ "coverScene": 1,
+ "scenes": [
+  {
+   "dark": true,
+   "say": "Una acción cuesta diez euros y otra cuesta cien. ¿Cuál es más cara? Seguramente piensas que la de cien. Pues puede que no. Con una sola división lo sabes.",
+   "html": "<div class=\"row\" style=\"gap:40px\"><span class=\"pill teal lg in\" data-t=\"0\">10 €</span><span class=\"pill orange lg in\" data-t=\"0.3\">100 €</span></div><div class=\"q in\" data-cue=\"cual es mas cara\" style=\"\">¿Cuál es más <em class=\"c-orange\">cara</em>?</div><div class=\"note in\" data-cue=\"puede que no\" style=\"margin-top:30px\">Spoiler: puede que no la que crees</div>"
+  },
+  {
+   "dark": true,
+   "say": "Hoy, en la serie de bolsa: el PER. Cómo saber si una acción está cara o barata.",
+   "html": "<div class=\"kicker in\" data-t=\"0\">Finanzas desde cero</div><div class=\"hero sm in\" data-t=\"0.2\">El PER: ¿cara o <em class=\"c-teal\">barata</em>?</div>"
+  },
+  {
+   "title": "El precio solo no dice <em class=\"c-orange\">nada</em>",
+   "say": "El precio de una acción, por sí solo, no te dice nada. Lo importante es cuánto pagas por cada euro que gana la empresa. Igual que con un piso: no es lo mismo pagar cien mil euros por uno que se alquila por cien al mes que por uno que se alquila por quinientos.",
+   "html": "<div class=\"row\" style=\"\"><div class=\"card orange in\" data-cue=\"cien al mes\" style=\"min-width:440px\"><div class=\"lab\">Piso A</div><div class=\"txt\">100.000 € · alquiler 100 €/mes</div></div></div><div class=\"row\" style=\"margin-top:24px\"><div class=\"card teal in\" data-cue=\"quinientos\" style=\"min-width:440px\"><div class=\"lab\">Piso B</div><div class=\"txt\">100.000 € · alquiler 500 €/mes</div></div></div><div class=\"note in\" data-cue=\"no es lo mismo\" style=\"margin-top:40px\">Mismo precio, muy distinto negocio</div>"
+  },
+  {
+   "title": "La <em class=\"c-teal\">división</em>",
+   "say": "El PER es precio entre beneficio. Coges el precio de la acción y lo divides entre el beneficio que le toca a cada acción en un año. Si una acción vale veinte euros y la empresa gana dos euros por acción, su PER es diez.",
+   "html": "<div class=\"card teal in\" data-cue=\"precio entre beneficio\" style=\"width:100%\"><div class=\"lab\">PER</div><div class=\"txt\">Precio ÷ beneficio por acción</div></div><div class=\"big c-navy in\" data-cue=\"su per es diez\" style=\"text-align:center;margin-top:50px;font-size:80px\">20 € ÷ 2 € = 10</div>"
+  },
+  {
+   "title": "Qué <em class=\"c-navy\">significa</em>",
+   "say": "Un PER de diez quiere decir que pagas diez veces lo que la empresa gana en un año. Dicho fácil: si el beneficio no cambiara, tardarías diez años en recuperar lo que pagaste. Con un PER de cuarenta, tardarías cuarenta.",
+   "html": "<div class=\"bars\" style=\"\"><div class=\"b in\" data-cue=\"un per de diez\"><span>PER 10</span><i class=\"teal grow\" style=\"--w:25%\">10 años</i></div><div class=\"b in\" data-cue=\"un per de cuarenta\"><span>PER 40</span><i class=\"orange grow\" style=\"--w:100%\">40 años</i></div></div><div class=\"note in\" data-cue=\"tardarías diez\" style=\"margin-top:30px\">Años para recuperar tu dinero si el beneficio no cambiara</div>",
+   "sub": "Simplificación: el beneficio real sube y baja"
+  },
+  {
+   "title": "Volvamos a la <em class=\"c-orange\">pregunta</em>",
+   "say": "Volvamos a la pregunta del principio. La acción de diez euros gana veinticinco céntimos por acción: su PER es cuarenta. La de cien euros gana diez euros por acción: su PER es diez. La barata era la de cien.",
+   "html": "<div class=\"row\" style=\"\"><div class=\"card orange in\" data-cue=\"veinticinco céntimos\" style=\"min-width:440px\"><div class=\"lab\">Acción de 10 €</div><div class=\"txt\">Gana 0,25 € · PER 40</div></div></div><div class=\"row\" style=\"margin-top:24px\"><div class=\"card teal in\" data-cue=\"gana diez euros\" style=\"min-width:440px\"><div class=\"lab\">Acción de 100 €</div><div class=\"txt\">Gana 10 € · PER 10</div></div></div><div class=\"row\" style=\"margin-top:40px\"><span class=\"pill teal lg in\" data-cue=\"la barata\">La «barata» era la de 100 €</span></div>",
+   "sub": "Ejemplo ilustrativo"
+  },
+  {
+   "title": "Un PER alto no siempre es <em class=\"c-navy\">caro</em>",
+   "say": "Ojo, un PER alto no siempre es malo. Si los beneficios van a crecer mucho, puede tener sentido pagar más hoy. Y un PER muy bajo a veces es una trampa: el mercado espera que los beneficios caigan. Por eso el PER se compara siempre con empresas del mismo sector y con su propia historia.",
+   "html": "<div class=\"steps\" style=\"\"><div class=\"step navy in\" data-cue=\"un per alto\"><div class=\"n\">1</div><div><div class=\"t\">PER alto</div><div class=\"d\">Puede tener sentido si va a crecer mucho</div></div></div><div class=\"step orange in\" data-cue=\"muy bajo\"><div class=\"n\">2</div><div><div class=\"t\">PER muy bajo</div><div class=\"d\">A veces es una trampa</div></div></div><div class=\"step teal in\" data-cue=\"se compara\"><div class=\"n\">3</div><div><div class=\"t\">Compara bien</div><div class=\"d\">Con su sector y con su propia historia</div></div></div></div>"
+  },
+  {
+   "title": "Sus <em class=\"c-teal\">primos</em>",
+   "say": "El PER tiene primos que siguen la misma idea. El precio entre ventas, para empresas que todavía no ganan dinero. Y el precio entre valor en libros, muy usado en bancos. Siempre es lo mismo: cuánto pagas por cada euro de algo.",
+   "html": "<div class=\"row\" style=\"\"><span class=\"pill navy lg in\" data-cue=\"entre ventas\">Precio / ventas</span></div><div class=\"row\" style=\"margin-top:24px\"><span class=\"pill navy lg in\" data-cue=\"valor en libros\">Precio / valor en libros</span></div><div class=\"note in\" data-cue=\"cuánto pagas\" style=\"margin-top:50px\">Cuánto pagas por cada euro de algo</div>"
+  },
+  {
+   "dark": true,
+   "say": "No mires cuánto cuesta una acción. Mira cuánto pagas por lo que gana.",
+   "html": "<div class=\"final in\" data-t=\"0\">No mires cuánto cuesta una acción. Mira cuánto pagas por lo que <em class=\"c-teal\">gana</em>.</div><div class=\"rule in\" data-t=\"1\"></div><div class=\"disc in\" data-t=\"1\">Ejemplos ilustrativos.<br>Contenido educativo, no es recomendación de inversión.</div>"
+  }
+ ]
+}
